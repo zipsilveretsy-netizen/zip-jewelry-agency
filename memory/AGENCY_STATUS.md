@@ -30,5 +30,5 @@ Valkyrie verileri toplandı (web metni, 8 web görseli, 3 Drive fotoğrafı, öl
 
 ## Sıradaki
 1. Kalan sistem eksikleri: Q-28 (iade metni, altın kaplama tanımı, beden tablosu), Q-25 (font/renk), Q-13 (taslak yetkisi), Claude in Chrome.
-2. Deneme ürünü (Samet seçecek).
+2. Deneme ürünü — Claude in Chrome kurulduktan sonra (D-015).
 3. Günlük görevler (S01–S11 önerileri, hepsi KAPALI).

@@ -25,7 +25,7 @@ Temel: V3'ün gerçek piksel koruması + V2'nin gerçek foto slotu + Samet'in ka
 | 08 | FINISH OPTIONS | SKU_08_FINISH.jpg | Gümüş + altın gerçek foto | FINISH_SIMULATION (deterministik renk, "preview" etiketi) | Yalnız renk, şekil değil |
 | 09 | PRODUCT DETAILS | SKU_09_DETAILS.jpg | INFORMATION_CARD (Sheet ölçüleri) | — | Yazı YZ'ye yazdırılmaz |
 | 10 | THE STORY | SKU_10_STORY.jpg | INFORMATION_CARD (web açıklaması) | — | Yazı YZ'ye yazdırılmaz |
-| 11 | SIZE GUIDE | SKU_11_SIZE_GUIDE.jpg | Yüzük: `info_card.py ring_size` · Kolye: `chain_length` (+ ürün zincir seçeneği varsa CHOOSE YOUR CHAIN kartı) — veri `brand/SIZE_GUIDES.json` (D-014) | — | Yok |
+| 11 | SIZE GUIDE | SKU_11_SIZE_GUIDE.jpg | Yüzük: `info_card.py ring_size` · Kolye: `chain_length` + CHOOSE YOUR CHAIN (tüm kolyeler, D-015) · Bileklik: `bracelet_size` — veri `brand/SIZE_GUIDES.json` (D-014) | — | Yok |
 | 12 | MADE TO ORDER · CARE | SKU_12_ORDER_CARE.jpg | INFORMATION_CARD (üretim + kargo tahmini + bakım) | — | Yok |
 | 13–20 | EK GERÇEK FOTOLAR | SKU_13_RAW.jpg … | Kalan Drive ham fotolar / web görselleri (D-011) | — | Yok |
 

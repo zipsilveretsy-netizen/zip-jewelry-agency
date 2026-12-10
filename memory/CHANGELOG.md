@@ -31,3 +31,7 @@
 - D-014: altın kaplama tanımı, TR–US yüzük tablosu + zincir boyları (`brand/SIZE_GUIDES.json`), marka kart stili.
 - `info_card.py` yeniden yazıldı: marka stili, yeni kartlar ring_size / chain_length / order_care / story; sRGB ICC gömülü; 4 kart test edildi (validate PASS).
 - Referans kartlar `brand/visual/reference/` altına kaydedildi. LISTING_PROMPT'ta altın kaplama ve beden metinleri kilitlendi.
+
+## 2026-12-10 — v1.5
+- D-015: bileklik ölçüleri (+1 cm), zincir tipleri tüm kolyelerde, font/stil kilidi, deneme Chrome sonrası.
+- `info_card.py bracelet_size` kartı eklendi (validate PASS). LISTING_PROMPT'a zincir tipi ve bileklik bölümleri eklendi.

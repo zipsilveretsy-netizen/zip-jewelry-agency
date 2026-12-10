@@ -112,3 +112,12 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
   2. Yüzük ölçüleri TR 9–36 (Etsy varyant ölçüleri), US karşılıkları Samet'in onaylı kartındaki tablodan → `brand/SIZE_GUIDES.json`. Kolye zincir boyları 40/45/50/55/60 cm (inç karşılığı hesaplandı).
   3. Bilgi kartı stili Samet'in mevcut kartlarından alındı (`brand/visual/reference/`): koyu zemin, krem serif başlık, altın ince çizgi ve alt başlık, ince altın çerçeve. `info_card.py` bu stille üretir.
 - Uygulama durumu: UYGULANDI. Font bağlantıları mesajda gelmedi; referans kartlar DejaVu Serif/Sans ile birebir uyumlu (Q-25 kısmen).
+
+### D-015 — Bileklik ölçüleri, zincir tipleri, kart stili kilidi, deneme zamanı
+- Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-03, ZIP-04, ZIP-00
+- Yeni kural:
+  1. Bileklik boyları 18/19/20/21/22/23 cm; her boya +1 cm ekleme yapılabilir ("+1 cm extra length available on request"). → `brand/SIZE_GUIDES.json`, `info_card.py bracelet_size`.
+  2. Zincir tipleri DOC CABLE CHAIN (Classic rounded links) ve WHEAT CHAIN (Refined woven texture) **tüm kolye ve madalyonlarda** sunulur.
+  3. Kart stili referans görsellerdeki gibi kalır; mevcut fontlar (DejaVu Serif/Sans) kalıcı. 4 örnek kart onaylandı.
+  4. Deneme ürünü Claude in Chrome kurulduktan sonra yapılır.
+- Uygulama durumu: UYGULANDI. Açık: +1 cm Etsy'de varyant mı kişiselleştirme notu mu (Q-31, Chrome ile şablon ilandan okunacak).

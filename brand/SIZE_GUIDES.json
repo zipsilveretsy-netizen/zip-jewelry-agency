@@ -4,17 +4,167 @@
     "system": "TR (Türkiye) = Etsy varyant ölçüleri 9–36; US yaklaşık karşılık",
     "note_en": "Approximate conversions — confirm your fit before ordering.",
     "table": [
-      ["9","4.75"],["10","5.25"],["11","5.75"],["12","6"],["13","6.5"],["14","6.75"],["15","7.25"],
-      ["16","7.5"],["17","8"],["18","8.5"],["19","8.75"],["20","9.25"],["21","9.5"],["22","10"],
-      ["23","10.25"],["24","10.75"],["25","11.25"],["26","11.5"],["27","12"],["28","12.25"],["29","12.75"],
-      ["30","13"],["31","13.5"],["32","14"],["33","14.25"],["34","14.75"],["35","15"],["36","15.5"]
+      [
+        "9",
+        "4.75"
+      ],
+      [
+        "10",
+        "5.25"
+      ],
+      [
+        "11",
+        "5.75"
+      ],
+      [
+        "12",
+        "6"
+      ],
+      [
+        "13",
+        "6.5"
+      ],
+      [
+        "14",
+        "6.75"
+      ],
+      [
+        "15",
+        "7.25"
+      ],
+      [
+        "16",
+        "7.5"
+      ],
+      [
+        "17",
+        "8"
+      ],
+      [
+        "18",
+        "8.5"
+      ],
+      [
+        "19",
+        "8.75"
+      ],
+      [
+        "20",
+        "9.25"
+      ],
+      [
+        "21",
+        "9.5"
+      ],
+      [
+        "22",
+        "10"
+      ],
+      [
+        "23",
+        "10.25"
+      ],
+      [
+        "24",
+        "10.75"
+      ],
+      [
+        "25",
+        "11.25"
+      ],
+      [
+        "26",
+        "11.5"
+      ],
+      [
+        "27",
+        "12"
+      ],
+      [
+        "28",
+        "12.25"
+      ],
+      [
+        "29",
+        "12.75"
+      ],
+      [
+        "30",
+        "13"
+      ],
+      [
+        "31",
+        "13.5"
+      ],
+      [
+        "32",
+        "14"
+      ],
+      [
+        "33",
+        "14.25"
+      ],
+      [
+        "34",
+        "14.75"
+      ],
+      [
+        "35",
+        "15"
+      ],
+      [
+        "36",
+        "15.5"
+      ]
     ]
   },
-  "chain_lengths_cm": [40, 45, 50, 55, 60],
-  "chain_lengths_in": {"40": 15.7, "45": 17.7, "50": 19.7, "55": 21.7, "60": 23.6},
+  "chain_lengths_cm": [
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "chain_lengths_in": {
+    "40": 15.7,
+    "45": 17.7,
+    "50": 19.7,
+    "55": 21.7,
+    "60": 23.6
+  },
   "chain_note_en": "Pendant position varies with neck size and body shape. Illustrative guide - not to scale.",
-  "chain_types_observed": {
-    "_status": "Archangel Michael Pendant kartında görüldü; tüm kolyeler için geçerli mi → Q-30",
-    "types": [["DOC CABLE CHAIN","Classic rounded links"],["WHEAT CHAIN","Refined woven texture"]]
+  "bracelet_lengths_cm": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "bracelet_lengths_in": {
+    "18": 7.1,
+    "19": 7.5,
+    "20": 7.9,
+    "21": 8.3,
+    "22": 8.7,
+    "23": 9.1
+  },
+  "bracelet_extra": {
+    "value_cm": 1,
+    "rule_tr": "Her boya +1 cm ekleme yapılabilir (Samet, 2026-12-10). Etsy'de nasıl sunulduğu (varyant/kişiselleştirme) Chrome ile şablon ilandan teyit edilecek — Q-31.",
+    "text_en": "+1 cm extra length available on request."
+  },
+  "chain_types": {
+    "_status": "TÜM kolye ve madalyonlarda geçerli (Samet, 2026-12-10, D-015)",
+    "types": [
+      [
+        "DOC CABLE CHAIN",
+        "Classic rounded links"
+      ],
+      [
+        "WHEAT CHAIN",
+        "Refined woven texture"
+      ]
+    ]
   }
 }

@@ -3,7 +3,7 @@
 Marka stili (D-014): Samet'in onaylı kartlarından — brand/visual/INFO_CARD_SPEC.md, reference/*.png
 
   info_card.py <product.json> <kart> <çıktı.jpg> [--subtitle "ARCHANGEL MICHAEL PENDANT"]
-  kart: details | story | ring_size | chain_length | order_care | production | care
+  kart: details | story | ring_size | chain_length | bracelet_size | order_care | production | care
 Veri: product.json (ölçüler, story_en) + brand/SIZE_GUIDES.json. Eksik ölçü gösterilmez."""
 import argparse, json, math, pathlib, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageCms
@@ -86,6 +86,16 @@ elif k == "chain_length":
     center("AVAILABLE LENGTHS", yb + 40, font(SANS, 40), GOLD)
     center("  /  ".join(str(c) for c in SIZES["chain_lengths_cm"]) + " cm", yb + 110, font(SERIF, 72), CREAM)
     footer([(SIZES["chain_note_en"], GREY, 34)])
+elif k == "bracelet_size":
+    y = header("BRACELET SIZE GUIDE", "CHOOSE YOUR LENGTH") + 70
+    d.text((560, y), "LENGTH", font=font(SANS, 48), fill=GOLD); d.text((1180, y), "INCHES", font=font(SANS, 48), fill=GOLD)
+    yy = y + 110
+    for cm in SIZES["bracelet_lengths_cm"]:
+        d.text((560, yy), f"{cm} cm", font=font(SERIF, 64), fill=CREAM)
+        d.text((1180, yy + 8), f"{SIZES['bracelet_lengths_in'][str(cm)]} in", font=font(SANS, 52), fill=GREY)
+        d.line((520, yy + 100, S - 520, yy + 100), fill=(45, 42, 45), width=2); yy += 130
+    center(SIZES["bracelet_extra"]["text_en"], yy + 60, font(SERIF, 56), GOLD)
+    footer([("Not sure of your size? Message us on Etsy.", GOLD, 44)])
 elif k in ("order_care", "production", "care"):
     title = {"order_care": "MADE TO ORDER · CARE", "production": "PRODUCTION & SHIPPING", "care": "CARE & SUPPORT"}[k]
     y = header(title, sub) + 60
@@ -102,6 +112,6 @@ elif k in ("order_care", "production", "care"):
         y += 70
     footer([("Delivery times are estimates.", GREY, 34), ("Questions? Message us on Etsy.", GOLD, 44)])
 else:
-    raise SystemExit("kart: details | story | ring_size | chain_length | order_care | production | care")
+    raise SystemExit("kart: details | story | ring_size | chain_length | bracelet_size | order_care | production | care")
 
 im.save(a.out, quality=90, optimize=True, icc_profile=ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()); print(a.out, k)
