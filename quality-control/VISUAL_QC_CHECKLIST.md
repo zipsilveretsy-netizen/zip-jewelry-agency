@@ -54,3 +54,14 @@ Kontroller tam çözünürlükte yapılır; CONTACT_SHEET tek başına yeterli d
 | V47 | Nihai ZIP paketi kontrol edilmiş | | |
 
 **Sonuç:** TESLİME HAZIR / REVİZYON (görsel no + neden)
+
+## V4 ek kontroller (D-009/D-011/D-012)
+| No | Kontrol | Sonuç | Not |
+|---|---|---|---|
+| V48 ⚑ | 03 numara düzenlenmemiş gerçek foto (yalnız kırpma/boyut/format) | | |
+| V49 ⚑ | AI_MOCKUP sayısı ≤3 ve 01/03/05/kartlarda yok | | |
+| V50 ⚑ | Her AI_MOCKUP referansla yan yana: figür/sembol/gravür birebir | | |
+| V51 ⚑ | AI_MOCKUP'ta eklenmiş taş/yazı/damga yok; görünmeyen yüzey uydurulmamış | | |
+| V52 | AI_MOCKUP ölçeği Sheet genişliğiyle tutarlı | | |
+| V53 ⚑ | Video kaynağı etiketli (REAL_VIDEO / PHOTO_MOTION / onaylı AI_VIDEO) | | |
+| V54 | Açıklamada YZ görsel beyan satırı var (AI_MOCKUP kullanıldıysa) | | |

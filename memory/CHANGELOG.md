@@ -18,3 +18,11 @@
 - ETSY_POLICY.md resmî help.etsy.com makaleleriyle DOĞRULANDI (unedited foto şartı, YZ ile arka plan değişikliği izni, video 3–15 sn/≤100 MB).
 - Valkyrie: Drive'dan 3 HEIC indirildi (salt okuma, sha256), 8 web görseli indirildi (UNVERIFIED); kaynak envanteri, görsel konsept, sahne promptları, manifest hazırlandı. Video 70 MB — bağlayıcı sınırı.
 - Ağ: cdn.myikas.com, help.etsy.com, www.etsy.com eklendi (Samet onayıyla).
+
+## 2026-12-10 — v1.3
+- GitHub deposu bağlandı, tüm kurulum yüklendi (D-005 UYGULANDI).
+- V4 görsel standardı (D-009), AI_MOCKUP promptları + bariyerler (D-012), VISUAL_QC V48–V54.
+- Listeleme Standardı V1: `templates/LISTING_PROMPT.md` (D-010).
+- Kaynak kararı: web + Drive + video + mockup (D-011). Sıra kararı (D-013).
+- Yeni araçlar: `video_prepare.py` (REAL_VIDEO), `photo_motion_video.py` (PHOTO_MOTION) — Valkyrie fotoğraflarıyla test edildi (10,5 sn, 1080², 1,7 MB).
+- ZIP-03/ZIP-04 ajan ve skill dosyaları, CLAUDE.md, ETSY_POLICY beyan metinleri, AGENCY_STATUS, ROADMAP güncellendi.

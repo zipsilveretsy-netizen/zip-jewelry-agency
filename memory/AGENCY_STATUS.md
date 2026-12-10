@@ -1,30 +1,34 @@
 # AGENCY_STATUS — Güncel durum
-Son güncelleme: 2026-12-10 (kurulum oturumu)
+Son güncelleme: 2026-12-10
 
 ## Faz
-**FAZ 0 — Kurulum tamam / Pilot hazırlığı.** Canlı operasyon YOK.
+**FAZ 1 — Sistem kurulumu (D-013: önce sistem → deneme ürünü → günlük görevler).** Canlı Etsy işlemi YOK.
 
-## Aktif departmanlar (listeleme hattı)
-ZIP-00, ZIP-02, ZIP-03, ZIP-04, ZIP-05, ZIP-06 (yalnız hazırlık/salt okuma), ZIP-07
-## Altyapı olarak hazır, PASİF
-ZIP-01, ZIP-08, ZIP-09, ZIP-10, ZIP-11, ZIP-12
+## Bu oturumda kesinleşenler
+- Depo: github.com/zipsilveretsy-netizen/zip-jewelry-agency (private) ✅ (D-005)
+- Görsel standardı: **V4** (D-009) · Listeleme standardı: `templates/LISTING_PROMPT.md` (D-010)
+- Görsel kaynakları: web + Drive ham + video + mockup (D-011) · eksik açı/video bariyerli üretim (D-012)
+- Fiyat: Etsy = Sheet Y × 2, yuvarlama yok (D-003)
 
-## Erişim durumu (özet — ayrıntı memory/TOOLS_AND_ACCESS.md)
+## Aktif departmanlar
+ZIP-00, ZIP-02, ZIP-03, ZIP-04, ZIP-05, ZIP-06 (hazırlık/salt okuma), ZIP-07 · Pasif altyapı: ZIP-01, 08–12
+
+## Erişim (ayrıntı: memory/TOOLS_AND_ACCESS.md)
 | Kaynak | Durum |
 |---|---|
-| Google Sheets "Ürünler" | ✅ Salt okuma (herkese açık link → xlsx export, renkler dahil) |
-| Google Drive arşivi | ✅ Klasör/dosya listesi okunuyor · ❌ dosya indirme (drive.usercontent.google.com izinli değil) |
-| zipjewelrydesign.com | ✅ Ürün sayfası okunuyor · ❌ görsel CDN (cdn.myikas.com izinli değil) |
-| Etsy Shop Manager | ⏳ Yöntem: Claude in Chrome (D-004) — Samet'in bilgisayarında kurulmalı |
-| Etsy resmi politika sayfaları | ❌ etsy.com / help.etsy.com izinli değil |
-| ChatGPT proje/sohbetleri | ❌ Erişim yok — promptlar Samet'ten bekleniyor |
-| PlushNestCraft referans PDF | ✅ İncelendi, uygun kurallar taşındı (D-006) |
-| Kalıcılık | ⚠️ GitHub kararı verildi (D-005), bağlantı bekleniyor; şimdilik zip yedek |
-| Google Drive/Sheets bağlayıcısı | ❌ Kurulu değil — Samet bağlayacak |
+| Google Sheets | ✅ okuma (xlsx export + bağlayıcı); yazma YASAK (sarı işaretleme yetkisi yok) |
+| Google Drive | ✅ bağlayıcıyla okuma/indirme (≤10 MB); taşıma/silme yok |
+| zipjewelrydesign.com + görsel CDN | ✅ |
+| help.etsy.com | ✅ (politika doğrulandı) |
+| Etsy Shop Manager | ⏳ Claude in Chrome — Samet'in bilgisayarında kurulacak (D-004) |
+| ChatGPT | Samet'in hesabı; API yok. Görsel promptları dosyada hazır |
+| GitHub | ✅ |
 
-## Sheet özeti (2026-12-10 anlık görüntü)
-- 30 ürün sarı (Etsy'de), 7 ürün boyanmamış: Valkyrie Yüzük, Saint Mark Aslanı Yüzüğü, Ejderha Yüzüğü, Mucizevi Madalyon, Örtülü Vestal Kolye, Vitruvius Kolye, Mühür Kolye.
-- Sıradaki: **Valkyrie Yüzük** (satır 66–67) → pilot adayı (Etsy mükerrer kontrolü bekliyor). Etsy fiyatı (D-003): $411.98 / $504.28.
+## Ürünler
+30 sarı (Etsy'de) · 7 boyanmamış: Valkyrie, Saint Mark, Ejderha, Mucizevi Madalyon, Örtülü Vestal, Vitruvius, Mühür Kolye.
+Valkyrie verileri toplandı (web metni, 8 web görseli, 3 Drive fotoğrafı, ölçü, fiyat $411.98 / $504.28) — zorunlu pilot değil (D-013).
 
-## Bekleyen kritik konular
-Bkz. `memory/OPEN_QUESTIONS.md` (öncelik sıralı).
+## Sıradaki
+1. Kalan sistem eksikleri: Q-28 (iade metni, altın kaplama tanımı, beden tablosu), Q-25 (font/renk), Q-13 (taslak yetkisi), Claude in Chrome.
+2. Deneme ürünü (Samet seçecek).
+3. Günlük görevler (S01–S11 önerileri, hepsi KAPALI).

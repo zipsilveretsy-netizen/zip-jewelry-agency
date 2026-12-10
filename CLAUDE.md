@@ -21,7 +21,7 @@ DOĞRULUK › ÜRÜN SADAKATİ › MARKA TUTARLILIĞI › ETSY POLİTİKASI › 
 3. **Üretim** 1–3 iş günü, **express kargo** tahmini 3–5 iş günü — **garanti** olarak yazılmaz.
 4. **Varyant kilidi:** `policies/ETSY_VARIATION_LOCK.md`. Sadece fiyat alanı doldurulur; yapı değişmez.
    **Fiyat (D-003):** Etsy fiyatı = Sheet Y × 2, yuvarlama yok, H (Varyant) sütununa göre eşleştirilir → `price_match.py`.
-5. **Design Lock:** Görseller gerçek ürünün geometrisini, gravürünü, sembolünü, taşını değiştiremez. Ürüne olmayan damga/yazı eklenmez. Bkz. `policies/ETSY_POLICY.md`.
+5. **Design Lock:** Görseller gerçek ürünün geometrisini, gravürünü, sembolünü, taşını değiştiremez. Ürüne olmayan damga/yazı eklenmez. Aktif görsel standardı **V4** (`brand/visual/VISUAL_STANDARD_V4.md`); eksik açıda AI_MOCKUP yalnız bariyerlerle (D-012). Her ilanda ≥1 düzenlenmemiş gerçek foto (Etsy). Bkz. `policies/ETSY_POLICY.md`.
 6. **Canlı Etsy işlemi** (yayın, canlı ilan düzenleme, fiyat değişikliği, mesaj, reklam, kupon, iade, kargo…) Samet'in açık onayı olmadan yapılmaz → `approvals/APPROVAL_QUEUE.md`.
 7. **Google Sheets** (firma sahibinin dosyası): formül/maliyet değiştirilmez. Tek izinli yazma = yayın doğrulandıktan sonra sarı işaretleme (yetki henüz verilmedi).
 8. **Google Drive** kaynakları taşınmaz/silinmez/değiştirilmez.
@@ -47,6 +47,8 @@ DOĞRULUK › ÜRÜN SADAKATİ › MARKA TUTARLILIĞI › ETSY POLİTİKASI › 
 | Veri kaynakları / erişim | `memory/DATA_SOURCES.md`, `memory/TOOLS_AND_ACCESS.md` |
 | Politikalar | `policies/ETSY_POLICY.md`, `policies/ETSY_VARIATION_LOCK.md`, `policies/ETSY_LIVE_LOCK.md` |
 | Listeleme akışı | `operations/LISTING_PIPELINE.md` |
+| Listeleme metni standardı | `templates/LISTING_PROMPT.md` |
+| Görsel standardı (V4) | `brand/visual/VISUAL_STANDARD_V4.md` |
 | Departmanlar | `.claude/agents/zip-XX-*.md` |
 | Tekrarlanan işler | `.claude/skills/*/SKILL.md` |
 | Şablonlar | `templates/` (ürün klasörü, KONTROL.md, ürün kartı, görev raporu) |
@@ -59,7 +61,7 @@ Ayrıntı: `operations/LISTING_PIPELINE.md`. Her ürün `products/<slug>/` altı
 ## 7. Oturum başlangıç rutini
 1. `memory/AGENCY_STATUS.md` ve `memory/OPEN_QUESTIONS.md` oku.
 2. `operations/TASK_QUEUE.json` içinde sana atanmış / kilitli işleri kontrol et.
-3. `git pull` (repo bağlandıysa) — başka ekip üyesinin kilidini ezme.
+3. `git pull` — depo: github.com/zipsilveretsy-netizen/zip-jewelry-agency (private). İş bitince commit + push; başka ekip üyesinin kilidini ezme. Medya dosyaları depoya girmez (Drive kaynaktır).
 4. Yeni karar/not geldiyse: departmanı belirle → çelişki kontrolü → etkilenen dosyalar → plan → onay → uygula → DECISIONS + CHANGELOG güncelle → raporla.
 
 ## 8. Görev sonu rapor formatı

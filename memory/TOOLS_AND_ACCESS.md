@@ -14,7 +14,7 @@ Son kontrol: 2026-12-10 (Claude Code bulut oturumu)
 | Google Drive bağlayıcısı | ✅ bağlı | Dosya indirme çalışıyor (**10 MB sınırı** — videolar inmez). Kaynak dosyalarda canEdit/canTrash/canMove=false. |
 | Google Sheets bağlayıcısı | ✅ bağlı | Yazma araçları mevcut ama Sheet'e yazma YASAK (sarı işaretleme yetkisi verilmedi) |
 | ChatGPT | ❌ | Erişim yok; promptlar elle aktarılacak |
-| GitHub | ⚠️ hesap + Claude App bağlı (zipsilveretsy-netizen); depo yok | Depo açılınca add_repo ile bağlanıp push edilecek |
+| GitHub | ✅ github.com/zipsilveretsy-netizen/zip-jewelry-agency (private), push çalışıyor | Yeni oturumda depo seçilerek açılır; medya .gitignore'da |
 | Python3 + openpyxl | ✅ | sheet_scan.py |
 | Playwright + Chromium | ✅ | Ekran görüntüsü / görsel kontrol |
 | Zamanlı görevler | ✅ altyapı mevcut (bulut scheduled tasks) | HİÇBİRİ etkin değil (D-002) |

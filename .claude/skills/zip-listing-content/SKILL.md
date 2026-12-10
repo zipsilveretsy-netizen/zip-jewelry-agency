@@ -3,7 +3,7 @@ name: zip-listing-content
 description: SOURCE_READY bir ürün için onaylı Zip Jewelry şablonuyla İngilizce Etsy başlığı, 13 etiket, attributes, açıklama ve bölüm önerisi hazırlar ve mekanik kontrolden geçirir. "SEO hazırla", "ilan metni yaz" isteklerinde kullan.
 ---
 # Listeleme içeriği (ZIP-04)
-Ön koşul: `templates/LISTING_PROMPT.md` Samet'in onaylı şablonuyla doldurulmuş olmalı. Doldurulmamışsa DUR ve Q-02'yi hatırlat.
+Standart: `templates/LISTING_PROMPT.md` (D-010) — yazım ilkeleri, A–F kalıpları ve açıklama iskeleti oradadır. `[ONAY]` işaretli metin doğrulanmadıysa içeriği yaz ama ilanı `READY_FOR_DRAFT`'a geçirme (Q-28).
 1. Girdi: `00_SOURCE/website_original_tr.md`, `04_PRODUCT_DATA/product.json`, gerçek fotoğraflar (görsel olarak incele: semboller, gravür, yazı).
 2. Çıktı sırası: A SEO TITLE · B 13 TAGS · C ATTRIBUTES · D DESCRIPTION · E SEO QC · F ETSY SECTION (`templates/LISTING_OUTPUT_TEMPLATE.md`).
 3. Hikâye yalnız web açıklamasından; kaynakta olmayan anlamı kesin bilgi gibi yazma ("inspired by", "evokes" gibi ölçülü dil).

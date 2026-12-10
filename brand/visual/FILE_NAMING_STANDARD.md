@@ -19,4 +19,6 @@ SKU = Sheet C sütunundaki 925 SKU'sunun ASCII hali, varyant eki olmadan (ör. `
 Çift kopya olmasın diye: ham kaynaklar ürün kökündeki `01_/02_/03_` klasörlerinde (ZIP-02) tek kopya durur; VISUAL_PRODUCTION içindeki 01/02/03 yalnız `SOURCES.md` referans dosyası içerir. Onaylı nihai set `VISUAL_PRODUCTION/09_FINAL_ETSY_IMAGES/` → ZIP-06 için `07_FINAL_ETSY_IMAGES/` de kopyalanır.
 
 ## Görsel kaynak türleri
-REAL_PHOTO · REAL_PHOTO_EDITED · REAL_VIDEO · TRANSPARENT_PRODUCT_PNG · AI_EMPTY_SCENE · REAL_PRODUCT_COMPOSITE · INFORMATION_CARD · FINISH_SIMULATION · UNVERIFIED (kaynağı belirsiz)
+REAL_PHOTO · REAL_PHOTO_EDITED · REAL_VIDEO · TRANSPARENT_PRODUCT_PNG · AI_EMPTY_SCENE · REAL_PRODUCT_COMPOSITE · INFORMATION_CARD · FINISH_SIMULATION · WEBSITE_IMAGE (D-011) · AI_MOCKUP (D-012) · PHOTO_MOTION · AI_VIDEO · UNVERIFIED (kaynağı belirsiz)
+
+V4 nihai adları: `VISUAL_STANDARD_V4.md` tablosundaki Dosya sütunu (SKU_01_HERO … SKU_12_ORDER_CARE, SKU_13_RAW …).

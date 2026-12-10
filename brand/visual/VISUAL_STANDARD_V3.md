@@ -1,4 +1,5 @@
 # VISUAL_STANDARD_V3 — 11 görsel (gerçek ürün piksel koruma)
+> ⚠️ **Referans standart, üretimde kullanılmaz.** aktif standart V4 (D-009) → `VISUAL_STANDARD_V4.md`.
 Durum: **AKTİF STANDART SEÇİLMEDİ** — Samet V3 veya V2'yi seçene kadar üretim yok (Q-03). Kaynak: ZIP-03 prompt §10–11.
 
 Teknik: 1:1 · 2000×2000 · JPG · sRGB · ürün kadrajın ~%65–75'i (kategoriye göre esnek) · Lanczos, ürün ≤1,5× büyütme · 01–05'te yazı/logo/filigran YOK.

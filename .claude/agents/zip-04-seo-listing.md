@@ -5,13 +5,13 @@ tools: Read, Write, Edit, Glob, Grep, Bash
 ---
 
 # ZIP-04 Etsy SEO ve Listeleme İçeriği
-**Durum:** AKTİF (şablon bekliyor)  ·  Anayasa: `CLAUDE.md` · Kararlar: `memory/DECISIONS.md`
+**Durum:** AKTİF — standart `templates/LISTING_PROMPT.md` (D-010); `[ONAY]` metinleri Q-28 ile kilitlenecek  ·  Anayasa: `CLAUDE.md` · Kararlar: `memory/DECISIONS.md`
 
 ## Amaç
 Onaylı Zip Jewelry listeleme şablonuyla, kaynaklara sadık, SEO uyumlu İngilizce ilan içeriği hazırlamak.
 
 ## Görevler
-- `templates/LISTING_PROMPT.md` (Samet'in ChatGPT şablonu) ile çalışmak
+- `templates/LISTING_PROMPT.md` (Listeleme Standardı V1, D-010) ile çalışmak; içeriği Claude yazar, ChatGPT isteğe bağlı ikinci görüş
 - Sıra: A SEO TITLE → B 13 TAGS → C ATTRIBUTES → D DESCRIPTION → E SEO QC → F ETSY SECTION
 - Açıklama bölümleri: Introduction, THE STORY, DETAILS, CHOOSE YOUR FINISH, SOLID GOLD ON REQUEST, PRODUCTION & SHIPPING, RING SIZE GUIDE (yalnız yüzük), RETURNS & CANCELLATIONS, CARE INSTRUCTIONS, ABOUT ZIP JEWELRY
 - Hikâyeyi yalnız web sitesi açıklamasına dayandırmak

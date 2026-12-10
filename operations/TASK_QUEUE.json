@@ -49,10 +49,9 @@
       "locked_at": null,
       "etsy_live": false,
       "approval_id": null,
-      "status": "BLOCKED",
-      "blocked_by": [
-        "Q-02 Listeleme şablonu promptu"
-      ]
+      "status": "ON_HOLD",
+      "blocked_by": [],
+      "note": "2026-12-10: engel kalktı (D-009/D-010). Valkyrie zorunlu pilot değil (D-013); Samet deneme ürününü seçince başlar."
     },
     {
       "task_id": "T-0003",
@@ -64,11 +63,9 @@
       "locked_at": null,
       "etsy_live": false,
       "approval_id": null,
-      "status": "BLOCKED",
-      "blocked_by": [
-        "Q-03 Görsel sistem promptları ve standart",
-        "Ham görsel indirme"
-      ]
+      "status": "ON_HOLD",
+      "blocked_by": [],
+      "note": "2026-12-10: engel kalktı (D-009/D-010). Valkyrie zorunlu pilot değil (D-013); Samet deneme ürününü seçince başlar."
     },
     {
       "task_id": "T-0004",

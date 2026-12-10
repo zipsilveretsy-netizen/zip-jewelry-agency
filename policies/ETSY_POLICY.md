@@ -41,7 +41,10 @@
 2. HERO (01) kompozit olabilir, ama ürünün en net ve gerçekçi temsili olmalı; Design Lock tam uygulanır.
 3. Kompozit (gerçek ürün pikseli + YZ boş sahne) Etsy'nin "change backgrounds" iznine girer → ürün pikselleri değişmez.
 4. Altın kaplama simülasyonu: gerçek kaplama fotoğrafı yoksa Etsy'nin "accurately reflect color/materials" şartı nedeniyle **yalnız Samet onayı + açık etiket** ("Finish preview") ile. Gerçek altın kaplama fotoğrafı tercih edilir.
-5. Açıklamaya YZ düzenleme notu eklenir (ZIP-04). Önerilen metin (**ONAY BEKLİYOR**): *"Some listing images use digitally created backgrounds; the jewelry shown is photographed from the actual piece. At least one photo is an unedited photo of the real ring."*
+5. Açıklamaya YZ beyan satırı eklenir (ZIP-04). Varsayılan metin (D-012 ile, Samet değiştirebilir):
+   - Yalnız kompozit/arka plan: *"Some listing images use digitally created backgrounds; the jewelry is photographed from the actual piece. At least one photo is an unedited photo of the real item."*
+   - AI_MOCKUP varsa: *"Some images are digital mockups created from photos of the actual piece to show how it looks when worn. Please refer to the unedited photo for the real item."*
+6. V4 standardı (D-009): 03 slotu her zaman düzenlenmemiş Drive fotoğrafı; AI_MOCKUP ≤3 ve referansla doğrulanmış.
 6. Nihai JPG ≤ ~1 MB hedeflenir (2000×2000, kalite ayarıyla); `validate_images.py` uyarır.
 7. Video: Drive'daki gerçek video; yalnız süre kısaltma (3–15 sn), kadraj, format/çözünürlük; ürün görünümü değiştirilmez.
 8. www.etsy.com sayfaları bot korumasıyla yanıt verirse aşılmaz; Samet'in tarayıcısından (Claude in Chrome) okunur.

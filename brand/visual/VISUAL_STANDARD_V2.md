@@ -1,4 +1,5 @@
 # VISUAL_STANDARD_V2 — 12 görsel (deneme sistemi, korunuyor)
+> ⚠️ **Referans standart, üretimde kullanılmaz.** aktif standart V4 (D-009) → `VISUAL_STANDARD_V4.md`.
 Durum: **AKTİF STANDART SEÇİLMEDİ** (Q-03). Kaynak: ZIP-03 prompt §12.
 
 | # | Ad | Not |

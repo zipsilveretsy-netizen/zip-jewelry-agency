@@ -51,7 +51,7 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Tarih: 2026-12-10
 - Kararı veren: Samet
 - Yeni kural: Ajans klasörü ücretsiz özel bir GitHub deposunda tutulur; ekip senkronu ve kilitler bu depo üzerinden.
-- Uygulama durumu: BEKLİYOR — oturumun GitHub bağlantısı geçersiz, depo henüz oluşturulamadı.
+- Uygulama durumu: UYGULANDI (2026-12-10) — https://github.com/zipsilveretsy-netizen/zip-jewelry-agency (private), dal `main`. Medya dosyaları .gitignore ile depoya girmez (Drive kaynaktır).
 
 ### D-006 — PlushNestCraft referans paketinden alınan operasyon kuralları
 - Tarih: 2026-12-10
@@ -72,3 +72,34 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Tarih: 2026-12-10 · Kararı veren: Samet (yeniden iletti)
 - Yeni kural: `brand/prompts/MASTER_SYSTEM_PROMPT_V1.0.md` anayasanın birebir metnidir; CLAUDE.md özetidir. Çelişkide: son tarihli DECISIONS > master prompt > CLAUDE.md özeti.
 - Uygulama durumu: UYGULANDI
+
+### D-009 — Aktif görsel standardı: V4 (Claude tasarımı)
+- Tarih: 2026-12-10 · Kararı veren: Samet ("sen daha iyisini yapabilirsin, sistem böyle daha iyi") · Departman: ZIP-03, ZIP-05
+- Önceki kural: V3 (11) / V2 (12) seçimi açık (Q-03)
+- Yeni kural: `brand/visual/VISUAL_STANDARD_V4.md` aktif. 12 slot + 8'e kadar ek gerçek foto + video. 01 HERO kompozit, 02 web stüdyo, 03 düzenlenmemiş gerçek foto (zorunlu), her slotta kaynak öncelik sırası ve yedek. V3/V2 referans olarak saklanır.
+- Neden: Samet yetki verdi; V3 eksik fotoğrafta tıkanıyordu, V2 Etsy kuralını slotla garanti etmiyordu.
+- Uygulama durumu: UYGULANDI
+
+### D-010 — Listeleme standardı: Master Prompt §8 → `templates/LISTING_PROMPT.md`
+- Tarih: 2026-12-10 · Kararı veren: Samet (ayrı ChatGPT promptu yerine master promptu iletti) · Departman: ZIP-04
+- Önceki kural: ZIP-04, ChatGPT "Etsy Listeleme Şablonu" promptu gelene kadar içerik üretmez (Q-02)
+- Yeni kural: Listeleme içeriğini Claude, `templates/LISTING_PROMPT.md` standardıyla doğrudan yazar; ChatGPT isteğe bağlı. `[ONAY]` işaretli sabit metinler (iade politikası, altın kaplama tanımı, beden tablosu) doğrulanınca kilitlenir (Q-28).
+- Uygulama durumu: UYGULANDI
+
+### D-011 — Etsy görsel kaynakları: web sitesi + Drive ham + video + mockup
+- Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-02, ZIP-03
+- Önceki kural: Web görselleri doğrulanana kadar UNVERIFIED, gerçek foto sayılmaz (Q-23)
+- Yeni kural: Web sitesi görselleri, Drive ham görselleri, gerçek video ve mockup görselleri Etsy ilanına eklenir. Web görselleri `WEBSITE_IMAGE` türüyle kullanılır (Etsy'nin "düzenlenmemiş gerçek foto" şartını yalnız Drive ham fotoğrafı karşılar).
+- Uygulama durumu: UYGULANDI (V4 slot 02, 03, 13–20)
+
+### D-012 — Eksik fotoğraf/video: prompt ile üretim (bariyerli)
+- Tarih: 2026-12-10 · Kararı veren: Samet ("video ya da ham görsel olmayanlarda prompt ile üretip ekleyelim") · Departman: ZIP-03, ZIP-05
+- Önceki kural: ZIP-03 prompt §5/§11 — eksik açı YZ ile üretilmez, firma sahibinden istenir
+- Yeni kural: Eksik açı (el, yan profil, lifestyle) referans tabanlı AI_MOCKUP ile üretilebilir; eksik video önce gerçek fotolardan PHOTO_MOTION ile, gerekirse ürün bazında onaylı AI_VIDEO ile.
+- Çelişki çözümü: Son tarihli karar geçerli; ZIP-03 Design Lock'un özü korunur — en fazla 3 AI_MOCKUP, 01/03/05/kartlarda yasak, referansla yan yana QC (V48–V54), sapma = RED, beyan satırı.
+- Uygulama durumu: UYGULANDI (`AI_MOCKUP_PROMPTS.md`, `photo_motion_video.py`, `video_prepare.py`)
+
+### D-013 — Sıra: önce sistem, sonra deneme, sonra günlük görevler
+- Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-00
+- Yeni kural: Valkyrie zorunlu pilot değil; verileri saklanır. Önce sistem tamamlanır → deneme ürünü → günlük/zamanlı görevler. Samet'in mevcut iş akışı (master §7) temel alınıp geliştirilir.
+- Uygulama durumu: UYGULANDI (ROADMAP güncellendi)
