@@ -48,4 +48,4 @@
 - Valkyrie mükerrer kontrolü: yok → K03 GEÇTİ, registry history, Q-05 kapandı.
 - `templates/LISTING_PROMPT.md` RETURNS metni canlı ilandan birebir (Q-28a); ölçü adı notu (US) eklendi.
 - Q-29 kapandı (20 foto + 2 video). Yeni sorular Q-34…Q-39 (Q-34 KIRMIZI: kolyede Solid gold/14k/Upcycled attribute).
-- Etsy kilidi elle alındı/bırakıldı (python yok). Push bekliyor: bu PC'de GitHub girişi yok.
+- Etsy kilidi elle alındı/bırakıldı (python yok). GitHub girişi cihaz koduyla yapıldı, push çalışıyor.
