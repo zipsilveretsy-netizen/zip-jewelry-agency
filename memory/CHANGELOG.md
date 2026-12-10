@@ -41,3 +41,11 @@
 
 ## 2026-12-10 — v1.7
 - D-017: Wheat Chain → Foxtail Chain (SIZE_GUIDES, LISTING_PROMPT, choose_chain kartı).
+
+## 2026-12-10 — Etsy ilk keşif (ZIP-06, salt okuma)
+- Claude in Chrome ile Shop Manager okundu; Etsy'de hiçbir şey kaydedilmedi/değiştirilmedi (~9 sayfa, istekler arası ≥20 sn, CAPTCHA/429 yok).
+- `brand/ETSY_SHOP_STRUCTURE.md` dolduruldu: mağaza, 10 bölüm/41 ilan, kargo/iade/üretim profilleri, yüzük + kolye şablon ilan yapısı.
+- Valkyrie mükerrer kontrolü: yok → K03 GEÇTİ, registry history, Q-05 kapandı.
+- `templates/LISTING_PROMPT.md` RETURNS metni canlı ilandan birebir (Q-28a); ölçü adı notu (US) eklendi.
+- Q-29 kapandı (20 foto + 2 video). Yeni sorular Q-34…Q-39 (Q-34 KIRMIZI: kolyede Solid gold/14k/Upcycled attribute).
+- Etsy kilidi elle alındı/bırakıldı (python yok). Push bekliyor: bu PC'de GitHub girişi yok.

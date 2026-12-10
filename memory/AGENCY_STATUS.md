@@ -20,7 +20,7 @@ ZIP-00, ZIP-02, ZIP-03, ZIP-04, ZIP-05, ZIP-06 (hazırlık/salt okuma), ZIP-07 �
 | Google Drive | ✅ bağlayıcıyla okuma/indirme (≤10 MB); taşıma/silme yok |
 | zipjewelrydesign.com + görsel CDN | ✅ |
 | help.etsy.com | ✅ (politika doğrulandı) |
-| Etsy Shop Manager | ⏳ Claude in Chrome — Samet'in bilgisayarında kurulacak (D-004) |
+| Etsy Shop Manager | ✅ Claude in Chrome (Samet PC) — ilk keşif 2026-12-10 |
 | ChatGPT | Samet'in hesabı; API yok. Görsel promptları dosyada hazır |
 | GitHub | ✅ |
 

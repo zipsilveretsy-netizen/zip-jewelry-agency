@@ -68,7 +68,7 @@ Each piece is made to order. Production usually takes 1–3 business days. Expre
 
 RING SIZE GUIDE            (yalnız yüzük)
 Sizes are listed in Turkish (TR) sizing. Approximate US equivalents: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. The full chart is in the listing photos. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.
-[Kaynak: brand/SIZE_GUIDES.json (D-014). Etsy varyant ölçü adlarının TR olduğu ilk Chrome kontrolünde teyit edilecek.]
+[Kaynak: brand/SIZE_GUIDES.json (D-014). Etsy varyant ölçü adlarının TR olduğu ilk Chrome kontrolünde teyit edilecek. → 2026-12-10 KONTROL: canlı şablon yüzükte varyant adları **US** (5 US … 16 US, çeyrek adımlar, 45 seçenek); açıklama "Turkish 9–36" diyor. Uyumsuzluk → Q-35, Samet kararı.]
 
 CHAIN LENGTH            (yalnız kolye/madalyon)
 Available chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) · 55 cm (21.7 in) · 60 cm (23.6 in). Pendant position varies with neck size and body shape.
@@ -78,7 +78,18 @@ BRACELET SIZE            (yalnız bileklik)
 Available lengths: 18 cm (7.1 in) · 19 cm (7.5 in) · 20 cm (7.9 in) · 21 cm (8.3 in) · 22 cm (8.7 in) · 23 cm (9.1 in). +1 cm option available for every length.
 
 RETURNS & CANCELLATIONS
-[ONAY: Etsy mağaza politikasından birebir — Chrome ile okunacak. Doldurulmadan ilan taslağa gitmez.]
+Each Zip Jewelry ring is prepared to order according to the selected specifications.
+
+We do not generally accept order cancellations or returns for a change of mind or an incorrectly selected ring size, where permitted by applicable law.
+
+If your order arrives with a manufacturing defect, you receive an incorrect item, or we produce a size different from the size ordered, please contact us through Etsy Messages.
+
+We will review the issue and work toward an appropriate resolution.
+
+These conditions do not limit any rights available under applicable consumer protection laws or Etsy's applicable buyer protection policies.
+
+We encourage all customers to confirm their ring size before ordering.
+[Kaynak: canlı ilan 4612280896 (Saint Michael Ring) açıklaması, birebir — 2026-12-10 Chrome salt okuma. Etsy iade politikası ayarı: "No returns or exchanges". Yüzük metnidir; kolye/bileklik için "ring"/"ring size" ifadelerinin uyarlaması Samet onayı ister (Q-28a).]
 
 CARE INSTRUCTIONS
 Avoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.

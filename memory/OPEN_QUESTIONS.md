@@ -9,7 +9,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-02 | ChatGPT "Etsy Listeleme Şablonu" promptu + onaylı örnek çıktı | ZIP-04 içerik üretemez. Henüz gelmedi (gelen: Master V1.0 + ZIP-03). | KAPANDI (D-010) |
 | Q-03 | Aktif görsel sistem: V3 (11) mü V2 (12) mi? ZIP-03 promptu alındı (D-007) ama seçim yapılmadı. | ZIP-03 üretime başlayamaz. | KAPANDI (D-009) |
 | Q-04 | Etsy erişim yöntemi | CEVAPLANDI: Claude in Chrome (D-004). Engel: eklenti yalnız Samet'in bilgisayarındaki Claude oturumunda çalışır. | CEVAPLANDI (→ D-004) |
-| Q-05 | Valkyrie Yüzük Etsy'de canlı veya taslak olarak var mı? | Pilot seçimi. | AÇIK |
+| Q-05 | Valkyrie Yüzük Etsy'de canlı veya taslak olarak var mı? | Pilot seçimi. | KAPANDI (2026-12-10 Chrome: Etsy'de hiçbir durumda yok) |
 
 ## P2 — Pilotun kalitesini etkileyenler
 | # | Soru | Durum |
@@ -20,7 +20,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-09 | Sarı işaretleme: Kontrol edilen tabloda sarı A–Y tüm satıra ve iki varyant satırına birlikte uygulanmış. Kural bu mu? Ajansın işaretleme yetkisi var mı? | AÇIK |
 | Q-10 | Drive `yapılanlar` klasörü: Etsy'ye eklenmiş ürünlerin klasörlerinin taşındığı arşiv gibi görünüyor (29 klasör, sarı ürünlerle örtüşüyor). Doğru mu? Taşımayı kim yapıyor? | AÇIK |
 | Q-11 | Flora Tanrıçası Yüzük sheet'te sarı ama Drive klasörü hâlâ ana dizinde (yapılanlar'da değil). Etsy'de yayında mı? | AÇIK |
-| Q-12 | Etsy mağaza bölümleri (Sections) listesi ve şablon olarak kopyalanacak onaylı ilan. | AÇIK |
+| Q-12 | Etsy mağaza bölümleri (Sections) listesi ve şablon olarak kopyalanacak onaylı ilan. | KISMEN — bölümler okundu (brand/ETSY_SHOP_STRUCTURE.md); şablon ilan seçimi Samet'te |
 | Q-13 | Taslak oluşturma yetkisi ajansa verilecek mi? | AÇIK |
 
 ## P1-YENİ
@@ -45,9 +45,19 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-17 | Müşteri mesaj şablonları (ZIP-10). | AÇIK |
 | Q-18 | Zamanlı görevler hangi makinede/hesapta çalışacak? | AÇIK |
 | Q-19 | Web sitesi fiyatı TRY 6.099 (Valkyrie). Etsy USD fiyatıyla ilişki gözetilecek mi? | AÇIK |
-| Q-28 | Listeleme sabit metinleri: (a) Etsy mağaza iade/iptal politikası birebir (Chrome ile okunacak). (b) altın kaplama ✅ D-014 (c) beden tablosu ✅ D-014 | KISMEN — yalnız (a) açık |
-| Q-29 | Etsy ilan başına foto sınırı (20 varsayıldı) — ilk taslakta Chrome ile doğrulanacak | AÇIK |
+| Q-28 | Listeleme sabit metinleri: (a) Etsy mağaza iade/iptal politikası birebir (Chrome ile okunacak). (b) altın kaplama ✅ D-014 (c) beden tablosu ✅ D-014 | KISMEN — (a) canlı ilandan birebir alındı (yüzük metni); kolye/bileklik uyarlaması onay bekliyor |
+| Q-29 | Etsy ilan başına foto sınırı (20 varsayıldı) — ilk taslakta Chrome ile doğrulanacak | KAPANDI (2026-12-10 Chrome: 20 foto + 2 video) |
 | Q-30 | Zincir tipleri (Doc Cable / Wheat) yalnız Archangel Michael kartında görüldü. Tüm kolye/madalyonlarda bu iki seçenek mi var, Etsy varyantında mı? | KAPANDI (D-015: tüm kolyeler) |
-| Q-31 | Bileklik +1 cm ekleme Etsy'de nasıl sunuluyor (varyant / kişiselleştirme / mesaj)? Chrome ile şablon ilandan okunacak. | AÇIK |
+| Q-31 | Bileklik +1 cm ekleme Etsy'de nasıl sunuluyor (varyant / kişiselleştirme / mesaj)? Chrome ile şablon ilandan okunacak. | AÇIK — Etsy'de bileklik ilanı yok, okunamadı; ilk bileklik ilanında karar gerekir |
 | Q-32 | CHOOSE YOUR CHAIN kartı için yüksek çözünürlüklü Doc Cable ve Wheat zincir fotoğrafları (Drive'da varsa yeri). | KAPANDI (D-016) |
 | Q-33 | "Tilki Kuyruğu" zincirin İngilizce adı: Wheat Chain (mevcut kart) mı, Foxtail Chain mi? Etsy aramalarında doğru ad önemli. | KAPANDI (D-017: Foxtail) |
+
+## P1 — 2026-12-10 Etsy ilk keşif bulguları (ayrıntı: brand/ETSY_SHOP_STRUCTURE.md)
+| # | Soru | Durum |
+|---|---|---|
+| Q-34 | **KIRMIZI:** Canlı "Saint Michael Necklace" (4620815387) attribute'larında **Solid gold + 14k** ve **Material features = Upcycled** seçili. Ürün 925 gümüş / mikro altın kaplama; bu, Kural 2 ihlali ve Etsy'de yanlış materyal beyanı riski. Diğer kolyelerde de olabilir. Düzeltme canlı düzenlemedir → Samet onayı. | AÇIK |
+| Q-35 | Yüzük varyant ölçü adları Etsy'de **US** (5–16 US), açıklama "Turkish 9–36". Yeni ilanlarda hangisi? | AÇIK |
+| Q-36 | Mağaza para birimi **TL**; D-003 fiyatı USD (Y×2). Etsy'ye TL mi girilecek, kur nasıl? | AÇIK |
+| Q-37 | Tüm 41 ilanda kalıcı görünen **%45 indirim** (Q-22 riski somut: Etsy "truthful pricing"). | AÇIK |
+| Q-38 | Aynı ürün hem gümüş ilan (içinde altın varyantı) hem ayrı "Gold Plated" ilan olarak var; bazı ilanların SKU/iç adı yanlış ürünü gösteriyor (Wolf Moon → "Doğu Ejderhası Kolye", Roman Eagle → "Başmelek Mikail Yüzüğü"). Kural mı, hata mı? | AÇIK |
+| Q-39 | Canlı kolyelerde zincir adı "Wheat Chain" (D-017: Foxtail). Mevcut ilanlar değiştirilmeyecek mi (satan ilan kuralı), yalnız yeni ilanlar mı Foxtail? | AÇIK |

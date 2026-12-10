@@ -6,7 +6,7 @@ Durumlar: GEÇTİ · KALDI · UYGULANAMAZ · ONAY BEKLİYOR   (⚑ = kritik; KAL
 |---|---|---|---|
 | K01 ⚑ | Doğru Google Sheets ürünü seçildi | GEÇTİ | Sheet satır 66–67, link /valkyrie-yuzuk |
 | K02 ⚑ | Ürün sarı işaretli değil | GEÇTİ | Dolgu yok/beyaz (FFFFFFFF), sarı değil |
-| K03 ⚑ | Etsy mükerrer ürün kontrolü yapıldı (canlı + taslak) | ONAY BEKLİYOR | Etsy erişimi yok (Q-05) |
+| K03 ⚑ | Etsy mükerrer ürün kontrolü yapıldı (canlı + taslak) | GEÇTİ | 2026-12-10 ZIP-06 Chrome salt okuma: "valkyrie"/"valk" → Active 0, Draft 0, Expired 0, Sold Out 0, Inactive 0 |
 | K04 | Ürün adı doğru | GEÇTİ | Sheet B = web başlığı 'Valkyrie Yüzük' |
 | K05 | Web sitesi açıklaması doğru | GEÇTİ | 00_SOURCE/website_original_tr.md birebir |
 | K06 | Ürün hikâyesi doğru (kaynakta olmayan iddia yok) | | |

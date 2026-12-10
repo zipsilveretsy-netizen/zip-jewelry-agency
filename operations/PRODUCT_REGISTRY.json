@@ -1891,6 +1891,12 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Pilot adayı; web + sheet + drive listesi toplandı. Etsy mükerrer kontrolü bekliyor (Q-05)."
+        },
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-06",
+          "status": "SOURCE_COLLECTION",
+          "note": "Etsy mükerrer kontrolü (Claude in Chrome, salt okuma): 'valkyrie' ve 'valk' aramaları Active/Draft/Expired/Sold Out/Inactive tümünde 0 sonuç. Mağazada Valkyrie YOK → K03 GEÇTİ, Q-05 kapandı."
         }
       ],
       "price_etsy_usd": {
