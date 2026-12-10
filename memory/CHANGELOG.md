@@ -49,3 +49,6 @@
 - `templates/LISTING_PROMPT.md` RETURNS metni canlı ilandan birebir (Q-28a); ölçü adı notu (US) eklendi.
 - Q-29 kapandı (20 foto + 2 video). Yeni sorular Q-34…Q-39 (Q-34 KIRMIZI: kolyede Solid gold/14k/Upcycled attribute).
 - Etsy kilidi elle alındı/bırakıldı (python yok). GitHub girişi cihaz koduyla yapıldı, push çalışıyor.
+
+## 2026-12-10 — Etsy attribute taraması (ZIP-06, salt okuma)
+- 41/41 ilanın attribute'ları okundu (kaydedilmedi). 24 ilanda gerçek altın beyanı (Solid gold / 14k), kolyelerde Upcycled + çocuk alıcı. Rapor: reports/ETSY_ATTRIBUTE_AUDIT_2026-12-10.md. Onay: A-002. Q-34 güncellendi.

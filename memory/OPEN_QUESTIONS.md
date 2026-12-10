@@ -55,7 +55,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 ## P1 — 2026-12-10 Etsy ilk keşif bulguları (ayrıntı: brand/ETSY_SHOP_STRUCTURE.md)
 | # | Soru | Durum |
 |---|---|---|
-| Q-34 | **KIRMIZI:** Canlı "Saint Michael Necklace" (4620815387) attribute'larında **Solid gold + 14k** ve **Material features = Upcycled** seçili. Ürün 925 gümüş / mikro altın kaplama; bu, Kural 2 ihlali ve Etsy'de yanlış materyal beyanı riski. Diğer kolyelerde de olabilir. Düzeltme canlı düzenlemedir → Samet onayı. | AÇIK |
+| Q-34 | **KIRMIZI:** Tam tarama (41/41): **24 ilanda** gerçek altın beyanı — 8/8 kolye (14k + Upcycled, 6sında Solid gold, Recipient Boys/Unisex kids) + 16/33 yüzük (Solid gold). Liste: reports/ETSY_ATTRIBUTE_AUDIT_2026-12-10.md. Düzeltme onayı A-002. | AÇIK |
 | Q-35 | Yüzük varyant ölçü adları Etsy'de **US** (5–16 US), açıklama "Turkish 9–36". Yeni ilanlarda hangisi? | AÇIK |
 | Q-36 | Mağaza para birimi **TL**; D-003 fiyatı USD (Y×2). Etsy'ye TL mi girilecek, kur nasıl? | AÇIK |
 | Q-37 | Tüm 41 ilanda kalıcı görünen **%45 indirim** (Q-22 riski somut: Etsy "truthful pricing"). | AÇIK |
