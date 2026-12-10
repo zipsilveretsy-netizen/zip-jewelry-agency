@@ -38,3 +38,6 @@
 
 ## 2026-12-10 — v1.6
 - D-016: `choose_chain` kartı (web zincir fotoğrafı), bileklik "+1 cm" gösterimi. İki kart validate PASS.
+
+## 2026-12-10 — v1.7
+- D-017: Wheat Chain → Foxtail Chain (SIZE_GUIDES, LISTING_PROMPT, choose_chain kartı).

@@ -50,4 +50,4 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-30 | Zincir tipleri (Doc Cable / Wheat) yalnız Archangel Michael kartında görüldü. Tüm kolye/madalyonlarda bu iki seçenek mi var, Etsy varyantında mı? | KAPANDI (D-015: tüm kolyeler) |
 | Q-31 | Bileklik +1 cm ekleme Etsy'de nasıl sunuluyor (varyant / kişiselleştirme / mesaj)? Chrome ile şablon ilandan okunacak. | AÇIK |
 | Q-32 | CHOOSE YOUR CHAIN kartı için yüksek çözünürlüklü Doc Cable ve Wheat zincir fotoğrafları (Drive'da varsa yeri). | KAPANDI (D-016) |
-| Q-33 | "Tilki Kuyruğu" zincirin İngilizce adı: Wheat Chain (mevcut kart) mı, Foxtail Chain mi? Etsy aramalarında doğru ad önemli. | AÇIK |
+| Q-33 | "Tilki Kuyruğu" zincirin İngilizce adı: Wheat Chain (mevcut kart) mı, Foxtail Chain mi? Etsy aramalarında doğru ad önemli. | KAPANDI (D-017: Foxtail) |

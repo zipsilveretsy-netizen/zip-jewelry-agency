@@ -126,3 +126,9 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-03, ZIP-04
 - Yeni kural: (1) CHOOSE YOUR CHAIN kartı zincir görselleri web sitesindeki DOC / Tilki Kuyruğu fotoğrafından (`brand/visual/reference/CHAIN_TYPES_SOURCE.webp`, 940 px; kart şeritleri ≤1,5× büyütme). (2) Bileklik ekstra boyu müşteriye "+1 cm" olarak gösterilir (D-015 metni güncellendi).
 - Uygulama durumu: UYGULANDI (`info_card.py choose_chain`, `bracelet_size`). Not: Türkçe "Tilki Kuyruğu" İngilizcede genellikle "Foxtail Chain"dır; kartta onaylı "Wheat Chain" adı korunuyor → Q-33.
+
+### D-017 — Zincir adı: Foxtail Chain
+- Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-03, ZIP-04
+- Önceki kural: "Wheat Chain" (eski kart adı)
+- Yeni kural: Tilki Kuyruğu zincir İngilizcede **Foxtail Chain** olarak yazılır (kart, ilan metni, etiketler). Mevcut canlı ilanlardaki adlar Samet onayı olmadan değiştirilmez.
+- Uygulama durumu: UYGULANDI
