@@ -1,0 +1,15 @@
+# Büyük medya git'e girmez — ajans Drive klasöründe tutulur, ürün klasöründe bağlantı + hash
+products/*/01_WEBSITE_IMAGES/*
+products/*/02_DRIVE_RAW_IMAGES/*
+products/*/03_REAL_VIDEO/*
+products/*/06_CHATGPT_VISUALS/*
+products/*/07_FINAL_ETSY_IMAGES/*
+!products/*/*/.gitkeep
+!products/*/*/*.md
+!products/*/*/*.json
+backups/sheet-snapshots/*.xlsx
+# Gizli bilgiler asla
+.env
+*.secret
+*cookies*
+logs/*.tmp

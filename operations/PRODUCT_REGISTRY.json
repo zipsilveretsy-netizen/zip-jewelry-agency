@@ -1,0 +1,2268 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-10",
+  "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
+  "status_values": [
+    "NEW_PRODUCT",
+    "ASSIGNED",
+    "SOURCE_COLLECTION",
+    "MISSING_INFORMATION",
+    "SOURCE_READY",
+    "VISUAL_IN_PROGRESS",
+    "VISUAL_READY",
+    "SEO_IN_PROGRESS",
+    "SEO_READY",
+    "PRICE_REVIEW",
+    "QUALITY_CONTROL",
+    "REVISION_REQUIRED",
+    "READY_FOR_DRAFT",
+    "ETSY_DRAFT",
+    "WAITING_APPROVAL",
+    "APPROVED",
+    "PUBLISHED",
+    "PUBLISHED_VERIFIED",
+    "SHEET_MARKED",
+    "COMPLETED",
+    "BLOCKED",
+    "LEGACY_PUBLISHED_UNVERIFIED"
+  ],
+  "notes": "LEGACY_PUBLISHED_UNVERIFIED = sheet'te sarı (kurulumdan önce Etsy'ye eklendiği varsayılıyor), Etsy listing ID henüz doğrulanmadı.",
+  "products": [
+    {
+      "id": "ZJ-001",
+      "slug": "aziz-benedict-niyet-yuzugu",
+      "name_tr": "Aziz Benedict Niyet Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/aziz-benedict-niyet-yuzugu",
+      "sheet_rows": [
+        5,
+        6
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Aziz Benedict Niyet Yüzüğü-GOLD",
+        "Mikro Altın Kaplama": null
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": null,
+        "weight_g": "15 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 238.96,
+        "micro_gold_plated": 295.01
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Aziz Benedict Niyet Yüzüğü"
+      },
+      "data_issues": [
+        "Satır 5: SKU son eki (Aziz Benedict Niyet Yüzüğü-GOLD) ile varyant (925 Ayar Gümüş) çelişiyor",
+        "Satır 6: SKU boş"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-002",
+      "slug": "son-aksam-yemegi-yuzuk",
+      "name_tr": "Son Akşam Yemeği Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/son-aksam-yemegi-yuzuk",
+      "sheet_rows": [
+        7,
+        8
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Son Akşam Yemeği Yüzük-925",
+        "Mikro Altın Kaplama": "Son Akşam Yemeği Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "12mm",
+        "height_cm": null,
+        "weight_g": "12gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 189.5,
+        "micro_gold_plated": 238.96
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Son Akşam",
+        "note": "klasör adı farklı — eşleşme doğrulanmalı"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-003",
+      "slug": "basmelek-mikail-yuzugu",
+      "name_tr": "Başmelek Mikail Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/basmelek-mikail-yuzugu",
+      "sheet_rows": [
+        9,
+        10
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Başmelek Mikail Yüzük-925",
+        "Mikro Altın Kaplama": "Başmelek Mikail Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 189.5,
+        "micro_gold_plated": 238.96
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Başmelek Mikail Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-004",
+      "slug": "roma-kartali",
+      "name_tr": "Roma Kartalı Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/roma-kartali",
+      "sheet_rows": [
+        11,
+        12
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Roma Kartalı Yüzük-925",
+        "Mikro Altın Kaplama": "Roma Kartalı Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "15gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 238.96,
+        "micro_gold_plated": 295.01
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Roma Kartalı Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-005",
+      "slug": "tanrilarin-yuzugu",
+      "name_tr": "Tanrıların Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/tanrilarin-yuzugu",
+      "sheet_rows": [
+        13,
+        14
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Tanrıların Yüzük-925",
+        "Mikro Altın Kaplama": "Tanrıların Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 262.04
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Tanrıların Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-006",
+      "slug": "ejderha-ve-koi-baligi-yuzuk",
+      "name_tr": "Ejderha ve Koi Balığı Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ejderha-ve-koi-baligi-yuzuk",
+      "sheet_rows": [
+        15,
+        16
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Ejderha ve Koi Balığı Yüzük-925",
+        "Mikro Altın Kaplama": "Ejderha ve Koi Balığı Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10MM",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 212.58,
+        "micro_gold_plated": 268.63
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Ejderha ve Koi Balığı Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-007",
+      "slug": "aslan-basli-barok-muhur-yuzuk",
+      "name_tr": "Aslan Başlı Barok Mühür Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/aslan-basli-barok-muhur-yuzuk",
+      "sheet_rows": [
+        17,
+        18
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": null,
+        "Mikro Altın Kaplama": "Aslan Başlı Barok Mühür Yüzük-925"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "15mm",
+        "height_cm": null,
+        "weight_g": "14 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 238.96,
+        "micro_gold_plated": 295.01
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Aslan Başlı Barok Mühür Yüzük"
+      },
+      "data_issues": [
+        "Satır 17: SKU boş",
+        "Satır 18: SKU son eki (Aslan Başlı Barok Mühür Yüzük-925) ile varyant (Mikro Altın Kaplama) çelişiyor"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-008",
+      "slug": "chi-rho-yuzugu",
+      "name_tr": "Chi Rho Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/chi-rho-yuzugu",
+      "sheet_rows": [
+        19,
+        20
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Chi Rho Yüzüğü-925",
+        "Mikro Altın Kaplama": "Chi Rho Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "16gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 248.85,
+        "micro_gold_plated": 311.49
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Chi Rho Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-009",
+      "slug": "kartal-figurlu-erkek-gumus-yuzuk-gotik",
+      "name_tr": "Görkemli Kartal Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kartal-figurlu-erkek-gumus-yuzuk-gotik",
+      "sheet_rows": [
+        21,
+        22
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Görkemli Kartal Yüzük-925",
+        "Mikro Altın Kaplama": "Görkemli Kartal Yüzük-Gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "15mm",
+        "height_cm": null,
+        "weight_g": "18gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 255.44,
+        "micro_gold_plated": 321.38
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Görkemli Kartal Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-010",
+      "slug": "kutsal-kalkan-yuzugu",
+      "name_tr": "Kutsal Kalkan Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kutsal-kalkan-yuzugu",
+      "sheet_rows": [
+        23,
+        24
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Kutsal Kalkan Yüzüğü-925",
+        "Mikro Altın Kaplama": "Kutsal Kalkan Yüzüğü-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "27mm",
+        "height_cm": null,
+        "weight_g": "17gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 248.85,
+        "micro_gold_plated": 308.19
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Kutsal Kalkan Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-011",
+      "slug": "mutluluk-kanji-yuzuk",
+      "name_tr": "Mutluluk Kanji Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/mutluluk-kanji-yuzuk",
+      "sheet_rows": [
+        25,
+        26
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Mutluluk Kanji Yüzük-925",
+        "Mikro Altın Kaplama": "Mutluluk Kanji Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "13gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 215.88,
+        "micro_gold_plated": 271.93
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Mutluluk Kanji Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-012",
+      "slug": "ragnarok-925-gumus-yuzugu",
+      "name_tr": "Ragnarök Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ragnarok-925-gumus-yuzugu",
+      "sheet_rows": [
+        27,
+        28
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Ragnarök Yüzüğü-925",
+        "Mikro Altın Kaplama": "Ragnarök Yüzüğü-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "22mm",
+        "height_cm": null,
+        "weight_g": "18gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 255.44,
+        "micro_gold_plated": 321.38
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Ragnarök Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-013",
+      "slug": "barok-desenli-kolye",
+      "name_tr": "Barok Desenli Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/barok-desenli-kolye",
+      "sheet_rows": [
+        29,
+        30
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Barok Desenli Kolye-925",
+        "Mikro Altın Kaplama": "Barok Desenli Kolye-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "24mm",
+        "height_cm": "37mm",
+        "weight_g": "8 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 238.96
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Barok Desenli Kolye"
+      },
+      "data_issues": [
+        "Satır 29: height_cm sütunu cm tanımlı ama değer '37mm' (mm yazılmış)",
+        "Satır 30: height_cm sütunu cm tanımlı ama değer '37mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-014",
+      "slug": "mikail-kolye",
+      "name_tr": "Başmelek Mikail Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/mikail-kolye",
+      "sheet_rows": [
+        31,
+        32
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Başmelek Mikail Kolye-925",
+        "Mikro Altın Kaplama": "Başmelek Mikail Kolye-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "28mm",
+        "height_cm": "40mm",
+        "weight_g": "11GRAM"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 248.85
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Başmelek Mikail Kolye"
+      },
+      "data_issues": [
+        "Satır 31: height_cm sütunu cm tanımlı ama değer '40mm' (mm yazılmış)",
+        "Satır 32: height_cm sütunu cm tanımlı ama değer '40mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-015",
+      "slug": "dogu-ejderhasi-kolye",
+      "name_tr": "Doğu Ejderhası Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/dogu-ejderhasi-kolye",
+      "sheet_rows": [
+        33,
+        34
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Doğu Ejderhası Kolye-925",
+        "Mikro Altın Kaplama": "Doğu Ejderhası Kolye-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "26mm",
+        "height_cm": "26mm",
+        "weight_g": "8 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 238.96
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Doğu Ejderhası Kolye"
+      },
+      "data_issues": [
+        "Satır 33: height_cm sütunu cm tanımlı ama değer '26mm' (mm yazılmış)",
+        "Satır 34: height_cm sütunu cm tanımlı ama değer '26mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-016",
+      "slug": "ay-ve-kurt-kolye",
+      "name_tr": "Ay ve Kurt Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/ay-ve-kurt-kolye",
+      "sheet_rows": [
+        35,
+        36
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Ay ve Kurt Kolye-925",
+        "Mikro Altın Kaplama": "Ay ve Kurt Kolye-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "25mm",
+        "height_cm": "27mm",
+        "weight_g": "10gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 248.85
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Ay ve Kurt Kolye"
+      },
+      "data_issues": [
+        "Satır 35: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+        "Satır 36: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-017",
+      "slug": "barahir-yuzuk",
+      "name_tr": "Barahir Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/barahir-yuzuk",
+      "sheet_rows": [
+        37,
+        38
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Barahir Yüzük-925",
+        "Mikro Altın Kaplama": "Barahir Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "16mm",
+        "height_cm": null,
+        "weight_g": "12gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 248.85
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Barahir Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-018",
+      "slug": "gotik-sovalye-gumus-yuzuk",
+      "name_tr": "Gotik Şövalye Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/gotik-sovalye-gumus-yuzuk",
+      "sheet_rows": [
+        39,
+        40
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Gotik Şövalye Yüzük-925",
+        "Mikro Altın Kaplama": "Gotik Şövalye Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20MM",
+        "height_cm": null,
+        "weight_g": "12GRAM"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 248.85
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Gotik Şövalye Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-019",
+      "slug": "dikenli-tac-925-ayar-gumus-erkek-yuzuk",
+      "name_tr": "Dikenli Taç Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/dikenli-tac-925-ayar-gumus-erkek-yuzuk",
+      "sheet_rows": [
+        41,
+        42
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Dikenli Taç Yüzük-925",
+        "Mikro Altın Kaplama": "Dikenli Taç Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9MM",
+        "height_cm": null,
+        "weight_g": "10GRAM"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 199.39,
+        "micro_gold_plated": 242.25
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Dikenli Taç Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-020",
+      "slug": "roma-imparatorlugu-kolezyum-925-ayar-gumus-yuzuk",
+      "name_tr": "Roma İmparatorluğu Sezar Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/roma-imparatorlugu-kolezyum-925-ayar-gumus-yuzuk",
+      "sheet_rows": [
+        43,
+        44
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Roma İmparatorluğu Sezar Yüzük-925",
+        "Mikro Altın Kaplama": "Roma İmparatorluğu Sezar Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "10gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 199.39,
+        "micro_gold_plated": 242.25
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Roma İmparatorluğu Sezar Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-021",
+      "slug": "tanrinin-dokunusu",
+      "name_tr": "Tanrının Dokunuşu",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/tanrinin-dokunusu",
+      "sheet_rows": [
+        45,
+        46
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Tanrının Dokunuşu-925",
+        "Mikro Altın Kaplama": "Tanrının Dokunuşu-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8mm",
+        "height_cm": null,
+        "weight_g": "9gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Tanrının Dokunuşu"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-022",
+      "slug": "athena-antik-sikke-altin-kaplama-kolye",
+      "name_tr": "Athena Antik Sikke Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/athena-antik-sikke-altin-kaplama-kolye",
+      "sheet_rows": [
+        47,
+        48
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Athena Antik Sikke Kolye-925",
+        "Mikro Altın Kaplama": "Athena Antik Sikke Kolye-Gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "22.5mm",
+        "height_cm": "22.5mm",
+        "weight_g": "8 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 189.5,
+        "micro_gold_plated": 225.77
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Athena Antik Sikke Kolye"
+      },
+      "data_issues": [
+        "Satır 47: height_cm sütunu cm tanımlı ama değer '22.5mm' (mm yazılmış)",
+        "Satır 48: height_cm sütunu cm tanımlı ama değer '22.5mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-023",
+      "slug": "gezginin-rotasi-yuzuk",
+      "name_tr": "Gezginin Rotası Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/gezginin-rotasi-yuzuk",
+      "sheet_rows": [
+        49,
+        50
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Gezginin Rotası Yüzük-925",
+        "Mikro Altın Kaplama": "Gezginin Rotası Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "15mm",
+        "height_cm": null,
+        "weight_g": "10gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 199.39,
+        "micro_gold_plated": 242.25
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Gezginin Rotası Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-024",
+      "slug": "golge-yuzuk",
+      "name_tr": "Gölge Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/golge-yuzuk",
+      "sheet_rows": [
+        51,
+        52
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Gölge Yüzük-925",
+        "Mikro Altın Kaplama": "Gölge Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": null,
+        "weight_g": "15gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 238.96,
+        "micro_gold_plated": 295.01
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Gölge Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-025",
+      "slug": "ilk-nefes-yuzuk",
+      "name_tr": "Havva Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ilk-nefes-yuzuk",
+      "sheet_rows": [
+        53,
+        55
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Havva Yüzük-925",
+        "Mikro Altın Kaplama": "Havva Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": null,
+        "weight_g": "11gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 252.14
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Havva Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-026",
+      "slug": "kurt-surusu-yuzugu",
+      "name_tr": "Kurt Sürüsü Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kurt-surusu-yuzugu",
+      "sheet_rows": [
+        56,
+        57
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Kurt Sürüsü Yüzüğü-925",
+        "Mikro Altın Kaplama": "Kurt Sürüsü Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9mm",
+        "height_cm": null,
+        "weight_g": "10gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.66
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Kurt Sürüsü Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-027",
+      "slug": "medusanin-yuzuk",
+      "name_tr": "Medusa'nın Ruhu Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/medusanin-yuzuk",
+      "sheet_rows": [
+        58,
+        59
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Medusa'nın Ruhu Yüzük-925",
+        "Mikro Altın Kaplama": "Medusa'nın Ruhu Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "15gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": null,
+        "micro_gold_plated": 295.01
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Medusa'nın Ruhu Yüzük"
+      },
+      "data_issues": [
+        "Satır 58: Önerilen fiyat (Y) boş/geçersiz"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-028",
+      "slug": "vita-aeterna-hayat-agaci-yuzugu",
+      "name_tr": "Vita Aeterna - Hayat Ağacı Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/vita-aeterna-hayat-agaci-yuzugu",
+      "sheet_rows": [
+        60,
+        61
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Vita Aeterna - Hayat Ağacı Yüzüğü-925",
+        "Mikro Altın Kaplama": "Vita Aeterna - Hayat Ağacı Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": null,
+        "weight_g": "9gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Vita Aeterna - Hayat Ağacı Yüzüğü"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-029",
+      "slug": "atlarin-kosusu-yuzuk",
+      "name_tr": "Atların Koşusu Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/atlarin-kosusu-yuzuk",
+      "sheet_rows": [
+        62,
+        63
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Atların Koşusu Yüzük-925",
+        "Mikro Altın Kaplama": "Atların Koşusu Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9mm",
+        "height_cm": null,
+        "weight_g": "11gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 252.14
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "yapılanlar",
+        "folder_name": "Atların Koşusu Yüzük"
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-030",
+      "slug": "flora-tanricasi-kadin-gumus-yuzuk",
+      "name_tr": "Flora Tanrıçası Yüzük",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/flora-tanricasi-kadin-gumus-yuzuk",
+      "sheet_rows": [
+        64,
+        65
+      ],
+      "sheet_yellow": true,
+      "skus": {
+        "925 Ayar Gümüş": "Flora Tanrıçası Yüzük-925",
+        "Mikro Altın Kaplama": "Flora Tanrıçası Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "11mm",
+        "height_cm": null,
+        "weight_g": "9gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1dFYh8EV-IGnItl7lhXXiVbEbcpB5uO_f",
+        "files": [
+          "IMG_3373.HEIC",
+          "IMG_3374.HEIC",
+          "IMG_3375.HEIC",
+          "IMG_3376.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "LEGACY_PUBLISHED_UNVERIFIED",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "LEGACY_PUBLISHED_UNVERIFIED",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-031",
+      "slug": "valkyrie-yuzuk",
+      "name_tr": "Valkyrie Yüzük",
+      "name_en": "Valkyrie Ring (öneri — ZIP-04 onaylayacak)",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/valkyrie-yuzuk",
+      "sheet_rows": [
+        66,
+        67
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Valkyrie Yüzük-925",
+        "Mikro Altın Kaplama": "Valkyrie Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "12mm",
+        "height_cm": null,
+        "weight_g": "12gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 252.14
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1SaknHzxO3PC6pmnJjPo1mVbBUzqhReih",
+        "files": [
+          "IMG_3369.HEIC",
+          "IMG_3370.HEIC",
+          "IMG_3371.HEIC",
+          "IMG_3372.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "SOURCE_COLLECTION",
+      "owner": "ZIP-02 (Claude, kurulum oturumu)",
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        },
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "SOURCE_COLLECTION",
+          "note": "Pilot adayı; web + sheet + drive listesi toplandı. Etsy mükerrer kontrolü bekliyor (Q-05)."
+        }
+      ]
+    },
+    {
+      "id": "ZJ-032",
+      "slug": "saintmark-aslani-yuzugu",
+      "name_tr": "Saint Mark Aslanı Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/saintmark-aslani-yuzugu",
+      "sheet_rows": [
+        68,
+        69
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Saint Mark Aslanı Yüzük-925",
+        "Mikro Altın Kaplama": "Saint Mark Aslanı Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": null,
+        "weight_g": "18gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 255.44,
+        "micro_gold_plated": 321.38
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1S1IqL8zKPFRdJq5n7vgYz6R8XYslQYgk",
+        "files": [
+          "IMG_3366.HEIC",
+          "IMG_3367.HEIC",
+          "IMG_3368.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "NEW_PRODUCT",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-033",
+      "slug": "ejderhasi-gumus-yuzuk",
+      "name_tr": "Ejderha Yüzüğü",
+      "name_en": null,
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ejderhasi-gumus-yuzuk",
+      "sheet_rows": [
+        70,
+        71
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Ejderha Yüzüğü-925",
+        "Mikro Altın Kaplama": "Ejderha Yüzüğü-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "11gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 252.14
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1ooLL9jA6iIOnMjaKOoY13su2ouvyjfbi",
+        "files": [
+          "IMG_3362.HEIC",
+          "IMG_3363.HEIC",
+          "IMG_3364.HEIC",
+          "IMG_3365.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "NEW_PRODUCT",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-034",
+      "slug": "mucizevi-madalyon",
+      "name_tr": "Mucizevi Madalyon",
+      "name_en": null,
+      "category": "medallion",
+      "website_url": "https://zipjewelrydesign.com/mucizevi-madalyon",
+      "sheet_rows": [
+        72,
+        73
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Mucizevi Madalyon-925",
+        "Mikro Altın Kaplama": "Mucizevi Madalyon-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": null,
+        "height_cm": "30MM",
+        "weight_g": "12GRAM"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": false,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 252.14
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1cH5R6yGF3ewpSxF0c2J3-_Bi7WcSaOmV",
+        "files": [
+          "IMG_3357.HEIC",
+          "IMG_3358.HEIC",
+          "IMG_3359.HEIC",
+          "IMG_3360.HEIC",
+          "IMG_3361.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 72: height_cm sütunu cm tanımlı ama değer '30MM' (mm yazılmış)",
+        "Satır 73: height_cm sütunu cm tanımlı ama değer '30MM' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "NEW_PRODUCT",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-035",
+      "slug": "ortulu-vestal-kolye",
+      "name_tr": "Örtülü Vestal Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/ortulu-vestal-kolye",
+      "sheet_rows": [
+        74,
+        75
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Örtülü Vestal Kolye-925",
+        "Mikro Altın Kaplama": "Örtülü Vestal Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "21mm",
+        "height_cm": "25mm",
+        "weight_g": "11gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.99,
+        "micro_gold_plated": 252.14
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1c29FMWrH-MIVyctht-hxsRfCumKPSqyj",
+        "files": [
+          "IMG_3353.MOV",
+          "IMG_3354.HEIC",
+          "IMG_3355.HEIC",
+          "IMG_3356.HEIC"
+        ]
+      },
+      "data_issues": [
+        "Satır 74: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
+        "Satır 75: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "NEW_PRODUCT",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-036",
+      "slug": "vitruvius-kolye",
+      "name_tr": "Vitruvius Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/vitruvius-kolye",
+      "sheet_rows": [
+        76,
+        77
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Vitruvius Kolye-925",
+        "Mikro Altın Kaplama": "Vitruvius Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "25mm",
+        "height_cm": "25mm",
+        "weight_g": "7 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 186.2,
+        "micro_gold_plated": 219.17
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1Q51EiENY0YpblVlqLtfk1AGVsgVvbKQv",
+        "files": [
+          "IMG_3350.HEIC",
+          "IMG_3351.MOV",
+          "IMG_3352.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 76: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
+        "Satır 77: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "NEW_PRODUCT",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-037",
+      "slug": "muhur-kolye",
+      "name_tr": "Mühür Kolye",
+      "name_en": null,
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/muhur-kolye",
+      "sheet_rows": [
+        78,
+        79
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Mühür Kolye-925",
+        "Mikro Altın Kaplama": "Mühür Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "11m",
+        "height_cm": "27mm",
+        "weight_g": "9gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "price_approved_usd": {
+        "925_silver": null,
+        "micro_gold_plated": null
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1FJtvLH-R7FRi2cFO4GhGlMBCRQGuF6rB",
+        "files": [
+          "IMG_3346.HEIC",
+          "IMG_3347.HEIC",
+          "IMG_3348.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 78: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+        "Satır 78: genişlik '11m' — 'm' birimi şüpheli (mm olabilir)",
+        "Satır 79: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+        "Satır 79: genişlik '11m' — 'm' birimi şüpheli (mm olabilir)"
+      ],
+      "etsy": {
+        "listing_id": null,
+        "url": null,
+        "draft_exists": null,
+        "section": null
+      },
+      "status": "NEW_PRODUCT",
+      "owner": null,
+      "history": [
+        {
+          "at": "2026-12-10",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Kurulum taraması (sheet anlık görüntüsü)"
+        }
+      ]
+    }
+  ]
+}

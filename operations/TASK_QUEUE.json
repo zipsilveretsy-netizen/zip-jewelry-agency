@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-10",
+  "rules": [
+    "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
+    "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
+    "etsy_live=true işler approval_id olmadan başlatılamaz.",
+    "Teslimde: ürün, SKU, tamamlanan aşama, kaynak dosyalar, çıktı dosyaları, eksikler yazılır."
+  ],
+  "tasks": [
+    {
+      "task_id": "T-0001",
+      "product_slug": "valkyrie-yuzuk",
+      "stage": "SOURCE_COLLECTION",
+      "department": "ZIP-02",
+      "assigned_to": "ZIP-02 (Claude)",
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": null,
+      "status": "IN_PROGRESS",
+      "blocked_by": [
+        "Q-05 Etsy mükerrer kontrolü",
+        "Drive dosya indirme ağı izni",
+        "cdn.myikas.com ağ izni"
+      ],
+      "handoff": {
+        "completed": [
+          "website metni (00_SOURCE)",
+          "sheet satır 66-67 verisi (04_PRODUCT_DATA)",
+          "Drive dosya listesi"
+        ],
+        "outputs": [
+          "products/valkyrie-yuzuk/"
+        ],
+        "missing": [
+          "ham HEIC/MOV indirme",
+          "web görselleri indirme"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0002",
+      "product_slug": "valkyrie-yuzuk",
+      "stage": "SEO_IN_PROGRESS",
+      "department": "ZIP-04",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": null,
+      "status": "BLOCKED",
+      "blocked_by": [
+        "Q-02 Listeleme şablonu promptu"
+      ]
+    },
+    {
+      "task_id": "T-0003",
+      "product_slug": "valkyrie-yuzuk",
+      "stage": "VISUAL_IN_PROGRESS",
+      "department": "ZIP-03",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": null,
+      "status": "BLOCKED",
+      "blocked_by": [
+        "Q-03 Görsel sistem promptları ve standart",
+        "Ham görsel indirme"
+      ]
+    },
+    {
+      "task_id": "T-0004",
+      "product_slug": "valkyrie-yuzuk",
+      "stage": "PRICE_REVIEW",
+      "department": "ZIP-07",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": null,
+      "status": "BLOCKED",
+      "blocked_by": [
+        "Q-06 Fiyat yuvarlama kuralı"
+      ]
+    }
+  ]
+}
