@@ -15,7 +15,7 @@
 | Materyaller | 925 Sterling Silver · Micro Gold Plated | |
 | Toplam ürün maliyeti | 925: $61 · Gold: $75 | Sheet M (I+J+K+L) |
 | Önerilen fiyat | 925: **$205.99** · Gold: **$252.14** | Sheet Y |
-| ONAYLI fiyat | — | Q-06 |
+| ETSY fiyatı (D-003, Y×2) | 925: **$411.98** · Gold: **$504.28** | price_match.py |
 | Kaynak görseller | Web 8 adet (URL listesi), Drive 3 HEIC | indirme bekliyor |
 | Gerçek video | IMG_3372.MOV | indirme bekliyor |
 | Etsy görselleri / SEO | — | Q-03 / Q-02 |

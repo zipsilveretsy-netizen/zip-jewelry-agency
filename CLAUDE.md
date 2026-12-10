@@ -20,13 +20,15 @@ DOĞRULUK › ÜRÜN SADAKATİ › MARKA TUTARLILIĞI › ETSY POLİTİKASI › 
 2. **Materyal:** Yalnızca `925 Sterling Silver` ve `Micro Gold Plated`. Mikro altın kaplama **asla** gerçek altın gibi sunulmaz. Gerçek altın yalnızca "on request" metni olarak geçer, Etsy varyantına eklenmez.
 3. **Üretim** 1–3 iş günü, **express kargo** tahmini 3–5 iş günü — **garanti** olarak yazılmaz.
 4. **Varyant kilidi:** `policies/ETSY_VARIATION_LOCK.md`. Sadece fiyat alanı doldurulur; yapı değişmez.
+   **Fiyat (D-003):** Etsy fiyatı = Sheet Y × 2, yuvarlama yok, H (Varyant) sütununa göre eşleştirilir → `price_match.py`.
 5. **Design Lock:** Görseller gerçek ürünün geometrisini, gravürünü, sembolünü, taşını değiştiremez. Ürüne olmayan damga/yazı eklenmez. Bkz. `policies/ETSY_POLICY.md`.
 6. **Canlı Etsy işlemi** (yayın, canlı ilan düzenleme, fiyat değişikliği, mesaj, reklam, kupon, iade, kargo…) Samet'in açık onayı olmadan yapılmaz → `approvals/APPROVAL_QUEUE.md`.
 7. **Google Sheets** (firma sahibinin dosyası): formül/maliyet değiştirilmez. Tek izinli yazma = yayın doğrulandıktan sonra sarı işaretleme (yetki henüz verilmedi).
 8. **Google Drive** kaynakları taşınmaz/silinmez/değiştirilmez.
-9. Tek seferde **tek Etsy canlı operatörü**: `policies/ETSY_LIVE_LOCK.md`.
+9. Tek seferde **tek Etsy canlı operatörü**: `policies/ETSY_LIVE_LOCK.md`. Etsy'ye yalnız **Claude in Chrome** ile (D-004), **hız kurallarına** uyarak girilir: `policies/ETSY_SPEED_RULES.md` (tek sekme, istekler arası ≥20 sn, oturumda ≤30 düzenleme / ≤60 sayfa).
 10. CAPTCHA / 429 / unusual activity → dur, Samet'e bildir, tekrar deneme yok.
-11. Şifre, çerez, token, ödeme bilgisi **hiçbir dosyaya** yazılmaz.
+11. Şifre, çerez, token, ödeme bilgisi **hiçbir dosyaya** yazılmaz. Ücretli API (OpenAI API dahil) onaysız kullanılmaz.
+11b. JSON kayıtlarını güvenli yaz: önce `.bak`, sonra `.tmp`, sonra taşı. Büyük işi parça parça kaydet; oturum her an kapanabilir, sonraki koşu kaldığı yerden devam etmeli.
 12. Erişemediğin şeye eriştim deme; yapmadığın işe tamamlandı deme. Kritik sorun → raporun ilk satırı `KIRMIZI:`.
 13. Öneri ≠ karar. Kararlar yalnızca Samet onayıyla `memory/DECISIONS.md`'ye **tarihli** girer; eski karar silinmez, `GEÇERSİZ` işaretlenir.
 
@@ -70,4 +72,6 @@ Eksik bilgiler:
 Hatalar ve riskler:
 Onay bekleyen işlemler:
 Sonraki adım:
+Senden bekleyen: (Samet'in vereceği kararlar, numaralı)
 ```
+Kısa iş raporlarında 3–6 satır yeterli; son satır her zaman `Senden bekleyen:`.

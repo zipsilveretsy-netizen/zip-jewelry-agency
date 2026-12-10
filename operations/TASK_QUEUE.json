@@ -80,10 +80,9 @@
       "locked_at": null,
       "etsy_live": false,
       "approval_id": null,
-      "status": "BLOCKED",
-      "blocked_by": [
-        "Q-06 Fiyat yuvarlama kuralı"
-      ]
+      "status": "READY",
+      "blocked_by": [],
+      "note": "D-003 ile fiyat kuralı belirlendi: 411.98 / 504.28"
     }
   ]
 }

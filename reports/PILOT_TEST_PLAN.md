@@ -11,7 +11,7 @@ Kapsam: **Salt okuma + veri toplama + yerel taslak + kalite kontrol.** Etsy'de c
 | P6 | Sheet verisi → product.json | ZIP-02 | ✅ |
 | P7 | Görsel seti (standart onaylanınca) | ZIP-03 | ⏳ Q-03 |
 | P8 | SEO içeriği (şablon gelince) + validator | ZIP-04 | ⏳ Q-02 |
-| P9 | Fiyat eşleştirme ($205.99 / $252.14 önerilen) + Samet onayı | ZIP-07 | ⏳ Q-06 |
+| P9 | Fiyat eşleştirme (D-003: $411.98 / $504.28) | ZIP-07 | ✅ GEÇTİ |
 | P10 | Bağımsız QC (K01–K29) | ZIP-05 (ayrı ajan çalıştırması) | ⏳ |
 | P11 | Samet incelemesi → Faz 3 kararı | Samet | ⏳ |
 

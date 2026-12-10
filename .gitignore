@@ -13,3 +13,5 @@ backups/sheet-snapshots/*.xlsx
 *.secret
 *cookies*
 logs/*.tmp
+*.bak
+*.tmp

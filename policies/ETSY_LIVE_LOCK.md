@@ -11,7 +11,9 @@ python3 automation/scripts/task_lock.py etsy-lock --owner "<isim>" --reason "<ü
 git add operations/ETSY_LIVE_LOCK.json && git commit -m "lock: etsy <isim>" && git push
 ```
 - Push başarısız → `git pull`, kilit sahibine bak, BEKLE.
-- Kilit en fazla 60 dk; süresi dolmuş kilit Samet'e sorulmadan devralınmaz.
+- Kilit en fazla 2 saat geçerlidir. 2 saatten yeni başka bir kilit varsa yalnız oku ve raporla.
+- 2 saatten eski kilit = yarım kalmış koşu: içeriğini `logs/ETSY_OPS_LOG.md`'ye "yarım kalan kilit" olarak yaz, kilidi sil, işe başlamadan önce yarım kalan işin Etsy'deki durumunu kontrol et (çift taslak yaratma).
+- Hız kuralları: `policies/ETSY_SPEED_RULES.md`.
 
 ## Kilit bırakma
 `python3 automation/scripts/task_lock.py etsy-unlock --owner "<isim>"` → commit + push.

@@ -4,3 +4,8 @@
 | 2026-12-10 | Sheet'te başlık birimi ile hücre birimi farklı olabilir (D/F "cm" başlıklı ama "25mm" girilmiş). Birimi hücreden oku, başlığa körü körüne güvenme; çelişkiyi sor. | Sheet taraması | sheet_scan.py, ZIP-02, K08 |
 | 2026-12-10 | SKU son eki varyantı göstermeyebilir (satır 5, 18). Eşleştirme H (Varyant) sütunu üzerinden yapılır. | Sheet taraması | price_match.py, ZIP-07, K24/K25 |
 | 2026-12-10 | Bir ürünün iki varyant satırı arasında boş satır olabilir (53, 55). Gruplama satır komşuluğuna değil linke göre yapılır. | Sheet taraması | sheet_scan.py |
+| 2026-12-10 | (Referans PDF) Toplu/paralel Etsy otomasyonu "Access is temporarily restricted" kısıtı getirir → tek sekme, ≥20 sn, oturum limiti. | PlushNestCraft | ETSY_SPEED_RULES.md |
+| 2026-12-10 | (Referans PDF) "Save draft" sessizce kaydetmeyebilir → taslak tam başlıkla yeniden açılıp doğrulanır; tekrar denemeden önce gerçekten kaydedilmediği doğrulanır (çift taslak yaratma). | PlushNestCraft | ZIP-06, K30 |
+| 2026-12-10 | (Referans PDF) Kopyalanan şablon ilanda eski ürünün etiketleri ve özel alanları (ör. Holiday) kalıyor → her taslakta temizlik. | PlushNestCraft | ZIP-06, K28 |
+| 2026-12-10 | (Referans PDF) Satan canlı ilanları yeniden yazmak satışı %34 düşürdü → satan ilana dokunulmaz. | PlushNestCraft | ZIP-11, ETSY_SPEED_RULES #12 |
+| 2026-12-10 | (Referans PDF) Önceki ürüne ait görseller yeni ilana karışabiliyor → görsel seti temas sayfasında topluca kontrol. | PlushNestCraft | ZIP-05 K28/K29 |

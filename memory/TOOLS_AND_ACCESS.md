@@ -9,9 +9,10 @@ Son kontrol: 2026-12-10 (Claude Code bulut oturumu)
 | drive.usercontent.google.com (Drive dosya indirme) | ❌ | HEIC/MOV indirmek için eklenmeli |
 | www.etsy.com / help.etsy.com | ❌ | Politika okumak için eklenebilir; Shop Manager için giriş gerekir → tarayıcı |
 | Etsy Open API v3 | ❌ | Uygulama anahtarı + OAuth gerekir; Samet kararı (Q-04) |
-| Claude in Chrome / Computer use | ❌ bu oturumda | Samet'in bilgisayarı bağlanırsa Etsy Shop Manager üzerinden çalışılabilir |
-| Google Drive / Sheets MCP bağlayıcısı | ❌ (claude.ai'de bağlı connector yok) | Sarı işaretleme yazma yetkisi için gerekecek |
+| Claude in Chrome | ⏳ SEÇİLEN YÖNTEM (D-004) — bu bulut oturumunda YOK | Eklenti Samet'in Chrome'unda kurulu ve Claude Code/masaüstü uygulamasına bağlı olmalı; Etsy girişini Samet yapar. Bulut oturumuna bilgisayar bağlı değil. |
+| Google Drive / Sheets bağlayıcısı | ❌ kurulu değil (2026-12-10 kontrol) | Samet claude.ai/customize/connectors'tan bağlamalı; bağlayıcılar yeni oturumda yüklenir. Drive dosya indirme ve Sheet sarı işaretleme için gerekli. |
 | ChatGPT | ❌ | Erişim yok; promptlar elle aktarılacak |
+| GitHub | ❌ oturum token'ı geçersiz | Samet claude.ai/connect-github ile bağlamalı (D-005) |
 | Python3 + openpyxl | ✅ | sheet_scan.py |
 | Playwright + Chromium | ✅ | Ekran görüntüsü / görsel kontrol |
 | Zamanlı görevler | ✅ altyapı mevcut (bulut scheduled tasks) | HİÇBİRİ etkin değil (D-002) |

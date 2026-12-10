@@ -15,15 +15,16 @@ ZIP-01, ZIP-08, ZIP-09, ZIP-10, ZIP-11, ZIP-12
 | Google Sheets "Ürünler" | ✅ Salt okuma (herkese açık link → xlsx export, renkler dahil) |
 | Google Drive arşivi | ✅ Klasör/dosya listesi okunuyor · ❌ dosya indirme (drive.usercontent.google.com izinli değil) |
 | zipjewelrydesign.com | ✅ Ürün sayfası okunuyor · ❌ görsel CDN (cdn.myikas.com izinli değil) |
-| Etsy Shop Manager | ❌ Erişim yok (tarayıcı/API bağlı değil) |
+| Etsy Shop Manager | ⏳ Yöntem: Claude in Chrome (D-004) — Samet'in bilgisayarında kurulmalı |
 | Etsy resmi politika sayfaları | ❌ etsy.com / help.etsy.com izinli değil |
 | ChatGPT proje/sohbetleri | ❌ Erişim yok — promptlar Samet'ten bekleniyor |
-| PlushNestCraft referans PDF | ❌ Oturuma ulaşmadı |
-| Kalıcılık | ⚠️ Bulut konteyneri geçici — git deposuna bağlanmalı |
+| PlushNestCraft referans PDF | ✅ İncelendi, uygun kurallar taşındı (D-006) |
+| Kalıcılık | ⚠️ GitHub kararı verildi (D-005), bağlantı bekleniyor; şimdilik zip yedek |
+| Google Drive/Sheets bağlayıcısı | ❌ Kurulu değil — Samet bağlayacak |
 
 ## Sheet özeti (2026-12-10 anlık görüntü)
 - 30 ürün sarı (Etsy'de), 7 ürün boyanmamış: Valkyrie Yüzük, Saint Mark Aslanı Yüzüğü, Ejderha Yüzüğü, Mucizevi Madalyon, Örtülü Vestal Kolye, Vitruvius Kolye, Mühür Kolye.
-- Sıradaki: **Valkyrie Yüzük** (satır 66–67) → pilot adayı (Etsy mükerrer kontrolü bekliyor).
+- Sıradaki: **Valkyrie Yüzük** (satır 66–67) → pilot adayı (Etsy mükerrer kontrolü bekliyor). Etsy fiyatı (D-003): $411.98 / $504.28.
 
 ## Bekleyen kritik konular
 Bkz. `memory/OPEN_QUESTIONS.md` (öncelik sıralı).

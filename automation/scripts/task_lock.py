@@ -13,7 +13,13 @@ TQ, LOCK = ROOT / "operations/TASK_QUEUE.json", ROOT / "operations/ETSY_LIVE_LOC
 now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 
 def load(p): return json.loads(p.read_text(encoding="utf-8"))
-def save(p, d): p.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+def save(p, d):
+    """Güvenli yazma: .bak kopyası + .tmp dosyası + atomik taşıma (D-006)."""
+    import shutil, os
+    if p.exists(): shutil.copy2(p, p.with_suffix(p.suffix + ".bak"))
+    tmp = p.with_suffix(p.suffix + ".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, p)
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("task_id", nargs="?")
@@ -41,8 +47,14 @@ def main():
         q["updated"] = now(); save(TQ, q); print("OK — şimdi git commit + push yapın.")
     elif a.cmd == "etsy-lock":
         l = load(LOCK)
-        if l["locked"] and l["owner"] != a.owner: sys.exit(f"RED: Etsy kilidi {l['owner']} tarafında ({l['reason']}, {l['since']})")
-        exp = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=60)).isoformat(timespec="seconds")
+        if l["locked"] and l["owner"] != a.owner:
+            exp_at = datetime.datetime.fromisoformat(l["expires"]) if l.get("expires") else None
+            if exp_at and exp_at > datetime.datetime.now(datetime.timezone.utc):
+                sys.exit(f"RED: Etsy kilidi {l['owner']} tarafında ({l['reason']}, {l['since']})")
+            log = ROOT / "logs/ETSY_OPS_LOG.md"
+            with log.open("a", encoding="utf-8") as f: f.write(f"- {now()} yarım kalan kilit devralındı: {json.dumps(l, ensure_ascii=False)}\n")
+            print("UYARI: 2 saatten eski kilit devralındı; yarım kalan işin Etsy durumunu kontrol edin.")
+        exp = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=2)).isoformat(timespec="seconds")
         save(LOCK, {"locked": True, "owner": a.owner, "reason": a.reason, "since": now(), "expires": exp}); print("OK — push başarılı olmadan kilit sizin değildir.")
     elif a.cmd == "etsy-unlock":
         l = load(LOCK)

@@ -13,8 +13,8 @@ Doğru materyale doğru fiyatın girilmesini garanti etmek; mevcut formül siste
 ## Görevler
 - Etsy Ayarları sekmesini okumak ve değişiklikleri izlemek
 - H (Varyant) ↔ Y (Önerilen fiyat) eşleşmesini `price_match.py` ile çıkarmak
-- Önerilen fiyatı onaylı fiyattan ayrı tutmak (PRODUCT_REGISTRY price_suggested / price_approved)
-- Yuvarlama/kampanya kuralı (Q-06) kesinleşince uygulamak
+- Sheet Y'yi (price_suggested_usd) ve Etsy fiyatını (price_etsy_usd) ayrı tutmak
+- **D-003:** Etsy fiyatı = Y × 2, yuvarlama yok (`price_match.py`); Y boşsa fiyat hesaplanmaz, sorulur
 - Offsite Ads'in her siparişte oluşmadığını, verginin hariç olduğunu raporlarda belirtmek
 - Kur ve Etsy ücretlerinin güncelliğini dönemsel kontrol etmek (kaynakla)
 

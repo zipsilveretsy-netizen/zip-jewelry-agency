@@ -26,7 +26,7 @@
     "BLOCKED",
     "LEGACY_PUBLISHED_UNVERIFIED"
   ],
-  "notes": "LEGACY_PUBLISHED_UNVERIFIED = sheet'te sarı (kurulumdan önce Etsy'ye eklendiği varsayılıyor), Etsy listing ID henüz doğrulanmadı.",
+  "notes": "LEGACY_PUBLISHED_UNVERIFIED = sheet'te sarı (kurulumdan önce Etsy'ye eklendiği varsayılıyor), Etsy listing ID henüz doğrulanmadı. price_etsy_usd yalnız YENİ ilanlar için geçerlidir; sarı (mevcut) ilanların fiyatı bu kural nedeniyle değiştirilmez.",
   "products": [
     {
       "id": "ZJ-001",
@@ -60,10 +60,6 @@
         "925_silver": 238.96,
         "micro_gold_plated": 295.01
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Aziz Benedict Niyet Yüzüğü"
@@ -87,7 +83,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 477.92,
+        "micro_gold_plated": 590.02
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-002",
@@ -121,10 +122,6 @@
         "925_silver": 189.5,
         "micro_gold_plated": 238.96
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Son Akşam",
@@ -146,7 +143,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 379.0,
+        "micro_gold_plated": 477.92
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-003",
@@ -180,10 +182,6 @@
         "925_silver": 189.5,
         "micro_gold_plated": 238.96
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Başmelek Mikail Yüzüğü"
@@ -204,7 +202,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 379.0,
+        "micro_gold_plated": 477.92
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-004",
@@ -238,10 +241,6 @@
         "925_silver": 238.96,
         "micro_gold_plated": 295.01
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Roma Kartalı Yüzüğü"
@@ -262,7 +261,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 477.92,
+        "micro_gold_plated": 590.02
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-005",
@@ -296,10 +300,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 262.04
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Tanrıların Yüzüğü"
@@ -320,7 +320,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 524.08
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-006",
@@ -354,10 +359,6 @@
         "925_silver": 212.58,
         "micro_gold_plated": 268.63
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Ejderha ve Koi Balığı Yüzük"
@@ -378,7 +379,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 425.16,
+        "micro_gold_plated": 537.26
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-007",
@@ -412,10 +418,6 @@
         "925_silver": 238.96,
         "micro_gold_plated": 295.01
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Aslan Başlı Barok Mühür Yüzük"
@@ -439,7 +441,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 477.92,
+        "micro_gold_plated": 590.02
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-008",
@@ -473,10 +480,6 @@
         "925_silver": 248.85,
         "micro_gold_plated": 311.49
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Chi Rho Yüzüğü"
@@ -497,7 +500,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 497.7,
+        "micro_gold_plated": 622.98
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-009",
@@ -531,10 +539,6 @@
         "925_silver": 255.44,
         "micro_gold_plated": 321.38
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Görkemli Kartal Yüzük"
@@ -555,7 +559,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 510.88,
+        "micro_gold_plated": 642.76
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-010",
@@ -589,10 +598,6 @@
         "925_silver": 248.85,
         "micro_gold_plated": 308.19
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Kutsal Kalkan Yüzüğü"
@@ -613,7 +618,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 497.7,
+        "micro_gold_plated": 616.38
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-011",
@@ -647,10 +657,6 @@
         "925_silver": 215.88,
         "micro_gold_plated": 271.93
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Mutluluk Kanji Yüzük"
@@ -671,7 +677,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 431.76,
+        "micro_gold_plated": 543.86
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-012",
@@ -705,10 +716,6 @@
         "925_silver": 255.44,
         "micro_gold_plated": 321.38
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Ragnarök Yüzüğü"
@@ -729,7 +736,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 510.88,
+        "micro_gold_plated": 642.76
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-013",
@@ -763,10 +775,6 @@
         "925_silver": 196.09,
         "micro_gold_plated": 238.96
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Barok Desenli Kolye"
@@ -790,7 +798,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 392.18,
+        "micro_gold_plated": 477.92
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-014",
@@ -824,10 +837,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 248.85
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Başmelek Mikail Kolye"
@@ -851,7 +860,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 497.7
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-015",
@@ -885,10 +899,6 @@
         "925_silver": 196.09,
         "micro_gold_plated": 238.96
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Doğu Ejderhası Kolye"
@@ -912,7 +922,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 392.18,
+        "micro_gold_plated": 477.92
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-016",
@@ -946,10 +961,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 248.85
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Ay ve Kurt Kolye"
@@ -973,7 +984,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 497.7
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-017",
@@ -1007,10 +1023,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 248.85
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Barahir Yüzük"
@@ -1031,7 +1043,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 497.7
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-018",
@@ -1065,10 +1082,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 248.85
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Gotik Şövalye Yüzük"
@@ -1089,7 +1102,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 497.7
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-019",
@@ -1123,10 +1141,6 @@
         "925_silver": 199.39,
         "micro_gold_plated": 242.25
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Dikenli Taç Yüzük"
@@ -1147,7 +1161,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 398.78,
+        "micro_gold_plated": 484.5
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-020",
@@ -1181,10 +1200,6 @@
         "925_silver": 199.39,
         "micro_gold_plated": 242.25
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Roma İmparatorluğu Sezar Yüzük"
@@ -1205,7 +1220,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 398.78,
+        "micro_gold_plated": 484.5
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-021",
@@ -1239,10 +1259,6 @@
         "925_silver": 192.8,
         "micro_gold_plated": 232.36
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Tanrının Dokunuşu"
@@ -1263,7 +1279,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 385.6,
+        "micro_gold_plated": 464.72
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-022",
@@ -1297,10 +1318,6 @@
         "925_silver": 189.5,
         "micro_gold_plated": 225.77
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Athena Antik Sikke Kolye"
@@ -1324,7 +1341,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 379.0,
+        "micro_gold_plated": 451.54
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-023",
@@ -1358,10 +1380,6 @@
         "925_silver": 199.39,
         "micro_gold_plated": 242.25
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Gezginin Rotası Yüzük"
@@ -1382,7 +1400,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 398.78,
+        "micro_gold_plated": 484.5
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-024",
@@ -1416,10 +1439,6 @@
         "925_silver": 238.96,
         "micro_gold_plated": 295.01
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Gölge Yüzük"
@@ -1440,7 +1459,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 477.92,
+        "micro_gold_plated": 590.02
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-025",
@@ -1474,10 +1498,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 252.14
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Havva Yüzük"
@@ -1498,7 +1518,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 504.28
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-026",
@@ -1532,10 +1557,6 @@
         "925_silver": 196.09,
         "micro_gold_plated": 235.66
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Kurt Sürüsü Yüzüğü"
@@ -1556,7 +1577,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 392.18,
+        "micro_gold_plated": 471.32
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-027",
@@ -1590,10 +1616,6 @@
         "925_silver": null,
         "micro_gold_plated": 295.01
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Medusa'nın Ruhu Yüzük"
@@ -1616,7 +1638,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": null,
+        "micro_gold_plated": 590.02
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-028",
@@ -1650,10 +1677,6 @@
         "925_silver": 192.8,
         "micro_gold_plated": 232.36
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Vita Aeterna - Hayat Ağacı Yüzüğü"
@@ -1674,7 +1697,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 385.6,
+        "micro_gold_plated": 464.72
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-029",
@@ -1708,10 +1736,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 252.14
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "yapılanlar",
         "folder_name": "Atların Koşusu Yüzük"
@@ -1732,7 +1756,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 504.28
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-030",
@@ -1766,10 +1795,6 @@
         "925_silver": 192.8,
         "micro_gold_plated": 232.36
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1dFYh8EV-IGnItl7lhXXiVbEbcpB5uO_f",
@@ -1796,7 +1821,12 @@
           "status": "LEGACY_PUBLISHED_UNVERIFIED",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 385.6,
+        "micro_gold_plated": 464.72
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-031",
@@ -1830,10 +1860,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 252.14
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1SaknHzxO3PC6pmnJjPo1mVbBUzqhReih",
@@ -1866,7 +1892,12 @@
           "status": "SOURCE_COLLECTION",
           "note": "Pilot adayı; web + sheet + drive listesi toplandı. Etsy mükerrer kontrolü bekliyor (Q-05)."
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 504.28
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-032",
@@ -1900,10 +1931,6 @@
         "925_silver": 255.44,
         "micro_gold_plated": 321.38
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1S1IqL8zKPFRdJq5n7vgYz6R8XYslQYgk",
@@ -1929,7 +1956,12 @@
           "status": "NEW_PRODUCT",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 510.88,
+        "micro_gold_plated": 642.76
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-033",
@@ -1963,10 +1995,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 252.14
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1ooLL9jA6iIOnMjaKOoY13su2ouvyjfbi",
@@ -1993,7 +2021,12 @@
           "status": "NEW_PRODUCT",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 504.28
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-034",
@@ -2027,10 +2060,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 252.14
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1cH5R6yGF3ewpSxF0c2J3-_Bi7WcSaOmV",
@@ -2061,7 +2090,12 @@
           "status": "NEW_PRODUCT",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 504.28
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-035",
@@ -2095,10 +2129,6 @@
         "925_silver": 205.99,
         "micro_gold_plated": 252.14
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1c29FMWrH-MIVyctht-hxsRfCumKPSqyj",
@@ -2128,7 +2158,12 @@
           "status": "NEW_PRODUCT",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 411.98,
+        "micro_gold_plated": 504.28
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-036",
@@ -2162,10 +2197,6 @@
         "925_silver": 186.2,
         "micro_gold_plated": 219.17
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1Q51EiENY0YpblVlqLtfk1AGVsgVvbKQv",
@@ -2194,7 +2225,12 @@
           "status": "NEW_PRODUCT",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 372.4,
+        "micro_gold_plated": 438.34
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     },
     {
       "id": "ZJ-037",
@@ -2228,10 +2264,6 @@
         "925_silver": 192.8,
         "micro_gold_plated": 232.36
       },
-      "price_approved_usd": {
-        "925_silver": null,
-        "micro_gold_plated": null
-      },
       "drive": {
         "location": "root",
         "folder_id": "1FJtvLH-R7FRi2cFO4GhGlMBCRQGuF6rB",
@@ -2262,7 +2294,12 @@
           "status": "NEW_PRODUCT",
           "note": "Kurulum taraması (sheet anlık görüntüsü)"
         }
-      ]
+      ],
+      "price_etsy_usd": {
+        "925_silver": 385.6,
+        "micro_gold_plated": 464.72
+      },
+      "price_rule": "D-003: Y×2, yuvarlama yok"
     }
   ]
 }

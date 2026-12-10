@@ -27,8 +27,8 @@ Durumlar: GEÇTİ · KALDI · UYGULANAMAZ · ONAY BEKLİYOR   (⚑ = kritik; KAL
 | K21 ⚑ | Materyal bilgileri doğru (Micro Gold ≠ gold) | | |
 | K22 | Etsy Attributes doğru | | |
 | K23 | Mağaza bölümü doğru | | |
-| K24 ⚑ | 925 Ayar Gümüş fiyatı doğru | ONAY BEKLİYOR | Önerilen $205.99, onay yok |
-| K25 ⚑ | Mikro Altın Kaplama fiyatı doğru | ONAY BEKLİYOR | Önerilen $252.14, onay yok |
+| K24 ⚑ | 925 Ayar Gümüş fiyatı doğru | GEÇTİ | Y $205.99 × 2 = $411.98 (D-003) |
+| K25 ⚑ | Mikro Altın Kaplama fiyatı doğru | GEÇTİ | Y $252.14 × 2 = $504.28 (D-003) |
 | K26 ⚑ | Para birimi doğru (USD) | GEÇTİ | Sheet USD |
 | K27 ⚑ | Varyant yapısı bozulmamış (önce/sonra) | | |
 | K28 ⚑ | Önceki üründen kalan içerik yok | | |
