@@ -32,7 +32,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 
 | Q-23 | Web sitesindeki Valkyrie görselleri (8 adet) gerçek fotoğraf mı, YZ üretimi/iyileştirmesi mi? Şimdilik UNVERIFIED. | KAPANDI (D-011) |
 | Q-24 | Valkyrie videosu (IMG_3372.MOV, 70 MB) bağlayıcıyla inmiyor (10 MB sınırı). Seçenek: firma sahibi 3–15 sn'lik kısa versiyon yüklesin veya ajans Drive'ına sıkıştırılmış kopya. | KAPANDI (D-012: PHOTO_MOTION; gerçek video kısaltılırsa REAL_VIDEO) |
-| Q-25 | Bilgi kartları için marka fontu ve renk paleti (yoksa taslak öneriyi onayla/reddet). | AÇIK |
+| Q-25 | Bilgi kartları için marka fontu ve renk paleti (yoksa taslak öneriyi onayla/reddet). | KISMEN — stil referans kartlardan alındı (D-014); font linkleri mesajda gelmedi |
 | Q-26 | Valkyrie için firma sahibinden ek çekimler (elde, yan profil, iç yüzey, makro, altın kaplama) — liste: products/valkyrie-yuzuk/VISUAL_PRODUCTION/PRODUCT_SOURCE_INVENTORY.md | KAPANDI (D-012: eksik açı AI_MOCKUP) |
 | Q-27 | Altın kaplama gerçek fotoğrafı yoksa FINISH_SIMULATION kullanılsın mı? (Etsy: renk/materyal doğru yansıtılmalı) | KAPANDI (D-009: FINISH_SIMULATION "preview" etiketiyle) |
 
@@ -45,5 +45,6 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-17 | Müşteri mesaj şablonları (ZIP-10). | AÇIK |
 | Q-18 | Zamanlı görevler hangi makinede/hesapta çalışacak? | AÇIK |
 | Q-19 | Web sitesi fiyatı TRY 6.099 (Valkyrie). Etsy USD fiyatıyla ilişki gözetilecek mi? | AÇIK |
-| Q-28 | Listeleme sabit metinleri: (a) Etsy mağaza iade/iptal politikası birebir (Chrome ile okunacak), (b) Micro Gold Plated = 925 gümüş üzerine altın kaplama mı, (c) onaylı TR–US yüzük ölçü tablosu | AÇIK |
+| Q-28 | Listeleme sabit metinleri: (a) Etsy mağaza iade/iptal politikası birebir (Chrome ile okunacak). (b) altın kaplama ✅ D-014 (c) beden tablosu ✅ D-014 | KISMEN — yalnız (a) açık |
 | Q-29 | Etsy ilan başına foto sınırı (20 varsayıldı) — ilk taslakta Chrome ile doğrulanacak | AÇIK |
+| Q-30 | Zincir tipleri (Doc Cable / Wheat) yalnız Archangel Michael kartında görüldü. Tüm kolye/madalyonlarda bu iki seçenek mi var, Etsy varyantında mı? | AÇIK |

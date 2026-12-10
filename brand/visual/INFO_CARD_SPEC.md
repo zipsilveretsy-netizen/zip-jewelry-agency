@@ -1,8 +1,11 @@
 # INFO_CARD_SPEC — Bilgi kartı tasarım sistemi
 Kaynak: ZIP-03 prompt §14. Kart metinleri **asla üretken YZ ile yazdırılmaz**; `automation/scripts/visual/info_card.py` (Pillow) veya Canva/Figma.
 
-Durum: **Marka fontu/renk paleti ONAYSIZ.** `info_card.py` içindeki stil yalnız TASLAK ÖNERİDİR (Samet onayı olmadan kalıcı standart değildir).
-- Taslak öneri: koyu kömür zemin (#151515) + sıcak fildişi metin (#EDE6DA) + ince antik altın çizgi (#B8995A); başlık serif (DejaVu Serif — sistemde mevcut, geçici), gövde sans.
+Durum: **ONAYLI STİL (D-014)** — Samet'in mevcut kartlarından çıkarıldı: `brand/visual/reference/` (RING_SIZE_GUIDE, CHAIN_LENGTH_GUIDE, CHOOSE_YOUR_CHAIN).
+- Zemin #0E0D0F · başlık krem #EEE6DE serif (DejaVu Serif) · üst marka satırı + alt başlık altın #D0B479 sans büyük harf · ince altın ayraç/çerçeve #78684C · not metni gri #AAA5A0.
+- Yerleşim: üstte "ZIP JEWELRY", büyük serif başlık, altın alt başlık, ince ayraç; altta gri not + altın "Message us on Etsy" satırı.
+- Kart türleri (`info_card.py`): details · story · ring_size · chain_length · order_care · production · care.
+- Font bağlantıları gelirse (Q-25) yalnız font dosyası değişir; düzen aynı kalır.
 - Kurallar: premium serif başlık, okunabilir gövde, bol boşluk, minimal grafik, yüksek kontrast, mobilde okunur, gereksiz ikon yok.
 - Veri: kartlar yalnız `products/<slug>/04_PRODUCT_DATA/product.json` içinden beslenir → Etsy açıklamasıyla aynı sayılar.
 - Eksik ölçü kartta gösterilmez. Ölçü okları yalnız doğrulanmış ölçüm noktasını gösterir.

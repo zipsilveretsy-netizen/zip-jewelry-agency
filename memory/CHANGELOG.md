@@ -26,3 +26,8 @@
 - Kaynak kararı: web + Drive + video + mockup (D-011). Sıra kararı (D-013).
 - Yeni araçlar: `video_prepare.py` (REAL_VIDEO), `photo_motion_video.py` (PHOTO_MOTION) — Valkyrie fotoğraflarıyla test edildi (10,5 sn, 1080², 1,7 MB).
 - ZIP-03/ZIP-04 ajan ve skill dosyaları, CLAUDE.md, ETSY_POLICY beyan metinleri, AGENCY_STATUS, ROADMAP güncellendi.
+
+## 2026-12-10 — v1.4
+- D-014: altın kaplama tanımı, TR–US yüzük tablosu + zincir boyları (`brand/SIZE_GUIDES.json`), marka kart stili.
+- `info_card.py` yeniden yazıldı: marka stili, yeni kartlar ring_size / chain_length / order_care / story; sRGB ICC gömülü; 4 kart test edildi (validate PASS).
+- Referans kartlar `brand/visual/reference/` altına kaydedildi. LISTING_PROMPT'ta altın kaplama ve beden metinleri kilitlendi.

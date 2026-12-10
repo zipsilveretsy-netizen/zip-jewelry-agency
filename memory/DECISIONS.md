@@ -103,3 +103,12 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-00
 - Yeni kural: Valkyrie zorunlu pilot değil; verileri saklanır. Önce sistem tamamlanır → deneme ürünü → günlük/zamanlı görevler. Samet'in mevcut iş akışı (master §7) temel alınıp geliştirilir.
 - Uygulama durumu: UYGULANDI (ROADMAP güncellendi)
+
+### D-014 — Altın kaplama tanımı, ölçü rehberleri ve bilgi kartı stili
+- Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-03, ZIP-04
+- Önceki kural: Q-28(b)(c) ve Q-25 açık; kart stili taslak
+- Yeni kural:
+  1. Micro Gold Plated = 925 gümüş üzerine mikro altın kaplama → İngilizce: "micro gold plating over 925 sterling silver".
+  2. Yüzük ölçüleri TR 9–36 (Etsy varyant ölçüleri), US karşılıkları Samet'in onaylı kartındaki tablodan → `brand/SIZE_GUIDES.json`. Kolye zincir boyları 40/45/50/55/60 cm (inç karşılığı hesaplandı).
+  3. Bilgi kartı stili Samet'in mevcut kartlarından alındı (`brand/visual/reference/`): koyu zemin, krem serif başlık, altın ince çizgi ve alt başlık, ince altın çerçeve. `info_card.py` bu stille üretir.
+- Uygulama durumu: UYGULANDI. Font bağlantıları mesajda gelmedi; referans kartlar DejaVu Serif/Sans ile birebir uyumlu (Q-25 kısmen).

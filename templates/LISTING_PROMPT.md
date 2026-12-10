@@ -58,7 +58,7 @@ DETAILS
 
 CHOOSE YOUR FINISH
 • 925 Sterling Silver — <web'deki yüzey tanımı, ör. oxidized antique finish>
-• Micro Gold Plated — a thin gold plating over 925 sterling silver. [ONAY: altın kaplamanın gümüş üzerine olduğu]
+• Micro Gold Plated — micro gold plating over 925 sterling silver (D-014).
 
 SOLID GOLD ON REQUEST
 This design can be crafted in solid gold on request. Send us a message for a personal quote.
@@ -67,7 +67,11 @@ PRODUCTION & SHIPPING
 Each piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.
 
 RING SIZE GUIDE            (yalnız yüzük)
-Select your US ring size from the menu. If you are unsure of your size, message us before ordering. [ONAY: onaylı TR–US tablo]
+Sizes are listed in Turkish (TR) sizing. Approximate US equivalents: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. The full chart is in the listing photos. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.
+[Kaynak: brand/SIZE_GUIDES.json (D-014). Etsy varyant ölçü adlarının TR olduğu ilk Chrome kontrolünde teyit edilecek.]
+
+CHAIN LENGTH            (yalnız kolye/madalyon)
+Available chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) · 55 cm (21.7 in) · 60 cm (23.6 in). Pendant position varies with neck size and body shape.
 
 RETURNS & CANCELLATIONS
 [ONAY: Etsy mağaza politikasından birebir — Chrome ile okunacak. Doldurulmadan ilan taslağa gitmez.]
