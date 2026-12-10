@@ -1,0 +1,33 @@
+{
+  "sku": "",
+  "product_name_tr": "",
+  "product_name_en": "",
+  "category": "",
+  "collection": "",
+  "website_url": "",
+  "drive_folder": "",
+  "visual_system": "V3 | V2 (Samet onayı)",
+  "created_at": "",
+  "responsible": "",
+  "images": [
+    {
+      "no": "01",
+      "type": "HERO",
+      "source_kind": "REAL_PRODUCT_COMPOSITE",
+      "real_photo_used": "02_DRIVE_RAW_IMAGES/IMG_XXXX.HEIC",
+      "real_photo_sha256": "",
+      "empty_scene_used": "",
+      "method": "dekupe PNG + boş sahne + Pillow kompozit",
+      "ai_used": "yalnız boş sahne (ChatGPT web)",
+      "composite": {"scale": null, "position": null, "shadow": ""},
+      "color_simulation": null,
+      "etsy_unedited": false,
+      "resolution": "2000x2000",
+      "revision": "V01",
+      "approval_status": "PENDING",
+      "qc_result": "",
+      "final_path": "",
+      "approved_at": null
+    }
+  ]
+}

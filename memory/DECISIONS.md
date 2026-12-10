@@ -58,3 +58,17 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Kararı veren: Samet (master prompt §27.1: referans PDF incelenip uygun mantık taşınacak)
 - Yeni kural: `policies/ETSY_SPEED_RULES.md` (hız/kısıt kuralları), ETSY_LIVE_LOCK 2 saat bayat kilit kuralı, JSON güvenli yazma (.bak + .tmp + mv), taslak doğrulama ve şablon kopyası temizlik dersleri yürürlüğe girer. Dijital ürüne özgü kurallar (PDF, DMC, Pattern Keeper, kanaviçe, 5 dil kitap, hediye mesajları) TAŞINMADI.
 - Uygulama durumu: UYGULANDI
+
+### D-007 — ZIP-03 Creative & Visual Production Master Prompt V1.0 kalıcı departman talimatıdır
+- Tarih: 2026-12-10
+- Kararı veren: Samet
+- Departman: ZIP-03 (ZIP-04, ZIP-05, ZIP-06 ile ilişkili)
+- Önceki kural: templates/VISUAL_SYSTEM.md (bekleyen yer tutucu)
+- Yeni kural: `brand/prompts/ZIP-03_VISUAL_MASTER_PROMPT_V1.0.md` tam metni yürürlükte; modüler dosyalar: policies/DESIGN_LOCK.md, brand/visual/*, quality-control/VISUAL_QC_CHECKLIST.md, templates/VISUAL_MANIFEST.json, automation/scripts/visual/*.
+- Uygulama durumu: UYGULANDI. Açık: aktif sistem V3 mü V2 mi (Q-03) — prompt da Samet'e sorulmasını şart koşuyor.
+- Uyum notları: (1) Etsy resmî kuralına göre ilk görselin düzenlenmemiş foto olması gerekmez; en az bir düzenlenmemiş gerçek foto şart → V3'te 02 ON HAND (hiç düzenlenmeden) bu rolü üstlenir. (2) Ürün klasöründe görsel çalışma alanı `VISUAL_PRODUCTION/`; ham kaynak tek kopya ürün kökünde.
+
+### D-008 — Master System Prompt V1.0 tam metni arşivlendi
+- Tarih: 2026-12-10 · Kararı veren: Samet (yeniden iletti)
+- Yeni kural: `brand/prompts/MASTER_SYSTEM_PROMPT_V1.0.md` anayasanın birebir metnidir; CLAUDE.md özetidir. Çelişkide: son tarihli DECISIONS > master prompt > CLAUDE.md özeti.
+- Uygulama durumu: UYGULANDI

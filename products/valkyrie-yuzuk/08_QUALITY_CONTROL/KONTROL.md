@@ -14,11 +14,11 @@ Durumlar: GEÇTİ · KALDI · UYGULANAMAZ · ONAY BEKLİYOR   (⚑ = kritik; KAL
 | K08 ⚑ | Ölçü birimleri doğru (çift birim yok) | GEÇTİ | 12mm → E(mm) uyumlu |
 | K09 ⚑ | Ağırlık doğru | GEÇTİ | 12gram, web ~12 gr ile tutarlı |
 | K10 | Google Drive klasörü doğru | GEÇTİ | Klasör adı birebir eşleşiyor |
-| K11 ⚑ | Gerçek ürün fotoğrafları doğru ürüne ait | ONAY BEKLİYOR | Dosyalar indirilemedi |
-| K12 ⚑ | Gerçek ürün videosu doğru ürüne ait | ONAY BEKLİYOR | IMG_3372.MOV indirilemedi |
+| K11 ⚑ | Gerçek ürün fotoğrafları doğru ürüne ait | GEÇTİ | IMG_3369–3371 indirildi (sha256 kayıtlı); tasarım web sayfasıyla aynı (kanatlı miğferli yüz, mızrak, kuş, örgü omuzlar) |
+| K12 ⚑ | Gerçek ürün videosu doğru ürüne ait | ONAY BEKLİYOR | IMG_3372.MOV 70 MB — bağlayıcı 10 MB sınırı; izlenemedi |
 | K13 ⚑ | Hazırlanan görseller gerçek ürünü doğru temsil ediyor | | |
 | K14 ⚑ | Gravür ve semboller korunmuş | | |
-| K15 ⚑ | Etsy YZ görsel kurallarına uygun (ETSY_POLICY.md) | | |
+| K15 ⚑ | Etsy YZ görsel kurallarına uygun (ETSY_POLICY.md) | ONAY BEKLİYOR | Politika doğrulandı; düzenlenmemiş foto adayı IMG_3370 (yalnız kırpma). Görseller henüz üretilmedi |
 | K16 | SEO başlığı uygun | | |
 | K17 | Başlık ≤15 kelime | | |
 | K18 ⚑ | Tam 13 etiket | | |

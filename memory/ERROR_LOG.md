@@ -5,4 +5,4 @@
 - Ne oldu: Etsy resmi politika sayfalarına erişilemedi (ağ izni yok).
 - Etki: ETSY_POLICY.md "DOĞRULANMADI" durumunda; K15 pilotta ONAY BEKLİYOR kalır.
 - Önleyici kontrol: Politika kuralı uygulanmadan önce kaynak durumunun `DOĞRULANDI` olması şartı.
-- Durum: AÇIK
+- Durum: KAPANDI (2026-12-10 — help.etsy.com resmî makaleleri okundu, ETSY_POLICY DOĞRULANDI)

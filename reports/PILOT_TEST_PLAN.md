@@ -6,10 +6,10 @@ Kapsam: **Salt okuma + veri toplama + yerel taslak + kalite kontrol.** Etsy'de c
 | P1 | Sheet: satır 66–67, boyanmamış, link geçerli | ZIP-02 | ✅ GEÇTİ |
 | P2 | Etsy'de Valkyrie canlı/taslak var mı? | Samet veya ZIP-06 (erişimle) | ⏳ ONAY BEKLİYOR (Q-05) |
 | P3 | Web açıklaması + hikâye kaydı | ZIP-02 | ✅ `00_SOURCE/website_original_tr.md` |
-| P4 | Web görselleri indir (3840px) | ZIP-02 | ❌ cdn.myikas.com ağ izni gerekli (URL listesi kayıtlı) |
-| P5 | Drive dosyaları indir (3 HEIC + 1 MOV) | ZIP-02 | ❌ drive.usercontent.google.com ağ izni gerekli (liste kayıtlı) |
+| P4 | Web görselleri indir | ZIP-02 | ✅ 8 adet 2048px (UNVERIFIED, Q-23) |
+| P5 | Drive dosyaları indir | ZIP-02 | ✅ 3 HEIC · ⏳ MOV (70 MB, Q-24) |
 | P6 | Sheet verisi → product.json | ZIP-02 | ✅ |
-| P7 | Görsel seti (standart onaylanınca) | ZIP-03 | ⏳ Q-03 |
+| P7 | Görsel seti — envanter + konsept HAZIR (VISUAL_PRODUCTION/), üretim aktif sistem seçimini bekliyor | ZIP-03 | ⏳ Q-03 |
 | P8 | SEO içeriği (şablon gelince) + validator | ZIP-04 | ⏳ Q-02 |
 | P9 | Fiyat eşleştirme (D-003: $411.98 / $504.28) | ZIP-07 | ✅ GEÇTİ |
 | P10 | Bağımsız QC (K01–K29) | ZIP-05 (ayrı ajan çalıştırması) | ⏳ |

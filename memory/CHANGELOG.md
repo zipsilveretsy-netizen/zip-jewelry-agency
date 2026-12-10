@@ -11,3 +11,10 @@
 - Yeni: policies/ETSY_SPEED_RULES.md, research/REFERENCE_PLUSHNESTCRAFT.md, operations/MAC_SETUP.md, logs/ETSY_OPS_LOG.md.
 - task_lock.py: 2 saatlik kilit + bayat kilit devralma kaydı + güvenli JSON yazma.
 - Referans PDF `brand/reference/` altına arşivlendi.
+
+## 2026-12-10 — ZIP-03 görsel sistemi + resmî Etsy politikası
+- D-007/D-008: ZIP-03 ve Master prompt tam metinleri `brand/prompts/` altına arşivlendi.
+- Yeni: policies/DESIGN_LOCK.md; brand/visual/ (V3, V2, sahne kütüphanesi, sahne promptları, onay akışı, isimlendirme, kart spesifikasyonu); quality-control/VISUAL_QC_CHECKLIST.md (V01–V47); templates/VISUAL_MANIFEST.json, PRODUCT_SOURCE_INVENTORY.md, product-folder/VISUAL_PRODUCTION/; automation/scripts/visual/ (heic_convert, composite, info_card, validate_images, contact_sheet, package_zip — test edildi).
+- ETSY_POLICY.md resmî help.etsy.com makaleleriyle DOĞRULANDI (unedited foto şartı, YZ ile arka plan değişikliği izni, video 3–15 sn/≤100 MB).
+- Valkyrie: Drive'dan 3 HEIC indirildi (salt okuma, sha256), 8 web görseli indirildi (UNVERIFIED); kaynak envanteri, görsel konsept, sahne promptları, manifest hazırlandı. Video 70 MB — bağlayıcı sınırı.
+- Ağ: cdn.myikas.com, help.etsy.com, www.etsy.com eklendi (Samet onayıyla).

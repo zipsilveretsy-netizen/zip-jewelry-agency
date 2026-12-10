@@ -15,3 +15,7 @@ backups/sheet-snapshots/*.xlsx
 logs/*.tmp
 *.bak
 *.tmp
+products/*/VISUAL_PRODUCTION/*/*
+!products/*/VISUAL_PRODUCTION/*/.gitkeep
+!products/*/VISUAL_PRODUCTION/*/*.md
+!products/*/VISUAL_PRODUCTION/*/*.json

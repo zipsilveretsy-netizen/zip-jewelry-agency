@@ -5,9 +5,9 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 ## P1 — Ajansın çalışmasını engelleyenler
 | # | Soru | Neden kritik | Durum |
 |---|---|---|---|
-| Q-01 | Kalıcı depolama: özel GitHub deposu | Karar verildi (D-005). Engel: oturumun GitHub bağlantısı geçersiz → Samet claude.ai/connect-github üzerinden bağlayıp boş özel depo açmalı. | KISMEN (→ D-005) |
-| Q-02 | ChatGPT "Etsy Listeleme Şablonu" promptu + onaylı örnek çıktı | ZIP-04 içerik üretemez. | AÇIK (Samet iletecek — hazır) |
-| Q-03 | Görsel sistem promptları; güncel standart 11'li V3 mü, 12'li deneme mi? | ZIP-03 başlayamaz. | AÇIK (Samet promptlarla birlikte iletecek) |
+| Q-01 | Kalıcı depolama: özel GitHub deposu | GitHub hesabı + Claude App bağlı (zipsilveretsy-netizen). Engel: `zip-jewelry-agency` deposu GitHub'da henüz YOK; bu oturum depo oluşturamıyor → Samet github.com/new ile boş özel depo açacak, Claude App'in bu depoya erişimi olmalı. | KISMEN (→ D-005) |
+| Q-02 | ChatGPT "Etsy Listeleme Şablonu" promptu + onaylı örnek çıktı | ZIP-04 içerik üretemez. Henüz gelmedi (gelen: Master V1.0 + ZIP-03). | AÇIK |
+| Q-03 | Aktif görsel sistem: V3 (11) mü V2 (12) mi? ZIP-03 promptu alındı (D-007) ama seçim yapılmadı. | ZIP-03 üretime başlayamaz. | AÇIK |
 | Q-04 | Etsy erişim yöntemi | CEVAPLANDI: Claude in Chrome (D-004). Engel: eklenti yalnız Samet'in bilgisayarındaki Claude oturumunda çalışır. | CEVAPLANDI (→ D-004) |
 | Q-05 | Valkyrie Yüzük Etsy'de canlı veya taslak olarak var mı? | Pilot seçimi. | AÇIK |
 
@@ -26,9 +26,15 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 ## P1-YENİ
 | # | Soru | Durum |
 |---|---|---|
-| Q-20 | Google Drive ve Google Sheets bağlayıcıları claude.ai'de bağlanacak (Samet: claude.ai/customize/connectors → yeni oturum). | AÇIK |
+| Q-20 | Google Drive ve Google Sheets bağlayıcıları | CEVAPLANDI: bağlandı, bu oturumda çalışıyor (Drive salt okuma doğrulandı) |
 | Q-21 | Çalışma yeri: Claude in Chrome yalnız Samet'in bilgisayarında çalışır. Ana ajans oturumu Mac'teki Claude Code/Claude masaüstü uygulamasında mı yürüyecek? (önerilen) | AÇIK |
 | Q-22 | Fiyat Y×2: Etsy'de sürekli %50 indirimle mi satılacak? Öyleyse Etsy "Truthful Advertising" riski (son 30 günün yarısından fazlası indirimli) ZIP-11 tarafından takip edilmeli. Bilgi amaçlı. | AÇIK |
+
+| Q-23 | Web sitesindeki Valkyrie görselleri (8 adet) gerçek fotoğraf mı, YZ üretimi/iyileştirmesi mi? Şimdilik UNVERIFIED. | AÇIK |
+| Q-24 | Valkyrie videosu (IMG_3372.MOV, 70 MB) bağlayıcıyla inmiyor (10 MB sınırı). Seçenek: firma sahibi 3–15 sn'lik kısa versiyon yüklesin veya ajans Drive'ına sıkıştırılmış kopya. | AÇIK |
+| Q-25 | Bilgi kartları için marka fontu ve renk paleti (yoksa taslak öneriyi onayla/reddet). | AÇIK |
+| Q-26 | Valkyrie için firma sahibinden ek çekimler (elde, yan profil, iç yüzey, makro, altın kaplama) — liste: products/valkyrie-yuzuk/VISUAL_PRODUCTION/PRODUCT_SOURCE_INVENTORY.md | AÇIK |
+| Q-27 | Altın kaplama gerçek fotoğrafı yoksa FINISH_SIMULATION kullanılsın mı? (Etsy: renk/materyal doğru yansıtılmalı) | AÇIK |
 
 ## P3 — Sonra çözülecekler
 | # | Soru | Durum |

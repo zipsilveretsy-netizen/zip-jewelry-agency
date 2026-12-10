@@ -2,37 +2,46 @@
 
 | Alan | Değer |
 |---|---|
-| Durum | ⚠️ **DOĞRULANMADI** — resmî Etsy sayfaları bu oturumdan okunamadı (ağ izni yok) |
+| Durum | ✅ **DOĞRULANDI** (resmî Etsy Help makaleleri) — Creativity Standards sayfası (www.etsy.com) bot koruması nedeniyle okunamadı |
 | Son kontrol | 2026-12-10 |
-| Kontrol eden | ZIP-00 (Claude) |
-| Sonraki kontrol | Resmî kaynak erişimi sağlanınca + her ay 1'inde (öneri, automation/SCHEDULED_TASKS.md) |
+| Kontrol eden | ZIP-00 / ZIP-03 (Claude) |
+| Sonraki kontrol | Ayın 1'i (automation/SCHEDULED_TASKS.md S10) veya Samet yeni değişiklik bildirdiğinde |
 
-## 1. Okunması gereken resmî kaynaklar
-- Creativity Standards: https://www.etsy.com/legal/creativity/
-- Seller Policy / Prohibited items: https://www.etsy.com/legal/sellers/ , https://www.etsy.com/legal/prohibited/
-- Listing photo/video yardım sayfaları: https://help.etsy.com (arama: "listing photos", "listing video", "AI")
-- Etsy Seller Handbook / duyurular (Ekim–Kasım 2026 güncellemesi)
+## 1. Resmî kaynaklar (okundu)
+| Kaynak | Bağlantı | Etsy güncelleme |
+|---|---|---|
+| Requirements and Best Practices for Images in Your Etsy Shop | https://help.etsy.com/hc/en-us/articles/115015663347 | 2026-12-09 |
+| How Do Etsy's Listing Image Requirements Apply to My Listings? | https://help.etsy.com/hc/en-us/articles/44297885802647 | 2026-12-09 |
+| How to Add Listing Videos | https://help.etsy.com/hc/en-us/articles/360053206073 | 2026-12-09 |
+| Creativity Standards | https://www.etsy.com/legal/creativity/ | ❌ okunamadı (bot koruması — aşılmaz) |
 
-## 2. Üçüncü taraf kaynaklardan ön bilgi (KESİN DEĞİL)
-2026-12-10 web aramasında satıcı blogları şunu bildiriyor (resmî metinle doğrulanmalı):
-- Etsy yapay zekâ kurallarını **22 Ekim 2026**'da güncellemiş, ilan görseli kuralları **Kasım 2026 başında** yeniden yazılmış (kaynaklar tarihte tutarsız).
-- Çoğu ilanda **gerçek ürünün düzenlenmemiş (unedited), gerçek arka planda çekilmiş en az bir fotoğrafı** isteniyor. YZ ile üretilmiş sahne bu fotoğraf yerine geçmiyor.
-- Diğer görseller, sonuç fiziksel ürünü **doğru temsil ettiği** sürece YZ ile düzenlenebilir.
-- Kırpma, yeniden boyutlandırma, filigran, format değişikliği (YZ aracı kullanılmadan) "düzenleme" sayılmıyor olabilir.
-- Görsel YZ ile düzenlendiyse açıklamada belirtmek "best practice" olarak öneriliyor; ürünün kendisi YZ ile yapıldıysa beyan zorunlu.
-- Alıcılara "misleading AI imagery" şikâyet nedeni eklenmiş; ilan formu YZ görsel tespit ettiğinde uyarı gösteriyor.
-Kaynaklar: gelato.com/blog/etsy-ai-policy · masonry.so/blog/etsy-ai-product-photos-rules · ardentseller.app/blog/etsy-ai-policy-october-2026 · itechpost.com (2026-10-23) · explainx.ai
+## 2. Resmî kurallar (alıntı/özet)
+**Görsel doğruluk**
+- "All images must accurately reflect the item's true appearance, including color, condition, scale, and materials."
+- "Your listing must include at least one unedited photo of the actual item against a real background." Kırpma, yeniden boyutlandırma, filigran, format değişikliği serbest. **Işık ayarı bile yapılamaz.** Çok varyantlı ilanda bile **tek** düzenlenmemiş foto yeterli.
+- "Real background" ışık kutusu veya beyaz fon dahil.
+- Bunun dışındaki görsellerde YZ dahil araçlarla ışık/renk ayarı, kırpma, **arka plan değiştirme** serbest — ürün farklı görünmediği sürece.
+- Kusur gizlemek, hasarı saklamak, ürünü alıcının alacağından farklı göstermek, yanlış beklenti yaratmak YASAK.
+- **Unedited video bu şartı karşılamaz** (foto şart).
+- İlk görselin düzenlenmemiş foto olması gerekmez; ama "the clearest, most realistic representation" olmalı.
+- **Made-to-order:** daha önce yapılmış gerçek, bitmiş ürünlerin fotoğrafları kullanılır; en az biri düzenlenmemiş.
+- Best practice: YZ ile düzenlenen görseller varsa ilan açıklamasında belirtilmesi.
+- Etsy, ilan oluştururken YZ görsel tespit ettiğinde uyarı gösterir; alıcılar YZ kötüye kullanımı için ilanı raporlayabilir.
 
-## 3. Zip Jewelry GEÇİCİ uygulama kuralları (resmî doğrulamaya kadar en temkinli yorum)
-1. Her ilanda **en az 1 gerçek, YZ ile düzenlenmemiş ürün fotoğrafı** bulunur (Drive ham fotoğrafından; yalnız kırpma/boyut/format dönüşümü). Önerilen konum: **ilk görsel** (Samet kararına kadar).
-2. Gerçek fotoğraflar (`02_DRIVE_RAW_IMAGES`, işlenmişleri `07_FINAL_ETSY_IMAGES/real_*`) ile YZ destekli görseller (`ai_*`, `composite_*`) dosya adında ve klasörde ayrı tutulur.
-3. YZ destekli görsel yalnızca **Design Lock**'a uyar: gerçek ürün pikselleri korunur (dekupe PNG + kontrollü kompozit), ürün yeniden çizilmez.
-4. Elde çekilmiş gerçek fotoğraflar üzerinde YZ düzenlemesi yapılmaz.
-5. Açıklamaya kısa ve doğru bir beyan eklenmesi önerilir (metin Samet onayına tabi): örn. *"Some lifestyle images are digitally composed to show scale and styling; the jewelry itself is photographed from the actual piece."* — **ONAY BEKLİYOR**.
-6. Ürün videosu: Drive'daki gerçek MOV, YZ ile ürün görünümü değiştirilmeden kullanılır. Format/süre/boyut sınırları resmî kaynaktan doğrulanacak.
-7. Doğrulanamayan veya Etsy'nin itiraz edebileceği görsel → yayınlanmaz, Samet'e sorulur.
+**Teknik**
+- Dosya: .jpg .gif .png .svg .heic. Şeffaf PNG'nin şeffaf alanı Etsy'de **siyah** görünür → nihai görseller JPG.
+- Önerilen ≥2000 px genişlik/yükseklik; ilk foto ≥635 px. **1 MB üstü dosyalar yüklemede takılabilir.** sRGB önerilir.
+- İlk foto yatay veya kare; küçük resimler kırpılır → ürün merkezde, kenarlarda boşluk.
 
-## 4. Açık konular
-- Resmî metnin okunması (www.etsy.com, help.etsy.com ağ izni ya da Samet'in tarayıcısı).
-- Samet'in duyduğu "yeni düzenleme"nin kapsamı.
-- Mevcut 30 canlı ilanın bu kurala uyup uymadığının denetimi (canlı ilanlara dokunmadan, yalnız rapor).
+**Video**
+- İlan başına en fazla **2 video**; **3–15 sn**; **≤100 MB**; MP4, MOV vb.; **ses kaldırılır**; min 500 px, ideal ≥1080 px; en-boy oranı Etsy'ye göre **2:1 veya 1:2** (makalede böyle yazıyor — yükleme ekranında doğrulanacak).
+
+## 3. Zip Jewelry UYGULAMA KURALLARI
+1. Her ilanda en az **1 UNEDITED_REAL_PHOTO**: Drive'daki gerçek fotoğraf, yalnız kırpma/boyutlandırma/format; **ışık, renk, toz temizliği dahil hiçbir düzenleme yok**. `VISUAL_MANIFEST.json` → `etsy_unedited: true`.
+2. HERO (01) kompozit olabilir, ama ürünün en net ve gerçekçi temsili olmalı; Design Lock tam uygulanır.
+3. Kompozit (gerçek ürün pikseli + YZ boş sahne) Etsy'nin "change backgrounds" iznine girer → ürün pikselleri değişmez.
+4. Altın kaplama simülasyonu: gerçek kaplama fotoğrafı yoksa Etsy'nin "accurately reflect color/materials" şartı nedeniyle **yalnız Samet onayı + açık etiket** ("Finish preview") ile. Gerçek altın kaplama fotoğrafı tercih edilir.
+5. Açıklamaya YZ düzenleme notu eklenir (ZIP-04). Önerilen metin (**ONAY BEKLİYOR**): *"Some listing images use digitally created backgrounds; the jewelry shown is photographed from the actual piece. At least one photo is an unedited photo of the real ring."*
+6. Nihai JPG ≤ ~1 MB hedeflenir (2000×2000, kalite ayarıyla); `validate_images.py` uyarır.
+7. Video: Drive'daki gerçek video; yalnız süre kısaltma (3–15 sn), kadraj, format/çözünürlük; ürün görünümü değiştirilmez.
+8. www.etsy.com sayfaları bot korumasıyla yanıt verirse aşılmaz; Samet'in tarayıcısından (Claude in Chrome) okunur.

@@ -5,14 +5,16 @@ Son kontrol: 2026-12-10 (Claude Code bulut oturumu)
 |---|---|---|
 | Claude Code (bulut konteyner) | ✅ | Geçici dosya sistemi — git'e bağlanmalı (Q-01) |
 | Ağ izinleri (Default ortam) | ✅ zipjewelrydesign.com, docs.google.com, drive.google.com, doc-00-1k-sheets.googleusercontent.com | Samet onayıyla eklendi |
-| cdn.myikas.com (site görselleri) | ❌ | Görsel indirme için eklenmeli |
 | drive.usercontent.google.com (Drive dosya indirme) | ❌ | HEIC/MOV indirmek için eklenmeli |
-| www.etsy.com / help.etsy.com | ❌ | Politika okumak için eklenebilir; Shop Manager için giriş gerekir → tarayıcı |
+| help.etsy.com | ✅ | Resmî yardım makaleleri (API ile) okunuyor |
+| www.etsy.com | ⚠️ izinli ama bot koruması (DataDome) yanıtı | Aşılmaz; Claude in Chrome üzerinden okunur |
+| cdn.myikas.com | ✅ | Web görselleri indirildi |
 | Etsy Open API v3 | ❌ | Uygulama anahtarı + OAuth gerekir; Samet kararı (Q-04) |
 | Claude in Chrome | ⏳ SEÇİLEN YÖNTEM (D-004) — bu bulut oturumunda YOK | Eklenti Samet'in Chrome'unda kurulu ve Claude Code/masaüstü uygulamasına bağlı olmalı; Etsy girişini Samet yapar. Bulut oturumuna bilgisayar bağlı değil. |
-| Google Drive / Sheets bağlayıcısı | ❌ kurulu değil (2026-12-10 kontrol) | Samet claude.ai/customize/connectors'tan bağlamalı; bağlayıcılar yeni oturumda yüklenir. Drive dosya indirme ve Sheet sarı işaretleme için gerekli. |
+| Google Drive bağlayıcısı | ✅ bağlı | Dosya indirme çalışıyor (**10 MB sınırı** — videolar inmez). Kaynak dosyalarda canEdit/canTrash/canMove=false. |
+| Google Sheets bağlayıcısı | ✅ bağlı | Yazma araçları mevcut ama Sheet'e yazma YASAK (sarı işaretleme yetkisi verilmedi) |
 | ChatGPT | ❌ | Erişim yok; promptlar elle aktarılacak |
-| GitHub | ❌ oturum token'ı geçersiz | Samet claude.ai/connect-github ile bağlamalı (D-005) |
+| GitHub | ⚠️ hesap + Claude App bağlı (zipsilveretsy-netizen); depo yok | Depo açılınca add_repo ile bağlanıp push edilecek |
 | Python3 + openpyxl | ✅ | sheet_scan.py |
 | Playwright + Chromium | ✅ | Ekran görüntüsü / görsel kontrol |
 | Zamanlı görevler | ✅ altyapı mevcut (bulut scheduled tasks) | HİÇBİRİ etkin değil (D-002) |
