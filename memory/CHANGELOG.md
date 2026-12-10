@@ -35,3 +35,6 @@
 ## 2026-12-10 — v1.5
 - D-015: bileklik ölçüleri (+1 cm), zincir tipleri tüm kolyelerde, font/stil kilidi, deneme Chrome sonrası.
 - `info_card.py bracelet_size` kartı eklendi (validate PASS). LISTING_PROMPT'a zincir tipi ve bileklik bölümleri eklendi.
+
+## 2026-12-10 — v1.6
+- D-016: `choose_chain` kartı (web zincir fotoğrafı), bileklik "+1 cm" gösterimi. İki kart validate PASS.

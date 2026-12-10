@@ -121,3 +121,8 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
   3. Kart stili referans görsellerdeki gibi kalır; mevcut fontlar (DejaVu Serif/Sans) kalıcı. 4 örnek kart onaylandı.
   4. Deneme ürünü Claude in Chrome kurulduktan sonra yapılır.
 - Uygulama durumu: UYGULANDI. Açık: +1 cm Etsy'de varyant mı kişiselleştirme notu mu (Q-31, Chrome ile şablon ilandan okunacak).
+
+### D-016 — Zincir fotoğraf kaynağı ve "+1 cm" gösterimi
+- Tarih: 2026-12-10 · Kararı veren: Samet · Departman: ZIP-03, ZIP-04
+- Yeni kural: (1) CHOOSE YOUR CHAIN kartı zincir görselleri web sitesindeki DOC / Tilki Kuyruğu fotoğrafından (`brand/visual/reference/CHAIN_TYPES_SOURCE.webp`, 940 px; kart şeritleri ≤1,5× büyütme). (2) Bileklik ekstra boyu müşteriye "+1 cm" olarak gösterilir (D-015 metni güncellendi).
+- Uygulama durumu: UYGULANDI (`info_card.py choose_chain`, `bracelet_size`). Not: Türkçe "Tilki Kuyruğu" İngilizcede genellikle "Foxtail Chain"dır; kartta onaylı "Wheat Chain" adı korunuyor → Q-33.

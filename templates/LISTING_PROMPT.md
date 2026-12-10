@@ -75,7 +75,7 @@ Available chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) �
 Choose your chain: Doc Cable Chain (classic rounded links) or Wheat Chain (refined woven texture). (D-015, tüm kolye/madalyonlar)
 
 BRACELET SIZE            (yalnız bileklik)
-Available lengths: 18 cm (7.1 in) · 19 cm (7.5 in) · 20 cm (7.9 in) · 21 cm (8.3 in) · 22 cm (8.7 in) · 23 cm (9.1 in). +1 cm extra length available on request.
+Available lengths: 18 cm (7.1 in) · 19 cm (7.5 in) · 20 cm (7.9 in) · 21 cm (8.3 in) · 22 cm (8.7 in) · 23 cm (9.1 in). +1 cm option available for every length.
 
 RETURNS & CANCELLATIONS
 [ONAY: Etsy mağaza politikasından birebir — Chrome ile okunacak. Doldurulmadan ilan taslağa gitmez.]

@@ -151,8 +151,8 @@
   },
   "bracelet_extra": {
     "value_cm": 1,
-    "rule_tr": "Her boya +1 cm ekleme yapılabilir (Samet, 2026-12-10). Etsy'de nasıl sunulduğu (varyant/kişiselleştirme) Chrome ile şablon ilandan teyit edilecek — Q-31.",
-    "text_en": "+1 cm extra length available on request."
+    "rule_tr": "Her boya +1 cm eklenebilir; müşteriye \"+1 cm\" olarak gösterilir (Samet, D-016).",
+    "text_en": "+1 cm"
   },
   "chain_types": {
     "_status": "TÜM kolye ve madalyonlarda geçerli (Samet, 2026-12-10, D-015)",
@@ -165,6 +165,25 @@
         "WHEAT CHAIN",
         "Refined woven texture"
       ]
+    ],
+    "source_image": "brand/visual/reference/CHAIN_TYPES_SOURCE.webp (zipjewelrydesign.com CDN, 940×788, Samet D-016)",
+    "crops": [
+      [
+        0,
+        225,
+        940,
+        320
+      ],
+      [
+        0,
+        515,
+        940,
+        575
+      ]
+    ],
+    "names_tr": [
+      "DOC",
+      "Tilki Kuyruğu"
     ]
   }
 }

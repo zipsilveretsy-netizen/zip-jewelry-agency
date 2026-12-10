@@ -3,7 +3,7 @@
 Marka stili (D-014): Samet'in onaylı kartlarından — brand/visual/INFO_CARD_SPEC.md, reference/*.png
 
   info_card.py <product.json> <kart> <çıktı.jpg> [--subtitle "ARCHANGEL MICHAEL PENDANT"]
-  kart: details | story | ring_size | chain_length | bracelet_size | order_care | production | care
+  kart: details | story | ring_size | chain_length | bracelet_size | choose_chain | order_care | production | care
 Veri: product.json (ölçüler, story_en) + brand/SIZE_GUIDES.json. Eksik ölçü gösterilmez."""
 import argparse, json, math, pathlib, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageCms
@@ -94,8 +94,22 @@ elif k == "bracelet_size":
         d.text((560, yy), f"{cm} cm", font=font(SERIF, 64), fill=CREAM)
         d.text((1180, yy + 8), f"{SIZES['bracelet_lengths_in'][str(cm)]} in", font=font(SANS, 52), fill=GREY)
         d.line((520, yy + 100, S - 520, yy + 100), fill=(45, 42, 45), width=2); yy += 130
-    center(SIZES["bracelet_extra"]["text_en"], yy + 60, font(SERIF, 56), GOLD)
+    center(SIZES["bracelet_extra"]["text_en"], yy + 40, font(SERIF, 96), GOLD)
+    center("AVAILABLE FOR EVERY LENGTH", yy + 160, font(SANS, 38), GREY)
     footer([("Not sure of your size? Message us on Etsy.", GOLD, 44)])
+elif k == "choose_chain":
+    ct = SIZES["chain_types"]; src = Image.open(ROOT / ct["source_image"].split(" ")[0]).convert("RGB")
+    y = header("CHOOSE YOUR CHAIN", sub) + 70
+    for (name, desc), box in zip(ct["types"], ct["crops"]):
+        strip = src.crop(tuple(box)); sc = 1400 / strip.width
+        if sc > 1.5: raise SystemExit("DUR: zincir fotoğrafı 1,5×'ten fazla büyütme ister")
+        strip = strip.resize((1400, round(strip.height * sc)), Image.LANCZOS)
+        im.paste(strip, (300, y)); y += strip.height + 40
+        center(name, y, font(SERIF, 64), CREAM); center(desc, y + 90, font(SANS, 38), GREY); y += 230
+    yb = S - 430; d.line((260, yb, S - 260, yb), fill=LINE, width=3)
+    center("AVAILABLE LENGTHS", yb + 40, font(SANS, 40), GOLD)
+    center("  /  ".join(str(c) for c in SIZES["chain_lengths_cm"]) + " cm", yb + 110, font(SERIF, 64), CREAM)
+    footer([("Select your preferred chain style and length at checkout.", GREY, 34)])
 elif k in ("order_care", "production", "care"):
     title = {"order_care": "MADE TO ORDER · CARE", "production": "PRODUCTION & SHIPPING", "care": "CARE & SUPPORT"}[k]
     y = header(title, sub) + 60
