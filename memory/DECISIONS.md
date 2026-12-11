@@ -222,3 +222,9 @@ Samet: "İlk günler 3–4 ürünle başla … işlemleri daha yavaş yapalım".
 - ZIP-TASK-01 hedefi 3–4 Draft (D-023'ün 7'si Samet artırana kadar askıda; tam görsel seti kuralı aynen).
 - Etsy bütçesi: gün boyu ≤25 sayfa, ≤12 kaydetme; işlemler arası ≥45 sn, ürünler arası ≥10 dk.
 - Uzun vadeli öneri (karar değil): taslak ekleme için Etsy'nin resmi Open API v3'ü (tarayıcı otomasyonu yerine) — Q-49.
+
+## D-030 — 2026-12-11 — Önce Etsy API, sonra görevler
+Samet: "api izni geldiğinde olay daha iyi olur, o zaman bekliyoruz, açıldığında bakarız, sonra diğer görevlere başlarız".
+- Etsy kısıtı kalkana kadar Etsy'ye hiç girilmez (otomasyon ve deneme yok).
+- Kısıt kalkınca sıra: 1) Samet developers.etsy.com'da Seller App açar (ajans adım adım yönlendirir) 2) tek seferlik OAuth izni 3) 1 deneme taslağı 4) ZIP-TASK-01 + ZIP-TASK-02 API ile yeniden açılır (3–4 ürün, D-029).
+- Token saklama (Windows Credential Manager istisnası) henüz ONAYLANMADI — kurulumdan önce Samet'e sorulacak.
