@@ -88,3 +88,4 @@
 - 2026-12-11 — D-028: Etsy'de otomasyon yalnız ürün Draft ekleme; diğer Etsy görevleri kapalı, QC yerel; A-007/A-008 Samet elle.
 - 2026-12-11 — D-029: günlük 3–4 ürün; Etsy bütçesi ≤25 sayfa / ≤12 kaydetme, ≥45 sn ara. Q-49 (Etsy API) açıldı.
 - 2026-12-11 — D-030: Etsy kısıtı kalkınca önce API kurulumu, sonra görevler.
+- 2026-12-11 — D-031: sipariş kâr satırları Samet'in sohbete attığı bilgiden eklenir.

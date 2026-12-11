@@ -228,3 +228,8 @@ Samet: "api izni geldiğinde olay daha iyi olur, o zaman bekliyoruz, açıldığ
 - Etsy kısıtı kalkana kadar Etsy'ye hiç girilmez (otomasyon ve deneme yok).
 - Kısıt kalkınca sıra: 1) Samet developers.etsy.com'da Seller App açar (ajans adım adım yönlendirir) 2) tek seferlik OAuth izni 3) 1 deneme taslağı 4) ZIP-TASK-01 + ZIP-TASK-02 API ile yeniden açılır (3–4 ürün, D-029).
 - Token saklama (Windows Credential Manager istisnası) henüz ONAYLANMADI — kurulumdan önce Samet'e sorulacak.
+
+## D-031 — 2026-12-11 — Sipariş kâr satırı: Samet'in gönderdiği bilgilerden
+Samet: "zaten bilgileri attım sana, direkt oradan alıp eklesen daha iyi olur".
+- Drive klasörü / CSV / zamanlı görev YOK. Yeni sipariş gelince Samet sipariş bilgisini (ekran görüntüsü veya metin: ürün, varyant, ülke, "You earned" net tutar) sohbete atar; ajans D-027 yöntemiyle satırı "etsy kar hesaplama" tablosuna ekler (kur FX_RATE.json, maliyet ana Sheet, kargo Ship to More FedEx Express 0,5 kg).
+- Etsy'ye bu iş için girilmez (D-028). Net tutar gelmediyse tahmin yazılmaz, sorulur.
