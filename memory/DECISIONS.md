@@ -195,3 +195,10 @@ Samet: "sistem aynı kalsın, hediye olarak gidecek %50 kupon devam, fiyatları 
 Samet: "kübik zirkonya (CZ), bunu açıklamada belirtebilirsin ama isim de geçmesin". Q-47 kapandı.
 - Zip ürünlerindeki "zirkon" taşlar **cubic zirconia (CZ)**'dir; açıklamada "cubic zirconia (CZ)" yazılır, "zircon" (doğal taş) yazılmaz. Başlıkta (ürün adında) taş adı geçmez ("Red Stone" gibi genel ifade kalabilir).
 - Ejderha (4637866971) canlı açıklaması 2 yerde "red zircon stone" → "red cubic zirconia (CZ) stone": **A-008**, 2026-12-12 sabah koşusunda.
+
+## D-026 — 2026-12-11 — Pinterest kanalı ve ZIP-TASK-11 (her gün 23:00)
+Samet: "pinterest hesabı aç, var olan ürünleri orada listele hepsini, sonrasında her gün gece 23:00'da yeni gelen her ürünü oraya ekle" + "aynı ürünü hem görsel hem video olarak yükle".
+- Hesap: Samet açtı (`zipsilveretsy`). 4 pano: Religious Jewelry, Mythology Jewelry, Historical & Gothic Rings, Animal & Symbolic Jewelry.
+- Yöntem: Pinterest toplu CSV yükleme (tek dosya, pinler 10 dk arayla zamanlı) — tek tek tıklama yerine, bot riskini azaltmak için.
+- Her ürün için görsel pin + video pin (video URL'si Etsy ilan sayfasından). Kalıcı görev ZIP-TASK-11, zamanlı görev `zip-task-11-pinterest` (`0 23 * * *`).
+- Bariyerler: yalnız pin oluşturma; ≤30 pin/gün; Etsy salt okuma + hız kuralları; uyarı/CAPTCHA'da dur.

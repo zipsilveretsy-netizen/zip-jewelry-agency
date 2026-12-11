@@ -21,3 +21,4 @@ Son kontrol: 2026-12-10 (Claude Code bulut oturumu)
 
 Güvenlik: Şifre, çerez, API anahtarı, ödeme bilgisi bu depoya yazılmaz. Gerekirse ortamın "network secrets" özelliği kullanılır.
 | OpenCV (opencv-python-headless 4.x) | ✅ Python312 | `automation/scripts/visual/cutout.py` (GrabCut ürün kesimi, yalnız alfa) |
+| Pinterest | ✅ `zipsilveretsy` (Samet açtı 2026-12-11), Chrome'da girişli; toplu CSV: tr.pinterest.com/settings/bulk-create-pins. Şifre dosyada yok. |
