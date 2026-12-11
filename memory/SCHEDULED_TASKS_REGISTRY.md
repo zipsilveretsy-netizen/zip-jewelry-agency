@@ -10,11 +10,11 @@ Saat: PC saat dilimi "Turkey Standard Time" = UTC+3 = Europe/Istanbul ✅. Yinel
 
 | Görev kodu | Zamanlı görev id | Zamanlama (cron, yerel) | İlk/sonraki koşu | Mod | Durum |
 |---|---|---|---|---|---|
-| ZIP-TASK-01 | zip-task-01-production | `0 6 * * *` (≈06:12) | 2026-12-12 06:12 | Etsy Draft (yayın yok) | AKTİF — Q-36/Q-42 çözüldü; ffmpeg (Q-45) eksik |
-| ZIP-TASK-02 | zip-task-02-qc | `*/30 7-23 * * *` | 2026-12-11 16:30 | Salt okuma QC | AKTİF |
-| ZIP-TASK-05,07,03,08,09,10,04 (+Pazar 06) | zip-night-0000 | `0 0 * * *` (≈00:05) | 2026-12-12 00:05 | Okuma + taslak + öneri | AKTİF |
-| ZIP-TASK-05,07,08,09,10 | zip-day-0800-2000 | `0 8,20 * * *` | 2026-12-11 20:00 | Okuma + taslak + öneri | AKTİF |
-| ZIP-TASK-06 | zip-night-0000 içinde (Pazar) | Pazar 00:00 | 2026-12-13 00:05 | Analiz + öneri | AKTİF |
+| ZIP-TASK-01 | zip-task-01-production | `0 6 * * *` (≈06:12) | 2026-12-12 06:12 | Etsy Draft (yayın yok) | DURAKLATILDI 2026-12-11 (Etsy kısıtı; kalkınca açılacak, D-028 yalnız Draft) |
+| ZIP-TASK-02 | zip-task-02-qc | `*/30 7-23 * * *` | 2026-12-11 16:30 | Salt okuma QC | DURAKLATILDI — Etsy'siz yerel QC (D-028); TASK-01 ile birlikte açılacak |
+| ZIP-TASK-05,07,03,08,09,10,04 (+Pazar 06) | zip-night-0000 | `0 0 * * *` (≈00:05) | 2026-12-12 00:05 | Okuma + taslak + öneri | KAPALI (D-028) |
+| ZIP-TASK-05,07,08,09,10 | zip-day-0800-2000 | `0 8,20 * * *` | 2026-12-11 20:00 | Okuma + taslak + öneri | KAPALI (D-028) |
+| ZIP-TASK-06 | zip-night-0000 içinde (Pazar) | Pazar 00:00 | 2026-12-13 00:05 | Analiz + öneri | KAPALI (D-028) |
 
 Mükerrer kontrol: kurulumdan önce zamanlı görev listesi boştu (0 görev) → mükerrer yok. Eski öneri tablosu `automation/SCHEDULED_TASKS.md` (S01–S11) bu kayıtla değiştirildi.
-| ZIP-TASK-11 | zip-task-11-pinterest | `0 23 * * *` | 2026-12-11 23:00 | Etsy okuma + Pinterest pin oluşturma (D-026) | AKTİF |
+| ZIP-TASK-11 | zip-task-11-pinterest | `0 23 * * *` | 2026-12-11 23:00 | Etsy okuma + Pinterest pin oluşturma (D-026) | KAPALI (D-028) |

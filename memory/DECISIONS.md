@@ -208,3 +208,11 @@ Samet: "maliyet hesaplaması yapalım bize ne kadar kalıyor … kargo fiyatın�
 - Tablo: "etsy kar hesaplama" (1BnKAJQ7tox6IB5S3Xp1PYvaGic4PoMHwgKhIhHOFuVo), Sayfa1. Her sipariş bir satır; yalnız A–F yazılır (G–H ARRAYFORMULA, dokunulmaz). Satır 2 örnek satır, dokunulmaz.
 - Para birimi USD. D = Etsy sipariş "Earnings → You earned" (TL) ÷ operations/FX_RATE.json kuru. E = ana Sheet "Toplam Ürün Maliyeti" eksi Kargo sütunu (gümüş + kaplama + paketleme). F = shiptomore.com hızlı hesaplayıcı, Türkiye→alıcı ülke, 0,5 kg, FedEx Express (ekspres kuralı); gümrük vergisi dahil değil.
 - Müşteri ismi tabloya yazılır (Samet'in dosyası); ajans deposuna yazılmaz.
+
+## D-028 — 2026-12-11 — Etsy'de otomasyon yalnız ürün taslağı ekleme
+Samet (Etsy "Access is temporarily restricted" sonrası): "bu sistem sadece görevlerde ürün ekleme olsun başka bir şey olmasın".
+- Etsy'ye otomasyonla giren TEK görev ZIP-TASK-01 (yeni ürünü Draft olarak ekleme). Günlük toplam ≤40 sayfa / ≤20 kaydetme, işlemler arası ≥30 sn (ZIP-TASK-01.md "Etsy bütçesi").
+- Etsy'ye girmeyen hale getirildi: ZIP-TASK-02 QC (yerel paket + DRAFT_READBACK.json).
+- Kapalı (Etsy'ye otomasyonla girmez): gece paketi (TASK-03/04/05/06/07/08/09/10), gündüz paketi, ZIP-TASK-11 Pinterest. Müşteri mesajı, sipariş, kampanya, kupon, kargo, istatistik, SEO, canlı ilan düzeltmesi → Samet elle yapar veya tek seferlik açık isteğiyle.
+- A-007, A-008 otomasyondan çıkarıldı → Samet elle.
+- ZIP-TASK-01 Etsy kısıtı kalkana kadar duraklatıldı; Samet "Etsy normal açılıyor" deyince yeniden açılır.

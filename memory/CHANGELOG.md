@@ -85,3 +85,4 @@
 - 2026-12-11 — İlk sipariş alındı (Gold Plated Saint Michael Ring). Teşekkür taslağı private/customer'da hazır; MANUEL GÖNDERİM (ZIP-TASK-07).
 - 2026-12-11 — D-027 sipariş kâr takibi; ilk sipariş satırı yazıldı (net 211,03 $, ürün 46 $, kargo 18,66 $, kâr 146,37 $ / %69,4).
 - 2026-12-11 — KIRMIZI: Etsy erişimi geçici kısıtlandı; Etsy'ye dokunan 5 zamanlı görev durduruldu (ERROR_LOG).
+- 2026-12-11 — D-028: Etsy'de otomasyon yalnız ürün Draft ekleme; diğer Etsy görevleri kapalı, QC yerel; A-007/A-008 Samet elle.
