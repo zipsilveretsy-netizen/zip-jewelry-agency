@@ -1,1 +1,7 @@
-{"locked": false, "owner": null, "reason": null, "since": null, "expires": null}
+{
+  "locked": true,
+  "owner": "ZIP-05 ZIP-TASK-02",
+  "reason": "QC salt okuma: 5 canlı ilan (test5 partisi)",
+  "since": "2026-12-11T16:02:29+00:00",
+  "expires": "2026-12-11T18:02:29+00:00"
+}
