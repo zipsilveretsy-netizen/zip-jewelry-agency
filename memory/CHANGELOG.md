@@ -83,3 +83,5 @@
 - D-025: CZ beyanı açıklamada, başlıkta değil; Q-47 kapandı; A-008 (Dragon açıklaması) yarın sabah.
 - D-026: Pinterest açıldı; 4 pano; 46 görsel + 3 video pin CSV ile zamanlandı (2026-12-11 21:20 → 05:50 TSİ). ZIP-TASK-11 her gün 23:00 (yeni ürünler + gecede ≤5 video geri doldurma). Not: Etsy'den 46 ilanın video adresini tek seferde toplama, izin sisteminde engellendi; geri doldurma gecelik küçük partilere bölündü.
 - 2026-12-11 — İlk sipariş alındı (Gold Plated Saint Michael Ring). Teşekkür taslağı private/customer'da hazır; MANUEL GÖNDERİM (ZIP-TASK-07).
+- 2026-12-11 — D-027 sipariş kâr takibi; ilk sipariş satırı yazıldı (net 211,03 $, ürün 46 $, kargo 18,66 $, kâr 146,37 $ / %69,4).
+- 2026-12-11 — KIRMIZI: Etsy erişimi geçici kısıtlandı; Etsy'ye dokunan 5 zamanlı görev durduruldu (ERROR_LOG).

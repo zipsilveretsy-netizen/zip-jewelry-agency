@@ -202,3 +202,9 @@ Samet: "pinterest hesabı aç, var olan ürünleri orada listele hepsini, sonras
 - Yöntem: Pinterest toplu CSV yükleme (tek dosya, pinler 10 dk arayla zamanlı) — tek tek tıklama yerine, bot riskini azaltmak için.
 - Her ürün için görsel pin + video pin (video URL'si Etsy ilan sayfasından). Kalıcı görev ZIP-TASK-11, zamanlı görev `zip-task-11-pinterest` (`0 23 * * *`).
 - Bariyerler: yalnız pin oluşturma; ≤30 pin/gün; Etsy salt okuma + hız kuralları; uyarı/CAPTCHA'da dur.
+
+## D-027 — 2026-12-11 — Sipariş kâr takibi
+Samet: "maliyet hesaplaması yapalım bize ne kadar kalıyor … kargo fiyatını da shiptomore sitesinden hesapla … gelen siparişlerde de ekleme yapacağız".
+- Tablo: "etsy kar hesaplama" (1BnKAJQ7tox6IB5S3Xp1PYvaGic4PoMHwgKhIhHOFuVo), Sayfa1. Her sipariş bir satır; yalnız A–F yazılır (G–H ARRAYFORMULA, dokunulmaz). Satır 2 örnek satır, dokunulmaz.
+- Para birimi USD. D = Etsy sipariş "Earnings → You earned" (TL) ÷ operations/FX_RATE.json kuru. E = ana Sheet "Toplam Ürün Maliyeti" eksi Kargo sütunu (gümüş + kaplama + paketleme). F = shiptomore.com hızlı hesaplayıcı, Türkiye→alıcı ülke, 0,5 kg, FedEx Express (ekspres kuralı); gümrük vergisi dahil değil.
+- Müşteri ismi tabloya yazılır (Samet'in dosyası); ajans deposuna yazılmaz.

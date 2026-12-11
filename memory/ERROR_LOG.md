@@ -12,3 +12,9 @@ price_match.py fiyatı PRODUCT_REGISTRY'deki price_suggested_usd'den aldı (205,
 
 ## 2026-12-11 — Şablon attribute kalıntısı + teyitsiz taş beyanı (ZIP-06 / TASK-01 test5)
 ZIP-TASK-02 QC (yayından sonra): 5/5 ilanda Stone source=Natural; 2 kolyede Shape=Cross, Style=Minimalist, Occasion=Anniversary, Holiday=Valentine's Day; Dragon'da 'red zircon stone' + Natural teyitsiz. Etki: canlı ilanlarda yanlış attribute (satış yok). Önlem: IB-004/IB-005; düzeltme A-005 (onay bekliyor). Durum: AÇIK
+
+## 2026-12-11 ~23:30 — KIRMIZI: Etsy "Access is temporarily restricted" (unusual activity)
+Etsy, IP 2.59.181.134 için "olağandışı etkinlik" sayfası gösterdi (ID 67568ee1-5fc0-7084-352e-3b67cc535d25). Neden (olası): 2026-12-11'de Etsy'de günlük sayfa sınırının (≤60) çok üstüne çıkıldı — attribute denetimi, A-002 (25 düzenleme), 5 taslak + yayın, A-004, A-006, Pinterest için ilan/video okuma, gece sipariş okuma. Etsy'nin listelediği nedenlerden "otomasyon" ve "geliştirici araçları" bizim Chrome otomasyonumuza uyuyor.
+Yapılan (Kural 10 — dur, tekrar deneme yok): Etsy'ye dokunan 5 zamanlı görev DURDURULDU (zip-task-01-production, zip-task-02-qc, zip-night-0000, zip-day-0800-2000, zip-task-11-pinterest); izin bekleyen 23:06 Pinterest koşusu durduruldu. Etsy kilidi serbest, açık Etsy sekmesi yok.
+Ders: Oturum sınırı (≤60 sayfa) gün içindeki tüm koşular için TOPLAM sayılmalı; ayrı oturumlar sınırı sıfırlamaz. Yeniden başlatma Samet kararıyla, düşük tempoyla.
+Durum: AÇIK
