@@ -13,7 +13,7 @@ Kullanan: ZIP-04. İçeriği Claude doğrudan yazar; ChatGPT "Etsy Listeleme Şa
 - İngilizce, sıcak ama ölçülü, premium; abartı ve emoji yok.
 - Hikâye yalnız web açıklamasından. Kaynakta olmayan tarih/mitoloji bilgisi yazılmaz; yorum gerekiyorsa "inspired by", "evokes", "a nod to".
 - Ölçü yalnız Sheet'ten; birim bir kez (12 mm, 12 g). Değer yoksa satır yazılmaz.
-- Materyal ifadeleri sabit: `925 Sterling Silver` · `Micro Gold Plated` (gerçek altın değildir; "gold ring", "18k" gibi ifadeler yasak).
+- Materyal ifadeleri sabit: `925 Sterling Silver` · `Micro Gold Plated` (gerçek altın değildir; "gold ring", "18k" gibi ifadeler yasak). Kaplama 24 ayardır (D-035): "24K micro gold plating" / "24K Gold Plated" yazılabilir; tek başına "24K gold" yazılamaz.
 - Yasak iddialar: solid gold (SOLID GOLD ON REQUEST dışında), certified, hypoallergenic, tarnish-free, waterproof, lifetime, guaranteed delivery, antique/ancient (ürün yeni üretimdir; "antique finish" serbest).
 - Rakip metni kopyalanmaz. Anahtar kelime tekrarı doğal sınırda.
 

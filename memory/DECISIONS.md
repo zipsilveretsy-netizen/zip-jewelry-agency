@@ -252,3 +252,8 @@ Samet: "Evet, hazırla" → "günlük görevlerde olur o zaman".
 Samet: "micro altın kaplama bunlar ama isterlerse gerçek altından da yapıyoruz müşteri bize yazmalı".
 - Etsy Material = Sterling silver + Gold, **Gold solidity = Gold plated** birlikte kalır (kaplama da altın; "plated" bunu doğru anlatır). "Gold solidity" asla Solid/14k/18k yapılmaz.
 - Gerçek altın: yalnız açıklamadaki "SOLID GOLD ON REQUEST … Send us a message" bloğu; varyant eklenmez (CLAUDE.md Kural 2). Q-40 kapandı; Athena "24K" → Q-50.
+
+## D-035 — 2026-12-12 — Mikro altın kaplama 24 ayar
+Samet: "24 ayar". Kaplama 24K altındır.
+- "24K micro gold plating over 925 sterling silver" / "24K Gold Plated" ifadeleri **doğrulanmış bilgi** olarak kullanılabilir (yalnız kaplama için; ürün asla "24K gold" / "solid gold" diye sunulmaz).
+- Etsy varyant adı değişmez: "Micro Gold Plated" (varyant kilidi). Athena başlığı olduğu gibi kalır. Q-50 kapandı.

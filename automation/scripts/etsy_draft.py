@@ -127,6 +127,8 @@ def build(slug):
         errs.append("video_etsy.mp4 yok (D-023 gerçek video zorunlu)")
     allowed = "SOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request."
     text = (title + "\n" + lst["description"].replace(allowed, "")).lower()
+    for ok in ("24k gold plated", "24k micro gold plat", "24k micro gold-plat"):  # D-035: kaplama 24 ayar
+        text = text.replace(ok, "")
     for forbidden in ("solid gold", "14k", "18k", "24k", "real gold"):
         if forbidden in text:
             errs.append(f"yasak ifade: {forbidden}")
