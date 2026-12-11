@@ -170,3 +170,10 @@ Samet: "tüm yetkiyi sen yaptığın bizi bot olarak algılayabilir … sen draf
 - Canlı ilan düzenlemeleri (fiyat düzeltmesi vb.) yine her işlem için Samet onayıyla ve hız kurallarıyla yapılır; mümkünse onları da Samet'in elle yapması tercih edilir (talimat ve değerler hazır verilir).
 - Etkilenen: CLAUDE.md §4.6–7, LISTING_PIPELINE 11–13, ZIP-06 ajanı, automation/tasks/_COMMON + ZIP-TASK-01/02, TEAM_REGISTRY L3, D-018 (yayın zaten yoktu).
 - Not (ZIP-00 değerlendirmesi): Taslak oluşturma da otomasyon izi bırakır; risk sıfır değil. Hız kuralları (≥20 sn, ≤60 sayfa) korunur; uyarı/CAPTCHA'da iş durur.
+
+## D-022 — 2026-12-11 — Kapak (01) ve sahne görselleri: ChatGPT referanslı AI_MOCKUP (profesyonel stil)
+Samet: "senin chatgptden yaptırdığın mockuplar amatörce … görsel promptlar vardı onu kullanmak lazım … rakip analizleri yap o şekilde yap".
+- Önceki: V4 §AI_MOCKUP — 01 HERO'da YZ yasak, 01 = deterministik kompozit (gerçek PNG + boş sahne).
+- Yeni: 01 HERO ve 07 LIFESTYLE, gerçek ürün fotoğrafları (≥2 açı, mümkünse 1 gerçek foto) referans verilerek ChatGPT'de **tematik sahnede** üretilebilir (rakip analizi: `reports/market/COMPETITOR_VISUALS_2026-12-11.md`). Yapıştırma kompozit (3D render + sahne) kullanılmaz.
+- Değişmeyen bariyerler: STRICT PRODUCT FIDELITY bloğu; referansla yan yana + zoom kontrol (yazı/gravür birebir, figür, taş, oran); farklıysa RED, en fazla 3 deneme; 03 düzenlenmemiş gerçek foto zorunlu; makro (05) ve bilgi kartları YZ'siz; ilanda en fazla 3 AI görsel; manifestte `AI_MOCKUP`, açıklamada YZ beyan satırı.
+- Kapak kuralları: ürün kadrajın %70–85'i, yüz kameraya, küçük resimde okunur; Etsy ızgarası dikey kırptığı için ürün merkezde.

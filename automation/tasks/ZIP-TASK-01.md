@@ -27,6 +27,7 @@ Registry'de `ETSY_DRAFT` / `READY_FOR_APPROVAL` olan ürünler için Listings �
 
 ## Görsel kalite kapısı (Samet 2026-12-11: "görsellere dikkat et, gerekirse mockup ile yenisi yap, profesyonel olsun")
 - Her set temas sayfasıyla (`contact_sheet.py`) gözle kontrol edilir. Kapak (01) **kare, ürün net, koleksiyona uygun sahne** olmalı. Geniş (16:9) web render veya düz gri stüdyo kapak = **yetersiz**.
-- Yetersizse 01 HERO = REAL_PRODUCT_COMPOSITE: ChatGPT (Chrome, Chat modu) ile koleksiyon kitinden **boş sahne** (`CHATGPT_SCENE_PROMPTS.md`) → `cutout.py` (gerçek/web foto, yalnız alfa; zemin/yansıma `--floor/--erase`) → `composite.py --reflect 0.2 --shadow 0.6` (büyütme ≤1,5×) → kenar/zoom kontrolü.
+- Yetersizse 01 HERO = AI_MOCKUP (D-022): ChatGPT'ye ≥2 referans (web + gerçek foto) + `AI_MOCKUP_PROMPTS.md` §01 HERO (koleksiyon sahnesi, ürün %75, STRICT PRODUCT FIDELITY) → referansla yan yana + zoom (yazılar birebir) → KABUL/RED, en fazla 3 deneme. Yapıştırma kompozit kullanılmaz (Samet: amatör).
+- Rakip kapak stilleri: `reports/market/COMPETITOR_VISUALS_2026-12-11.md` (elde makro, tematik sahne, dokulu makro, koyu stüdyo).
 - 04/06/07 için gerekirse AI_MOCKUP (`AI_MOCKUP_PROMPTS.md`, ≥2 referans, en fazla 3, referansla yan yana RED/KABUL, 3 deneme).
 - Promptlar `VISUAL_PRODUCTION/05_EMPTY_AI_SCENES/PROMPTS.md`'ye; medya git'e girmez.

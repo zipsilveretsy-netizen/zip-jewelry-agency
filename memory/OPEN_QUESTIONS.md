@@ -68,4 +68,4 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-37 | Tüm 41 ilanda kalıcı görünen **%45 indirim** (Q-22 riski somut: Etsy "truthful pricing"). | AÇIK |
 | Q-38 | Aynı ürün hem gümüş ilan (içinde altın varyantı) hem ayrı "Gold Plated" ilan olarak var; bazı ilanların SKU/iç adı yanlış ürünü gösteriyor (Wolf Moon → "Doğu Ejderhası Kolye", Roman Eagle → "Başmelek Mikail Yüzüğü"). Kural mı, hata mı? | AÇIK |
 | Q-39 | Canlı kolyelerde zincir adı "Wheat Chain" (D-017: Foxtail). Mevcut ilanlar değiştirilmeyecek mi (satan ilan kuralı), yalnız yeni ilanlar mı Foxtail? | AÇIK |
-| Q-46 | Saint Mark yeni kapak (SAINTMARK_01_HERO_v1) canlı ilana konsun mu? Mucizevi kapağı da aynı yöntemle yenilensin mi? Canlı ilan değişikliği → Samet elle yükler veya onaylar (D-021). | AÇIK |
+| Q-46 | Saint Mark yeni kapak (SAINTMARK_01_HERO_AI_v1 — kompozit v1 reddedildi) canlı ilana konsun mu? Mucizevi kapağı da aynı yöntemle yenilensin mi? Canlı ilan değişikliği → Samet elle yükler veya onaylar (D-021). | AÇIK |
