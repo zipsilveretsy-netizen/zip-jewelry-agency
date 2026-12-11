@@ -13,7 +13,6 @@ Komutlar (Samet kendi PowerShell'inde çalıştırır):
 Kapsam: listings_r listings_w shops_r. Yayın (state=active) bu araçta YOK (D-021).
 """
 import base64
-import getpass
 import hashlib
 import http.server
 import secrets
@@ -53,12 +52,27 @@ def api_key_header():
     return {"x-api-key": f"{_need('keystring')}:{_need('shared_secret')}"}
 
 
+def _clipboard(clear=False):
+    import subprocess
+    v = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Clipboard -Raw"],
+                       capture_output=True, text=True, encoding="utf-8").stdout or ""
+    if clear:
+        subprocess.run("cmd /c \"echo off | clip\"", shell=True)
+    return v.strip()
+
+
 def cmd_setup():
-    print("Etsy Seller App anahtarlarını gir. Yazdıkların ekranda görünmez.")
-    ks = getpass.getpass("Keystring: ").strip()
-    ss = getpass.getpass("Shared secret: ").strip()
-    if not ks or not ss:
-        sys.exit("Boş değer; hiçbir şey kaydedilmedi.")
+    print("Anahtarlar panodan (kopyala) okunur; hiçbir şey yazmana gerek yok.")
+    input("1) Etsy sayfasında KEYSTRING'i kopyala (Ctrl+C), sonra buraya dönüp Enter'a bas...")
+    ks = _clipboard()
+    if not (10 <= len(ks) <= 40) or not ks.isalnum():
+        sys.exit(f"Panodaki değer keystring'e benzemiyor ({len(ks)} karakter). Hiçbir şey kaydedilmedi; tekrar dene.")
+    print(f"   Keystring alındı: {ks}")
+    input("2) Şimdi SHARED SECRET'ı kopyala (göz simgesi -> Ctrl+C), sonra Enter'a bas...")
+    ss = _clipboard(clear=True)
+    if not (6 <= len(ss) <= 80) or " " in ss or ss == ks:
+        sys.exit(f"Panodaki değer shared secret'a benzemiyor ({len(ss)} karakter). Hiçbir şey kaydedilmedi; tekrar dene.")
+    print(f"   Shared secret alındı ({len(ss)} karakter, gösterilmiyor). Pano temizlendi.")
     _set("keystring", ks)
     _set("shared_secret", ss)
     print("Kaydedildi: Windows Kimlik Bilgisi Yöneticisi -> zip-etsy-api")
