@@ -63,12 +63,12 @@ def _clipboard(clear=False):
 
 def cmd_setup():
     print("Anahtarlar panodan (kopyala) okunur; hiçbir şey yazmana gerek yok.")
-    input("1) Etsy sayfasında KEYSTRING'i kopyala (Ctrl+C), sonra buraya dönüp Enter'a bas...")
+    input("1) Etsy sayfasında KEYSTRING'i kopyala (Ctrl+C), sonra buraya dönüp YAPIŞTIRMADAN yalnız Enter'a bas...")
     ks = _clipboard()
     if not (10 <= len(ks) <= 40) or not ks.isalnum():
         sys.exit(f"Panodaki değer keystring'e benzemiyor ({len(ks)} karakter). Hiçbir şey kaydedilmedi; tekrar dene.")
     print(f"   Keystring alındı: {ks}")
-    input("2) Şimdi SHARED SECRET'ı kopyala (göz simgesi -> Ctrl+C), sonra Enter'a bas...")
+    input("2) Şimdi SHARED SECRET'ı kopyala (göz simgesi -> Ctrl+C), sonra YAPIŞTIRMADAN yalnız Enter'a bas...")
     ss = _clipboard(clear=True)
     if not (6 <= len(ss) <= 80) or " " in ss or ss == ks:
         sys.exit(f"Panodaki değer shared secret'a benzemiyor ({len(ss)} karakter). Hiçbir şey kaydedilmedi; tekrar dene.")
