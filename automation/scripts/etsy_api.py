@@ -127,8 +127,14 @@ def cmd_auth():
         "code_challenge": challenge,
         "code_challenge_method": "S256",
     }, quote_via=urllib.parse.quote)
-    print("Tarayıcıda Etsy izin sayfası açılıyor. 'Allow access' de.")
-    webbrowser.open(url)
+    print("Chrome'da Etsy izin sayfası açılıyor. 'Allow access' de.")
+    import os, subprocess
+    chrome = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
+    if os.path.exists(chrome):
+        subprocess.Popen([chrome, url])
+    else:
+        webbrowser.open(url)
+    print("Sayfa açılmazsa bu adresi Chrome'a yapıştır:\n" + url)
     code = _wait_for_code(state)
     r = requests.post(TOKEN_URL, data={
         "grant_type": "authorization_code",
