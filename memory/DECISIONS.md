@@ -216,3 +216,9 @@ Samet (Etsy "Access is temporarily restricted" sonrası): "bu sistem sadece gör
 - Kapalı (Etsy'ye otomasyonla girmez): gece paketi (TASK-03/04/05/06/07/08/09/10), gündüz paketi, ZIP-TASK-11 Pinterest. Müşteri mesajı, sipariş, kampanya, kupon, kargo, istatistik, SEO, canlı ilan düzeltmesi → Samet elle yapar veya tek seferlik açık isteğiyle.
 - A-007, A-008 otomasyondan çıkarıldı → Samet elle.
 - ZIP-TASK-01 Etsy kısıtı kalkana kadar duraklatıldı; Samet "Etsy normal açılıyor" deyince yeniden açılır.
+
+## D-029 — 2026-12-11 — Günlük 3–4 ürün, daha yavaş Etsy temposu
+Samet: "İlk günler 3–4 ürünle başla … işlemleri daha yavaş yapalım". Teşekkür mesajını Samet kendisi gönderir.
+- ZIP-TASK-01 hedefi 3–4 Draft (D-023'ün 7'si Samet artırana kadar askıda; tam görsel seti kuralı aynen).
+- Etsy bütçesi: gün boyu ≤25 sayfa, ≤12 kaydetme; işlemler arası ≥45 sn, ürünler arası ≥10 dk.
+- Uzun vadeli öneri (karar değil): taslak ekleme için Etsy'nin resmi Open API v3'ü (tarayıcı otomasyonu yerine) — Q-49.
