@@ -1,0 +1,7 @@
+# ZIP-TASK-04 — Store Performance & Competitor Intelligence (00:00 gece sırası #6–7)
+Sorumlu: ZIP-12 + ZIP-01. Salt okuma; canlı değişiklik YOK.
+1. Etsy Stats (Shop Manager → Stats): son tamamlanan gün, önceki gün, son/önceki 7 gün, son/önceki 30 gün → visits, views, favorites, orders, revenue, trafik kaynakları (Etsy search, direct, social, Etsy Ads), reklam harcaması; ilan bazında en çok görüntülenen/favori/satan; ziyaret alıp satmayan.
+2. Oranlar: dönüşüm = sipariş/ziyaret×100; AOV = gelir/sipariş; RPV = gelir/ziyaret; favori oranı = favori/görüntülenme×100; ROAS; günlük/haftalık/aylık büyüme. Payda 0 veya veri yok → "hesaplanamaz".
+3. Hedef senaryoları (1/3/5/10/20 satış/gün için gereken ziyaret) — yalnız dönüşüm > 0 ise; "senaryo, garanti değil".
+4. Rakip: kategoriler (sterling silver rings, signet, mythology, historical, religious, gothic, silver pendants, men's jewelry) — Etsy aramasında halka açık sayfalar; fiyat, indirim, ana görsel, başlık yapısı, koleksiyon, görünür yorumlar. Kopyalama yok; doğrulanamayan satış sayısı "tahmin" olarak bile yazılmaz. Etsy sayfa bütçesini (≤60) TASK-05/07/08 ile paylaştığını unutma: rakip için ≤15 sayfa.
+5. Çıktılar: `reports/daily/<tarih>/STORE_PERFORMANCE_DAILY.md`, `COMPETITOR_INTELLIGENCE_DAILY.md`, `SALES_GROWTH_RECOMMENDATIONS.md` (en önemli 3 işlem: etki/risk/öncelik, ilgili departman). Özet → `memory/DAILY_STORE_PERFORMANCE.md`, `memory/COMPETITOR_INTELLIGENCE.md`.

@@ -23,7 +23,7 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Neden: Ajans kurulumu.
 - Uygulama durumu: UYGULANDI
 
-### D-002 — İlk kurulum salt okuma modundadır
+### D-002 — İlk kurulum salt okuma modundadır (zamanlı görevler bakımından GEÇERSİZ, yerine D-018)
 - Tarih: 2026-12-10
 - Kararı veren: Samet (master prompt §27)
 - Departman: Tümü
@@ -132,3 +132,19 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Önceki kural: "Wheat Chain" (eski kart adı)
 - Yeni kural: Tilki Kuyruğu zincir İngilizcede **Foxtail Chain** olarak yazılır (kart, ilan metni, etiketler). Mevcut canlı ilanlardaki adlar Samet onayı olmadan değiştirilmez.
 - Uygulama durumu: UYGULANDI
+
+### D-018 — V2.0 Aktif Operasyon ve Sürekli Gelişim
+- Tarih: 2026-12-11 · Kararı veren: Samet ("ZIP JEWELRY AI AGENCY V2.0 — ACTIVE OPERATIONS & CONTINUOUS IMPROVEMENT") · Departman: tümü
+- Önceki kural: D-002 (zamanlı görevler KAPALI), D-013 (önce deneme ürünü, sonra günlük görevler), TEAM_REGISTRY L2 (Etsy taslak yetkisi "verilirse").
+- Yeni kural:
+  1. Ajans aktif operasyona geçer; 10 kalıcı görev (ZIP-TASK-01…10) zamanlı görev sistemine kaydedilir, saat dilimi Europe/Istanbul. Tanımlar: `automation/tasks/`.
+  2. ZIP-TASK-01: günlük hedef 7 Etsy **Draft** (06:00). Etsy taslak oluşturma yetkisi (L2) verildi. Yayın, Sheet sarı işaretleme ve otomatik yayın YOK.
+  3. ZIP-TASK-02: bağımsız QC, üretim bitişinden 15 dk sonra; 100 puan (görsel 30 · SEO 25 · teknik 15 · fiyat/varyant 20 · taslak/politika 10); ≥90 ve kritik hata yok = yayın onayına hazır.
+  4. ZIP-TASK-03…10 ve §11–§16 (yaşam döngüsü, gece sırası, öğrenme, kontrol paneli) yürürlükte.
+  5. Görevler Samet aksini söylemedikçe silinmez/kapatılmaz; politika, erişim, finans veya güvenlik sorununda güvenli şekilde durdurulur ve bildirilir.
+- Çelişki çözümü (2026-12-11, ZIP-00):
+  - D-002 → GEÇERSİZ (yerine D-018) yalnız zamanlı görevler bakımından. D-013 → V2.0 ile aşıldı (deneme ürünü atlanmadı: ilk TASK-01 koşusu deneme niteliğindedir ve QC'siz yayına gidemez).
+  - Müşteriye **otomatik gönderim** (TASK-08 kargo bilgisi, TASK-09 memnuniyet, TASK-10 kupon mesajı) ve **otomatik kupon/kampanya oluşturma** (TASK-03, TASK-10) uygulanmadı: Claude, zamanlı/kalıcı bir talimatla müşteriye mesaj gönderemez, kupon veya indirim oluşturamaz; her biri Samet'in o işlem için sohbetteki onayını ister (CLAUDE.md Kural 6). Bu görevler **taslak + onay kuyruğu** modunda çalışır. Bkz. Q-41.
+  - TASK-06 canlı SEO düzenlemesi: aynı nedenle öneri + yedek + onay kuyruğu. Ayrıca tüm ilanlar 30 günden yeni → V2.0'ın kendi kuralıyla hepsi B grubu (gözlem).
+  - TASK-03 günlük yenilenen 24 saatlik geri sayımlı kampanya: V2.0'ın kendi politika şartına takılır (sürekli yenilenen aciliyet) ve indirim oranı belirlenmemiş; mağazada zaten kalıcı %45 indirim var (Q-37). Görev salt okuma + öneri modunda.
+- Uygulama durumu: KISMEN — kayıtlar ve zamanlı görevler kuruldu; engeller Q-41…Q-44.

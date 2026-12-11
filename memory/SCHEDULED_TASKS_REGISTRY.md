@@ -1,0 +1,19 @@
+# SCHEDULED_TASKS_REGISTRY (D-018) — doğrulama 2026-12-11 16:3x (Europe/Istanbul)
+Altyapı: Claude masaüstü uygulaması "Scheduled tasks" (yerel, bu PC). Dosyalar: `C:\Users\Administrator\.claude\scheduled-tasks\<id>\SKILL.md`. Mod: **Auto** (bu oturumdan kaydedildi; Samet uygulamada görevi düzenleyerek değiştirebilir).
+Saat: PC saat dilimi "Turkey Standard Time" = UTC+3 = Europe/Istanbul ✅. Yinelenen görevlere uygulama ≤15 dk dağıtım gecikmesi ekler.
+
+## Çalışma koşulları (doğrulandı — araç belgesi)
+- Görevler yalnız **uygulama açıkken ve bilgisayar uyanık + çevrimiçiyken** çalışır.
+- Uygulama kapalıyken kaçan koşu, uygulama açıldığında çalışır (7 günden eski kaçaklar atlanır). Bilgisayar yeniden başlarsa uygulama açılana kadar hiçbir şey çalışmaz → uygulamanın Windows açılışında başlaması önerilir.
+- Etsy adımları için Chrome açık + Claude in Chrome bağlı + Etsy oturumu açık olmalı; değilse koşu BLOCKED_NO_ETSY kaydeder.
+- Zamanlı koşu, yanında kimse yokken yeni zamanlı görev açamaz/değiştiremez → TASK-02 dinamik tetik yerine 30 dk'lık kontrol.
+
+| Görev kodu | Zamanlı görev id | Zamanlama (cron, yerel) | İlk/sonraki koşu | Mod | Durum |
+|---|---|---|---|---|---|
+| ZIP-TASK-01 | zip-task-01-production | `0 6 * * *` (≈06:12) | 2026-12-12 06:12 | Etsy Draft (yayın yok) | AKTİF — ön koşullar eksik (Q-36, Q-42) → BLOCKED raporlar |
+| ZIP-TASK-02 | zip-task-02-qc | `*/30 7-23 * * *` | 2026-12-11 16:30 | Salt okuma QC | AKTİF |
+| ZIP-TASK-05,07,03,08,09,10,04 (+Pazar 06) | zip-night-0000 | `0 0 * * *` (≈00:05) | 2026-12-12 00:05 | Okuma + taslak + öneri | AKTİF |
+| ZIP-TASK-05,07,08,09,10 | zip-day-0800-2000 | `0 8,20 * * *` | 2026-12-11 20:00 | Okuma + taslak + öneri | AKTİF |
+| ZIP-TASK-06 | zip-night-0000 içinde (Pazar) | Pazar 00:00 | 2026-12-13 00:05 | Analiz + öneri | AKTİF |
+
+Mükerrer kontrol: kurulumdan önce zamanlı görev listesi boştu (0 görev) → mükerrer yok. Eski öneri tablosu `automation/SCHEDULED_TASKS.md` (S01–S11) bu kayıtla değiştirildi.

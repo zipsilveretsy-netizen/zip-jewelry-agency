@@ -19,3 +19,6 @@ products/*/VISUAL_PRODUCTION/*/*
 !products/*/VISUAL_PRODUCTION/*/.gitkeep
 !products/*/VISUAL_PRODUCTION/*/*.md
 !products/*/VISUAL_PRODUCTION/*/*.json
+
+# Müşteri kişisel verisi — yalnız bu PC (D-018)
+private/

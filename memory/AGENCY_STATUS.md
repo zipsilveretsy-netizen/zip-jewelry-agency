@@ -1,8 +1,8 @@
 # AGENCY_STATUS — Güncel durum
-Son güncelleme: 2026-12-10
+Son güncelleme: 2026-12-11
 
 ## Faz
-**FAZ 1 — Sistem kurulumu (D-013: önce sistem → deneme ürünü → günlük görevler).** Canlı Etsy işlemi YOK.
+**FAZ 2 — V2.0 aktif operasyon (D-018, 2026-12-11).** 4 zamanlı görev aktif (memory/SCHEDULED_TASKS_REGISTRY.md). Günlük üretim (ZIP-TASK-01) Q-36 + Q-42 çözülene kadar BLOCKED. Müşteri mesajı/kupon/kampanya: yalnız taslak + onay (Q-41). A-002 uygulandı (25 ilan).
 
 ## Bu oturumda kesinleşenler
 - Depo: github.com/zipsilveretsy-netizen/zip-jewelry-agency (private) ✅ (D-005)

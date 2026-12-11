@@ -57,6 +57,10 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 |---|---|---|
 | Q-34 | **KIRMIZI:** Tam tarama (41/41): **24 ilanda** gerçek altın beyanı — 8/8 kolye (14k + Upcycled, 6sında Solid gold, Recipient Boys/Unisex kids) + 16/33 yüzük (Solid gold). Liste: reports/ETSY_ATTRIBUTE_AUDIT_2026-12-10.md. Düzeltme onayı A-002. | KAPANDI 2026-12-11 — A-002 uygulandı (25 ilan). Açık kalan: Materials "Gold" değeri + Athena "24K" başlığı → Q-40 |
 | Q-40 | Tüm ilanlarda Materials = "Gold" duruyor (Gold solidity = Gold plated ile). Kaldırılsın mı? Athena Coin Necklace başlığındaki "24K Gold Plated" doğrulanmalı. | AÇIK |
+| Q-41 | V2.0 otomatik gönderimler (TASK-08 kargo, TASK-09 memnuniyet, TASK-10 kupon mesajı) ve otomatik kupon/kampanya oluşturma uygulanmadı: Claude zamanlı/kalıcı talimatla müşteriye mesaj gönderemez, kupon/indirim oluşturamaz. Şu an taslak + onay kuyruğu. Samet her gönderimi kendisi yapar veya sohbette tek tek onaylar. | BİLGİ — Samet onayı |
+| Q-42 | Samet PC'de Python yok → sheet_scan/price_match/listing_validator/görsel betikleri çalışmıyor; ZIP-TASK-01 üretemez. Kurulum (winget, ücretsiz) onayı. | AÇIK — engel |
+| Q-43 | TASK-10 hediye kuponu: geçerlilik süresi? Etsy müşteriye özel/tek kullanımlık kupon desteği doğrulanmadı; %50 + kalıcı %45 birleşirse zarar riski. | AÇIK |
+| Q-44 | TASK-03: onaylı indirim oranı yok; kalıcı %45 (Q-37) ile her gün yenilenen 24 saatlik geri sayım sahte aciliyet sayılır. Dürüst kampanya takvimi + oran kararı. | AÇIK |
 | Q-35 | Yüzük varyant ölçü adları Etsy'de **US** (5–16 US), açıklama "Turkish 9–36". Yeni ilanlarda hangisi? | AÇIK |
 | Q-36 | Mağaza para birimi **TL**; D-003 fiyatı USD (Y×2). Etsy'ye TL mi girilecek, kur nasıl? | AÇIK |
 | Q-37 | Tüm 41 ilanda kalıcı görünen **%45 indirim** (Q-22 riski somut: Etsy "truthful pricing"). | AÇIK |

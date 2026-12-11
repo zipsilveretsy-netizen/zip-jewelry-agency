@@ -1,0 +1,2 @@
+# ZIP-TASK-09 — Post-Delivery Satisfaction (00:00 / 08:00 / 20:00, gece sırası #4)
+Sorumlu: ZIP-10. **Mod: taslak** (D-018). Teslimden ≥24 saat geçmiş, daha önce memnuniyet taslağı/mesajı olmayan siparişler → müşteri dilinde özgün kısa mesaj taslağı (yorum isteme yok, kupon şartı yok) → `private/customer/SATISFACTION_DRAFTS.md`; yaşam döngüsü DELIVERY_PLUS_24H. Sipariş başına bir kez. Müşteri sorun bildirdiyse taslak değil ZIP-TASK-05'e aktar.

@@ -55,3 +55,8 @@
 
 ## 2026-12-11 — A-002 uygulandı (ZIP-06)
 - 25 canlı ilanda yanlış attribute kaldırıldı (Solid gold, 14k, Upcycled, Yellow gold; kolyelerde Boys/Unisex kids). Günlük: reports/A-002_PROGRESS_2026-12-11.md. Q-34 kapandı, Q-40 açıldı.
+
+## 2026-12-11 — V2.0 aktif operasyon kurulumu (ZIP-00)
+- D-018 kaydedildi; D-002 (zamanlı görevler) GEÇERSİZ. Görev tanımları automation/tasks/ (ortak kurallar, ZIP-TASK-01…10, RUN_ORDER).
+- 4 zamanlı görev kuruldu ve doğrulandı (memory/SCHEDULED_TASKS_REGISTRY.md). Kayıt/log dosyaları oluşturuldu; müşteri verisi private/ (gitignore).
+- Açık engeller: Q-36, Q-41…Q-44.
