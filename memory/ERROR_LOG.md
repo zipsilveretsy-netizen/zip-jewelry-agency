@@ -18,3 +18,5 @@ Etsy, IP 2.59.181.134 için "olağandışı etkinlik" sayfası gösterdi (ID 675
 Yapılan (Kural 10 — dur, tekrar deneme yok): Etsy'ye dokunan 5 zamanlı görev DURDURULDU (zip-task-01-production, zip-task-02-qc, zip-night-0000, zip-day-0800-2000, zip-task-11-pinterest); izin bekleyen 23:06 Pinterest koşusu durduruldu. Etsy kilidi serbest, açık Etsy sekmesi yok.
 Ders: Oturum sınırı (≤60 sayfa) gün içindeki tüm koşular için TOPLAM sayılmalı; ayrı oturumlar sınırı sıfırlamaz. Yeniden başlatma Samet kararıyla, düşük tempoyla.
 Durum: AÇIK
+
+- 2026-12-12: Samet bildirdi — Etsy kısıtı kalktı. D-030 sırası başlıyor (Seller App → OAuth → test taslak). Otomatik Etsy görevleri hâlâ kapalı.
