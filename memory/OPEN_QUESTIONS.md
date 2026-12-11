@@ -58,7 +58,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | # | Soru | Durum |
 |---|---|---|
 | Q-34 | **KIRMIZI:** Tam tarama (41/41): **24 ilanda** gerçek altın beyanı — 8/8 kolye (14k + Upcycled, 6sında Solid gold, Recipient Boys/Unisex kids) + 16/33 yüzük (Solid gold). Liste: reports/ETSY_ATTRIBUTE_AUDIT_2026-12-10.md. Düzeltme onayı A-002. | KAPANDI 2026-12-11 — A-002 uygulandı (25 ilan). Açık kalan: Materials "Gold" değeri + Athena "24K" başlığı → Q-40 |
-| Q-40 | Tüm ilanlarda Materials = "Gold" duruyor (Gold solidity = Gold plated ile). Kaldırılsın mı? Athena Coin Necklace başlığındaki "24K Gold Plated" doğrulanmalı. | AÇIK |
+| Q-40 | Tüm ilanlarda Materials = "Gold" duruyor (Gold solidity = Gold plated ile). Kaldırılsın mı? Athena Coin Necklace başlığındaki "24K Gold Plated" doğrulanmalı. | KAPANDI 2026-12-12 (D-034): "Gold" kalır (Gold solidity = Gold plated ile birlikte). Athena "24K" → Q-50 |
 | Q-41 | V2.0 otomatik gönderimler (TASK-08 kargo, TASK-09 memnuniyet, TASK-10 kupon mesajı) ve otomatik kupon/kampanya oluşturma uygulanmadı: Claude zamanlı/kalıcı talimatla müşteriye mesaj gönderemez, kupon/indirim oluşturamaz. Şu an taslak + onay kuyruğu. Samet her gönderimi kendisi yapar veya sohbette tek tek onaylar. | CEVAPLANDI → D-019 (taslak modunda kalır) |
 | Q-42 | Samet PC'de Python yok → sheet_scan/price_match/listing_validator/görsel betikleri çalışmıyor; ZIP-TASK-01 üretemez. Kurulum (winget, ücretsiz) onayı. | KAPANDI 2026-12-11 — Python 3.12.8 kuruldu (C:\Users\Administrator\tools\python312, kullanıcı PATH), Pillow/openpyxl/pillow-heif; betikler test edildi |
 | Q-43 | TASK-10 hediye kuponu: geçerlilik süresi? Etsy müşteriye özel/tek kullanımlık kupon desteği doğrulanmadı; %50 + kalıcı %45 birleşirse zarar riski. | KAPANDI 2026-12-11 (D-023/4: %50, 30 gün) |
@@ -72,3 +72,4 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-39 | Canlı kolyelerde zincir adı "Wheat Chain" (D-017: Foxtail). Mevcut ilanlar değiştirilmeyecek mi (satan ilan kuralı), yalnız yeni ilanlar mı Foxtail? | AÇIK |
 | Q-46 | Saint Mark yeni kapak (SAINTMARK_01_HERO_AI_v1 — kompozit v1 reddedildi) canlı ilana konsun mu? → UYGULANDI (A-006). Mucizevi ve diğer mevcut ilanlar yenilenmeyecek (Samet 2026-12-11: "diğerlerini yapmana gerek yok"); yeni kural yalnız yeni ürünlerde. | KAPANDI |
 | Q-49 | Taslak eklemeyi tarayıcı otomasyonu yerine Etsy'nin resmi Open API v3'üyle yapalım mı? (Etsy geliştirici uygulaması + Samet onayı gerekir; ücretsiz) | ARAŞTIRILDI → reports/research/ETSY_OPEN_API_2026-12-11.md (uygun; Seller App + token saklama kararı bekliyor) |
+| Q-50 | Athena Coin Necklace başlığındaki "24K Gold Plated" ifadesi doğru mu? Kaplama 24 ayar mı (firma teyidi)? Değilse başlıktan "24K" çıkarılmalı (Samet elle). | AÇIK |

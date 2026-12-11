@@ -94,3 +94,4 @@
 
 - 2026-12-12: Etsy Open API bağlandı (D-032): Seller App onaylı, OAuth tamam, whoami HTTP 200 (46 aktif ilan).
 - 2026-12-12: etsy_draft.py (API taslak aracı) + şablonlar; TASK-01 API'ye geçti; TASK-01/02 açıldı (D-033).
+- 2026-12-12: D-034 — Q-40 kapandı (Gold + Gold plated kalır); Q-50 açıldı (Athena 24K).

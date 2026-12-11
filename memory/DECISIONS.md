@@ -247,3 +247,8 @@ Samet: "Evet, hazırla" → "günlük görevlerde olur o zaman".
 - Varyant yapısı ve güvenli attribute'lar API'den okunan şablonlardan (`operations/etsy_api/templates/`, 2026-12-12); ürüne özgü attribute (ölçü, şekil, alıcı, taş) kopyalanmaz.
 - Elle canlı deneme taslağı yapılmadı; kuru test (dry-run) 3 mevcut ürünle hatasız. İlk gerçek taslak 2026-12-12 06:12 koşusunda; geri okuma `DRAFT_READBACK.json` (`all_ok`).
 - ZIP-TASK-01 ve ZIP-TASK-02 yeniden açıldı (2026-12-12). Gece/gündüz paketleri ve Pinterest KAPALI kalır (D-028).
+
+## D-034 — 2026-12-12 — Attribute "Gold" kalır; gerçek altın yalnız talep üzerine
+Samet: "micro altın kaplama bunlar ama isterlerse gerçek altından da yapıyoruz müşteri bize yazmalı".
+- Etsy Material = Sterling silver + Gold, **Gold solidity = Gold plated** birlikte kalır (kaplama da altın; "plated" bunu doğru anlatır). "Gold solidity" asla Solid/14k/18k yapılmaz.
+- Gerçek altın: yalnız açıklamadaki "SOLID GOLD ON REQUEST … Send us a message" bloğu; varyant eklenmez (CLAUDE.md Kural 2). Q-40 kapandı; Athena "24K" → Q-50.
