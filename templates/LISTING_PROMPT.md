@@ -108,3 +108,6 @@ Yalnız `brand/ETSY_SHOP_STRUCTURE.md`'deki mevcut bölümler. Uygun yoksa: `NEW
 
 ## 4. Kayıt
 `05_CHATGPT_LISTING/listing.json` (title, tags[], attributes{}, description, section, sources{}) + `listing.md` (okunabilir). Revizyonlar `listing_V02.json` … ; onaylı sürüm `listing_APPROVED.json`.
+
+## Taş beyanı (D-025)
+Zirkon görünen taşlar **cubic zirconia (CZ)** olarak yalnız açıklamada (DETAILS / Design details) yazılır; başlıkta taş adı geçmez, "zircon" kelimesi kullanılmaz.

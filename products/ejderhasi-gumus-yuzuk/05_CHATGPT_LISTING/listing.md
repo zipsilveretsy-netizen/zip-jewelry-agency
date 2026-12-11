@@ -4,7 +4,7 @@ TAGS: dragon ring, japanese dragon ring, ryu dragon, dragon band ring, red stone
 
 SECTION: Mythology Rings
 
-The Dragon Ring wraps a Japanese Ryū dragon around a wide band of oxidized 925 sterling silver, its coiled body set around a red zircon stone. Handcrafted to order in our Balat workshop in Istanbul.
+The Dragon Ring wraps a Japanese Ryū dragon around a wide band of oxidized 925 sterling silver, its coiled body set around a red cubic zirconia (CZ) stone. Handcrafted to order in our Balat workshop in Istanbul.
 
 THE STORY
 Inspired by Japanese mythology, Ryū (龍) — one of its most powerful beings — is a symbol of wisdom, protection and boundless strength. On this ring the dragon's coiling body comes to life around the central stone; every scale, every curve and every detail carries the mystical aesthetic and warrior spirit of the East.
@@ -14,7 +14,7 @@ DETAILS
 • Finish options: 925 Sterling Silver / Micro Gold Plated
 • Width: 10 mm
 • Weight: approx. 11 g
-• Design details: dragon head and scaled body wrapping the band, flowing whiskers, a red zircon stone set beside the head
+• Design details: dragon head and scaled body wrapping the band, flowing whiskers, a red cubic zirconia (CZ) stone set beside the head
 • Surface: oxidized antique finish
 • Handmade to order in our Balat workshop, Istanbul
 

@@ -190,3 +190,8 @@ Kararı veren: Samet (sohbet). Departman: ZIP-00/03/06/07/11.
 Samet: "sistem aynı kalsın, hediye olarak gidecek %50 kupon devam, fiyatları zaten ona göre yaptık, sıkıntı yok".
 - Q-48 kapandı. ZIP-07 hesabı (Valkyrie gümüş: %45 satış + %50 kupon ≈ 113 $ / maliyet ≈ 124 $) bilgi olarak raporlandı; Samet riski kabul etti.
 - ZIP-TASK-10 kupon önerisini kârlılık gerekçesiyle durdurmaz; raporda tahmini net sonucu yazar. Mağaza indirimi %40–45 (D-023/5) aynen.
+
+## D-025 — 2026-12-11 — Taş beyanı: kübik zirkonya (CZ) açıklamada, başlıkta değil
+Samet: "kübik zirkonya (CZ), bunu açıklamada belirtebilirsin ama isim de geçmesin". Q-47 kapandı.
+- Zip ürünlerindeki "zirkon" taşlar **cubic zirconia (CZ)**'dir; açıklamada "cubic zirconia (CZ)" yazılır, "zircon" (doğal taş) yazılmaz. Başlıkta (ürün adında) taş adı geçmez ("Red Stone" gibi genel ifade kalabilir).
+- Ejderha (4637866971) canlı açıklaması 2 yerde "red zircon stone" → "red cubic zirconia (CZ) stone": **A-008**, 2026-12-12 sabah koşusunda.

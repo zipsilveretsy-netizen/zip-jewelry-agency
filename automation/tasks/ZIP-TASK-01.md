@@ -35,3 +35,4 @@ Registry'de `ETSY_DRAFT` / `READY_FOR_APPROVAL` olan ürünler için Listings �
 ## D-023 — günlük 7, tam görsel seti (2026-12-11)
 Her ürün taslağında: web sitesi görselleri + Drive ham fotoğrafları (03 düzenlenmemiş gerçek) + gerçek video + ChatGPT AI_MOCKUP (01 HERO her üründe; en fazla 3 AI). Eksik kaynak → `WAITING_SOURCE`, kalite düşürülmez.
 Tek seferlik (2026-12-12 Adım 0'dan sonra): **A-007** — Vestal 4637867784 "Recipient" Men → Women (yalnız bu alan; 1 düzenleme, kaydet, yeniden açıp doğrula, APPROVAL_QUEUE'ya UYGULANDI yaz).
+Tek seferlik (2026-12-12, A-007'den sonra): **A-008** — Dragon 4637866971 açıklamasında 2 yer "red zircon stone" → "red cubic zirconia (CZ) stone" (yalnız açıklama; kaydet, yeniden açıp doğrula, APPROVAL_QUEUE'ya UYGULANDI yaz). Kaynak metin: products/ejderhasi-gumus-yuzuk/05_CHATGPT_LISTING/listing.json.
