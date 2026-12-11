@@ -89,3 +89,4 @@
 - 2026-12-11 — D-029: günlük 3–4 ürün; Etsy bütçesi ≤25 sayfa / ≤12 kaydetme, ≥45 sn ara. Q-49 (Etsy API) açıldı.
 - 2026-12-11 — D-030: Etsy kısıtı kalkınca önce API kurulumu, sonra görevler.
 - 2026-12-11 — D-031: sipariş kâr satırları Samet'in sohbete attığı bilgiden eklenir.
+- 2026-12-12 — Kâr tablosuna J–X aylık özet eklendi (Toplam + Aralık 2026–Aralık 2027; sipariş sayısı, net satış, ürün maliyeti, kargo, kalan kâr, kâr %; formüllü). Sipariş satırları A–F'ye eklenir, özet kendiliğinden güncellenir.
