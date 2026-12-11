@@ -52,3 +52,6 @@
 
 ## 2026-12-10 — Etsy attribute taraması (ZIP-06, salt okuma)
 - 41/41 ilanın attribute'ları okundu (kaydedilmedi). 24 ilanda gerçek altın beyanı (Solid gold / 14k), kolyelerde Upcycled + çocuk alıcı. Rapor: reports/ETSY_ATTRIBUTE_AUDIT_2026-12-10.md. Onay: A-002. Q-34 güncellendi.
+
+## 2026-12-11 — A-002 uygulandı (ZIP-06)
+- 25 canlı ilanda yanlış attribute kaldırıldı (Solid gold, 14k, Upcycled, Yellow gold; kolyelerde Boys/Unisex kids). Günlük: reports/A-002_PROGRESS_2026-12-11.md. Q-34 kapandı, Q-40 açıldı.
