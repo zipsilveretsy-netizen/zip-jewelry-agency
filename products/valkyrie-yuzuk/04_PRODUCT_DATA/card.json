@@ -1,0 +1,15 @@
+{
+  "name_en": "VALKYRIE RING",
+  "measures": {
+    "width": {
+      "value": 12,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 12,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

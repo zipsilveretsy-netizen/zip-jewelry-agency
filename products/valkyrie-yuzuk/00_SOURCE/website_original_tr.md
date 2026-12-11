@@ -1,13 +1,13 @@
-# Valkyrie Yüzük — Web sitesi orijinal metni (BİREBİR)
-Kaynak: https://zipjewelrydesign.com/valkyrie-yuzuk · Alındı: 2026-12-10 · Yöntem: sayfa HTML (JSON-LD + sayfa verisi)
+# Web sitesi metni (birebir) — Valkyrie Yüzük
+Kaynak: https://zipjewelrydesign.com/valkyrie-yuzuk · Alındı: 2026-12-11
 
-## Sayfa başlığı
-Valkyrie Yüzük 925 Ayar Gümüş | Viking Yüzük | Mitolojik Kadın Savaşçı Yüzüğü | Zip Jewelry
+## name (JSON-LD)
+Valkyrie Yüzük
 
-## Kısa açıklama (JSON-LD / meta)
+## description (JSON-LD)
 Valkyrie yüzük, 925 ayar gümüşten üretilmiş mitolojik ve güçlü bir tasarımdır. Viking temalı yapısıyla karakterli yüzükler arasında öne çıkar.
 
-## Uzun açıklama
+## uzun açıklama TR (pageSpecificData.description, HTML ayıklandı)
 • Maden: 925 Ayar Gümüş
 • Tasarım: Valkyrie Figürü
 • Yüzey: Oksitli / Antik Görünüm
@@ -16,7 +16,7 @@ Valkyrie yüzük, 925 ayar gümüşten üretilmiş mitolojik ve güçlü bir tas
 
 Bu sadece bir yüzük değil.
 Seçim yapmanın sembolü.
-Valkyrie'ler, savaş meydanında sadece savaşmaz…
+Valkyrie’ler, savaş meydanında sadece savaşmaz…
 kimin kalacağını ve kimin düşeceğini belirler.
 Bu tasarım, kaderini başkalarına bırakmayanlar için üretildi.
 
@@ -32,10 +32,14 @@ karar vermek için.
 Kader yazılmaz.
 Seçilir.
 
-## Web fiyatı (bilgi amaçlı)
-TRY 6.099,00 (çoklu varyant teklifi, hepsi aynı fiyat) — Etsy fiyatı değildir.
+## EN ad (site çevirisi)
+None
 
-## Notlar
-- Koleksiyon bilgisi sayfada bulunamadı.
-- Gravür/yazı bilgisi metinde yok → gerçek fotoğraflardan görsel inceleme gerekli.
-- Sayfa marka adı JSON-LD'de "Jewelry Zip".
+## EN açıklama (site çevirisi, HTML ayıklandı)
+
+
+## EN meta açıklama
+None
+EN slug: None
+
+NOT: Sitedeki ölçü/ağırlık ifadeleri Sheet ile çelişebilir — ilan ölçüleri YALNIZ Sheet'ten (LISTING_PROMPT §2).

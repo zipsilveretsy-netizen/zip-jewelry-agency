@@ -1,84 +1,32 @@
 {
+  "id": "ZJ-031",
   "slug": "valkyrie-yuzuk",
   "name_tr": "Valkyrie Yüzük",
-  "name_en_proposed": "Valkyrie Ring",
   "category": "ring",
   "website_url": "https://zipjewelrydesign.com/valkyrie-yuzuk",
-  "sheet": {
-    "snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
-    "rows": [
-      66,
-      67
-    ],
-    "yellow": false
-  },
-  "variants": [
-    {
-      "variant_sheet": "925 Ayar Gümüş",
-      "etsy_variant": "925 Sterling Silver",
-      "sku": "Valkyrie Yüzük-925",
-      "row": 66,
-      "silver_cost_usd": 35,
-      "plating_cost_usd": 0,
-      "suggested_price_usd": 205.99,
-      "etsy_price_usd": 411.98
-    },
-    {
-      "variant_sheet": "Mikro Altın Kaplama",
-      "etsy_variant": "Micro Gold Plated",
-      "sku": "Valkyrie Yüzük-GOLD",
-      "row": 67,
-      "silver_cost_usd": 35,
-      "plating_cost_usd": 14,
-      "suggested_price_usd": 252.14,
-      "etsy_price_usd": 504.28
-    }
+  "sheet_rows": [
+    66,
+    67
   ],
-  "measures": {
-    "depth": {
-      "raw": "-",
-      "value": null,
-      "unit": null,
-      "note": "Sheet'te tire → veri yok"
-    },
-    "width": {
-      "raw": "12mm",
-      "value": 12,
-      "unit": "mm",
-      "note": "E sütunu (mm) ile uyumlu"
-    },
-    "height": {
-      "raw": "-",
-      "value": null,
-      "unit": null
-    },
-    "weight": {
-      "raw": "12gram",
-      "value": 12,
-      "unit": "g",
-      "note": "Web: ~12 gr ile tutarlı"
-    }
+  "skus": {
+    "925 Ayar Gümüş": "Valkyrie Yüzük-925",
+    "Mikro Altın Kaplama": "Valkyrie Yüzük-GOLD"
   },
-  "website_facts": {
-    "material": "925 Ayar Gümüş",
-    "design": "Valkyrie Figürü",
-    "finish": "Oksitli / Antik Görünüm",
-    "production": "El işçiliği"
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "12mm",
+    "height_cm": null,
+    "weight_g": "12gram"
   },
-  "drive": {
-    "folder_id": "1SaknHzxO3PC6pmnJjPo1mVbBUzqhReih",
-    "files": [
-      "IMG_3369.HEIC",
-      "IMG_3370.HEIC",
-      "IMG_3371.HEIC",
-      "IMG_3372.MOV"
-    ]
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
   },
-  "open_points": [
-    "Etsy mükerrer kontrolü (Q-05)",
-    "Gravür/yazı var mı — fotoğraflardan incelenecek",
-    "Genişlik 12mm: yüzük kafası mı, bant mı? (ölçü tanımı firma sahibine)"
-  ],
-  "collected_at": "2026-12-10",
-  "collected_by": "ZIP-02 (Claude)"
+  "price_suggested_usd": {
+    "925_silver": 205.99,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": []
 }

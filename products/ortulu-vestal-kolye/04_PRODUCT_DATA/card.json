@@ -1,0 +1,20 @@
+{
+  "name_en": "VEILED VESTAL NECKLACE",
+  "measures": {
+    "width": {
+      "value": 21,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 25,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 11,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

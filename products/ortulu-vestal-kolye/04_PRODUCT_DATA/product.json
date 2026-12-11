@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-035",
+  "slug": "ortulu-vestal-kolye",
+  "name_tr": "Örtülü Vestal Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/ortulu-vestal-kolye",
+  "sheet_rows": [
+    74,
+    75
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Örtülü Vestal Kolye-925",
+    "Mikro Altın Kaplama": "Örtülü Vestal Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "21mm",
+    "height_cm": "25mm",
+    "weight_g": "11gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.99,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": [
+    "Satır 74: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
+    "Satır 75: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
+  ]
+}

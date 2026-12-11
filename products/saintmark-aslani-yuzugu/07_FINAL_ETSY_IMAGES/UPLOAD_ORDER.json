@@ -1,0 +1,77 @@
+{
+  "slug": "saintmark-aslani-yuzugu",
+  "order": [
+    "01_hero.jpg",
+    "02_studio.jpg",
+    "03_real_unedited.jpg",
+    "04_web.jpg",
+    "05_web.jpg",
+    "09_details.jpg",
+    "11_ring_size.jpg",
+    "13_real.jpg",
+    "20_order_care.jpg"
+  ],
+  "manifest": [
+    [
+      "01",
+      "HERO",
+      "WEBSITE_IMAGE",
+      "01_hero.jpg",
+      [
+        1600,
+        900
+      ]
+    ],
+    [
+      "02",
+      "STUDIO",
+      "WEBSITE_IMAGE",
+      "02_studio.jpg",
+      [
+        1600,
+        900
+      ]
+    ],
+    [
+      "03",
+      "REAL_UNEDITED",
+      "REAL_PHOTO",
+      "03_real_unedited.jpg",
+      [
+        1500,
+        2000
+      ]
+    ],
+    [
+      "04",
+      "EXTRA_WEB",
+      "WEBSITE_IMAGE",
+      "04_web.jpg",
+      [
+        1600,
+        900
+      ]
+    ],
+    [
+      "05",
+      "EXTRA_WEB",
+      "WEBSITE_IMAGE",
+      "05_web.jpg",
+      [
+        1600,
+        900
+      ]
+    ],
+    [
+      "13",
+      "EXTRA_REAL",
+      "REAL_PHOTO",
+      "13_real.jpg",
+      [
+        1500,
+        2000
+      ]
+    ]
+  ],
+  "note": "V4-lite deneme seti: 01 kompozit sahne yok (Samet onaylı boş sahne bekliyor), AI_MOCKUP yok."
+}

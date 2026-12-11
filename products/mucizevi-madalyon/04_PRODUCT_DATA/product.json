@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-034",
+  "slug": "mucizevi-madalyon",
+  "name_tr": "Mucizevi Madalyon",
+  "category": "medallion",
+  "website_url": "https://zipjewelrydesign.com/mucizevi-madalyon",
+  "sheet_rows": [
+    72,
+    73
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Mucizevi Madalyon-925",
+    "Mikro Altın Kaplama": "Mucizevi Madalyon-GOLD"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": null,
+    "height_cm": "30MM",
+    "weight_g": "12GRAM"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": false,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.99,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": [
+    "Satır 72: height_cm sütunu cm tanımlı ama değer '30MM' (mm yazılmış)",
+    "Satır 73: height_cm sütunu cm tanımlı ama değer '30MM' (mm yazılmış)"
+  ]
+}

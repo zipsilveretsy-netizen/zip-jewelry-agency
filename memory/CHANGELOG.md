@@ -64,3 +64,9 @@
 ## 2026-12-11 — Python kurulumu + D-019 (ZIP-00/ZIP-07)
 - Python 3.12.8 (embeddable) + pip + Pillow/openpyxl/pillow-heif kuruldu; kullanıcı PATH, PYTHONUTF8=1. sheet_scan --download çalıştı (7 aday doğrulandı).
 - D-019: Etsy fiyatı TL = Y × 2 × güncel kur (fx_rate.py yeni, price_match.py TL sütunu); müşteri iletişimi taslak; kampanya %40–45. Q-36/41/42/44 kapandı, Q-43 kısmen, Q-45 (ffmpeg) açıldı.
+
+## 2026-12-11 (akşam) — ZIP-TASK-01 deneme: 5 Etsy Draft
+- ffmpeg 8.1 kuruldu (Q-45 kapandı); video_prepare.py'ye --crf eklendi; info_card.py Windows'ta DejaVu fontlarını matplotlib paketinden buluyor.
+- Yeni: automation/scripts/build_listings_2026-12-11.py, automation/scripts/visual/assemble_test_set.py (V4-lite set).
+- 5 Etsy Draft (yayın yok): 4637860772 Valkyrie, 4637865285 Saint Mark, 4637866971 Ejderha, 4637866390 Mucizevi, 4637867784 Vestal. Rapor: reports/daily/2026-12-11/ZIP-TASK-01_test5.md
+- Ders: Kolye şablonu kopyalanınca Pendant width/height attribute'ları da kopyalanıyor → her kolyede ölçü attribute'u Sheet'e göre yeniden yazılmalı.

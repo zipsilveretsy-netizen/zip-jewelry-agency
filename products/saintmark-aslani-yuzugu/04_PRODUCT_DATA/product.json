@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-032",
+  "slug": "saintmark-aslani-yuzugu",
+  "name_tr": "Saint Mark Aslanı Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/saintmark-aslani-yuzugu",
+  "sheet_rows": [
+    68,
+    69
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Saint Mark Aslanı Yüzük-925",
+    "Mikro Altın Kaplama": "Saint Mark Aslanı Yüzük-GOLD"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "18mm",
+    "height_cm": null,
+    "weight_g": "18gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 255.44,
+    "micro_gold_plated": 321.38
+  },
+  "data_issues": []
+}

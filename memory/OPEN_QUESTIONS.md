@@ -61,7 +61,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-42 | Samet PC'de Python yok → sheet_scan/price_match/listing_validator/görsel betikleri çalışmıyor; ZIP-TASK-01 üretemez. Kurulum (winget, ücretsiz) onayı. | KAPANDI 2026-12-11 — Python 3.12.8 kuruldu (C:\Users\Administrator\tools\python312, kullanıcı PATH), Pillow/openpyxl/pillow-heif; betikler test edildi |
 | Q-43 | TASK-10 hediye kuponu: geçerlilik süresi? Etsy müşteriye özel/tek kullanımlık kupon desteği doğrulanmadı; %50 + kalıcı %45 birleşirse zarar riski. | KISMEN — oran %40–45 mi %50 mi? Geçerlilik süresi? |
 | Q-44 | TASK-03: onaylı indirim oranı yok; kalıcı %45 (Q-37) ile her gün yenilenen 24 saatlik geri sayım sahte aciliyet sayılır. Dürüst kampanya takvimi + oran kararı. | CEVAPLANDI → D-019 (%40–45) |
-| Q-45 | Video betikleri (photo_motion_video.py, video_prepare.py) ffmpeg/ffprobe ister; bu PC'de yok. Kurulum onayı (ücretsiz, ~80 MB). Yoksa TASK-01 gerçek videoyu yalnız Drive'daki hazır dosyadan yükleyebilir, kırpma/PHOTO_MOTION yapamaz. | AÇIK |
+| Q-45 | Video betikleri (photo_motion_video.py, video_prepare.py) ffmpeg/ffprobe ister; bu PC'de yok. Kurulum onayı (ücretsiz, ~80 MB). Yoksa TASK-01 gerçek videoyu yalnız Drive'daki hazır dosyadan yükleyebilir, kırpma/PHOTO_MOTION yapamaz. | KAPANDI 2026-12-11 — ffmpeg 8.1 (BtbN GPL, sha256 doğrulandı) `C:\Users\Administrator\tools\ffmpeg\bin`, PATH |
 | Q-35 | Yüzük varyant ölçü adları Etsy'de **US** (5–16 US), açıklama "Turkish 9–36". Yeni ilanlarda hangisi? | AÇIK |
 | Q-36 | Mağaza para birimi **TL**; D-003 fiyatı USD (Y×2). Etsy'ye TL mi girilecek, kur nasıl? | CEVAPLANDI → D-019 |
 | Q-37 | Tüm 41 ilanda kalıcı görünen **%45 indirim** (Q-22 riski somut: Etsy "truthful pricing"). | AÇIK |

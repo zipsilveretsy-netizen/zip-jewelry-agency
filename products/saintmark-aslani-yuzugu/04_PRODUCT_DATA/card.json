@@ -1,0 +1,15 @@
+{
+  "name_en": "SAINT MARK LION RING",
+  "measures": {
+    "width": {
+      "value": 18,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 18,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

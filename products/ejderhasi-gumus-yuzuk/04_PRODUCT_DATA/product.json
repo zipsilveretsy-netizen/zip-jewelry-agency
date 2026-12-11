@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-033",
+  "slug": "ejderhasi-gumus-yuzuk",
+  "name_tr": "Ejderha Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/ejderhasi-gumus-yuzuk",
+  "sheet_rows": [
+    70,
+    71
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ejderha Yüzüğü-925",
+    "Mikro Altın Kaplama": "Ejderha Yüzüğü-GOLD"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "10mm",
+    "height_cm": null,
+    "weight_g": "11gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.99,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": []
+}

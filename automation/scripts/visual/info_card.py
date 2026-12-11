@@ -12,7 +12,12 @@ ROOT = pathlib.Path(__file__).resolve().parents[3]
 SIZES = json.load(open(ROOT / "brand/SIZE_GUIDES.json", encoding="utf-8"))
 S = 2000
 BG, CREAM, GOLD, GREY, LINE = (14, 13, 15), (238, 230, 222), (208, 180, 121), (170, 165, 160), (120, 104, 76)
-F = "/usr/share/fonts/truetype/dejavu/"
+_FONT_DIRS = [pathlib.Path("/usr/share/fonts/truetype/dejavu")]  # Linux/bulut
+import importlib.util  # Windows / Mac: matplotlib paketi aynı DejaVu fontlarını taşır (D-015); import edilmez
+_spec = importlib.util.find_spec("matplotlib")
+if _spec and _spec.origin: _FONT_DIRS.append(pathlib.Path(_spec.origin).parent / "mpl-data/fonts/ttf")
+F = next((str(d) + "/" for d in _FONT_DIRS if (d / "DejaVuSerif.ttf").exists()), None)
+if F is None: raise SystemExit("DUR: DejaVu fontları yok (pip install matplotlib)")
 def font(n, s): return ImageFont.truetype(F + n, s)
 SERIF, SANS = "DejaVuSerif.ttf", "DejaVuSans.ttf"
 
