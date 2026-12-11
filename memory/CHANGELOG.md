@@ -77,3 +77,4 @@
 - ChatGPT (Chrome, Zip Silver Plus) bağlandı; `cutout.py` (OpenCV GrabCut) + `composite.py --reflect` eklendi; ZIP-TASK-01'e görsel kalite kapısı. Pilot: Saint Mark 01 HERO (Venedik sahnesi). Değerlendirme: Saint Mark + Mucizevi kapakları geniş web render → yenilenmeli.
 - D-022: kapakta ChatGPT referanslı AI_MOCKUP; kompozit reddedildi (A-005 iptal, canlı ilan değişmedi). Rakip görsel analizi raporu. Saint Mark AI kapak v1 (sadakat KABUL).
 - A-006 uygulandı: Saint Mark AI kapak canlıda 1. sırada. Ders: Etsy foto sıralaması anlık sürüklemeyle olmuyor; kademeli pointer olaylarıyla (25 adım) oluyor. Etsy kilidi bırakıldı.
+- Samet: mevcut ilanların görselleri yenilenmeyecek; D-022 görsel kalite kapısı 2026-12-12 06:00 ZIP-TASK-01'den itibaren yeni ürünlerde uygulanır. 4 zamanlı görev aktif.
