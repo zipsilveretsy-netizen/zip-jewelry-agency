@@ -18,7 +18,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-07 | Sheet'te D ve F sütun başlığı "cm" ama değerler "mm" yazılmış (örn. Vestal F=25mm). Gerçek birim mm mi? Başlık mı hatalı? | AÇIK |
 | Q-08 | Mühür Kolye E="11m" → 11 mm mi? | AÇIK (firma sahibine) |
 | Q-47 | Ejderha taşı: doğal zirkon mu, kübik zirkonya (CZ) mı? Etsy beyanı ve açıklama ('red zircon') buna göre. Samet: "zirkon her renk var" (D-023/3). | AÇIK |
-| Q-48 | %50 hediye kuponu + süresiz %45 satış birlikte zarar ettirir (≈0,55×Y). Satış bitirilsin mi / kupon yalnız satış yokken mi? | AÇIK |
+| Q-48 | %50 hediye kuponu + süresiz %45 satış birlikte zarar ettirir (≈0,55×Y). Satış bitirilsin mi / kupon yalnız satış yokken mi? | KAPANDI 2026-12-11 (D-024: sistem aynı, %50 kupon devam) |
 | Q-09 | Sarı işaretleme: Kontrol edilen tabloda sarı A–Y tüm satıra ve iki varyant satırına birlikte uygulanmış. Kural bu mu? Ajansın işaretleme yetkisi var mı? | KAPANDI 2026-12-11 (D-020: A–Z, saf sarı, kalıcı) |
 | Q-10 | Drive `yapılanlar` klasörü: Etsy'ye eklenmiş ürünlerin klasörlerinin taşındığı arşiv gibi görünüyor (29 klasör, sarı ürünlerle örtüşüyor). Doğru mu? Taşımayı kim yapıyor? | AÇIK |
 | Q-11 | Flora Tanrıçası Yüzük sheet'te sarı ama Drive klasörü hâlâ ana dizinde (yapılanlar'da değil). Etsy'de yayında mı? | AÇIK |

@@ -79,3 +79,4 @@
 - A-006 uygulandı: Saint Mark AI kapak canlıda 1. sırada. Ders: Etsy foto sıralaması anlık sürüklemeyle olmuyor; kademeli pointer olaylarıyla (25 adım) oluyor. Etsy kilidi bırakıldı.
 - Samet: mevcut ilanların görselleri yenilenmeyecek; D-022 görsel kalite kapısı 2026-12-12 06:00 ZIP-TASK-01'den itibaren yeni ürünlerde uygulanır. 4 zamanlı görev aktif.
 - D-023: günlük 7 tam set (web+ham+video+mockup), Vestal Women (A-007 yarın), hediye kuponu %50/30 gün, ZIP-TASK-03 günlük %40–45 kampanya yetkisi (bariyerli). Q-43 kapandı; Q-47, Q-48 açıldı.
+- D-024: %50 hediye kuponu satışla birlikte de devam (Samet riski kabul etti); Q-48 kapandı.

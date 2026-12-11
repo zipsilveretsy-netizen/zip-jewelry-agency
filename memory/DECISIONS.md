@@ -185,3 +185,8 @@ Kararı veren: Samet (sohbet). Departman: ZIP-00/03/06/07/11.
 3. **Ejderha taşı:** "zirkon her renk var" → taş zirkon ailesi, renk seçeneği mümkün. Doğal zirkon / kübik zirkonya (CZ) ayrımı Etsy beyanı için netleşmeli (Q-47). Renk seçeneği varyant olarak eklenmez (VARIATION_LOCK); "Other stone colors on request" metni öneri.
 4. **Hediye kuponu (Q-43 kapandı):** **%50, 30 gün geçerli**, tek sipariş/müşteri başına bir kez. Kupon oluşturma + gönderme Samet'te (D-019 taslak modu); ajans kodu, koşulları ve mesajı hazırlar.
 5. **Günlük mağaza indirimi:** "her gün açılacak indirim %40–45, kendin ayarla, günlük" → ZIP-TASK-03 için **kalıcı yetki**: Etsy'de mağaza geneli satış kampanyasını %40–45 aralığında kendisi oluşturur/günceller. Bariyerler: gerçek başlangıç/bitiş; Etsy'nin göstermediği geri sayım iddia edilmez; çakışan kampanya açılmaz; indirimli fiyat ≥ Sheet Y × kur; hız kuralları + ETSY_LIVE_LOCK; CAPTCHA/uyarıda dur. Mevcut süresiz %45 aktifken yenisi açılmaz (Q-37).
+
+## D-024 — 2026-12-11 — %50 hediye kuponu satışla birlikte de devam eder
+Samet: "sistem aynı kalsın, hediye olarak gidecek %50 kupon devam, fiyatları zaten ona göre yaptık, sıkıntı yok".
+- Q-48 kapandı. ZIP-07 hesabı (Valkyrie gümüş: %45 satış + %50 kupon ≈ 113 $ / maliyet ≈ 124 $) bilgi olarak raporlandı; Samet riski kabul etti.
+- ZIP-TASK-10 kupon önerisini kârlılık gerekçesiyle durdurmaz; raporda tahmini net sonucu yazar. Mağaza indirimi %40–45 (D-023/5) aynen.
