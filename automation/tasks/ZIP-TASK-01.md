@@ -31,3 +31,7 @@ Registry'de `ETSY_DRAFT` / `READY_FOR_APPROVAL` olan ürünler için Listings �
 - Rakip kapak stilleri: `reports/market/COMPETITOR_VISUALS_2026-12-11.md` (elde makro, tematik sahne, dokulu makro, koyu stüdyo).
 - 04/06/07 için gerekirse AI_MOCKUP (`AI_MOCKUP_PROMPTS.md`, ≥2 referans, en fazla 3, referansla yan yana RED/KABUL, 3 deneme).
 - Promptlar `VISUAL_PRODUCTION/05_EMPTY_AI_SCENES/PROMPTS.md`'ye; medya git'e girmez.
+
+## D-023 — günlük 7, tam görsel seti (2026-12-11)
+Her ürün taslağında: web sitesi görselleri + Drive ham fotoğrafları (03 düzenlenmemiş gerçek) + gerçek video + ChatGPT AI_MOCKUP (01 HERO her üründe; en fazla 3 AI). Eksik kaynak → `WAITING_SOURCE`, kalite düşürülmez.
+Tek seferlik (2026-12-12 Adım 0'dan sonra): **A-007** — Vestal 4637867784 "Recipient" Men → Women (yalnız bu alan; 1 düzenleme, kaydet, yeniden açıp doğrula, APPROVAL_QUEUE'ya UYGULANDI yaz).

@@ -17,6 +17,8 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-06 | Fiyat kuralı | CEVAPLANDI: Etsy = Y × 2, yuvarlama yok (D-003) |
 | Q-07 | Sheet'te D ve F sütun başlığı "cm" ama değerler "mm" yazılmış (örn. Vestal F=25mm). Gerçek birim mm mi? Başlık mı hatalı? | AÇIK |
 | Q-08 | Mühür Kolye E="11m" → 11 mm mi? | AÇIK (firma sahibine) |
+| Q-47 | Ejderha taşı: doğal zirkon mu, kübik zirkonya (CZ) mı? Etsy beyanı ve açıklama ('red zircon') buna göre. Samet: "zirkon her renk var" (D-023/3). | AÇIK |
+| Q-48 | %50 hediye kuponu + süresiz %45 satış birlikte zarar ettirir (≈0,55×Y). Satış bitirilsin mi / kupon yalnız satış yokken mi? | AÇIK |
 | Q-09 | Sarı işaretleme: Kontrol edilen tabloda sarı A–Y tüm satıra ve iki varyant satırına birlikte uygulanmış. Kural bu mu? Ajansın işaretleme yetkisi var mı? | KAPANDI 2026-12-11 (D-020: A–Z, saf sarı, kalıcı) |
 | Q-10 | Drive `yapılanlar` klasörü: Etsy'ye eklenmiş ürünlerin klasörlerinin taşındığı arşiv gibi görünüyor (29 klasör, sarı ürünlerle örtüşüyor). Doğru mu? Taşımayı kim yapıyor? | AÇIK |
 | Q-11 | Flora Tanrıçası Yüzük sheet'te sarı ama Drive klasörü hâlâ ana dizinde (yapılanlar'da değil). Etsy'de yayında mı? | AÇIK |
@@ -59,7 +61,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-40 | Tüm ilanlarda Materials = "Gold" duruyor (Gold solidity = Gold plated ile). Kaldırılsın mı? Athena Coin Necklace başlığındaki "24K Gold Plated" doğrulanmalı. | AÇIK |
 | Q-41 | V2.0 otomatik gönderimler (TASK-08 kargo, TASK-09 memnuniyet, TASK-10 kupon mesajı) ve otomatik kupon/kampanya oluşturma uygulanmadı: Claude zamanlı/kalıcı talimatla müşteriye mesaj gönderemez, kupon/indirim oluşturamaz. Şu an taslak + onay kuyruğu. Samet her gönderimi kendisi yapar veya sohbette tek tek onaylar. | CEVAPLANDI → D-019 (taslak modunda kalır) |
 | Q-42 | Samet PC'de Python yok → sheet_scan/price_match/listing_validator/görsel betikleri çalışmıyor; ZIP-TASK-01 üretemez. Kurulum (winget, ücretsiz) onayı. | KAPANDI 2026-12-11 — Python 3.12.8 kuruldu (C:\Users\Administrator\tools\python312, kullanıcı PATH), Pillow/openpyxl/pillow-heif; betikler test edildi |
-| Q-43 | TASK-10 hediye kuponu: geçerlilik süresi? Etsy müşteriye özel/tek kullanımlık kupon desteği doğrulanmadı; %50 + kalıcı %45 birleşirse zarar riski. | KISMEN — oran %40–45 mi %50 mi? Geçerlilik süresi? |
+| Q-43 | TASK-10 hediye kuponu: geçerlilik süresi? Etsy müşteriye özel/tek kullanımlık kupon desteği doğrulanmadı; %50 + kalıcı %45 birleşirse zarar riski. | KAPANDI 2026-12-11 (D-023/4: %50, 30 gün) |
 | Q-44 | TASK-03: onaylı indirim oranı yok; kalıcı %45 (Q-37) ile her gün yenilenen 24 saatlik geri sayım sahte aciliyet sayılır. Dürüst kampanya takvimi + oran kararı. | CEVAPLANDI → D-019 (%40–45) |
 | Q-45 | Video betikleri (photo_motion_video.py, video_prepare.py) ffmpeg/ffprobe ister; bu PC'de yok. Kurulum onayı (ücretsiz, ~80 MB). Yoksa TASK-01 gerçek videoyu yalnız Drive'daki hazır dosyadan yükleyebilir, kırpma/PHOTO_MOTION yapamaz. | KAPANDI 2026-12-11 — ffmpeg 8.1 (BtbN GPL, sha256 doğrulandı) `C:\Users\Administrator\tools\ffmpeg\bin`, PATH |
 | Q-46 | **Dragon Ring (Ejderha Yüzüğü) taş türü:** doğal zirkon mu, kübik zirkonya (sentetik) mı, başka mı? Web TR 'zirkon', JSON-LD 'cabochon' diyor; foto facetalı tırnaklı pembe-kırmızı taş. Canlı ilanda 'red zircon stone' + Stone source=Natural var (ZIP-TASK-02 kritik bulgu, A-005a). Firma sahibi teyidi gerekli. | AÇIK |
