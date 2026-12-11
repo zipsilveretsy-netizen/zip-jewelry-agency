@@ -1872,13 +1872,13 @@
       },
       "data_issues": [],
       "etsy": {
-        "listing_id": null,
+        "listing_id": "4637860772",
         "url": null,
         "draft_exists": null,
         "section": "Mythology Rings",
         "draft_id": "4637860772",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637860772",
-        "state": "draft",
+        "state": "active",
         "price_try": {
           "925 Sterling Silver": "21051.35",
           "Micro Gold Plated": "25767.70"
@@ -1886,9 +1886,14 @@
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
         "images": 13,
         "video": true,
-        "verified_reopened": "2026-12-11T18:18:57+03:00"
+        "verified_reopened": "2026-12-11T18:18:57+03:00",
+        "published_at": "2026-12-11T18:33:19+03:00",
+        "public_url": "https://www.etsy.com/listing/4637860772",
+        "publish_fee_usd": 0.2,
+        "auto_renew": true,
+        "approval": "A-003"
       },
-      "status": "ETSY_DRAFT",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -1912,6 +1917,10 @@
         {
           "at": "2026-12-11T18:18:57+03:00",
           "event": "ETSY_DRAFT 4637860772 (ZIP-TASK-01 deneme, yeniden açılarak doğrulandı)"
+        },
+        {
+          "at": "2026-12-11T18:33:19+03:00",
+          "event": "PUBLISHED 4637860772 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
         }
       ],
       "price_etsy_usd": {
@@ -1963,13 +1972,13 @@
       },
       "data_issues": [],
       "etsy": {
-        "listing_id": null,
+        "listing_id": "4637865285",
         "url": null,
         "draft_exists": null,
         "section": "Religious Rings",
         "draft_id": "4637865285",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637865285",
-        "state": "draft",
+        "state": "active",
         "price_try": {
           "925 Sterling Silver": "26104.95",
           "Micro Gold Plated": "32843.75"
@@ -1977,9 +1986,14 @@
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
         "images": 9,
         "video": true,
-        "verified_reopened": "2026-12-11T18:18:57+03:00"
+        "verified_reopened": "2026-12-11T18:18:57+03:00",
+        "published_at": "2026-12-11T18:33:19+03:00",
+        "public_url": "https://www.etsy.com/listing/4637865285",
+        "publish_fee_usd": 0.2,
+        "auto_renew": true,
+        "approval": "A-003"
       },
-      "status": "ETSY_DRAFT",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -1991,6 +2005,10 @@
         {
           "at": "2026-12-11T18:18:57+03:00",
           "event": "ETSY_DRAFT 4637865285 (ZIP-TASK-01 deneme, yeniden açılarak doğrulandı)"
+        },
+        {
+          "at": "2026-12-11T18:33:19+03:00",
+          "event": "PUBLISHED 4637865285 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
         }
       ],
       "price_etsy_usd": {
@@ -2043,13 +2061,13 @@
       },
       "data_issues": [],
       "etsy": {
-        "listing_id": null,
+        "listing_id": "4637866971",
         "url": null,
         "draft_exists": null,
         "section": "Mythology Rings",
         "draft_id": "4637866971",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637866971",
-        "state": "draft",
+        "state": "active",
         "price_try": {
           "925 Sterling Silver": "21051.35",
           "Micro Gold Plated": "25767.70"
@@ -2057,9 +2075,14 @@
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
         "images": 13,
         "video": true,
-        "verified_reopened": "2026-12-11T18:18:57+03:00"
+        "verified_reopened": "2026-12-11T18:18:57+03:00",
+        "published_at": "2026-12-11T18:33:19+03:00",
+        "public_url": "https://www.etsy.com/listing/4637866971",
+        "publish_fee_usd": 0.2,
+        "auto_renew": true,
+        "approval": "A-003"
       },
-      "status": "ETSY_DRAFT",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2071,6 +2094,10 @@
         {
           "at": "2026-12-11T18:18:57+03:00",
           "event": "ETSY_DRAFT 4637866971 (ZIP-TASK-01 deneme, yeniden açılarak doğrulandı)"
+        },
+        {
+          "at": "2026-12-11T18:33:19+03:00",
+          "event": "PUBLISHED 4637866971 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
         }
       ],
       "price_etsy_usd": {
@@ -2127,13 +2154,13 @@
         "Satır 73: height_cm sütunu cm tanımlı ama değer '30MM' (mm yazılmış)"
       ],
       "etsy": {
-        "listing_id": null,
+        "listing_id": "4637866390",
         "url": null,
         "draft_exists": null,
         "section": "Religious Necklaces",
         "draft_id": "4637866390",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637866390",
-        "state": "draft",
+        "state": "active",
         "price_try": {
           "925 Sterling Silver": "21051.35",
           "Micro Gold Plated": "25767.70"
@@ -2141,9 +2168,14 @@
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
         "images": 11,
         "video": true,
-        "verified_reopened": "2026-12-11T18:18:57+03:00"
+        "verified_reopened": "2026-12-11T18:18:57+03:00",
+        "published_at": "2026-12-11T18:33:19+03:00",
+        "public_url": "https://www.etsy.com/listing/4637866390",
+        "publish_fee_usd": 0.2,
+        "auto_renew": true,
+        "approval": "A-003"
       },
-      "status": "ETSY_DRAFT",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2155,6 +2187,10 @@
         {
           "at": "2026-12-11T18:18:57+03:00",
           "event": "ETSY_DRAFT 4637866390 (ZIP-TASK-01 deneme, yeniden açılarak doğrulandı)"
+        },
+        {
+          "at": "2026-12-11T18:33:19+03:00",
+          "event": "PUBLISHED 4637866390 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
         }
       ],
       "price_etsy_usd": {
@@ -2210,13 +2246,13 @@
         "Satır 75: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
       ],
       "etsy": {
-        "listing_id": null,
+        "listing_id": "4637867784",
         "url": null,
         "draft_exists": null,
         "section": "Mythology Necklaces",
         "draft_id": "4637867784",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637867784",
-        "state": "draft",
+        "state": "active",
         "price_try": {
           "925 Sterling Silver": "21051.35",
           "Micro Gold Plated": "25767.70"
@@ -2224,9 +2260,14 @@
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
         "images": 10,
         "video": true,
-        "verified_reopened": "2026-12-11T18:18:57+03:00"
+        "verified_reopened": "2026-12-11T18:18:57+03:00",
+        "published_at": "2026-12-11T18:33:19+03:00",
+        "public_url": "https://www.etsy.com/listing/4637867784",
+        "publish_fee_usd": 0.2,
+        "auto_renew": true,
+        "approval": "A-003"
       },
-      "status": "ETSY_DRAFT",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2238,6 +2279,10 @@
         {
           "at": "2026-12-11T18:18:57+03:00",
           "event": "ETSY_DRAFT 4637867784 (ZIP-TASK-01 deneme, yeniden açılarak doğrulandı)"
+        },
+        {
+          "at": "2026-12-11T18:33:19+03:00",
+          "event": "PUBLISHED 4637867784 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
         }
       ],
       "price_etsy_usd": {

@@ -24,3 +24,9 @@ Kolye iade metni kopyalanan canlı kolye ilanından birebir korundu (Q-28a).
 4. Mucizevi: genişlik Sheet'te yok → Pendant width boş bırakıldı (şablondaki 24 mm kalıntısı silindi).
 5. Zincir kartında "Foxtail", varyantta "Wheat" adı (Q-39) — açıklamada ikisi birlikte.
 6. Valkyrie'nin İngilizce web metni yok; hikâye TR'den çevrildi.
+
+## Yayın (A-003) — 2026-12-11 akşam
+Samet onayı: "onay veriyorum aktif al"; ücret (5 × 0,20 USD, 4 ayda bir otomatik yenileme) ayrıca onaylandı: "Evet, yayınla".
+5/5 ilan Active (Listings: Active 46, Draft 0). Bağımsız QC yayından önce koşmadı (Samet kararı) → zip-task-02-qc canlı ilanlar üzerinde kontrol eder; bulgular düzeltme önerisi olarak onaya gelir.
+Sheet sarı işaretleme yapılmadı (Kural 7: yetki henüz verilmedi).
+Ders: Yayın ücret penceresinin "Publish" düğmesi, gecikmeli çıkan "attribute suggestions" bildirimiyle örtüşebiliyor → bildirim kapatılmadan tıklanmamalı.
