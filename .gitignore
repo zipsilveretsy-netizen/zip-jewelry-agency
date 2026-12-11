@@ -25,3 +25,4 @@ private/
 *.part
 reports/visual/*.jpg
 logs/runs/ETSY_API_LOG.jsonl
+__pycache__/
