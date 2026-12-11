@@ -11,7 +11,7 @@ Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hed
 1. Sheet "Ürünler": sarı olmayan, örnek olmayan, 2 varyant satırlı sıradaki ürünler (`.claude/skills/zip-new-product-check`).
 2. Mükerrer kontrolü: `operations/PRODUCT_REGISTRY.json` + Etsy Active/Draft/Inactive/Expired araması (ad + SKU). Varsa atla.
 3. İlk 7 uygun ürün → `operations/TASK_QUEUE.json`'a ürün başına görev + kilit.
-4. Her ürün: kaynak topla (`zip-collect-sources`) → görsel (`zip-visual-production`, V4, Design Lock, ≥1 gerçek foto, gerçek video) → metin (`zip-listing-content`) → fiyat (`fx_rate.py` + `price_match.py`, D-003 + D-019, H sütunu eşleşmesi, TL) → mekanik kontrol (`listing_validator.py`).
+4. Her ürün: kaynak topla (`zip-collect-sources`) → görsel (`zip-visual-production`, V4, Design Lock, ≥1 gerçek foto, gerçek video; **görsel kalite kapısı** aşağıda) → metin (`zip-listing-content`) → fiyat (`fx_rate.py` + `price_match.py`, D-003 + D-019, H sütunu eşleşmesi, TL) → mekanik kontrol (`listing_validator.py`).
 5. Eksik veri / fiyat uyuşmazlığı / yetersiz görsel → ürün `WAITING_SOURCE` olur, sıradakine geçilmez telafi için sahte ürün YOK.
 6. Etsy: Shop Manager → Add a listing → kaydet **Draft** (Publish YOK). Varyant yapısı `policies/ETSY_VARIATION_LOCK.md`'ye birebir; yalnız fiyat alanı. Görsel sırası manifestten. Video yükle.
 7. Taslağı yeniden aç → başlık, fiyatlar, foto/video sayısı, varyantları oku → doğrula.
@@ -24,3 +24,9 @@ Not: Aynı gün ikinci üretim koşusu açma (`logs/runs` bugünün koşusunu g�
 
 ## Adım 0 — Yayın tespiti (D-020/D-021, her koşu başında)
 Registry'de `ETSY_DRAFT` / `READY_FOR_APPROVAL` olan ürünler için Listings → Active'i salt oku (1 sayfa). Samet'in elle yayınladığı ürün → `PUBLISHED_VERIFIED` (listing ID, URL, tarih) → Sheet satırlarını sarıya boya (Sheets bağlayıcısı, `repeatCell` yalnız `userEnteredFormat.backgroundColor` {1,1,0}, A–Z, iki varyant satırı; önce C sütununda SKU'yu doğrula) → yeniden oku, doğrula → `SHEET_MARKED`. Yayınlanmamış ürün boyanmaz.
+
+## Görsel kalite kapısı (Samet 2026-12-11: "görsellere dikkat et, gerekirse mockup ile yenisi yap, profesyonel olsun")
+- Her set temas sayfasıyla (`contact_sheet.py`) gözle kontrol edilir. Kapak (01) **kare, ürün net, koleksiyona uygun sahne** olmalı. Geniş (16:9) web render veya düz gri stüdyo kapak = **yetersiz**.
+- Yetersizse 01 HERO = REAL_PRODUCT_COMPOSITE: ChatGPT (Chrome, Chat modu) ile koleksiyon kitinden **boş sahne** (`CHATGPT_SCENE_PROMPTS.md`) → `cutout.py` (gerçek/web foto, yalnız alfa; zemin/yansıma `--floor/--erase`) → `composite.py --reflect 0.2 --shadow 0.6` (büyütme ≤1,5×) → kenar/zoom kontrolü.
+- 04/06/07 için gerekirse AI_MOCKUP (`AI_MOCKUP_PROMPTS.md`, ≥2 referans, en fazla 3, referansla yan yana RED/KABUL, 3 deneme).
+- Promptlar `VISUAL_PRODUCTION/05_EMPTY_AI_SCENES/PROMPTS.md`'ye; medya git'e girmez.

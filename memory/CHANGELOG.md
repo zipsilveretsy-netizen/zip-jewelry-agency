@@ -74,3 +74,4 @@
 - D-020: 5 ürün Sheet'te sarıya boyandı (satır 66–75). Fiyat farkı bulundu → A-004 (onay bekliyor).
 - A-004 uygulandı: 4 ilanda gümüş 21.050,33 TL (doğrulandı). Etsy kilidi bırakıldı.
 - D-020 kalıcı yapıldı; D-021: Etsy'de yayını Samet/ekip elle yapar (bot algılama riski). CLAUDE.md, pipeline, ZIP-06, görev tanımları güncellendi.
+- ChatGPT (Chrome, Zip Silver Plus) bağlandı; `cutout.py` (OpenCV GrabCut) + `composite.py --reflect` eklendi; ZIP-TASK-01'e görsel kalite kapısı. Pilot: Saint Mark 01 HERO (Venedik sahnesi). Değerlendirme: Saint Mark + Mucizevi kapakları geniş web render → yenilenmeli.
