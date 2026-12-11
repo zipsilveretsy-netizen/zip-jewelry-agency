@@ -27,7 +27,7 @@ DOĞRULUK › ÜRÜN SADAKATİ › MARKA TUTARLILIĞI › ETSY POLİTİKASI › 
 8. **Google Drive** kaynakları taşınmaz/silinmez/değiştirilmez.
 9. Tek seferde **tek Etsy canlı operatörü**: `policies/ETSY_LIVE_LOCK.md`. Etsy'ye yalnız **Claude in Chrome** ile (D-004), **hız kurallarına** uyarak girilir: `policies/ETSY_SPEED_RULES.md` (tek sekme, istekler arası ≥20 sn, oturumda ≤30 düzenleme / ≤60 sayfa).
 10. CAPTCHA / 429 / unusual activity → dur, Samet'e bildir, tekrar deneme yok.
-11. Şifre, çerez, token, ödeme bilgisi **hiçbir dosyaya** yazılmaz. Ücretli API (OpenAI API dahil) onaysız kullanılmaz.
+11. Şifre, çerez, token, ödeme bilgisi **hiçbir dosyaya** yazılmaz (tek istisna D-032: Etsy API anahtarları yalnız Windows kasasında). Ücretli API (OpenAI API dahil) onaysız kullanılmaz.
 11b. JSON kayıtlarını güvenli yaz: önce `.bak`, sonra `.tmp`, sonra taşı. Büyük işi parça parça kaydet; oturum her an kapanabilir, sonraki koşu kaldığı yerden devam etmeli.
 12. Erişemediğin şeye eriştim deme; yapmadığın işe tamamlandı deme. Kritik sorun → raporun ilk satırı `KIRMIZI:`.
 13. Öneri ≠ karar. Kararlar yalnızca Samet onayıyla `memory/DECISIONS.md`'ye **tarihli** girer; eski karar silinmez, `GEÇERSİZ` işaretlenir.

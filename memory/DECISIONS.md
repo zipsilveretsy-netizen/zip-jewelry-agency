@@ -233,3 +233,10 @@ Samet: "api izni geldiğinde olay daha iyi olur, o zaman bekliyoruz, açıldığ
 Samet: "zaten bilgileri attım sana, direkt oradan alıp eklesen daha iyi olur".
 - Drive klasörü / CSV / zamanlı görev YOK. Yeni sipariş gelince Samet sipariş bilgisini (ekran görüntüsü veya metin: ürün, varyant, ülke, "You earned" net tutar) sohbete atar; ajans D-027 yöntemiyle satırı "etsy kar hesaplama" tablosuna ekler (kur FX_RATE.json, maliyet ana Sheet, kargo Ship to More FedEx Express 0,5 kg).
 - Etsy'ye bu iş için girilmez (D-028). Net tutar gelmediyse tahmin yazılmaz, sorulur.
+
+## D-032 — 2026-12-12 — Etsy API anahtarları Windows kasasında (Kural 11 istisnası)
+Samet anahtarları kendi eliyle `etsy_api.py setup` ile girdi ve OAuth "Allow" verdi (bu adımın kasada saklamayı onaylamak olduğu önceden söylendi).
+- Keystring, shared secret, refresh token ve user_id YALNIZ Windows Kimlik Bilgisi Yöneticisi'nde (servis `zip-etsy-api`). Dosyaya, depoya, rapora, ekrana yazılmaz. Access token yalnız bellekte.
+- Kapsam: listings_r listings_w shops_r. Araçta yayın komutu yok (D-021).
+- Bağlantı testi 2026-12-12: HTTP 200, ZipJewelryDesign, shop_id 69025182, 46 aktif ilan.
+- Not: shared secret bir ekran görüntüsünde açıkta kaldı; Etsy panelinde yenileme önerildi (Samet kararı).
