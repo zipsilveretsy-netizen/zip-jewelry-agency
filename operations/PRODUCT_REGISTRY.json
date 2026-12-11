@@ -2004,7 +2004,8 @@
         "public_url": "https://www.etsy.com/listing/4637865285",
         "publish_fee_usd": 0.2,
         "auto_renew": true,
-        "approval": "A-003"
+        "approval": "A-003",
+        "hero_image": "SAINTMARK_01_HERO_AI_v1.jpg (AI_MOCKUP, D-022) — 1. sırada; eski 01 2. fotoğrafa kaydı"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2026,6 +2027,10 @@
         {
           "at": "2026-12-11T18:35:51+03:00",
           "event": "Sheet satırları sarıya boyandı (A–Z, yalnız arka plan rengi; Samet yetkisi D-020)"
+        },
+        {
+          "at": "2026-12-11T20:10:16+03:00",
+          "event": "A-006: yeni AI kapak canlı ilana yüklendi, 1. sıraya alındı, ilan sayfasında doğrulandı. Açıklamaya YZ beyan satırı henüz eklenmedi."
         }
       ],
       "price_etsy_usd": {

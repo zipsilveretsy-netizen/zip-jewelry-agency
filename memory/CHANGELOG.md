@@ -76,3 +76,4 @@
 - D-020 kalıcı yapıldı; D-021: Etsy'de yayını Samet/ekip elle yapar (bot algılama riski). CLAUDE.md, pipeline, ZIP-06, görev tanımları güncellendi.
 - ChatGPT (Chrome, Zip Silver Plus) bağlandı; `cutout.py` (OpenCV GrabCut) + `composite.py --reflect` eklendi; ZIP-TASK-01'e görsel kalite kapısı. Pilot: Saint Mark 01 HERO (Venedik sahnesi). Değerlendirme: Saint Mark + Mucizevi kapakları geniş web render → yenilenmeli.
 - D-022: kapakta ChatGPT referanslı AI_MOCKUP; kompozit reddedildi (A-005 iptal, canlı ilan değişmedi). Rakip görsel analizi raporu. Saint Mark AI kapak v1 (sadakat KABUL).
+- A-006 uygulandı: Saint Mark AI kapak canlıda 1. sırada. Ders: Etsy foto sıralaması anlık sürüklemeyle olmuyor; kademeli pointer olaylarıyla (25 adım) oluyor. Etsy kilidi bırakıldı.
