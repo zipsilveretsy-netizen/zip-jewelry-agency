@@ -90,3 +90,4 @@
 - 2026-12-11 — D-030: Etsy kısıtı kalkınca önce API kurulumu, sonra görevler.
 - 2026-12-11 — D-031: sipariş kâr satırları Samet'in sohbete attığı bilgiden eklenir.
 - 2026-12-12 — Kâr tablosuna J–X aylık özet eklendi (Toplam + Aralık 2026–Aralık 2027; sipariş sayısı, net satış, ürün maliyeti, kargo, kalan kâr, kâr %; formüllü). Sipariş satırları A–F'ye eklenir, özet kendiliğinden güncellenir.
+- 2026-12-12 — Kâr tablosuna iade eklendi: I sütunu 'İade Tutarı ($)' (sipariş satırında, iade edilen tutar USD); aylık özete İade adedi, İade tutarı, İade sonrası kâr satırları. Kalan Kâr (G) formülü değişmedi.
