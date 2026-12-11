@@ -71,4 +71,4 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-38 | Aynı ürün hem gümüş ilan (içinde altın varyantı) hem ayrı "Gold Plated" ilan olarak var; bazı ilanların SKU/iç adı yanlış ürünü gösteriyor (Wolf Moon → "Doğu Ejderhası Kolye", Roman Eagle → "Başmelek Mikail Yüzüğü"). Kural mı, hata mı? | AÇIK |
 | Q-39 | Canlı kolyelerde zincir adı "Wheat Chain" (D-017: Foxtail). Mevcut ilanlar değiştirilmeyecek mi (satan ilan kuralı), yalnız yeni ilanlar mı Foxtail? | AÇIK |
 | Q-46 | Saint Mark yeni kapak (SAINTMARK_01_HERO_AI_v1 — kompozit v1 reddedildi) canlı ilana konsun mu? → UYGULANDI (A-006). Mucizevi ve diğer mevcut ilanlar yenilenmeyecek (Samet 2026-12-11: "diğerlerini yapmana gerek yok"); yeni kural yalnız yeni ürünlerde. | KAPANDI |
-| Q-49 | Taslak eklemeyi tarayıcı otomasyonu yerine Etsy'nin resmi Open API v3'üyle yapalım mı? (Etsy geliştirici uygulaması + Samet onayı gerekir; ücretsiz) | AÇIK |
+| Q-49 | Taslak eklemeyi tarayıcı otomasyonu yerine Etsy'nin resmi Open API v3'üyle yapalım mı? (Etsy geliştirici uygulaması + Samet onayı gerekir; ücretsiz) | ARAŞTIRILDI → reports/research/ETSY_OPEN_API_2026-12-11.md (uygun; Seller App + token saklama kararı bekliyor) |
