@@ -240,3 +240,10 @@ Samet anahtarları kendi eliyle `etsy_api.py setup` ile girdi ve OAuth "Allow" v
 - Kapsam: listings_r listings_w shops_r. Araçta yayın komutu yok (D-021).
 - Bağlantı testi 2026-12-12: HTTP 200, ZipJewelryDesign, shop_id 69025182, 46 aktif ilan.
 - Not: shared secret bir ekran görüntüsünde açıkta kaldı; Etsy panelinde yenileme önerildi (Samet kararı).
+
+## D-033 — 2026-12-12 — Taslak ekleme Etsy API ile; ilk gerçek taslak günlük görevde
+Samet: "Evet, hazırla" → "günlük görevlerde olur o zaman".
+- ZIP-TASK-01 Etsy adımları artık yalnız `automation/scripts/etsy_draft.py` (resmi API). Etsy sayfası Chrome'da açılmaz; Chrome yalnız ChatGPT görselleri.
+- Varyant yapısı ve güvenli attribute'lar API'den okunan şablonlardan (`operations/etsy_api/templates/`, 2026-12-12); ürüne özgü attribute (ölçü, şekil, alıcı, taş) kopyalanmaz.
+- Elle canlı deneme taslağı yapılmadı; kuru test (dry-run) 3 mevcut ürünle hatasız. İlk gerçek taslak 2026-12-12 06:12 koşusunda; geri okuma `DRAFT_READBACK.json` (`all_ok`).
+- ZIP-TASK-01 ve ZIP-TASK-02 yeniden açıldı (2026-12-12). Gece/gündüz paketleri ve Pinterest KAPALI kalır (D-028).

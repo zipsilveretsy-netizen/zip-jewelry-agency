@@ -1,0 +1,139 @@
+{
+  "count": 11,
+  "results": [
+    {
+      "property_id": 46803063641,
+      "property_name": "Occasion",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        12
+      ],
+      "values": [
+        "Anniversary"
+      ]
+    },
+    {
+      "property_id": 46803063659,
+      "property_name": "Holiday",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        48
+      ],
+      "values": [
+        "Valentine's Day"
+      ]
+    },
+    {
+      "property_id": 47626759726,
+      "property_name": "Shape",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        329
+      ],
+      "values": [
+        "Cross"
+      ]
+    },
+    {
+      "property_id": 47626759834,
+      "property_name": "Height",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        66819081363
+      ],
+      "values": [
+        "30"
+      ]
+    },
+    {
+      "property_id": 47626759838,
+      "property_name": "Length",
+      "scale_id": 7,
+      "scale_name": "Centimeters",
+      "value_ids": [
+        58713727538
+      ],
+      "values": [
+        "50"
+      ]
+    },
+    {
+      "property_id": 145330288530,
+      "property_name": "Recipient",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2311
+      ],
+      "values": [
+        "Men"
+      ]
+    },
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 168246862721,
+      "property_name": "Jewelry style",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2393
+      ],
+      "values": [
+        "Minimalist"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108
+      ],
+      "values": [
+        "Gold plated"
+      ]
+    },
+    {
+      "property_id": 570246213610,
+      "property_name": "Stone source",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5104
+      ],
+      "values": [
+        "Natural"
+      ]
+    }
+  ]
+}

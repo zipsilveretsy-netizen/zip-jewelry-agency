@@ -191,8 +191,29 @@ def cmd_status():
         print(f"{n:14}", "VAR" if _get(n) else "yok")
 
 
+SHOP_ID = 69025182
+
+
+def cmd_get(path, out=None):
+    """Salt okuma GET. path: /application sonrası, örn. /listings/123/inventory. {shop} -> SHOP_ID."""
+    import json
+    s = session()
+    r = s.get(API + path.replace("{shop}", str(SHOP_ID)), timeout=TIMEOUT)
+    body = r.json() if r.headers.get("content-type", "").startswith("application/json") else r.text
+    if out:
+        with open(out, "w", encoding="utf-8") as f:
+            json.dump(body, f, ensure_ascii=False, indent=2)
+        print("HTTP", r.status_code, "->", out)
+    else:
+        print("HTTP", r.status_code)
+        print(json.dumps(body, ensure_ascii=False, indent=2)[:4000])
+
+
 if __name__ == "__main__":
     cmds = {"setup": cmd_setup, "auth": cmd_auth, "whoami": cmd_whoami, "status": cmd_status}
-    if len(sys.argv) != 2 or sys.argv[1] not in cmds:
+    if len(sys.argv) >= 3 and sys.argv[1] == "get":
+        cmd_get(*sys.argv[2:4])
+    elif len(sys.argv) != 2 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
-    cmds[sys.argv[1]]()
+    else:
+        cmds[sys.argv[1]]()

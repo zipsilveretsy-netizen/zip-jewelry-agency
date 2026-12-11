@@ -93,3 +93,4 @@
 - 2026-12-12 — Kâr tablosuna iade eklendi: I sütunu 'İade Tutarı ($)' (sipariş satırında, iade edilen tutar USD); aylık özete İade adedi, İade tutarı, İade sonrası kâr satırları. Kalan Kâr (G) formülü değişmedi.
 
 - 2026-12-12: Etsy Open API bağlandı (D-032): Seller App onaylı, OAuth tamam, whoami HTTP 200 (46 aktif ilan).
+- 2026-12-12: etsy_draft.py (API taslak aracı) + şablonlar; TASK-01 API'ye geçti; TASK-01/02 açıldı (D-033).

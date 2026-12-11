@@ -1,0 +1,12 @@
+{
+  "count": 1,
+  "results": [
+    {
+      "return_policy_id": 1531091539451,
+      "shop_id": 69025182,
+      "accepts_returns": false,
+      "accepts_exchanges": false,
+      "return_deadline": null
+    }
+  ]
+}

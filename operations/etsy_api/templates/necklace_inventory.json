@@ -1,0 +1,1151 @@
+{
+  "products": [
+    {
+      "product_id": 36797799014,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299892,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            857271962382
+          ],
+          "values": [
+            "15.75 in / 40 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172795,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052345,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            857271962382
+          ],
+          "values": [
+            "15.75 in / 40 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799012,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052343,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1532186730119
+          ],
+          "values": [
+            "17.72 in / 45 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799010,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299890,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1532186730119
+          ],
+          "values": [
+            "17.72 in / 45 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172793,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299888,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1496504999509
+          ],
+          "values": [
+            "19.69 in / 50 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172791,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299886,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1496504999509
+          ],
+          "values": [
+            "19.69 in / 50 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799008,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299884,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1508414454358
+          ],
+          "values": [
+            "21.65 in / 55 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799006,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299882,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1508414454358
+          ],
+          "values": [
+            "21.65 in / 55 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172469,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052341,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1495339069904
+          ],
+          "values": [
+            "23.62 in / 60 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799004,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299880,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1533490338910
+          ],
+          "values": [
+            "DOC Cable Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1495339069904
+          ],
+          "values": [
+            "23.62 in / 60 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172467,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052339,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            857271962382
+          ],
+          "values": [
+            "15.75 in / 40 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799002,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052337,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            857271962382
+          ],
+          "values": [
+            "15.75 in / 40 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172465,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299878,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1532186730119
+          ],
+          "values": [
+            "17.72 in / 45 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172463,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052335,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1532186730119
+          ],
+          "values": [
+            "17.72 in / 45 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797799000,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299876,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1496504999509
+          ],
+          "values": [
+            "19.69 in / 50 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172461,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052333,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1496504999509
+          ],
+          "values": [
+            "19.69 in / 50 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797798998,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728299874,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1508414454358
+          ],
+          "values": [
+            "21.65 in / 55 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797798996,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052331,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1508414454358
+          ],
+          "values": [
+            "21.65 in / 55 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419172459,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052329,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1495339069904
+          ],
+          "values": [
+            "23.62 in / 60 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1511349882131
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797798994,
+      "sku": "Mucizevi Madalyon",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36573052327,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 513,
+          "property_name": "Chain Style",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            379833280035
+          ],
+          "values": [
+            "Wheat Chain"
+          ]
+        },
+        {
+          "property_id": 514,
+          "property_name": "Chain Length",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1495339069904
+          ],
+          "values": [
+            "23.62 in / 60 cm"
+          ]
+        },
+        {
+          "property_id": 516,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1534735763841
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    }
+  ],
+  "price_on_property": [
+    516
+  ],
+  "quantity_on_property": [],
+  "sku_on_property": [],
+  "readiness_state_on_property": [],
+  "listing": null
+}

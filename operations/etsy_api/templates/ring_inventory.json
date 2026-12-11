@@ -1,0 +1,4061 @@
+{
+  "products": [
+    {
+      "product_id": 36797708800,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942269,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55029384009
+          ],
+          "values": [
+            "5"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052753,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942267,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55029384009
+          ],
+          "values": [
+            "5"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052751,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942265,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            62122484668
+          ],
+          "values": [
+            "5 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708796,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942263,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            62122484668
+          ],
+          "values": [
+            "5 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708794,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199752,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            62836393775
+          ],
+          "values": [
+            "5 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052749,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942261,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            62836393775
+          ],
+          "values": [
+            "5 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052747,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942259,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            66389447388
+          ],
+          "values": [
+            "5 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052745,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942257,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            66389447388
+          ],
+          "values": [
+            "5 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708792,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199750,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55029384029
+          ],
+          "values": [
+            "6"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052743,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942255,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55029384029
+          ],
+          "values": [
+            "6"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708790,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199748,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59773872337
+          ],
+          "values": [
+            "6 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052741,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942253,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59773872337
+          ],
+          "values": [
+            "6 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708788,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942251,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            54353773812
+          ],
+          "values": [
+            "6 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708786,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942249,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            54353773812
+          ],
+          "values": [
+            "6 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052739,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199746,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            54846190016
+          ],
+          "values": [
+            "6 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052737,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199744,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            54846190016
+          ],
+          "values": [
+            "6 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708784,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942247,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            52919025088
+          ],
+          "values": [
+            "7"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052735,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199742,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            52919025088
+          ],
+          "values": [
+            "7"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708782,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942245,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56457589743
+          ],
+          "values": [
+            "7 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708780,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199740,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56457589743
+          ],
+          "values": [
+            "7 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052733,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199738,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55098023127
+          ],
+          "values": [
+            "7 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052731,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942243,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55098023127
+          ],
+          "values": [
+            "7 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708778,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199736,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53466429554
+          ],
+          "values": [
+            "7 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052729,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199734,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53466429554
+          ],
+          "values": [
+            "7 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052727,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942241,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53018489106
+          ],
+          "values": [
+            "8"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708776,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199732,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53018489106
+          ],
+          "values": [
+            "8"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052725,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942239,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836524706
+          ],
+          "values": [
+            "8 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708774,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942237,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836524706
+          ],
+          "values": [
+            "8 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052723,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199730,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031042407
+          ],
+          "values": [
+            "8 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708772,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942235,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031042407
+          ],
+          "values": [
+            "8 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052721,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199728,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56674717832
+          ],
+          "values": [
+            "8 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052719,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942233,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56674717832
+          ],
+          "values": [
+            "8 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708770,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199724,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55130847673
+          ],
+          "values": [
+            "9"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052717,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199722,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            55130847673
+          ],
+          "values": [
+            "9"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708768,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199720,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            58836670481
+          ],
+          "values": [
+            "9 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052715,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942231,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            58836670481
+          ],
+          "values": [
+            "9 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708766,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199718,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525070
+          ],
+          "values": [
+            "9 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052713,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199716,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525070
+          ],
+          "values": [
+            "9 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052709,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942229,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031042731
+          ],
+          "values": [
+            "9 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052707,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942227,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031042731
+          ],
+          "values": [
+            "9 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708764,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942225,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53018490448
+          ],
+          "values": [
+            "10"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052705,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942223,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53018490448
+          ],
+          "values": [
+            "10"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708762,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199714,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525300
+          ],
+          "values": [
+            "10 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708760,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942221,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525300
+          ],
+          "values": [
+            "10 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052703,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199712,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525380
+          ],
+          "values": [
+            "10 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708758,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199710,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525380
+          ],
+          "values": [
+            "10 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052701,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942219,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031043021
+          ],
+          "values": [
+            "10 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708756,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199708,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031043021
+          ],
+          "values": [
+            "10 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708754,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942217,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53018490678
+          ],
+          "values": [
+            "11"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052699,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942215,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53018490678
+          ],
+          "values": [
+            "11"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708752,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199706,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525660
+          ],
+          "values": [
+            "11 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708750,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942213,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525660
+          ],
+          "values": [
+            "11 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052697,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199704,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031043405
+          ],
+          "values": [
+            "11 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052695,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199702,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031043405
+          ],
+          "values": [
+            "11 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052693,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942211,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525914
+          ],
+          "values": [
+            "11 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708746,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942209,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836525914
+          ],
+          "values": [
+            "11 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052691,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942207,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53517405264
+          ],
+          "values": [
+            "12"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708744,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942205,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53517405264
+          ],
+          "values": [
+            "12"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052689,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199700,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526248
+          ],
+          "values": [
+            "12 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708742,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942203,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526248
+          ],
+          "values": [
+            "12 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708740,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199698,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526328
+          ],
+          "values": [
+            "12 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052687,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199694,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526328
+          ],
+          "values": [
+            "12 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052685,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942199,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044091
+          ],
+          "values": [
+            "12 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708738,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942197,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044091
+          ],
+          "values": [
+            "12 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052683,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199686,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53517405324
+          ],
+          "values": [
+            "13"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052681,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942193,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53517405324
+          ],
+          "values": [
+            "13"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052679,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942189,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044325
+          ],
+          "values": [
+            "13 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052677,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199684,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044325
+          ],
+          "values": [
+            "13 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708734,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942185,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044429
+          ],
+          "values": [
+            "13 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052675,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199678,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044429
+          ],
+          "values": [
+            "13 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052673,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942181,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044533
+          ],
+          "values": [
+            "13 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052671,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942179,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044533
+          ],
+          "values": [
+            "13 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052669,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199668,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53517405444
+          ],
+          "values": [
+            "14"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052667,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199666,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53517405444
+          ],
+          "values": [
+            "14"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708732,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942175,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526946
+          ],
+          "values": [
+            "14 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708730,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199660,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526946
+          ],
+          "values": [
+            "14 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052665,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199656,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526978
+          ],
+          "values": [
+            "14 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052663,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942171,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836526978
+          ],
+          "values": [
+            "14 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708728,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199654,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836527014
+          ],
+          "values": [
+            "14 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052661,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942169,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836527014
+          ],
+          "values": [
+            "14 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708726,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199652,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53672356606
+          ],
+          "values": [
+            "15"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052659,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942167,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            53672356606
+          ],
+          "values": [
+            "15"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052657,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942165,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044791
+          ],
+          "values": [
+            "15 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708724,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199650,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044791
+          ],
+          "values": [
+            "15 1/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052655,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199648,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044821
+          ],
+          "values": [
+            "15 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36797708722,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942163,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            59031044821
+          ],
+          "values": [
+            "15 1/2"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052653,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942161,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836527228
+          ],
+          "values": [
+            "15 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052651,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942159,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836527228
+          ],
+          "values": [
+            "15 3/4"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052649,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36728199646,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2105033,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836527256
+          ],
+          "values": [
+            "16"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            65275506568
+          ],
+          "values": [
+            "925 Sterling Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": 36419052647,
+      "sku": "Valkyrie Yüzük",
+      "is_deleted": false,
+      "offerings": [
+        {
+          "offering_id": 36572942157,
+          "quantity": 9,
+          "is_enabled": true,
+          "is_deleted": false,
+          "price": {
+            "amount": 2576770,
+            "divisor": 100,
+            "currency_code": "TRY"
+          },
+          "readiness_state_id": 1531091594741
+        }
+      ],
+      "property_values": [
+        {
+          "property_id": 54142602013,
+          "property_name": "Ring size",
+          "scale_id": 20,
+          "scale_name": "US/CA",
+          "value_ids": [
+            56836527256
+          ],
+          "values": [
+            "16"
+          ]
+        },
+        {
+          "property_id": 513,
+          "property_name": "Material & Finish",
+          "scale_id": null,
+          "scale_name": null,
+          "value_ids": [
+            1299020313899
+          ],
+          "values": [
+            "Micro Gold Plated"
+          ]
+        }
+      ]
+    }
+  ],
+  "price_on_property": [
+    513
+  ],
+  "quantity_on_property": [],
+  "sku_on_property": [],
+  "readiness_state_on_property": [],
+  "listing": null
+}
