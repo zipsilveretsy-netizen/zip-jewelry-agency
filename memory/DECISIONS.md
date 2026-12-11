@@ -160,4 +160,13 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
 - Uygulama durumu: UYGULANDI (fx_rate.py, price_match.py, automation/tasks/ZIP-TASK-01/03/10).
 
 ## D-020 — 2026-12-11 — Sheet sarı işaretleme yetkisi
-Samet: "Evet, yetki veriyorum" (yayınlanan 5 ürün için). Kapsam: Etsy'de yayını doğrulanmış ürünün Sheet satırlarının (A–Z) yalnız arka plan rengini sarı (#FFFF00) yapmak. Değer, formül, maliyet değişmez (Kural 7). İlk uygulama: satır 66–75 (Valkyrie, Saint Mark, Ejderha, Mucizevi, Vestal). Sonraki ürünler için kalıcı mı olduğu Samet'e soruldu.
+Samet: "Evet, yetki veriyorum" (yayınlanan 5 ürün için). Kapsam: Etsy'de yayını doğrulanmış ürünün Sheet satırlarının (A–Z) yalnız arka plan rengini sarı (#FFFF00) yapmak. Değer, formül, maliyet değişmez (Kural 7). İlk uygulama: satır 66–75 (Valkyrie, Saint Mark, Ejderha, Mucizevi, Vestal). **Kalıcı** (Samet 2026-12-11: "Evet, kalıcı olsun"): Etsy'de Active olduğu salt okumayla doğrulanan her ürün için ayrıca sorulmadan uygulanır. Taslak/yayınlanmamış ürün boyanmaz.
+
+## D-021 — 2026-12-11 — Etsy'de yayını Samet/ekip elle yapar
+Samet: "tüm yetkiyi sen yaptığın bizi bot olarak algılayabilir … sen drafta eklersin kontrolleri yaparsın biz aktif ederiz". Gerekçe: Etsy otomasyon/bot algılaması → hesap askıya alma riski.
+- Ajans (ZIP-06): taslak oluşturur, yeniden açıp doğrular, bağımsız QC yapar, `APPROVAL_QUEUE`'ya "yayına hazır" satırı yazar. **Publish düğmesine basmaz** (onay verilse bile; yayın ücretini de Samet öder).
+- Samet/ekip: Etsy'de taslağı inceler ve **elle yayınlar**.
+- Ajans sonra: Listings → Active'i **salt okuyarak** yayını tespit eder → `PUBLISHED_VERIFIED` → Sheet sarı işaret (D-020) → `COMPLETED`.
+- Canlı ilan düzenlemeleri (fiyat düzeltmesi vb.) yine her işlem için Samet onayıyla ve hız kurallarıyla yapılır; mümkünse onları da Samet'in elle yapması tercih edilir (talimat ve değerler hazır verilir).
+- Etkilenen: CLAUDE.md §4.6–7, LISTING_PIPELINE 11–13, ZIP-06 ajanı, automation/tasks/_COMMON + ZIP-TASK-01/02, TEAM_REGISTRY L3, D-018 (yayın zaten yoktu).
+- Not (ZIP-00 değerlendirmesi): Taslak oluşturma da otomasyon izi bırakır; risk sıfır değil. Hız kuralları (≥20 sn, ≤60 sayfa) korunur; uyarı/CAPTCHA'da iş durur.

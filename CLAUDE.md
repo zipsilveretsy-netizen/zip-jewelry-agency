@@ -22,8 +22,8 @@ DOĞRULUK › ÜRÜN SADAKATİ › MARKA TUTARLILIĞI › ETSY POLİTİKASI › 
 4. **Varyant kilidi:** `policies/ETSY_VARIATION_LOCK.md`. Sadece fiyat alanı doldurulur; yapı değişmez.
    **Fiyat (D-003):** Etsy fiyatı = Sheet Y × 2, yuvarlama yok, H (Varyant) sütununa göre eşleştirilir → `price_match.py`.
 5. **Design Lock:** Görseller gerçek ürünün geometrisini, gravürünü, sembolünü, taşını değiştiremez. Ürüne olmayan damga/yazı eklenmez. Aktif görsel standardı **V4** (`brand/visual/VISUAL_STANDARD_V4.md`); eksik açıda AI_MOCKUP yalnız bariyerlerle (D-012). Her ilanda ≥1 düzenlenmemiş gerçek foto (Etsy). Bkz. `policies/ETSY_POLICY.md`.
-6. **Canlı Etsy işlemi** (yayın, canlı ilan düzenleme, fiyat değişikliği, mesaj, reklam, kupon, iade, kargo…) Samet'in açık onayı olmadan yapılmaz → `approvals/APPROVAL_QUEUE.md`.
-7. **Google Sheets** (firma sahibinin dosyası): formül/maliyet değiştirilmez. Tek izinli yazma = yayın doğrulandıktan sonra sarı işaretleme (yetki henüz verilmedi).
+6. **Yayını Samet/ekip elle yapar** (D-021): ajans Publish'e basmaz; taslak + kontrol + "yayına hazır" bildirimi yapar. **Canlı Etsy işlemi** (yayın, canlı ilan düzenleme, fiyat değişikliği, mesaj, reklam, kupon, iade, kargo…) Samet'in açık onayı olmadan yapılmaz → `approvals/APPROVAL_QUEUE.md`.
+7. **Google Sheets** (firma sahibinin dosyası): formül/maliyet değiştirilmez. Tek izinli yazma = Etsy'de Active olduğu doğrulanan ürünün satırlarını sarıya boyamak (yalnız arka plan rengi, A–Z; D-020, kalıcı).
 8. **Google Drive** kaynakları taşınmaz/silinmez/değiştirilmez.
 9. Tek seferde **tek Etsy canlı operatörü**: `policies/ETSY_LIVE_LOCK.md`. Etsy'ye yalnız **Claude in Chrome** ile (D-004), **hız kurallarına** uyarak girilir: `policies/ETSY_SPEED_RULES.md` (tek sekme, istekler arası ≥20 sn, oturumda ≤30 düzenleme / ≤60 sayfa).
 10. CAPTCHA / 429 / unusual activity → dur, Samet'e bildir, tekrar deneme yok.

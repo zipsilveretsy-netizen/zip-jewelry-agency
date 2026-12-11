@@ -12,10 +12,10 @@
 | 07b | SEO + ilan metni (paralel) | ZIP-04 / EKİP-3 | zip-listing-content | SEO_IN_PROGRESS → SEO_READY | listing_validator GEÇTİ |
 | 08 | Fiyat eşleştirme + onay | ZIP-07 / EKİP-5 | price_match.py | PRICE_REVIEW | Samet fiyat onayı |
 | 09 | Bağımsız kalite kontrol | ZIP-05 / EKİP-4 | zip-qc-review | QUALITY_CONTROL → READY_FOR_DRAFT / REVISION_REQUIRED | Kritik K maddeleri GEÇTİ |
-| 10 | Etsy taslak (şablon kopyası) | ZIP-06 / EKİP-5 | ETSY_LIVE_LOCK, VARIATION_LOCK | ETSY_DRAFT | Taslak yeniden açılıp doğrulandı (K30) — **yetki bekliyor** |
+| 10 | Etsy taslak (şablon kopyası) | ZIP-06 / EKİP-5 | ETSY_LIVE_LOCK, VARIATION_LOCK | ETSY_DRAFT | Taslak yeniden açılıp doğrulandı (K30) — D-018 ile yetkili |
 | 11 | Yayın onayı | Samet | APPROVAL_QUEUE | WAITING_APPROVAL → APPROVED | K31 |
-| 12 | Yayın + canlı doğrulama | ZIP-06 / EKİP-5 | | PUBLISHED → PUBLISHED_VERIFIED | Listing ID + URL kayıtlı |
-| 13 | Sheet sarı işaretleme | ZIP-06 / EKİP-5 | (yazma yetkisi gerekli) | SHEET_MARKED → COMPLETED | Yalnız PUBLISHED_VERIFIED sonrası — **yetki bekliyor** |
+| 12 | **Yayın: Samet/ekip elle** (D-021) → ajans Active listesini salt okuyarak doğrular | Samet → ZIP-06 | | PUBLISHED → PUBLISHED_VERIFIED | Listing ID + URL kayıtlı |
+| 13 | Sheet sarı işaretleme | ZIP-06 / EKİP-5 | Sheets bağlayıcısı, yalnız arka plan rengi A–Z | SHEET_MARKED → COMPLETED | Yalnız PUBLISHED_VERIFIED sonrası — D-020 kalıcı yetki |
 
 Herhangi bir aşamada çözülemeyen engel → `BLOCKED` (+ neden). Durum geçmişi `PRODUCT_REGISTRY.json → history`.
 

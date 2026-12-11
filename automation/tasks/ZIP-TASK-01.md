@@ -21,3 +21,6 @@ Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hed
 ## Rapor alanları (reports/daily/<tarih>/ZIP-TASK-01.md)
 Tarih · Hedef 7 · Hazırlanan · Etsy Draft sayısı · Eksik kaynak nedeniyle bekleyenler · ürün başına: ad, SKU, Draft ID, bağlantı, gümüş fiyatı, mikro altın fiyatı, görsel sayısı, video, SEO durumu, varyant kontrolü · üretim başlangıç/bitiş · hatalar · QC başlangıç saati.
 Not: Aynı gün ikinci üretim koşusu açma (`logs/runs` bugünün koşusunu gösteriyorsa çık).
+
+## Adım 0 — Yayın tespiti (D-020/D-021, her koşu başında)
+Registry'de `ETSY_DRAFT` / `READY_FOR_APPROVAL` olan ürünler için Listings → Active'i salt oku (1 sayfa). Samet'in elle yayınladığı ürün → `PUBLISHED_VERIFIED` (listing ID, URL, tarih) → Sheet satırlarını sarıya boya (Sheets bağlayıcısı, `repeatCell` yalnız `userEnteredFormat.backgroundColor` {1,1,0}, A–Z, iki varyant satırı; önce C sütununda SKU'yu doğrula) → yeniden oku, doğrula → `SHEET_MARKED`. Yayınlanmamış ürün boyanmaz.

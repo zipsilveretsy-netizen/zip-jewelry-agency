@@ -13,7 +13,7 @@ Depo: C:\Users\Administrator\zip-jewelry-agency · Saat dilimi: Europe/Istanbul 
 
 ## Kesin yasaklar (zamanlı koşularda istisnasız)
 - Müşteriye mesaj **göndermek**, kupon/indirim/kampanya **oluşturmak veya değiştirmek**, ilan **yayınlamak**, canlı ilanda başlık/tag/açıklama/fiyat/varyant **değiştirmek**, Sheet'e yazmak, Drive'da değişiklik. Bunlar yalnız taslak + `approvals/APPROVAL_QUEUE.md` kaydı olarak hazırlanır; Samet sohbette onaylar.
-- Tek istisna: ZIP-TASK-01 Etsy **Draft** oluşturur/kaydeder (yayınlamaz).
+- İstisnalar: ZIP-TASK-01 Etsy **Draft** oluşturur/kaydeder (yayınlamaz — yayını Samet elle yapar, D-021). Etsy'de Active olduğu doğrulanan ürünün Sheet satırları sarıya boyanır (D-020).
 - Müşteri kişisel verisi (ad, adres, sipariş no, mesaj metni) yalnız `private/` (git'e girmez) altına yazılır; ortak dosyalara yalnız anonim kimlik (C-xxxx) ve sayılar.
 - Uydurma metrik/ölçü/durum yok; veri yoksa "VERİ YOK".
 

@@ -13,7 +13,7 @@ Ekip sayısı ve atamalar Samet tarafından kesinleştirilecek (Q-14).
 Yetki seviyeleri:
 - L1: Okuma, araştırma, yerel taslak, analiz.
 - L2: Etsy **taslak** oluşturma/düzenleme (yetki verilirse).
-- L3: Onaylı yayın + Sheet sarı işaretleme (her işlem için Samet onayı).
+- L3: Yayın Samet/ekip tarafından elle (D-021); ajans yalnız Active doğrulaması + Sheet sarı işaretleme (D-020, kalıcı).
 - L4: Karar ve onay.
 
 Kural: Bir ürünün kalite kontrolünü (ZIP-05) o ürünün SEO veya görselini hazırlayan üye yapamaz.

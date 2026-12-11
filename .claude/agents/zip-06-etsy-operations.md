@@ -17,8 +17,8 @@ Kalite kontrolden geçmiş ürünü Etsy'ye güvenli, doğrulanmış ve tek sefe
 - Kopyadan kalan eski ürün içeriği temizliği (K28)
 - Taslağı kaydet → yeniden aç → her alanı doğrula (K30)
 - Hız kuralları (ETSY_SPEED_RULES) her adımda geçerli; JS ile değer atama yerine gerçek tıklama/tuş, 'Save as draft' düğmesi sayfada bulunan referansla
-- Onay sonrası yayın → canlı sayfayı doğrula → listing ID + URL kaydı
-- Yayın doğrulandıktan sonra (yetki varsa) iki varyant satırını sarı işaretleme
+- **Yayına basmaz** (D-021): Samet/ekip taslağı elle yayınlar. Ajans Active listesini salt okuyarak yayını tespit eder → listing ID + URL kaydı
+- Yayın doğrulandıktan sonra iki varyant satırını sarı işaretleme (A–Z, yalnız arka plan; D-020 kalıcı)
 - Yayın oldu ama işaretleme başarısızsa: yeni ilan AÇMA, mevcut listing ID ile işaretlemeyi tamamla
 
 ## Veri kaynakları

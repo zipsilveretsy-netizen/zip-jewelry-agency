@@ -17,7 +17,7 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 | Q-06 | Fiyat kuralı | CEVAPLANDI: Etsy = Y × 2, yuvarlama yok (D-003) |
 | Q-07 | Sheet'te D ve F sütun başlığı "cm" ama değerler "mm" yazılmış (örn. Vestal F=25mm). Gerçek birim mm mi? Başlık mı hatalı? | AÇIK |
 | Q-08 | Mühür Kolye E="11m" → 11 mm mi? | AÇIK (firma sahibine) |
-| Q-09 | Sarı işaretleme: Kontrol edilen tabloda sarı A–Y tüm satıra ve iki varyant satırına birlikte uygulanmış. Kural bu mu? Ajansın işaretleme yetkisi var mı? | AÇIK |
+| Q-09 | Sarı işaretleme: Kontrol edilen tabloda sarı A–Y tüm satıra ve iki varyant satırına birlikte uygulanmış. Kural bu mu? Ajansın işaretleme yetkisi var mı? | KAPANDI 2026-12-11 (D-020: A–Z, saf sarı, kalıcı) |
 | Q-10 | Drive `yapılanlar` klasörü: Etsy'ye eklenmiş ürünlerin klasörlerinin taşındığı arşiv gibi görünüyor (29 klasör, sarı ürünlerle örtüşüyor). Doğru mu? Taşımayı kim yapıyor? | AÇIK |
 | Q-11 | Flora Tanrıçası Yüzük sheet'te sarı ama Drive klasörü hâlâ ana dizinde (yapılanlar'da değil). Etsy'de yayında mı? | AÇIK |
 | Q-12 | Etsy mağaza bölümleri (Sections) listesi ve şablon olarak kopyalanacak onaylı ilan. | KISMEN — bölümler okundu (brand/ETSY_SHOP_STRUCTURE.md); şablon ilan seçimi Samet'te |

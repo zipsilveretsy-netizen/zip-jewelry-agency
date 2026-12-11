@@ -2,7 +2,7 @@
 
 | # | Kaynak | Bağlantı | Sahibi | Ajans yetkisi | Okuma yöntemi |
 |---|---|---|---|---|---|
-| 1 | Google Sheets "Ürünler" | https://docs.google.com/spreadsheets/d/1XWa05cFdsSm5gU4LZgmoBx7mpD-gG4Rg4xiHka1cpa8/edit?gid=0 | Firma sahibi | SALT OKUMA (sarı işaretleme yetkisi bekliyor) | `python3 automation/scripts/sheet_scan.py --download` |
+| 1 | Google Sheets "Ürünler" | https://docs.google.com/spreadsheets/d/1XWa05cFdsSm5gU4LZgmoBx7mpD-gG4Rg4xiHka1cpa8/edit?gid=0 | Firma sahibi | SALT OKUMA + Active doğrulanan ürünlere sarı işaretleme (D-020) | `python3 automation/scripts/sheet_scan.py --download` |
 | 2 | Google Drive ham arşiv | https://drive.google.com/drive/folders/1ZivSaNfwwikuY2zer3Ff2lvNublGHxu7 | Firma sahibi | SALT OKUMA; taşıma/silme yasak | `https://drive.google.com/embeddedfolderview?id=<KLASÖR_ID>` ile liste |
 | 3 | Web sitesi | https://zipjewelrydesign.com/ | Marka | SALT OKUMA | Ürün sayfası HTML → JSON-LD + __NEXT_DATA__ açıklaması |
 | 4 | ChatGPT proje "zipjewelrydesign" | (bağlantılar bekleniyor) | Samet | Erişim yok | Promptlar `templates/` altına kopyalanacak |

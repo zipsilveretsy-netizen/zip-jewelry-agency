@@ -10,3 +10,5 @@ Görsel/sadakat 30 · SEO/içerik 25 · teknik 15 · fiyat/varyant 20 · taslak/
 
 ## Rapor: reports/daily/<tarih>/ZIP-TASK-02.md + memory/DAILY_QUALITY_CONTROL.md özeti
 Kontrol edilen · başarılı · revizyon · ortalama · ürün puanları · hatalar · düzeltme önerileri · yayına hazır · Samet kararı bekleyen · tekrar eden hatalar → `memory/LESSONS_LEARNED.md` + önleyici kontrol önerisi `IMPROVEMENT_BACKLOG.md`.
+
+Not (D-021): ≥90 ve kritik hata yok → APPROVAL_QUEUE'ya "YAYINA HAZIR — Samet elle yayınlar" satırı + günlük raporda Draft bağlantısı. QC hiçbir zaman Publish'e basmaz.

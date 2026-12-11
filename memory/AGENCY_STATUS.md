@@ -16,7 +16,7 @@ ZIP-00, ZIP-02, ZIP-03, ZIP-04, ZIP-05, ZIP-06 (hazırlık/salt okuma), ZIP-07 �
 ## Erişim (ayrıntı: memory/TOOLS_AND_ACCESS.md)
 | Kaynak | Durum |
 |---|---|
-| Google Sheets | ✅ okuma (xlsx export + bağlayıcı); yazma YASAK (sarı işaretleme yetkisi yok) |
+| Google Sheets | ✅ okuma (xlsx export + bağlayıcı); yazma yalnız sarı işaretleme (D-020, kalıcı) |
 | Google Drive | ✅ bağlayıcıyla okuma/indirme (≤10 MB); taşıma/silme yok |
 | zipjewelrydesign.com + görsel CDN | ✅ |
 | help.etsy.com | ✅ (politika doğrulandı) |
