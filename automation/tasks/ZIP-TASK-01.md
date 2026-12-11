@@ -2,8 +2,8 @@
 Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hedef: 7 Etsy **Draft**. Kalite > adet.
 
 ## Ön koşul kontrolü (biri eksikse üretim yapma, BLOCKED raporla)
-- Python çalışıyor mu (`python --version`)? Hat betikleri (`sheet_scan.py`, `price_match.py`, `listing_validator.py`, `automation/scripts/visual/`) Python ister. → Q-42
-- Etsy fiyat birimi kararı (Q-36: mağaza TL, D-003 USD) çözüldü mü? Çözülmediyse fiyat girilmez → draft oluşturulmaz.
+- Python: `C:\Users\Administrator\tools\python312\python.exe` (kullanıcı PATH'inde `python`; zamanlı oturum PATH'i görmezse tam yolu kullan). ffmpeg yoksa (Q-45) video kırpma/PHOTO_MOTION yapılmaz; Drive'daki gerçek video olduğu gibi yüklenebiliyorsa yüklenir, yoksa ürün WAITING_SOURCE.
+- Fiyat (D-019): önce `python automation/scripts/fx_rate.py` (kur alınamazsa fiyat girilmez → draft yok). Etsy TL fiyatı = `price_match.py <slug>` çıktısındaki "ETSY FİYATI TL"; kur, kaynak ve tarih ürün kaydına yazılır.
 - Claude in Chrome bağlı + Etsy oturumu açık mı?
 - `ETSY_LIVE_LOCK` boş mu?
 
@@ -11,7 +11,7 @@ Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hed
 1. Sheet "Ürünler": sarı olmayan, örnek olmayan, 2 varyant satırlı sıradaki ürünler (`.claude/skills/zip-new-product-check`).
 2. Mükerrer kontrolü: `operations/PRODUCT_REGISTRY.json` + Etsy Active/Draft/Inactive/Expired araması (ad + SKU). Varsa atla.
 3. İlk 7 uygun ürün → `operations/TASK_QUEUE.json`'a ürün başına görev + kilit.
-4. Her ürün: kaynak topla (`zip-collect-sources`) → görsel (`zip-visual-production`, V4, Design Lock, ≥1 gerçek foto, gerçek video) → metin (`zip-listing-content`) → fiyat (`price_match.py`, D-003, H sütunu eşleşmesi) → mekanik kontrol (`listing_validator.py`).
+4. Her ürün: kaynak topla (`zip-collect-sources`) → görsel (`zip-visual-production`, V4, Design Lock, ≥1 gerçek foto, gerçek video) → metin (`zip-listing-content`) → fiyat (`fx_rate.py` + `price_match.py`, D-003 + D-019, H sütunu eşleşmesi, TL) → mekanik kontrol (`listing_validator.py`).
 5. Eksik veri / fiyat uyuşmazlığı / yetersiz görsel → ürün `WAITING_SOURCE` olur, sıradakine geçilmez telafi için sahte ürün YOK.
 6. Etsy: Shop Manager → Add a listing → kaydet **Draft** (Publish YOK). Varyant yapısı `policies/ETSY_VARIATION_LOCK.md`'ye birebir; yalnız fiyat alanı. Görsel sırası manifestten. Video yükle.
 7. Taslağı yeniden aç → başlık, fiyatlar, foto/video sayısı, varyantları oku → doğrula.

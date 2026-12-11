@@ -10,7 +10,7 @@ Saat: PC saat dilimi "Turkey Standard Time" = UTC+3 = Europe/Istanbul ✅. Yinel
 
 | Görev kodu | Zamanlı görev id | Zamanlama (cron, yerel) | İlk/sonraki koşu | Mod | Durum |
 |---|---|---|---|---|---|
-| ZIP-TASK-01 | zip-task-01-production | `0 6 * * *` (≈06:12) | 2026-12-12 06:12 | Etsy Draft (yayın yok) | AKTİF — ön koşullar eksik (Q-36, Q-42) → BLOCKED raporlar |
+| ZIP-TASK-01 | zip-task-01-production | `0 6 * * *` (≈06:12) | 2026-12-12 06:12 | Etsy Draft (yayın yok) | AKTİF — Q-36/Q-42 çözüldü; ffmpeg (Q-45) eksik |
 | ZIP-TASK-02 | zip-task-02-qc | `*/30 7-23 * * *` | 2026-12-11 16:30 | Salt okuma QC | AKTİF |
 | ZIP-TASK-05,07,03,08,09,10,04 (+Pazar 06) | zip-night-0000 | `0 0 * * *` (≈00:05) | 2026-12-12 00:05 | Okuma + taslak + öneri | AKTİF |
 | ZIP-TASK-05,07,08,09,10 | zip-day-0800-2000 | `0 8,20 * * *` | 2026-12-11 20:00 | Okuma + taslak + öneri | AKTİF |

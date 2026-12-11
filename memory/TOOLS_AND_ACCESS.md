@@ -15,7 +15,7 @@ Son kontrol: 2026-12-10 (Claude Code bulut oturumu)
 | Google Sheets bağlayıcısı | ✅ bağlı | Yazma araçları mevcut ama Sheet'e yazma YASAK (sarı işaretleme yetkisi verilmedi) |
 | ChatGPT | ❌ | Erişim yok; promptlar elle aktarılacak |
 | GitHub | ✅ Samet PC: pull + push (GCM, cihaz koduyla giriş 2026-12-10; varsayılan tarayıcı Edge) · github.com/zipsilveretsy-netizen/zip-jewelry-agency (private) | Yeni oturumda depo seçilerek açılır; medya .gitignore'da |
-| Python3 + openpyxl | ✅ bulut · ❌ Samet PC (python yok; Windows Store kısayolu) | sheet_scan.py, task_lock.py çalışmaz → kilit elle |
+| Python 3.12.8 + Pillow, openpyxl, pillow-heif | ✅ Samet PC (2026-12-11): `C:\Users\Administrator\tools\python312` (embeddable, MSI kurulum uygulama sanal AppData yüzünden çalışmadı), kullanıcı PATH + PYTHONUTF8=1 · ffmpeg ❌ (Q-45) | sheet_scan, price_match, fx_rate, task_lock, info_card test edildi |
 | Playwright + Chromium | ✅ | Ekran görüntüsü / görsel kontrol |
 | Zamanlı görevler | ✅ altyapı mevcut (bulut scheduled tasks) | HİÇBİRİ etkin değil (D-002) |
 

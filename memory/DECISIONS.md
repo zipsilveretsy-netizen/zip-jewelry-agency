@@ -148,3 +148,13 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
   - TASK-06 canlı SEO düzenlemesi: aynı nedenle öneri + yedek + onay kuyruğu. Ayrıca tüm ilanlar 30 günden yeni → V2.0'ın kendi kuralıyla hepsi B grubu (gözlem).
   - TASK-03 günlük yenilenen 24 saatlik geri sayımlı kampanya: V2.0'ın kendi politika şartına takılır (sürekli yenilenen aciliyet) ve indirim oranı belirlenmemiş; mağazada zaten kalıcı %45 indirim var (Q-37). Görev salt okuma + öneri modunda.
 - Uygulama durumu: KISMEN — kayıtlar ve zamanlı görevler kuruldu; engeller Q-41…Q-44.
+
+### D-019 — Etsy fiyatı TL, müşteri iletişimi taslak modunda, kampanya oranı %40–45
+- Tarih: 2026-12-11 · Kararı veren: Samet · Departman: ZIP-07, ZIP-06, ZIP-10, ZIP-11
+- Önceki kural: D-003 (Etsy fiyatı = Sheet Y × 2, birim belirtilmemiş); Q-36, Q-41, Q-44 açık.
+- Yeni kural:
+  1. **Fiyat (Q-36):** "güncel kur ne ise onu al, Y × 2 × kur". Etsy'ye girilen TL fiyat = Sheet Y (USD) × 2 × güncel USD/TRY. Kur `automation/scripts/fx_rate.py` ile internetten alınır ve `operations/FX_RATE.json`'a kaynak + tarih ile yazılır. Birincil kaynak ECB referans kuru, yedek open.er-api.com (TCMB bu ağdan erişilemiyor). 36 saatten eski kurla fiyat girilmez. Etsy TL alanı 2 ondalık kabul ettiği için yalnız son adımda kuruşa yuvarlanır. `price_match.py` TL sütununu verir.
+  2. **Müşteri iletişimi (Q-41):** "evet". Müşteri cevapları, teşekkür, kargo bilgisi, memnuniyet ve kupon mesajları **taslak** olarak hazırlanır; Samet gönderir.
+  3. **Kampanya oranı (Q-44):** "%40 %45 arası yapabilirsin". Kampanya önerileri %40–%45 aralığında olur.
+- Açık kalan: Q-43 kupon geçerlilik süresi. Hediye kuponu oranı V2.0'da %50, bu cevapta %40–45 geçiyor → netleştirilecek.
+- Uygulama durumu: UYGULANDI (fx_rate.py, price_match.py, automation/tasks/ZIP-TASK-01/03/10).

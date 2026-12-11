@@ -60,3 +60,7 @@
 - D-018 kaydedildi; D-002 (zamanlı görevler) GEÇERSİZ. Görev tanımları automation/tasks/ (ortak kurallar, ZIP-TASK-01…10, RUN_ORDER).
 - 4 zamanlı görev kuruldu ve doğrulandı (memory/SCHEDULED_TASKS_REGISTRY.md). Kayıt/log dosyaları oluşturuldu; müşteri verisi private/ (gitignore).
 - Açık engeller: Q-36, Q-41…Q-44.
+
+## 2026-12-11 — Python kurulumu + D-019 (ZIP-00/ZIP-07)
+- Python 3.12.8 (embeddable) + pip + Pillow/openpyxl/pillow-heif kuruldu; kullanıcı PATH, PYTHONUTF8=1. sheet_scan --download çalıştı (7 aday doğrulandı).
+- D-019: Etsy fiyatı TL = Y × 2 × güncel kur (fx_rate.py yeni, price_match.py TL sütunu); müşteri iletişimi taslak; kampanya %40–45. Q-36/41/42/44 kapandı, Q-43 kısmen, Q-45 (ffmpeg) açıldı.
