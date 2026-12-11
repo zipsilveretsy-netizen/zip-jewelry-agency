@@ -72,3 +72,4 @@
 - Ders: Kolye şablonu kopyalanınca Pendant width/height attribute'ları da kopyalanıyor → her kolyede ölçü attribute'u Sheet'e göre yeniden yazılmalı.
 - A-003: 5 deneme ilanı yayınlandı (Active), ücret 1,00 USD Samet onaylı. Sheet sarı işaretleme bekliyor (yetki yok).
 - D-020: 5 ürün Sheet'te sarıya boyandı (satır 66–75). Fiyat farkı bulundu → A-004 (onay bekliyor).
+- A-004 uygulandı: 4 ilanda gümüş 21.050,33 TL (doğrulandı). Etsy kilidi bırakıldı.

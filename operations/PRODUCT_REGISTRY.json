@@ -1880,7 +1880,7 @@
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637860772",
         "state": "active",
         "price_try": {
-          "925 Sterling Silver": "21051.35",
+          "925 Sterling Silver": "21050.33",
           "Micro Gold Plated": "25767.70"
         },
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
@@ -1892,11 +1892,7 @@
         "publish_fee_usd": 0.2,
         "auto_renew": true,
         "approval": "A-003",
-        "price_try_correct": {
-          "925 Sterling Silver": "21050.33",
-          "Micro Gold Plated": "25767.70"
-        },
-        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
+        "price_issue": "ÇÖZÜLDÜ 2026-12-11 (A-004): gümüş 21051.35 → 21050.33 TL, Listings'te doğrulandı"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -1934,6 +1930,10 @@
         {
           "at": "2026-12-11T18:35:51+03:00",
           "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
+        },
+        {
+          "at": "2026-12-11T18:48:50+03:00",
+          "event": "A-004: gümüş fiyatı 21050.33 TL'ye düzeltildi, doğrulandı"
         }
       ],
       "price_etsy_usd": {
@@ -2086,7 +2086,7 @@
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637866971",
         "state": "active",
         "price_try": {
-          "925 Sterling Silver": "21051.35",
+          "925 Sterling Silver": "21050.33",
           "Micro Gold Plated": "25767.70"
         },
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
@@ -2098,11 +2098,7 @@
         "publish_fee_usd": 0.2,
         "auto_renew": true,
         "approval": "A-003",
-        "price_try_correct": {
-          "925 Sterling Silver": "21050.33",
-          "Micro Gold Plated": "25767.70"
-        },
-        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
+        "price_issue": "ÇÖZÜLDÜ 2026-12-11 (A-004): gümüş 21051.35 → 21050.33 TL, Listings'te doğrulandı"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2128,6 +2124,10 @@
         {
           "at": "2026-12-11T18:35:51+03:00",
           "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
+        },
+        {
+          "at": "2026-12-11T18:48:50+03:00",
+          "event": "A-004: gümüş fiyatı 21050.33 TL'ye düzeltildi, doğrulandı"
         }
       ],
       "price_etsy_usd": {
@@ -2192,7 +2192,7 @@
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637866390",
         "state": "active",
         "price_try": {
-          "925 Sterling Silver": "21051.35",
+          "925 Sterling Silver": "21050.33",
           "Micro Gold Plated": "25767.70"
         },
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
@@ -2204,11 +2204,7 @@
         "publish_fee_usd": 0.2,
         "auto_renew": true,
         "approval": "A-003",
-        "price_try_correct": {
-          "925 Sterling Silver": "21050.33",
-          "Micro Gold Plated": "25767.70"
-        },
-        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
+        "price_issue": "ÇÖZÜLDÜ 2026-12-11 (A-004): gümüş 21051.35 → 21050.33 TL, Listings'te doğrulandı"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2234,6 +2230,10 @@
         {
           "at": "2026-12-11T18:35:51+03:00",
           "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
+        },
+        {
+          "at": "2026-12-11T18:48:50+03:00",
+          "event": "A-004: gümüş fiyatı 21050.33 TL'ye düzeltildi, doğrulandı"
         }
       ],
       "price_etsy_usd": {
@@ -2297,7 +2297,7 @@
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4637867784",
         "state": "active",
         "price_try": {
-          "925 Sterling Silver": "21051.35",
+          "925 Sterling Silver": "21050.33",
           "Micro Gold Plated": "25767.70"
         },
         "fx": "51.098 USD/TRY (ECB, 2026-12-10)",
@@ -2309,11 +2309,7 @@
         "publish_fee_usd": 0.2,
         "auto_renew": true,
         "approval": "A-003",
-        "price_try_correct": {
-          "925 Sterling Silver": "21050.33",
-          "Micro Gold Plated": "25767.70"
-        },
-        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
+        "price_issue": "ÇÖZÜLDÜ 2026-12-11 (A-004): gümüş 21051.35 → 21050.33 TL, Listings'te doğrulandı"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2339,6 +2335,10 @@
         {
           "at": "2026-12-11T18:35:51+03:00",
           "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
+        },
+        {
+          "at": "2026-12-11T18:48:50+03:00",
+          "event": "A-004: gümüş fiyatı 21050.33 TL'ye düzeltildi, doğrulandı"
         }
       ],
       "price_etsy_usd": {
