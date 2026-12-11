@@ -82,3 +82,4 @@
 - D-024: %50 hediye kuponu satışla birlikte de devam (Samet riski kabul etti); Q-48 kapandı.
 - D-025: CZ beyanı açıklamada, başlıkta değil; Q-47 kapandı; A-008 (Dragon açıklaması) yarın sabah.
 - D-026: Pinterest açıldı; 4 pano; 46 görsel + 3 video pin CSV ile zamanlandı (2026-12-11 21:20 → 05:50 TSİ). ZIP-TASK-11 her gün 23:00 (yeni ürünler + gecede ≤5 video geri doldurma). Not: Etsy'den 46 ilanın video adresini tek seferde toplama, izin sisteminde engellendi; geri doldurma gecelik küçük partilere bölündü.
+- 2026-12-11 — İlk sipariş alındı (Gold Plated Saint Michael Ring). Teşekkür taslağı private/customer'da hazır; MANUEL GÖNDERİM (ZIP-TASK-07).
