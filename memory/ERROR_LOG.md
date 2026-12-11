@@ -9,3 +9,6 @@
 
 ## 2026-12-11 — Eski Y değeriyle fiyat (ZIP-07)
 price_match.py fiyatı PRODUCT_REGISTRY'deki price_suggested_usd'den aldı (205,99); Sheet'in güncel Y'si 205,98. 4 canlı ilanda gümüş fiyatı +1,02 TL. Önlem: fiyat girmeden hemen önce sheet_scan --download ile taze Y okunacak ve price_match bu snapshot'ı kullanacak (IMPROVEMENT_BACKLOG). Düzeltme A-004.
+
+## 2026-12-11 — Şablon attribute kalıntısı + teyitsiz taş beyanı (ZIP-06 / TASK-01 test5)
+ZIP-TASK-02 QC (yayından sonra): 5/5 ilanda Stone source=Natural; 2 kolyede Shape=Cross, Style=Minimalist, Occasion=Anniversary, Holiday=Valentine's Day; Dragon'da 'red zircon stone' + Natural teyitsiz. Etki: canlı ilanlarda yanlış attribute (satış yok). Önlem: IB-004/IB-005; düzeltme A-005 (onay bekliyor). Durum: AÇIK

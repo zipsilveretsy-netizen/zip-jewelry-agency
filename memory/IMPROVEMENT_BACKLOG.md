@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+- IB-004 · TASK-01: şablon kopyasından sonra 'Show all attributes' tam listesi kaydedilsin; ürüne göre beyaz liste (Primary color, Materials, ölçüler); Stone source / Shape / Style / Occasion / Holiday / Recipient varsayılan BOŞ, taşlı üründe yalnız teyitli taş. QC'de aynı liste karşılaştırılır. (ZIP-TASK-02 2026-12-11)
+- IB-005 · listing_validator.py: taş/materyal kelimeleri (zircon, cubic zirconia, natural, gemstone) için 'kaynak teyidi var mı' kontrolü (product.json'da stone_verified alanı).
+
 - IB-001 · Python'u Samet PC'ye kur (hat betikleri için zorunlu) — etki yüksek, risk düşük, maliyet 0 · Q-42
 - IB-002 · Yeni draft QC'sine 'gerçek altın attribute yok' kontrolünü ekle (A-002 dersi) — ZIP-05 K-listesi
 - price_match.py: registry yerine o günün Sheet snapshot'ından Y okusun; eski Y ile fark varsa DUR (2026-12-11 hatası).

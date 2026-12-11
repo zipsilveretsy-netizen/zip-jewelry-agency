@@ -9,3 +9,5 @@
 | 2026-12-10 | (Referans PDF) Kopyalanan şablon ilanda eski ürünün etiketleri ve özel alanları (ör. Holiday) kalıyor → her taslakta temizlik. | PlushNestCraft | ZIP-06, K28 |
 | 2026-12-10 | (Referans PDF) Satan canlı ilanları yeniden yazmak satışı %34 düşürdü → satan ilana dokunulmaz. | PlushNestCraft | ZIP-11, ETSY_SPEED_RULES #12 |
 | 2026-12-10 | (Referans PDF) Önceki ürüne ait görseller yeni ilana karışabiliyor → görsel seti temas sayfasında topluca kontrol. | PlushNestCraft | ZIP-05 K28/K29 |
+| 2026-12-11 | Şablon kopyalamada attribute kalıntısı tekrarladı (Stone source=Natural 5/5, kolyede Shape=Cross/Minimalist/Anniversary/Valentine's Day). TASK-01 doğrulaması başlık/etiket/fiyata baktı, attribute'lara bakmadı. | ZIP-TASK-02 QC | IB-004, ZIP-06 |
+| 2026-12-11 | QC atlanıp yayınlanan partide kritik doğruluk bulgusu çıktı (Dragon taş beyanı) → yayından önce QC şart. | ZIP-TASK-02 QC | D-018 ZIP-TASK-02 |

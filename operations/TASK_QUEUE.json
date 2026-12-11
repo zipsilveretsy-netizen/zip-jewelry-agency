@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -80,6 +80,35 @@
       "status": "READY",
       "blocked_by": [],
       "note": "D-003 ile fiyat kuralı belirlendi: 411.98 / 504.28"
+    },
+    {
+      "task_id": "T-0005",
+      "product_slug": "ejderhasi-gumus-yuzuk, mucizevi-madalyon, ortulu-vestal-kolye, valkyrie-yuzuk, saintmark-aslani-yuzugu",
+      "stage": "REVISION (QC sonrası, canlı)",
+      "department": "ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": true,
+      "approval_id": "A-005",
+      "status": "WAITING_APPROVAL",
+      "blocked_by": [
+        "A-005 Samet onayı",
+        "Q-46 taş türü (yalnız Dragon metni için)"
+      ],
+      "handoff": {
+        "completed": [
+          "ZIP-TASK-02 QC 2026-12-11 (ort. 88,6; 1 kritik)"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-11/ZIP-TASK-02.md",
+          "products/*/08_QUALITY_CONTROL/QC_TASK02_2026-12-11.md"
+        ],
+        "missing": [
+          "Samet onayı",
+          "firma taş teyidi"
+        ]
+      }
     }
   ]
 }
