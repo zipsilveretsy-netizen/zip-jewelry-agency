@@ -158,3 +158,6 @@ Kurallar: Sadece Samet'in onayladığı kararlar girer. Eski karar silinmez; ge�
   3. **Kampanya oranı (Q-44):** "%40 %45 arası yapabilirsin". Kampanya önerileri %40–%45 aralığında olur.
 - Açık kalan: Q-43 kupon geçerlilik süresi. Hediye kuponu oranı V2.0'da %50, bu cevapta %40–45 geçiyor → netleştirilecek.
 - Uygulama durumu: UYGULANDI (fx_rate.py, price_match.py, automation/tasks/ZIP-TASK-01/03/10).
+
+## D-020 — 2026-12-11 — Sheet sarı işaretleme yetkisi
+Samet: "Evet, yetki veriyorum" (yayınlanan 5 ürün için). Kapsam: Etsy'de yayını doğrulanmış ürünün Sheet satırlarının (A–Z) yalnız arka plan rengini sarı (#FFFF00) yapmak. Değer, formül, maliyet değişmez (Kural 7). İlk uygulama: satır 66–75 (Valkyrie, Saint Mark, Ejderha, Mucizevi, Vestal). Sonraki ürünler için kalıcı mı olduğu Samet'e soruldu.

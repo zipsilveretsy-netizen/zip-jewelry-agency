@@ -71,3 +71,4 @@
 - 5 Etsy Draft (yayın yok): 4637860772 Valkyrie, 4637865285 Saint Mark, 4637866971 Ejderha, 4637866390 Mucizevi, 4637867784 Vestal. Rapor: reports/daily/2026-12-11/ZIP-TASK-01_test5.md
 - Ders: Kolye şablonu kopyalanınca Pendant width/height attribute'ları da kopyalanıyor → her kolyede ölçü attribute'u Sheet'e göre yeniden yazılmalı.
 - A-003: 5 deneme ilanı yayınlandı (Active), ücret 1,00 USD Samet onaylı. Sheet sarı işaretleme bekliyor (yetki yok).
+- D-020: 5 ürün Sheet'te sarıya boyandı (satır 66–75). Fiyat farkı bulundu → A-004 (onay bekliyor).

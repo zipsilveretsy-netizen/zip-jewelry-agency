@@ -1839,7 +1839,7 @@
         66,
         67
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Valkyrie Yüzük-925",
         "Mikro Altın Kaplama": "Valkyrie Yüzük-GOLD"
@@ -1857,7 +1857,7 @@
         "weight_g": true
       },
       "price_suggested_usd": {
-        "925_silver": 205.99,
+        "925_silver": 205.98,
         "micro_gold_plated": 252.14
       },
       "drive": {
@@ -1891,9 +1891,14 @@
         "public_url": "https://www.etsy.com/listing/4637860772",
         "publish_fee_usd": 0.2,
         "auto_renew": true,
-        "approval": "A-003"
+        "approval": "A-003",
+        "price_try_correct": {
+          "925 Sterling Silver": "21050.33",
+          "Micro Gold Plated": "25767.70"
+        },
+        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -1921,6 +1926,14 @@
         {
           "at": "2026-12-11T18:33:19+03:00",
           "event": "PUBLISHED 4637860772 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "Sheet satırları sarıya boyandı (A–Z, yalnız arka plan rengi; Samet yetkisi D-020)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
         }
       ],
       "price_etsy_usd": {
@@ -1940,7 +1953,7 @@
         68,
         69
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Saint Mark Aslanı Yüzük-925",
         "Mikro Altın Kaplama": "Saint Mark Aslanı Yüzük-GOLD"
@@ -1993,7 +2006,7 @@
         "auto_renew": true,
         "approval": "A-003"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2009,6 +2022,10 @@
         {
           "at": "2026-12-11T18:33:19+03:00",
           "event": "PUBLISHED 4637865285 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "Sheet satırları sarıya boyandı (A–Z, yalnız arka plan rengi; Samet yetkisi D-020)"
         }
       ],
       "price_etsy_usd": {
@@ -2028,7 +2045,7 @@
         70,
         71
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Ejderha Yüzüğü-925",
         "Mikro Altın Kaplama": "Ejderha Yüzüğü-GOLD"
@@ -2046,7 +2063,7 @@
         "weight_g": true
       },
       "price_suggested_usd": {
-        "925_silver": 205.99,
+        "925_silver": 205.98,
         "micro_gold_plated": 252.14
       },
       "drive": {
@@ -2080,9 +2097,14 @@
         "public_url": "https://www.etsy.com/listing/4637866971",
         "publish_fee_usd": 0.2,
         "auto_renew": true,
-        "approval": "A-003"
+        "approval": "A-003",
+        "price_try_correct": {
+          "925 Sterling Silver": "21050.33",
+          "Micro Gold Plated": "25767.70"
+        },
+        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2098,6 +2120,14 @@
         {
           "at": "2026-12-11T18:33:19+03:00",
           "event": "PUBLISHED 4637866971 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "Sheet satırları sarıya boyandı (A–Z, yalnız arka plan rengi; Samet yetkisi D-020)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
         }
       ],
       "price_etsy_usd": {
@@ -2117,7 +2147,7 @@
         72,
         73
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Mucizevi Madalyon-925",
         "Mikro Altın Kaplama": "Mucizevi Madalyon-GOLD"
@@ -2135,7 +2165,7 @@
         "weight_g": true
       },
       "price_suggested_usd": {
-        "925_silver": 205.99,
+        "925_silver": 205.98,
         "micro_gold_plated": 252.14
       },
       "drive": {
@@ -2173,9 +2203,14 @@
         "public_url": "https://www.etsy.com/listing/4637866390",
         "publish_fee_usd": 0.2,
         "auto_renew": true,
-        "approval": "A-003"
+        "approval": "A-003",
+        "price_try_correct": {
+          "925 Sterling Silver": "21050.33",
+          "Micro Gold Plated": "25767.70"
+        },
+        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2191,6 +2226,14 @@
         {
           "at": "2026-12-11T18:33:19+03:00",
           "event": "PUBLISHED 4637866390 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "Sheet satırları sarıya boyandı (A–Z, yalnız arka plan rengi; Samet yetkisi D-020)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
         }
       ],
       "price_etsy_usd": {
@@ -2210,7 +2253,7 @@
         74,
         75
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Örtülü Vestal Kolye-925",
         "Mikro Altın Kaplama": "Örtülü Vestal Kolye-gold"
@@ -2228,7 +2271,7 @@
         "weight_g": true
       },
       "price_suggested_usd": {
-        "925_silver": 205.99,
+        "925_silver": 205.98,
         "micro_gold_plated": 252.14
       },
       "drive": {
@@ -2265,9 +2308,14 @@
         "public_url": "https://www.etsy.com/listing/4637867784",
         "publish_fee_usd": 0.2,
         "auto_renew": true,
-        "approval": "A-003"
+        "approval": "A-003",
+        "price_try_correct": {
+          "925 Sterling Silver": "21050.33",
+          "Micro Gold Plated": "25767.70"
+        },
+        "price_issue": "Canlı gümüş fiyatı 21051.35 TL; Sheet Y=205.98 → doğru 21050.33 TL (+1,02 TL fazla). Düzeltme A-004 onayı bekliyor."
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2283,6 +2331,14 @@
         {
           "at": "2026-12-11T18:33:19+03:00",
           "event": "PUBLISHED 4637867784 (A-003); Active listesinde doğrulandı. Sheet sarı işaretleme YAPILMADI (yetki yok)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "Sheet satırları sarıya boyandı (A–Z, yalnız arka plan rengi; Samet yetkisi D-020)"
+        },
+        {
+          "at": "2026-12-11T18:35:51+03:00",
+          "event": "FİYAT FARKI: kayıt Y=205.99 eski, Sheet Y=205.98 (2026-12-11) → A-004"
         }
       ],
       "price_etsy_usd": {
