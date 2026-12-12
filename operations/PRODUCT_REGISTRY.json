@@ -2414,7 +2414,7 @@
         "listing_url": "https://www.etsy.com/listing/4638328062",
         "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": null,
       "history": [
         {
@@ -2447,7 +2447,8 @@
         "micro_gold_plated": 438.34
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
-      "stage": "PUBLISHED_VERIFIED"
+      "stage": "PUBLISHED_VERIFIED",
+      "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
       "id": "ZJ-037",
@@ -2520,7 +2521,7 @@
         "listing_url": "https://www.etsy.com/listing/4638325368",
         "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2559,7 +2560,8 @@
         "micro_gold_plated": 464.72
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
-      "stage": "PUBLISHED_VERIFIED"
+      "stage": "PUBLISHED_VERIFIED",
+      "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
       "id": "ZJ-038",
@@ -2627,7 +2629,7 @@
         "listing_url": "https://www.etsy.com/listing/4638565176",
         "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2668,7 +2670,8 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED"
+      "stage": "PUBLISHED_VERIFIED",
+      "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
       "id": "ZJ-039",
@@ -2736,7 +2739,7 @@
         "listing_url": "https://www.etsy.com/listing/4638568729",
         "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2777,7 +2780,8 @@
         "attempts": 2,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED"
+      "stage": "PUBLISHED_VERIFIED",
+      "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
       "id": "ZJ-040",
@@ -2904,7 +2908,7 @@
         "listing_url": "https://www.etsy.com/listing/4638569443",
         "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2945,7 +2949,8 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED"
+      "stage": "PUBLISHED_VERIFIED",
+      "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
       "id": "ZJ-042",
@@ -3043,7 +3048,8 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "ETSY_DRAFT"
+      "stage": "ETSY_DRAFT",
+      "note_section": "Etsy bileklik bölümü yok; API token shops_w içermiyor. Samet \"Gothic Bracelets\" bölümünü elle açacak, sonra taslağa atanacak."
     },
     {
       "id": "ZJ-043",
@@ -3111,7 +3117,7 @@
         "listing_url": "https://www.etsy.com/listing/4638567262",
         "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "PUBLISHED_VERIFIED",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3152,7 +3158,8 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED"
+      "stage": "PUBLISHED_VERIFIED",
+      "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
       "id": "ZJ-044",

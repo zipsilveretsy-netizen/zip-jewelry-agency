@@ -17,3 +17,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-12 ZIP-TASK-11: Benzersiz başlıklı 30 satırlık CSV hata vermeden kabul edildi; gerçek oluşturma yarın panolardan doğrulanacak.
 - 2026-12-12 · ek p2: 3 referanslı (2 stüdyo + 1 gerçek) ChatGPT kapakları 3/3 ilk denemede KABUL; sıcak ışıklı sahnede gümüş şampanya rengine kayıyor → global doygunluk %80 yeterli.
 - 2026-12-12 · brand/SIZE_GUIDES.json bileklik boyları (18–23 + "+1 cm") D-039 varyantıyla (17–23) uyuşmuyor; bileklik boy kartı güncellenmeden üretilmemeli.
+- 2026-12-12 Etsy API: bölüm (section) oluşturmak shops_w scope ister; mevcut token listings_r listings_w shops_r.
