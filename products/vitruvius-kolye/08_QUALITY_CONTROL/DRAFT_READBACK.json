@@ -1,0 +1,63 @@
+{
+  "listing_id": 4638328062,
+  "read_at": "2026-12-12T06:37:09+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Vitruvian Man Necklace, 925 Sterling Silver Da Vinci Pendant, Renaissance Art Jewelry, Gift for Him",
+  "tags": [
+    "vitruvian man",
+    "da vinci necklace",
+    "vitruvian pendant",
+    "renaissance jewelry",
+    "leonardo da vinci",
+    "mens silver pendant",
+    "art history gift",
+    "sterling silver man",
+    "oxidized pendant",
+    "anatomy necklace",
+    "golden ratio pendant",
+    "symbolic necklace",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 7,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      21050.33
+    ],
+    "Micro Gold Plated": [
+      25767.7
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

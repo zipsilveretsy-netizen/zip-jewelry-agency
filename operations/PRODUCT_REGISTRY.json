@@ -2405,7 +2405,12 @@
         "price_try": {
           "925 Sterling Silver": "19069.49",
           "Micro Gold Plated": "22446.08"
-        }
+        },
+        "draft_id": "4638328062",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638328062",
+        "draft_created_at": "2026-12-12T06:36:23+03:00"
       },
       "status": "WAITING_SOURCE",
       "owner": null,
@@ -2427,7 +2432,8 @@
         "925_silver": 372.4,
         "micro_gold_plated": 438.34
       },
-      "price_rule": "D-003: Y×2, yuvarlama yok"
+      "price_rule": "D-003: Y×2, yuvarlama yok",
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-037",
