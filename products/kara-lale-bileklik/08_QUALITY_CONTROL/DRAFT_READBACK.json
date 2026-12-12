@@ -1,0 +1,58 @@
+{
+  "listing_id": 4638826070,
+  "read_at": "2026-12-12T23:22:19+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Fleur de Lis Bracelet, 925 Sterling Silver Gothic Link Bracelet, Black Tulip Chain Bracelet, Gift",
+  "tags": [
+    "fleur de lis",
+    "fleur de lis jewelry",
+    "gothic bracelet",
+    "link bracelet",
+    "silver link bracelet",
+    "chain bracelet",
+    "mens bracelet",
+    "cross link bracelet",
+    "oxidized bracelet",
+    "sterling bracelet",
+    "statement bracelet",
+    "heraldic jewelry",
+    "gothic jewelry gift"
+  ],
+  "shop_section_id": null,
+  "images": 7,
+  "videos": 1,
+  "variants": 14,
+  "prices": {
+    "925 Sterling Silver": [
+      25147.76
+    ],
+    "Micro Gold Plated": [
+      31226.03
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

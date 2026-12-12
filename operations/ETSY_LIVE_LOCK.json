@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "ZIP-TASK-01 extra p2",
-  "since": "2026-12-12T20:08:20+00:00",
-  "expires": "2026-12-12T22:08:20+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }

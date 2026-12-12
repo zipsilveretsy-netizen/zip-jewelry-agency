@@ -1,0 +1,78 @@
+{
+  "listing_id": 4638824864,
+  "read_at": "2026-12-12T23:20:51+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Twin Dragon Ring with Red Stone, 925 Sterling Silver Gothic Dragon Ring, Fantasy Statement Ring",
+  "tags": [
+    "dragon ring",
+    "twin dragon ring",
+    "gothic dragon ring",
+    "red stone ring",
+    "fantasy ring",
+    "statement ring",
+    "dragon jewelry",
+    "mens dragon ring",
+    "gothic ring",
+    "sterling silver ring",
+    "oxidized ring",
+    "mythology ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 12,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      27849.44
+    ],
+    "Micro Gold Plated": [
+      35615.49
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

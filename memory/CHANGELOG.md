@@ -112,3 +112,4 @@
 - 2026-12-12 23:05 — ZIP-TASK-12 gecelik aktif ilan kapak taraması başlatıldı (02:00, gecede 15 ilan, COVER_AUDIT.json). Samet onayı.
 
 - 2026-12-12 23:30 — D-039 bileklik şablonu (17–23 cm × materyal) etsy_draft.py'ye eklendi; D-040 yeni üründe kapak her zaman ChatGPT mockup.
+- 2026-12-12 23:50 — ZIP-TASK-01 ek p2: 3 Etsy Draft (API, all_ok): Ejderha Taşlı 4638824864, Antik Roma 4638829561, Kara Lale Bileklik 4638826070 (ilk bileklik, D-039). Memento Mori videosuz → atlandı. 6 ilan Active doğrulandı (registry PUBLISHED_VERIFIED; Sheet boyama 06:00'ya).

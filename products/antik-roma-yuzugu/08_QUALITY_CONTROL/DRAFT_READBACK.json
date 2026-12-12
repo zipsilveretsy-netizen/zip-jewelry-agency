@@ -1,0 +1,78 @@
+{
+  "listing_id": 4638829561,
+  "read_at": "2026-12-12T23:21:46+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Ancient Roman Ring, 925 Sterling Silver Classical Figures Band, Roman History Ring, Gift for Him",
+  "tags": [
+    "roman ring",
+    "ancient roman ring",
+    "classical ring",
+    "roman history ring",
+    "toga figures ring",
+    "wide band ring",
+    "history jewelry",
+    "mens band ring",
+    "relief band ring",
+    "sterling silver ring",
+    "oxidized ring",
+    "antique style ring",
+    "history lover gift"
+  ],
+  "shop_section_id": 61339250,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19069.49
+    ],
+    "Micro Gold Plated": [
+      22446.08
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

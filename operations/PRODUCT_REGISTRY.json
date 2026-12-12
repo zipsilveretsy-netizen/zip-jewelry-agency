@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T17:35:00+03:00",
+  "updated": "2026-12-12T23:45:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -2407,12 +2407,14 @@
           "Micro Gold Plated": "22446.08"
         },
         "draft_id": "4638328062",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638328062",
-        "draft_created_at": "2026-12-12T06:36:23+03:00"
+        "draft_created_at": "2026-12-12T06:36:23+03:00",
+        "listing_url": "https://www.etsy.com/listing/4638328062",
+        "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "REVISION",
+      "status": "PUBLISHED_VERIFIED",
       "owner": null,
       "history": [
         {
@@ -2432,6 +2434,12 @@
           "by": "ZIP-TASK-02",
           "status": "REVISION",
           "note": "QC 73/100 KRİTİK FAIL: fiyat şablondan (21050.33/25767.70). Taslak 4638328062. T-0006"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API salt okuma state=active (ek p2 Adım 0). Sheet boyama YAPILMADI — bu koşuda Sheets yazma yasak; 06:00 ZIP-TASK-01 Adım 0 boyar."
         }
       ],
       "price_etsy_usd": {
@@ -2439,7 +2447,7 @@
         "micro_gold_plated": 438.34
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
-      "stage": "ETSY_DRAFT"
+      "stage": "PUBLISHED_VERIFIED"
     },
     {
       "id": "ZJ-037",
@@ -2499,7 +2507,7 @@
         },
         "fx": "51.207 USD/TRY (ECB reference, frankfurter.dev, kaynak 2026-12-11, alındı 2026-12-12T06:12:54+03:00)",
         "draft_id": "4638325368",
-        "state": "inactive",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638325368",
         "draft_created_at": "2026-12-12T06:31:25+03:00",
@@ -2508,9 +2516,11 @@
         "variants_applied": false,
         "attributes_applied": false,
         "draft_issue": "PUT inventory HTTP 409: 'maximum number of supported variations is 2' — kolye şablonu 3 varyasyon (Chain Length × Chain Style × Material & Finish = 20). Taslakta varyant yok, tek fiyat 19745.42 TL; attribute adımı çalışmadı. Yapı değiştirilmedi (VARIATION_LOCK). Q-53.",
-        "replaced_draft_id": "4638321370"
+        "replaced_draft_id": "4638321370",
+        "listing_url": "https://www.etsy.com/listing/4638325368",
+        "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "REVISION",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2536,6 +2546,12 @@
           "by": "ZIP-TASK-02",
           "status": "REVISION",
           "note": "QC 66/100 KRİTİK FAIL: fiyat şablondan (21050.33/25767.70), 04_web AI arka yüz sadakat, eski taslak 4638321370 mükerrer. T-0006"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API salt okuma state=active (ek p2 Adım 0). Sheet boyama YAPILMADI — bu koşuda Sheets yazma yasak; 06:00 ZIP-TASK-01 Adım 0 boyar."
         }
       ],
       "price_etsy_usd": {
@@ -2543,7 +2559,7 @@
         "micro_gold_plated": 464.72
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
-      "stage": "ETSY_DRAFT"
+      "stage": "PUBLISHED_VERIFIED"
     },
     {
       "id": "ZJ-038",
@@ -2595,7 +2611,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
         "draft_id": "4638565176",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638565176",
         "draft_created_at": "2026-12-12T16:41:15+03:00",
@@ -2607,9 +2623,11 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_url": "https://www.etsy.com/listing/4638565176",
+        "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "WAITING_APPROVAL",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2635,6 +2653,12 @@
           "by": "ZIP-TASK-02",
           "status": "WAITING_APPROVAL",
           "note": "QC 94/100, kritik hata yok → READY_FOR_APPROVAL. Samet elle yayınlar (D-021). KONTROL.md"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API salt okuma state=active (ek p2 Adım 0). Sheet boyama YAPILMADI — bu koşuda Sheets yazma yasak; 06:00 ZIP-TASK-01 Adım 0 boyar."
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -2644,7 +2668,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "WAITING_APPROVAL"
+      "stage": "PUBLISHED_VERIFIED"
     },
     {
       "id": "ZJ-039",
@@ -2696,7 +2720,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
         "draft_id": "4638568729",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638568729",
         "draft_created_at": "2026-12-12T16:42:23+03:00",
@@ -2708,9 +2732,11 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_url": "https://www.etsy.com/listing/4638568729",
+        "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "WAITING_APPROVAL",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2736,6 +2762,12 @@
           "by": "ZIP-TASK-02",
           "status": "WAITING_APPROVAL",
           "note": "QC 93/100, kritik hata yok → READY_FOR_APPROVAL. Samet elle yayınlar (D-021). KONTROL.md"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API salt okuma state=active (ek p2 Adım 0). Sheet boyama YAPILMADI — bu koşuda Sheets yazma yasak; 06:00 ZIP-TASK-01 Adım 0 boyar."
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -2745,7 +2777,7 @@
         "attempts": 2,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "WAITING_APPROVAL"
+      "stage": "PUBLISHED_VERIFIED"
     },
     {
       "id": "ZJ-040",
@@ -2856,7 +2888,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
         "draft_id": "4638569443",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638569443",
         "draft_created_at": "2026-12-12T16:43:41+03:00",
@@ -2868,9 +2900,11 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_url": "https://www.etsy.com/listing/4638569443",
+        "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "WAITING_APPROVAL",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2896,6 +2930,12 @@
           "by": "ZIP-TASK-02",
           "status": "WAITING_APPROVAL",
           "note": "QC 92/100, kritik hata yok → READY_FOR_APPROVAL. Samet elle yayınlar (D-021). KONTROL.md"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API salt okuma state=active (ek p2 Adım 0). Sheet boyama YAPILMADI — bu koşuda Sheets yazma yasak; 06:00 ZIP-TASK-01 Adım 0 boyar."
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -2905,7 +2945,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "WAITING_APPROVAL"
+      "stage": "PUBLISHED_VERIFIED"
     },
     {
       "id": "ZJ-042",
@@ -2952,17 +2992,58 @@
         "Satır 89: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
         "Etsy API bileklik şablonu yok (etsy_draft.py yalnız ring/necklace) → Q-56"
       ],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "",
+        "price_try": {
+          "925 Sterling Silver": "25147.76",
+          "Micro Gold Plated": "31226.03"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T23:15:41+03:00)",
+        "draft_id": "4638826070",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638826070",
+        "draft_created_at": "2026-12-12T23:21:54+03:00",
+        "readback_all_ok": true,
+        "images": 7,
+        "video": true,
+        "task12": {
+          "at": "2026-12-12T23:45:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kare kapak rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T23:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p2: kaynak, V4 görsel (01 AI KABUL 1/3), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4638826070 — geri okuma all_ok; ZIP-TASK-12 Tetik A: AI tematik kare kapak 1. sırada, değişiklik yok"
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KARALALE_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-043",
@@ -3014,7 +3095,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
         "draft_id": "4638567262",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638567262",
         "draft_created_at": "2026-12-12T16:44:58+03:00",
@@ -3026,9 +3107,11 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_url": "https://www.etsy.com/listing/4638567262",
+        "active_verified_at": "2026-12-12T23:45:00+03:00"
       },
-      "status": "WAITING_APPROVAL",
+      "status": "PUBLISHED_VERIFIED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3054,6 +3137,12 @@
           "by": "ZIP-TASK-02",
           "status": "WAITING_APPROVAL",
           "note": "QC 93/100, kritik hata yok → READY_FOR_APPROVAL. Samet elle yayınlar (D-021). KONTROL.md"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API salt okuma state=active (ek p2 Adım 0). Sheet boyama YAPILMADI — bu koşuda Sheets yazma yasak; 06:00 ZIP-TASK-01 Adım 0 boyar."
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -3063,7 +3152,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "WAITING_APPROVAL"
+      "stage": "PUBLISHED_VERIFIED"
     },
     {
       "id": "ZJ-044",
@@ -3107,17 +3196,58 @@
         ]
       },
       "data_issues": [],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Gothic Rings",
+        "price_try": {
+          "925 Sterling Silver": "27849.44",
+          "Micro Gold Plated": "35615.49"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T23:15:41+03:00)",
+        "draft_id": "4638824864",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638824864",
+        "draft_created_at": "2026-12-12T23:20:06+03:00",
+        "readback_all_ok": true,
+        "images": 12,
+        "video": true,
+        "task12": {
+          "at": "2026-12-12T23:45:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kare kapak rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T23:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p2: kaynak, V4 görsel (01 AI KABUL 1/3), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4638824864 — geri okuma all_ok; ZIP-TASK-12 Tetik A: AI tematik kare kapak 1. sırada, değişiklik yok"
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/EJDERHA_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-045",
@@ -3161,17 +3291,58 @@
         ]
       },
       "data_issues": [],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Historical Rings",
+        "price_try": {
+          "925 Sterling Silver": "19069.49",
+          "Micro Gold Plated": "22446.08"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T23:15:41+03:00)",
+        "draft_id": "4638829561",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638829561",
+        "draft_created_at": "2026-12-12T23:20:59+03:00",
+        "readback_all_ok": true,
+        "images": 13,
+        "video": true,
+        "task12": {
+          "at": "2026-12-12T23:45:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kare kapak rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T23:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p2: kaynak, V4 görsel (01 AI KABUL 1/3), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-12T23:45:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4638829561 — geri okuma all_ok; ZIP-TASK-12 Tetik A: AI tematik kare kapak 1. sırada, değişiklik yok"
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     }
   ]
 }
