@@ -2,3 +2,6 @@
 
 ## ZIP-TASK-01 (06:12–06:22) — PARTIAL
 KIRMIZI: kolye taslağı varyantsız (API 2-varyasyon sınırı, Q-53). Draft 1 (Mühür 4638321370, REVISION) · WAITING_SOURCE 1 (Vitruvius, ChatGPT kapak reddi) · Sheet'te başka aday yok.
+
+## ZIP-TASK-02 (07:01) — DONE · QC
+KIRMIZI: 2/2 kolye taslağında fiyat şablondan kalma (21.050,33 / 25.767,70 TL). Mühür 66 (FAIL: fiyat, 04_web AI arka yüz sadakat, mükerrer taslak 4638321370) · Vitruvius 73 (FAIL: fiyat) · ort. 69,5 · yayına hazır 0 · T-0006. Rapor: ZIP-TASK-02.md

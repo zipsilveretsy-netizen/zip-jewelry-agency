@@ -29,3 +29,7 @@ Durum: AÇIK
 ## 2026-12-12 — ZIP-TASK-01: kolye taslağı varyantsız kaldı
 - Ne: `etsy_draft.py muhur-kolye` → taslak + 8 görsel + video yüklendi, `PUT /inventory` HTTP 409 "maximum number of supported variations is 2". Kolye şablonu 3 varyasyon. Attribute adımı çalışmadı; `--readback` varyantsız ilanda StopIteration ile çöktü.
 - Ders: D-033 kuru testi yalnız yerel kontrol yapıyordu; API'nin varyasyon sınırı ancak canlı çağrıda görüldü. Kolyeler için akış karar bekliyor (Q-53, A-009).
+## 2026-12-12 — ZIP-TASK-02: kopya taslaklarda yanlış fiyat
+- Ne: 4638325368 (Mühür) ve 4638328062 (Vitruvius) readback fiyatı 21.050,33 / 25.767,70 TL (şablon); beklenen Y×2×kur değerleri farklı. readback checks.prices=false.
+- Ek: Mühür 04_web.jpg (web AI) gerçek arka yüzle doku uyuşmazlığı; eski taslak 4638321370 duruyor.
+- Ders/Önlem: IB-008, IB-009. Düzeltme T-0006 (Samet elle).

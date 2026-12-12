@@ -10,3 +10,5 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - price_match.py: registry yerine o günün Sheet snapshot'ından Y okusun; eski Y ile fark varsa DUR (2026-12-11 hatası).
 - IB-006 · etsy_draft.py: build() aşamasında şablon varyasyon sayısı >2 ise taslak OLUŞTURMADAN dur (Q-53); readback varyantsız ilanda çökmesin.
 - IB-007 · listing_validator.py D-035'e uyarlansın: "24K micro gold plating" / "24K Gold Plated" izinli (etsy_draft.py zaten izinli sayıyor).
+- IB-008 · etsy_draft.py readback: varyant SKU'larını da okusun ve slug SKU'su ile karşılaştırsın; checks.prices=false iken registry/CHANGELOG'da 'dolduruldu' yerine 'FİYAT BEKLİYOR' yazsın (ZIP-TASK-02 2026-12-12).
+- IB-009 · Görsel kapısı: web sitesindeki AI (gemini) görselleri kullanılmadan önce gerçek foto ile doku/çatlak karşılaştırması zorunlu (Mühür 04_web, 2026-12-12).

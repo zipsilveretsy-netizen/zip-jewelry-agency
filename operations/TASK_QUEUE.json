@@ -109,6 +109,38 @@
           "firma taş teyidi"
         ]
       }
+    },
+    {
+      "task_id": "T-0006",
+      "product_slug": "muhur-kolye, vitruvius-kolye",
+      "stage": "REVISION (QC 2026-12-12, taslak)",
+      "department": "ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": null,
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet elle: Etsy editöründe fiyat/SKU (API 409, Q-53)",
+        "Samet elle: eski taslak 4638321370 silme"
+      ],
+      "handoff": {
+        "completed": [
+          "ZIP-TASK-02 QC 2026-12-12 (Mühür 66, Vitruvius 73; kritik FAIL)"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-12/ZIP-TASK-02.md",
+          "products/muhur-kolye/08_QUALITY_CONTROL/KONTROL.md",
+          "products/vitruvius-kolye/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "Fiyat: Mühür 19745.42/23796.92 TL, Vitruvius 19069.49/22446.08 TL (20 varyant)",
+          "SKU kontrolü (Mühür Kolye-925/-gold, Vitruvius Kolye-925/-gold)",
+          "Mühür 04_web.jpg taslaktan kaldırılsın (Design Lock)",
+          "Yeni readback + QC tekrar"
+        ]
+      }
     }
   ]
 }
