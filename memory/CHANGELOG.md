@@ -105,3 +105,4 @@
 - 2026-12-12 (ZIP-00): Vitruvius Kolye — Samet'in Vestal kopyası 4638328062 (draft) `--into` ile dolduruldu: metin/13 tag/bölüm, 7 gerçek görsel (Vestal'ın 11'i silindi), gerçek video, 3 attribute, 20 varyant korundu. Fiyat API 409 → Samet elle girer (19.069,49 / 22.446,08 TL). Eski Mühür taslağı 4638321370 silme: Samet onayladı, API 403 (listings_d izni yok) → Samet Etsy'de elle silecek; izin Q-51 yeniden yetkilendirmesine eklenebilir.
 - 2026-12-12: Tek seferlik ek üretim görevi kuruldu (17:25, 5 ürün, yalnız bugün).
 - 2026-12-12: Ek üretim ikiye bölündü: 4 ürün 16:25, 4 ürün 13.12 00:00.
+- 2026-12-12: D-038 — ZIP-TASK-12 görsel satış denetimi + AI kapak; TASK-01'e 7b adımı; Saint Mark altın AI kapak örneği üretildi (ilana henüz eklenmedi).

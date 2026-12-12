@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-038",
+  "slug": "kirik-tas-dokulu-genis-band-925-ayar-gumus-yuzuk",
+  "name_tr": "Kırık Taş Dokulu Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kirik-tas-dokulu-genis-band-925-ayar-gumus-yuzuk",
+  "sheet_rows": [
+    80,
+    81
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kırık Taş Dokulu Yüzük-925",
+    "Mikro Altın Kaplama": "Kırık Taş Dokulu Yüzük-GOLD"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "15mm",
+    "height_cm": null,
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.98,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": []
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-12T16:35:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -2544,6 +2544,443 @@
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
       "stage": "ETSY_DRAFT"
+    },
+    {
+      "id": "ZJ-038",
+      "slug": "kirik-tas-dokulu-genis-band-925-ayar-gumus-yuzuk",
+      "name_tr": "Kırık Taş Dokulu Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kirik-tas-dokulu-genis-band-925-ayar-gumus-yuzuk",
+      "sheet_rows": [
+        80,
+        81
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kırık Taş Dokulu Yüzük-925",
+        "Mikro Altın Kaplama": "Kırık Taş Dokulu Yüzük-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "15mm",
+        "height_cm": null,
+        "weight_g": "11 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 252.14
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1yp0VqlieHVADic99-J8zhCbz2RmGakPb",
+        "files": [
+          "IMG_3570.HEIC",
+          "IMG_3571.HEIC",
+          "IMG_3572.HEIC",
+          "IMG_3574.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-039",
+      "slug": "ruzgar-ve-cicekler-yuzugu",
+      "name_tr": "Rüzgar ve Çiçekler Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ruzgar-ve-cicekler-yuzugu",
+      "sheet_rows": [
+        82,
+        83
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Rüzgar ve Çiçekler YüzüğÜ-925",
+        "Mikro Altın Kaplama": "Rüzgar ve Çiçekler YüzüğÜ-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8MM",
+        "height_cm": null,
+        "weight_g": "8 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 189.5,
+        "micro_gold_plated": 225.77
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1dJFwAGa4SaeoXVm23VTmEym9YPRyzW_F",
+        "files": [
+          "IMG_3587.HEIC",
+          "IMG_3588.HEIC",
+          "IMG_3589.HEIC",
+          "IMG_3590.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-040",
+      "slug": "memento-mori-skull-bileklik",
+      "name_tr": "Memento Mori Skull Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/memento-mori-skull-bileklik",
+      "sheet_rows": [
+        84,
+        85
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Memento Mori Skull Bileklik-925",
+        "Mikro Altın Kaplama": "Memento Mori Skull Bileklik-GOLD"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": "4mm",
+        "weight_g": "35 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 436.78,
+        "micro_gold_plated": 562.07
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1jkXiLvxsfDZjqBJktqEmYtSZPI8W_AxI",
+        "files": [
+          "IMG_3594.HEIC",
+          "IMG_3595.HEIC",
+          "IMG_3596.HEIC",
+          "IMG_3598.HEIC"
+        ]
+      },
+      "data_issues": [
+        "Satır 84: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+        "Satır 85: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)"
+      ],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-041",
+      "slug": "kasifin-muhru-yuzugu",
+      "name_tr": "Kaşifin Mührü Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kasifin-muhru-yuzugu",
+      "sheet_rows": [
+        86,
+        87
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kaşifin Mührü Yüzüğü-925",
+        "Mikro Altın Kaplama": "Kaşifin Mührü Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "16mm",
+        "height_cm": null,
+        "weight_g": "17 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 248.85,
+        "micro_gold_plated": 308.19
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1xfqUxJws_dY2adYS0EsgNYqkT1SCZNis",
+        "files": [
+          "IMG_3579.HEIC",
+          "IMG_3580.HEIC",
+          "IMG_3581.HEIC",
+          "IMG_3582.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-042",
+      "slug": "kara-lale-bileklik",
+      "name_tr": "Kara Lale Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/kara-lale-bileklik",
+      "sheet_rows": [
+        88,
+        89
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kara Lale Bileklik-925",
+        "Mikro Altın Kaplama": "Kara Lale Bileklik-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9,5mm",
+        "height_cm": "4mm",
+        "weight_g": "16 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 245.55,
+        "micro_gold_plated": 304.9
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1llj_VEi6voSdDiFmgHs7iRV5ArxroBLZ",
+        "files": [
+          "IMG_3591.HEIC",
+          "IMG_3592.HEIC",
+          "IMG_3593.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 88: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+        "Satır 89: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)"
+      ],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-043",
+      "slug": "japon-lotus-kanji-yuzuk",
+      "name_tr": "Japon Lotus & Kanji Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/japon-lotus-kanji-yuzuk",
+      "sheet_rows": [
+        90,
+        91
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Japon Lotus & Kanji Yüzük-925",
+        "Mikro Altın Kaplama": "Japon Lotus & Kanji Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1GlDAUGjI4itdt_mIkQRXeCzcF95xezZh",
+        "files": [
+          "IMG_3583.HEIC",
+          "IMG_3584.HEIC",
+          "IMG_3585.HEIC",
+          "IMG_3586.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-044",
+      "slug": "ejderha-kare-kirmizi-tasli-925-ayar-gumus-dragon-yuzuk",
+      "name_tr": "Ejderha Taşlı Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ejderha-kare-kirmizi-tasli-925-ayar-gumus-dragon-yuzuk",
+      "sheet_rows": [
+        92,
+        93
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Ejderha Taşlı Yüzük-925",
+        "Mikro Altın Kaplama": "Ejderha Taşlı Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "22mm",
+        "height_cm": null,
+        "weight_g": "21 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 271.93,
+        "micro_gold_plated": 347.76
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1Xglch7hT9_3eb2MYwLGrb1olfRAOk0Vg",
+        "files": [
+          "IMG_3599.HEIC",
+          "IMG_3600.HEIC",
+          "IMG_3601.HEIC",
+          "IMG_3602.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-045",
+      "slug": "antik-roma-yuzugu",
+      "name_tr": "Antik Roma Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/antik-roma-yuzugu",
+      "sheet_rows": [
+        94,
+        95
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Antik Roma Yüzüğü-925",
+        "Mikro Altın Kaplama": "Antik Roma Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "7 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 186.2,
+        "micro_gold_plated": 219.17
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1AYLupPyb99-Kbcfyhgh1ovgxd4dFZ6qf",
+        "files": [
+          "IMG_3575.HEIC",
+          "IMG_3576.HEIC",
+          "IMG_3577.HEIC",
+          "IMG_3578.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {},
+      "status": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-12T16:35:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        }
+      ]
     }
   ]
 }

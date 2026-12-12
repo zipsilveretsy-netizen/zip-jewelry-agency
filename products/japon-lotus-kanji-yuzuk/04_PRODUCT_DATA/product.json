@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-043",
+  "slug": "japon-lotus-kanji-yuzuk",
+  "name_tr": "Japon Lotus & Kanji Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/japon-lotus-kanji-yuzuk",
+  "sheet_rows": [
+    90,
+    91
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Japon Lotus & Kanji Yüzük-925",
+    "Mikro Altın Kaplama": "Japon Lotus & Kanji Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "10mm",
+    "height_cm": null,
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.8,
+    "micro_gold_plated": 232.36
+  },
+  "data_issues": []
+}

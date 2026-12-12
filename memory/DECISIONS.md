@@ -271,3 +271,11 @@ Samet: "apiyi bağladık eğer yormayacaksa diğer görevleri de aktif edebilirs
 - AÇILAMAYANLAR (Etsy API desteklemiyor): müşteri mesajları (TASK-05), kampanya/indirim (TASK-03), kupon (TASK-10), ziyaret/trafik istatistiği. Bunlar Samet'te kalır; Chrome ile otomasyon yok (D-028).
 - Siparişler (TASK-07 teşekkür taslağı, TASK-08 kargo takibi, TASK-09 memnuniyet taslağı, kâr tablosu satırı) API'de var ama `transactions_r` izni gerekir → Samet bir kez yeniden "Allow" verince açılabilir (Q-51).
 - "Her şeye onay ver": Claude uygulama izin kartlarını Samet adına onaylayamaz; yayın ve canlı Etsy değişiklikleri D-021 gereği yine Samet'te.
+
+## D-038 — 2026-12-12 — Görsel satış denetimi + AI kapak 1. sırada (ZIP-TASK-12)
+Samet: "her ürün girişi yaptıktan sonra site görsellerini tara, bu görseldeki ürünlere göre rakiplere bak ve bu görseller satış yapmaz ise yapay zekâ kullanarak profesyonel görsel oluştur ve ürüne ekle, ilk başa gelsin, bu önemli, bugün itibaren bunu koy; sitede yer alan tüm görselleri de tara, ben ürünleri aktif ettim dediğimde tara … profesyonel olmalı."
+- Yeni kural: Tetik A — her taslak girişinden sonra; Tetik B — Samet "aktif ettim" dediğinde tüm Active ilanlar. Rakip taraması yalnız Etsy API (Chrome'da Etsy yok, D-028). Kapak <8/10 → ChatGPT AI kapak (D-022 sadakat bariyerleri, en fazla 3 deneme) → API ile rank 1; hiçbir görsel silinmez.
+- Kural 6 istisnası (kalıcı, Samet onayı): canlı ilanda yalnız kapak görseli ekleme/1. sıraya alma; günde ≤15 ilan, ilan arası ≥60 sn.
+- Onaylı stil örneği: Saint Mark altın kaplama AI kapak v1 (Samet'e gösterildi 2026-12-12).
+- Etkilenen: automation/tasks/ZIP-TASK-12.md (yeni), ZIP-TASK-01 adım 7b, CLAUDE.md §4.6.
+- Uygulama durumu: UYGULANDI.

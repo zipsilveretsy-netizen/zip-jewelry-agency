@@ -1,0 +1,15 @@
+{
+  "name_en": "BROKEN STONE RING",
+  "measures": {
+    "width": {
+      "value": 15,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 11,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

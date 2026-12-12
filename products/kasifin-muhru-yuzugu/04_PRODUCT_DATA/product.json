@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-041",
+  "slug": "kasifin-muhru-yuzugu",
+  "name_tr": "Kaşifin Mührü Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kasifin-muhru-yuzugu",
+  "sheet_rows": [
+    86,
+    87
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kaşifin Mührü Yüzüğü-925",
+    "Mikro Altın Kaplama": "Kaşifin Mührü Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "16mm",
+    "height_cm": null,
+    "weight_g": "17 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 248.85,
+    "micro_gold_plated": 308.19
+  },
+  "data_issues": []
+}
