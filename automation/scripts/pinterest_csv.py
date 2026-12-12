@@ -1,5 +1,6 @@
 """Etsy aktif ilan anlık görüntüsünden Pinterest toplu pin CSV'si üretir.
-Kullanım: python pinterest_csv.py SNAPSHOT.json OUT.csv START_UTC(YYYY-MM-DDTHH:MM) ARALIK_DK [--skip pinned_ids.txt]
+Kullanım: python pinterest_csv.py SNAPSHOT.json OUT.csv START_UTC(YYYY-MM-DDTHH:MM) ARALIK_DK [--skip pinned_ids.txt] [--max 30]
+Öncelik: yeni ürün görsel pinleri, sonra video pinleri (yeni ürünler önce, sonra geri doldurma); --max ile kesilir.
 Görsel pin: her ilan; video pin: anlık görüntüde video URL'si olan ilanlar."""
 import csv, json, re, sys, datetime
 snap, out, start, step = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
@@ -16,14 +17,17 @@ def board(t):
     t = t.lower()
     return next(b for b, rx in BOARDS if re.search(rx, t))
 def short(t, n=100):
-    t = t.replace("24K Gold Plated", "Gold Plated")
     if len(t) <= n: return t
     return t[:n].rsplit(",", 1)[0]
 d = json.load(open(snap, encoding="utf-8"))
+mx = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 30
+new_ids = {x["id"] for x in d if x["id"] not in skip}
+d = sorted(d, key=lambda x: x["id"] not in new_ids)  # yeni ürünlerin videosu geri doldurmadan önce
 t0 = datetime.datetime.strptime(start, "%Y-%m-%dT%H:%M")
 rows, i = [], 0
 for kind in ("image", "video"):
     for x in d:
+        if i >= mx: break
         if x["id"] in skip and kind == "image": continue
         if kind == "video" and not x.get("video"): continue
         if kind == "video" and (x["id"] + ":video") in skip: continue
@@ -40,6 +44,14 @@ for kind in ("image", "video"):
                      "Publish date": (t0 + datetime.timedelta(minutes=step * i)).strftime("%Y-%m-%dT%H:%M:%S"),
                      "Keywords": kw, "_id": x["id"], "_kind": kind})
         i += 1
+seen = set()
+for r in rows:  # Pinterest aynı başlıklı satır içeren dosyayı hiç işlemiyor (2026-12-11 dersi)
+    base, n = r["Title"], 2
+    while r["Title"].lower() in seen:
+        r["Title"] = f"{base} ({n})"; n += 1
+    seen.add(r["Title"].lower())
+if not rows:
+    print("0 pin; yüklenecek yeni pin yok"); sys.exit(0)
 with open(out, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=[k for k in rows[0] if not k.startswith("_")], extrasaction="ignore")
     w.writeheader(); w.writerows(rows)

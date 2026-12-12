@@ -20,3 +20,8 @@ Ders: Oturum sınırı (≤60 sayfa) gün içindeki tüm koşular için TOPLAM s
 Durum: AÇIK
 
 - 2026-12-12: Samet bildirdi — Etsy kısıtı kalktı. D-030 sırası başlıyor (Seller App → OAuth → test taslak). Otomatik Etsy görevleri hâlâ kapalı.
+
+## 2026-12-12 — Pinterest: 46 görsel pin oluşmadı
+- Ne: 11 Aralık toplu CSV'sinde 3 satır "Multiples rows with the same title" hatası verdi; 46 satır hatasız görünse de Pinterest hiçbirini oluşturmadı. Kayıt (`pinned_ids.txt`) 46 ürünü pinlenmiş sanıyordu.
+- Ders: "Upload successful"/hatasız satır = oluşturuldu değildir. Pin yalnız Pinterest'te görülünce kaydedilir. CSV başlıkları betikte benzersizleştirilir.
+- Düzeltme: pinned_ids.txt gerçeğe indirildi; ZIP-TASK-11 doğrulama adımı eklendi (D-036).

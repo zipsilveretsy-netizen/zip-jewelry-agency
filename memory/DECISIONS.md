@@ -257,3 +257,10 @@ Samet: "micro altın kaplama bunlar ama isterlerse gerçek altından da yapıyor
 Samet: "24 ayar". Kaplama 24K altındır.
 - "24K micro gold plating over 925 sterling silver" / "24K Gold Plated" ifadeleri **doğrulanmış bilgi** olarak kullanılabilir (yalnız kaplama için; ürün asla "24K gold" / "solid gold" diye sunulmaz).
 - Etsy varyant adı değişmez: "Micro Gold Plated" (varyant kilidi). Athena başlığı olduğu gibi kalır. Q-50 kapandı.
+
+## D-036 — 2026-12-12 — Pinterest görevi Etsy API ile yeniden açıldı
+Samet: "evet olur" (Pinterest görevini Etsy API'ye bağla, yeniden aç, mevcut pinleri kontrol et).
+- ZIP-TASK-11 Etsy verisini yalnız resmi API ile okur (`automation/scripts/pinterest_snapshot.py`); Etsy'ye Chrome ile girilmez. Chrome yalnız Pinterest için.
+- Günlük en fazla 30 pin, 10 dk arayla; önce görsel pini olmayan ürünler, sonra video pinleri.
+- Bir pin `pinned_ids.txt`'ye ancak Pinterest'te görüldükten sonra (ertesi koşu) yazılır.
+- Zamanlı görev `zip-task-11-pinterest` AÇIK (her gün 23:00). D-028'in Pinterest kısmı bu kararla değişti; gece/gündüz paketleri KAPALI kalır.

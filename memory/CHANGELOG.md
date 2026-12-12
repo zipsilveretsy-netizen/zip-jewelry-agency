@@ -96,3 +96,5 @@
 - 2026-12-12: etsy_draft.py (API taslak aracı) + şablonlar; TASK-01 API'ye geçti; TASK-01/02 açıldı (D-033).
 - 2026-12-12: D-034 — Q-40 kapandı (Gold + Gold plated kalır); Q-50 açıldı (Athena 24K).
 - 2026-12-12: D-035 — kaplama 24 ayar (doğrulandı); Q-50 kapandı.
+
+- 2026-12-12: D-036 — Pinterest görevi Etsy API ile yeniden açıldı; 46 görsel pinin oluşmadığı tespit edildi, kayıt düzeltildi.
