@@ -1,0 +1,9 @@
+{
+  "name_en": "VITRUVIAN MAN NECKLACE",
+  "measures": {
+    "width": {"value": 25, "unit": "mm", "source": "Sheet (sütun E, '25mm')"},
+    "height": {"value": 25, "unit": "mm", "source": "Sheet (sütun F, '25mm')"},
+    "weight": {"value": 7, "unit": "g", "source": "Sheet (sütun G, '7 gram')"}
+  },
+  "omitted": {"site": "Site 30 mm / 10 g diyor — Sheet esas (LISTING_PROMPT §2)"}
+}

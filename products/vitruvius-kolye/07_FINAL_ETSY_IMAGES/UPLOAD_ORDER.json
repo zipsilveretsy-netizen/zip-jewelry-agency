@@ -1,0 +1,85 @@
+{
+  "slug": "vitruvius-kolye",
+  "order": [
+    "01_hero.jpg",
+    "03_real_unedited.jpg",
+    "13_real.jpg",
+    "09_details.jpg",
+    "11_choose_chain.jpg",
+    "12_chain_length.jpg",
+    "20_order_care.jpg"
+  ],
+  "manifest": [
+    [
+      "01",
+      "HERO",
+      "REAL_PHOTO IMG_3350 (yalnız kare kırpma)",
+      "01_hero.jpg",
+      [
+        2000,
+        2000
+      ]
+    ],
+    [
+      "03",
+      "REAL_UNEDITED",
+      "REAL_PHOTO IMG_3350",
+      "03_real_unedited.jpg",
+      [
+        1500,
+        2000
+      ]
+    ],
+    [
+      "13",
+      "EXTRA_REAL",
+      "REAL_VIDEO kare IMG_3351 1 sn",
+      "13_real.jpg",
+      [
+        1125,
+        2000
+      ]
+    ],
+    [
+      "09",
+      "INFO_CARD",
+      "Pillow",
+      "09_details.jpg",
+      [
+        2000,
+        2000
+      ]
+    ],
+    [
+      "11",
+      "INFO_CARD",
+      "Pillow",
+      "11_choose_chain.jpg",
+      [
+        2000,
+        2000
+      ]
+    ],
+    [
+      "12",
+      "INFO_CARD",
+      "Pillow",
+      "12_chain_length.jpg",
+      [
+        2000,
+        2000
+      ]
+    ],
+    [
+      "20",
+      "INFO_CARD",
+      "Pillow",
+      "20_order_care.jpg",
+      [
+        2000,
+        2000
+      ]
+    ]
+  ],
+  "note": "AI görsel yok (ChatGPT reddetti). Web AI render'ları geometri farklı → RED. Tüm ürün görselleri gerçek."
+}
