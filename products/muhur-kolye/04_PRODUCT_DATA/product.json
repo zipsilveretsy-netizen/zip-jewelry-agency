@@ -1,0 +1,37 @@
+{
+  "id": "ZJ-037",
+  "slug": "muhur-kolye",
+  "name_tr": "Mühür Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/muhur-kolye",
+  "sheet_rows": [
+    78,
+    79
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Mühür Kolye-925",
+    "Mikro Altın Kaplama": "Mühür Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "11m",
+    "height_cm": "27mm",
+    "weight_g": "9gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.8,
+    "micro_gold_plated": 232.36
+  },
+  "data_issues": [
+    "Satır 78: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+    "Satır 78: genişlik '11m' — 'm' birimi şüpheli (mm olabilir)",
+    "Satır 79: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+    "Satır 79: genişlik '11m' — 'm' birimi şüpheli (mm olabilir)"
+  ]
+}

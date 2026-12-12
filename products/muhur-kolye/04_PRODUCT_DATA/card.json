@@ -1,0 +1,8 @@
+{
+  "name_en": "SEAL NECKLACE",
+  "measures": {
+    "height": {"value": 27, "unit": "mm", "source": "Sheet (sütun F, '27mm')"},
+    "weight": {"value": 9, "unit": "g", "source": "Sheet (sütun G, '9gram')"}
+  },
+  "omitted": {"width": "Sheet '11m' — birim şüpheli (mm?), doğrulanmadı → ilanda/kartta gösterilmez (Q-52)"}
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Seal Necklace, 925 Sterling Silver Textured Bar Pendant, Stitched Crack Tag Necklace, Gift for Him",
+  "tags": [
+    "seal necklace",
+    "textured bar pendant",
+    "oxidized silver tag",
+    "mens silver necklace",
+    "rustic bar necklace",
+    "stitched pendant",
+    "sterling bar pendant",
+    "minimalist pendant",
+    "hammered silver tag",
+    "symbolic necklace",
+    "brutalist pendant",
+    "silver tag necklace",
+    "gift for him"
+  ],
+  "attributes": {
+    "Primary color": "Silver",
+    "Material": "Sterling silver (Micro Gold Plated as variant)",
+    "Gemstone": "None",
+    "Recipient": "boş bırakıldı — kaynakta alıcı yok (Samet)"
+  },
+  "description": "The Seal Necklace is a narrow 925 sterling silver bar pendant with a rough, hand-textured surface, split by a crack that is held together by four small silver staples. Quiet and raw, it is handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nNot every trace speaks. Some are bound, some are hidden. The Seal is a weight carried by those who do not display their past.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Height: 27 mm\n• Weight: approx. 9 g\n• Design details: rectangular bar with a rough textured front; a horizontal crack bridged by four small wire staples; a faceted, hammered-look back stamped \"ZIP 925\"; small round bail\n• Surface: oxidized antique finish\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that deepens the texture.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nCHAIN LENGTH & STYLE\nAvailable chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) · 55 cm (21.7 in) · 60 cm (23.6 in). Pendant position varies with neck size and body shape.\nChoose your chain: Doc Cable Chain (classic rounded links) or Foxtail Chain (refined woven texture; shown as \"Wheat Chain\" in the chain style menu).\n\nRETURNS & CANCELLATIONS\n\nEach Zip Jewelry piece is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns due to a change of mind or an incorrectly selected chain length, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we provide a chain configuration different from the one ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy's applicable buyer protection policies.\n\nPlease confirm your preferred finish, chain style, and length before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+  "section": "Symbolic Necklaces",
+  "is_ring": false,
+  "api_properties": [],
+  "sources": {
+    "story": "00_SOURCE/website_original_tr.md (site TR metni, çeviri)",
+    "measures": "04_PRODUCT_DATA/product.json (Sheet F 27mm, G 9gram); genişlik '11m' doğrulanmadı → yazılmadı; site '~7 gr' ile çelişki → Sheet esas",
+    "design_details": "Drive gerçek foto IMG_3346 (ön), IMG_3347 (arka, ZIP 925 damgası gerçek)",
+    "returns": "operations/etsy_api/templates/necklace_listing.json (canlı Mucizevi kolye ilanı, birebir)"
+  }
+}

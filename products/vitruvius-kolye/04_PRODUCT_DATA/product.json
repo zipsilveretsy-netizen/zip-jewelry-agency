@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-036",
+  "slug": "vitruvius-kolye",
+  "name_tr": "Vitruvius Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/vitruvius-kolye",
+  "sheet_rows": [
+    76,
+    77
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Vitruvius Kolye-925",
+    "Mikro Altın Kaplama": "Vitruvius Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "25mm",
+    "height_cm": "25mm",
+    "weight_g": "7 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 186.2,
+    "micro_gold_plated": 219.17
+  },
+  "data_issues": [
+    "Satır 76: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
+    "Satır 77: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
+  ]
+}
