@@ -76,7 +76,7 @@ class Client:
 
     def ok(self, method, path, **kw):
         r = self.call(method, path, **kw)
-        if r.status_code not in (200, 201):
+        if r.status_code not in (200, 201, 204):
             raise RuntimeError(f"{method} {path} -> HTTP {r.status_code}: {r.text[:400]}")
         return r.json() if r.text else {}
 
@@ -190,11 +190,11 @@ def readback(c, lid, b):
     pr = c.ok("GET", f"/shops/{SHOP}/listings/{lid}/properties")
     got_prices = {}
     for p in inv["products"]:
-        mat = next(v["values"][0] for v in p["property_values"] if v["property_name"] == "Material & Finish")
+        mat = next((v["values"][0] for v in p["property_values"] if v["property_name"] == "Material & Finish"), None)
         o = p["offerings"][0]["price"]
         got_prices.setdefault(mat, set()).add(round(o["amount"] / o["divisor"], 2))
     checks = {
-        "state_draft": L["state"] == "draft",
+        "state_draft": L["state"] in ("draft", "inactive"),
         "title": L["title"] == b["create"]["title"],
         "tags_13": sorted(L["tags"]) == sorted(b["create"]["tags"].split(",")),
         "section": L["shop_section_id"] == b["create"]["shop_section_id"],
@@ -252,6 +252,84 @@ def create_draft(b):
     return rb
 
 
+def fill_copy(b, lid):
+    """Samet'in Etsy'de 'Copy' ile oluşturduğu kopyayı ürünle doldurur (varyant yapısı kopyadan gelir).
+    Yayın yok: kopya draft/inactive değilse durur."""
+    if b["errors"]:
+        sys.exit("Doldurulmadı, yerel hatalar:\n- " + "\n- ".join(b["errors"]))
+    c = Client()
+    L = c.ok("GET", f"/listings/{lid}?includes=Images,Videos")
+    if L["state"] not in ("draft", "inactive"):
+        sys.exit(f"Kopya ilan {lid} durumu '{L['state']}' — yalnız draft/inactive doldurulur.")
+    if L["shop_id"] != SHOP:
+        sys.exit("Kopya bu mağazaya ait değil.")
+    inv = c.ok("GET", f"/listings/{lid}/inventory")
+    names = sorted(v["property_name"] for v in inv["products"][0]["property_values"]) if inv["products"] else []
+    tnames = sorted(v["property_name"] for v in b["inventory"]["products"][0]["property_values"])
+    if names != tnames or len(inv["products"]) != b["template_variants"]:
+        sys.exit(f"Kopyanın varyant yapısı şablonla aynı değil: {names} / {len(inv['products'])}")
+    dup = duplicate_check(c, b["create"]["title"], None)
+    if dup and str(lid) not in dup:
+        sys.exit(f"Mükerrer: {dup}")
+    upd = {k: b["create"][k] for k in ("title", "description", "tags", "shop_section_id", "taxonomy_id",
+                                         "shipping_profile_id", "return_policy_id", "who_made", "when_made")}
+    c.ok("PATCH", f"/shops/{SHOP}/listings/{lid}", data=upd)
+    print("Metin/tag/bölüm güncellendi")
+    reg, prod = b["reg"], b["prod"]
+    prod.setdefault("etsy", {}).update({"draft_id": str(lid), "state": L["state"], "via": "copy+api",
+                                        "draft_url": f"https://www.etsy.com/your/shops/me/listing-editor/edit/{lid}",
+                                        "draft_created_at": now()})
+    prod["stage"] = "ETSY_DRAFT"
+    jsave(os.path.join(ROOT, "operations", "PRODUCT_REGISTRY.json"), reg)
+    # eski (şablon ürünün) görsel ve videolarını kaldır, yenilerini yükle
+    old_imgs = [i["listing_image_id"] for i in (L.get("images") or [])]
+    for rank, img in enumerate(b["images"], 1):
+        with open(img, "rb") as f:
+            c.ok("POST", f"/shops/{SHOP}/listings/{lid}/images",
+                 files={"image": (os.path.basename(img), f, "image/jpeg")}, data={"rank": rank})
+    for iid in old_imgs:
+        c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/images/{iid}")
+    print("Görseller:", len(b["images"]), "| eski kaldırılan:", len(old_imgs))
+    for v in (L.get("videos") or []):
+        c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/videos/{v['video_id']}")
+    with open(b["video"], "rb") as f:
+        c.ok("POST", f"/shops/{SHOP}/listings/{lid}/videos",
+             files={"video": ("video_etsy.mp4", f, "video/mp4")}, data={"name": "video_etsy.mp4"})
+    print("Video yüklendi")
+    # fiyat: yapı aynen korunur, yalnız offerings fiyatı + SKU değişir
+    products = []
+    for p in inv["products"]:
+        pv = [{k: v[k] for k in ("property_id", "property_name", "value_ids", "values", "scale_id") if v.get(k) is not None}
+              for v in p["property_values"]]
+        mat = next((v["values"][0] for v in pv if v["property_name"] == "Material & Finish"), None)
+        o = p["offerings"][0]
+        products.append({"sku": b["prod"].get("name_tr") or b["slug"], "property_values": pv,
+                         "offerings": [{"price": b["price"].get(mat), "quantity": o["quantity"],
+                                        "is_enabled": o["is_enabled"],
+                                        "readiness_state_id": o.get("readiness_state_id") or b["create"]["readiness_state_id"]}]})
+    body = {"products": products, "price_on_property": inv["price_on_property"],
+            "quantity_on_property": inv["quantity_on_property"], "sku_on_property": inv["sku_on_property"]}
+    r = c.call("PUT", f"/listings/{lid}/inventory", json=body)
+    if r.status_code >= 400:
+        print("FİYAT GİRİLEMEDİ (API", r.status_code, r.text[:200], ") — Samet elle girer:", b["price"])
+    else:
+        print("Fiyatlar:", b["price"])
+    # attribute: şablon ürüne özgü olanları sil, güvenli + ürüne özgü olanları yaz
+    keep = {p["property_id"] for p in b["properties"]}
+    for r0 in c.ok("GET", f"/shops/{SHOP}/listings/{lid}/properties")["results"]:
+        if r0["property_id"] not in keep:
+            c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/properties/{r0['property_id']}")
+    for p in b["properties"]:
+        data = {"value_ids": ",".join(map(str, p["value_ids"])), "values": ",".join(p["values"])}
+        if p.get("scale_id"):
+            data["scale_id"] = p["scale_id"]
+        c.ok("PUT", f"/shops/{SHOP}/listings/{lid}/properties/{p['property_id']}", data=data)
+    print("Attribute:", len(b["properties"]))
+    rb = readback(c, lid, b)
+    print("Geri okuma:", json.dumps(rb["checks"], ensure_ascii=False), "| TAMAM" if rb["all_ok"] else "| SORUN VAR")
+    return rb
+
+
 def main():
     a = sys.argv[1:]
     if not a:
@@ -260,6 +338,9 @@ def main():
         b = build(a[1])
         lid = b["prod"]["etsy"]["draft_id"]
         print(json.dumps(readback(Client(), lid, b)["checks"], ensure_ascii=False))
+        return
+    if a[0] == "--into":  # python etsy_draft.py --into <kopya_listing_id> <slug>
+        fill_copy(build(a[2]), int(a[1]))
         return
     b = build(a[0])
     if "--dry-run" in a:
