@@ -106,3 +106,4 @@
 - 2026-12-12: Tek seferlik ek üretim görevi kuruldu (17:25, 5 ürün, yalnız bugün).
 - 2026-12-12: Ek üretim ikiye bölündü: 4 ürün 16:25, 4 ürün 13.12 00:00.
 - 2026-12-12: D-038 — ZIP-TASK-12 görsel satış denetimi + AI kapak; TASK-01'e 7b adımı; Saint Mark altın AI kapak örneği üretildi (ilana henüz eklenmedi).
+- 2026-12-12: Saint Mark altın kaplama (4638269203) — AI kapak (listing_image_id 9075727393) Samet onayıyla 1. sıraya eklendi; eski kapak 2. sırada, görsel silinmedi (12 görsel). Çift rank-1 sorunu yeniden sıralamayla düzeltildi.
