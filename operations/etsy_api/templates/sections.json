@@ -1,40 +1,40 @@
 {
-  "count": 10,
+  "count": 11,
   "results": [
     {
       "shop_section_id": 61333630,
       "title": "Religious Rings",
       "rank": 1,
       "user_id": 1312582508,
-      "active_listing_count": 13
+      "active_listing_count": 14
     },
     {
       "shop_section_id": 61339250,
       "title": "Historical Rings",
       "rank": 2,
       "user_id": 1312582508,
-      "active_listing_count": 3
+      "active_listing_count": 4
     },
     {
       "shop_section_id": 61388194,
       "title": "Mythology Rings",
       "rank": 3,
       "user_id": 1312582508,
-      "active_listing_count": 9
+      "active_listing_count": 11
     },
     {
       "shop_section_id": 61388624,
       "title": "Statement Rings",
       "rank": 4,
       "user_id": 1312582508,
-      "active_listing_count": 5
+      "active_listing_count": 6
     },
     {
       "shop_section_id": 61542697,
       "title": "Symbolic Rings",
       "rank": 5,
       "user_id": 1312582508,
-      "active_listing_count": 2
+      "active_listing_count": 5
     },
     {
       "shop_section_id": 61558743,
@@ -48,21 +48,21 @@
       "title": "Mythology Necklaces",
       "rank": 7,
       "user_id": 1312582508,
-      "active_listing_count": 3
+      "active_listing_count": 4
     },
     {
       "shop_section_id": 61559495,
       "title": "Symbolic Necklaces",
       "rank": 8,
       "user_id": 1312582508,
-      "active_listing_count": 2
+      "active_listing_count": 4
     },
     {
       "shop_section_id": 61723552,
       "title": "Gothic Rings",
       "rank": 9,
       "user_id": 1312582508,
-      "active_listing_count": 1
+      "active_listing_count": 2
     },
     {
       "shop_section_id": 61755321,
@@ -70,6 +70,13 @@
       "rank": 10,
       "user_id": 1312582508,
       "active_listing_count": 3
+    },
+    {
+      "shop_section_id": 61973228,
+      "title": "Gothic Bracelets",
+      "rank": 11,
+      "user_id": 1312582508,
+      "active_listing_count": 1
     }
   ]
 }

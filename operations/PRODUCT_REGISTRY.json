@@ -3017,9 +3017,12 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kare kapak rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_id": "4638826070",
+        "url": "https://www.etsy.com/listing/4638826070",
+        "published_verified": "2026-12-12T23:42+03:00"
       },
-      "status": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3049,7 +3052,8 @@
         "decision": "KABUL (referansla yan yana)"
       },
       "stage": "ETSY_DRAFT",
-      "note_section": "Etsy bileklik bölümü yok; API token shops_w içermiyor. Samet \"Gothic Bracelets\" bölümünü elle açacak, sonra taslağa atanacak."
+      "sheet_marked": "2026-12-12T23:45+03:00",
+      "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
     },
     {
       "id": "ZJ-043",
@@ -3223,9 +3227,12 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kare kapak rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_id": "4638824864",
+        "url": "https://www.etsy.com/listing/4638824864",
+        "published_verified": "2026-12-12T23:42+03:00"
       },
-      "status": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3254,7 +3261,9 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "ETSY_DRAFT"
+      "stage": "ETSY_DRAFT",
+      "sheet_marked": "2026-12-12T23:45+03:00",
+      "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
     },
     {
       "id": "ZJ-045",
@@ -3318,9 +3327,12 @@
           "trigger": "A",
           "cover_score": "≥8 (AI tematik kare kapak rank 1)",
           "action": "değişiklik yok"
-        }
+        },
+        "listing_id": "4638829561",
+        "url": "https://www.etsy.com/listing/4638829561",
+        "published_verified": "2026-12-12T23:42+03:00"
       },
-      "status": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3349,7 +3361,9 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "ETSY_DRAFT"
+      "stage": "ETSY_DRAFT",
+      "sheet_marked": "2026-12-12T23:45+03:00",
+      "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
     }
   ]
 }
