@@ -23,3 +23,7 @@ Onaylı örnek (stil referansı): Saint Mark altın kaplama → `products/saintm
 
 ## Onaylı örnek prompt (Saint Mark altın kaplama, 2026-12-12, deneme 1/3 KABUL)
 Referanslar: altın render (ilan kapağı), web detay render (a2), gerçek foto. "Create an image. Premium Etsy hero product photograph of the EXACT gold-plated sterling silver signet ring shown in the attached references … warm yellow-gold plated finish of reference 1, dark oxidized recesses kept. Scene: ring upright, 3/4 front, aged dark Venetian marble ledge; blurred Venice golden hour (Doge's Palace arches, San Marco bell tower), warm bokeh, faint candle. Warm light upper left, contact shadow + subtle reflection. Tight macro, ring ~70% of frame, perfectly centered (Etsy 4:5 crop), shallow DOF, photorealistic 1:1." + STRICT PRODUCT FIDELITY (ST. MARK, PAX TIBI MARCE / EVANGELISTA MEVS, kanatlı aslan, kitap, kalkan çerçeve, barok kıvrımlar, omuzda haç; ekleme yok; el/insan/yazı/filigran yok).
+
+
+## Gecelik tarama (2026-12-12, Samet: "Evet, başlat")
+Zamanlı görev `zip-task-12-cover-audit` her gece 02:00 (~02:10): Tetik B'yi gecede en çok 15 aktif ilanla yürütür; ilerleme `operations/COVER_AUDIT.json`, rapor `reports/daily/<tarih>/ZIP-TASK-12-gece.md`. 52 ilan ≈ 4 gece; sonra yalnız yeni aktif ilanları işler.
