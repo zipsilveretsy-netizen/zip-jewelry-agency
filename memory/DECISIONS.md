@@ -264,3 +264,10 @@ Samet: "evet olur" (Pinterest görevini Etsy API'ye bağla, yeniden aç, mevcut 
 - Günlük en fazla 30 pin, 10 dk arayla; önce görsel pini olmayan ürünler, sonra video pinleri.
 - Bir pin `pinned_ids.txt`'ye ancak Pinterest'te görüldükten sonra (ertesi koşu) yazılır.
 - Zamanlı görev `zip-task-11-pinterest` AÇIK (her gün 23:00). D-028'in Pinterest kısmı bu kararla değişti; gece/gündüz paketleri KAPALI kalır.
+
+## D-037 — 2026-12-12 — API ile yapılabilen analiz görevleri açıldı
+Samet: "apiyi bağladık eğer yormayacaksa diğer görevleri de aktif edebilirsin" + "her şeye sen onay ver".
+- Yeni zamanlı görev `zip-api-analytics` (her gün 00:30): ZIP-TASK-04'ün ve Pazar ZIP-TASK-06'nın API ile yapılabilen kısmı. Etsy verisi resmi API ile salt okunur (`etsy_stats_snapshot.py`: ilan görüntülenme/favori, yorumlar); rakip yalnız WebSearch; SEO yalnız öneri.
+- AÇILAMAYANLAR (Etsy API desteklemiyor): müşteri mesajları (TASK-05), kampanya/indirim (TASK-03), kupon (TASK-10), ziyaret/trafik istatistiği. Bunlar Samet'te kalır; Chrome ile otomasyon yok (D-028).
+- Siparişler (TASK-07 teşekkür taslağı, TASK-08 kargo takibi, TASK-09 memnuniyet taslağı, kâr tablosu satırı) API'de var ama `transactions_r` izni gerekir → Samet bir kez yeniden "Allow" verince açılabilir (Q-51).
+- "Her şeye onay ver": Claude uygulama izin kartlarını Samet adına onaylayamaz; yayın ve canlı Etsy değişiklikleri D-021 gereği yine Samet'te.

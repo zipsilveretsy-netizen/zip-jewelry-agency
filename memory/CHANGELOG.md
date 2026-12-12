@@ -98,3 +98,5 @@
 - 2026-12-12: D-035 — kaplama 24 ayar (doğrulandı); Q-50 kapandı.
 
 - 2026-12-12: D-036 — Pinterest görevi Etsy API ile yeniden açıldı; 46 görsel pinin oluşmadığı tespit edildi, kayıt düzeltildi.
+
+- 2026-12-12: D-037 — zip-api-analytics (00:30) açıldı; Q-51 (sipariş izni) eklendi.
