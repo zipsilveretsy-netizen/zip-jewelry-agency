@@ -28,6 +28,8 @@ Registry'de `ETSY_DRAFT` / `READY_FOR_APPROVAL` olan ürünlerin durumunu API il
 
 ## Görsel kalite kapısı (Samet 2026-12-11: "görsellere dikkat et, gerekirse mockup ile yenisi yap, profesyonel olsun")
 - Her set temas sayfasıyla (`contact_sheet.py`) gözle kontrol edilir. Kapak (01) **kare, ürün net, koleksiyona uygun sahne** olmalı. Geniş (16:9) web render veya düz gri stüdyo kapak = **yetersiz**.
+- **D-040 (2026-12-12, Samet): Her yeni üründe 1. görsel (kapak) HER ZAMAN ChatGPT ile sıfırdan üretilmiş profesyonel mockup'tır** — mevcut kapak iyi görünse de atlanmaz. Yöntem aşağıdaki AI_MOCKUP akışı + sadakat kontrolü; kabul edilmezse (3 deneme) ürün WAITING_VISUAL, taslak açılmaz.
+- Bileklikler (D-039): `etsy_draft.py` kategori `bracelet` — Jewelry > Bracelets > Chain & Link (1196), varyant Bracelet Length 17–23 cm × Material & Finish (925 Sterling Silver / Micro Gold Plated), fiyat materyale göre; mağazada bileklik bölümü yok → bölümsüz taslak (listing.json `section` boş). Video yoksa D-023 gereği atla.
 - Yetersizse 01 HERO = AI_MOCKUP (D-022): ChatGPT'ye ≥2 referans (web + gerçek foto) + `AI_MOCKUP_PROMPTS.md` §01 HERO (koleksiyon sahnesi, ürün %75, STRICT PRODUCT FIDELITY) → referansla yan yana + zoom (yazılar birebir) → KABUL/RED, en fazla 3 deneme. Yapıştırma kompozit kullanılmaz (Samet: amatör).
 - Rakip kapak stilleri: `reports/market/COMPETITOR_VISUALS_2026-12-11.md` (elde makro, tematik sahne, dokulu makro, koyu stüdyo).
 - 04/06/07 için gerekirse AI_MOCKUP (`AI_MOCKUP_PROMPTS.md`, ≥2 referans, en fazla 3, referansla yan yana RED/KABUL, 3 deneme).

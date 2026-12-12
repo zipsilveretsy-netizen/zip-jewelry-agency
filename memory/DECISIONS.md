@@ -279,3 +279,13 @@ Samet: "her ürün girişi yaptıktan sonra site görsellerini tara, bu görseld
 - Onaylı stil örneği: Saint Mark altın kaplama AI kapak v1 (Samet'e gösterildi 2026-12-12).
 - Etkilenen: automation/tasks/ZIP-TASK-12.md (yeni), ZIP-TASK-01 adım 7b, CLAUDE.md §4.6.
 - Uygulama durumu: UYGULANDI.
+
+
+## D-039 — 2026-12-12 — Bileklik varyant yapısı
+Samet: "17–23 arası al onlar cm hep materyal yine aynı 925 ayar gümüş ve micro altın kaplama olacak draft ekleme yapabilirsin yarın göreve devam edersin".
+- Tüm bileklikler: Bracelet Length 17, 18, 19, 20, 21, 22, 23 cm × Material & Finish (925 Sterling Silver / Micro Gold Plated). Fiyat materyale göre (D-003). Kategori Jewelry > Bracelets > Chain & Link Bracelets (1196). Şablon: `operations/etsy_api/templates/bracelet_*.json`. Q-56 kapandı.
+- Mağazada bileklik bölümü yok; taslak bölümsüz açılır (bölüm açmak Samet'in kararı).
+
+## D-040 — 2026-12-12 — Yeni üründe kapak her zaman ChatGPT profesyonel mockup
+Samet: "her yeni üretim başta mockup görsel olacak sıfırdan chatgpt ile üret profesyonel olsun bunu unutma".
+- ZIP-TASK-01: her yeni ürünün 1. görseli ChatGPT ile sıfırdan üretilmiş profesyonel mockup (sadakat kontrolü, ≤3 deneme). Design Lock ve ≥1 düzenlenmemiş gerçek foto kuralı aynen geçerli.

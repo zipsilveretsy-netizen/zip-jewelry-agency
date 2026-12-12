@@ -33,6 +33,7 @@ T = ea.TIMEOUT
 TEMPLATES = {  # kategori -> şablon dosyaları (2026-12-12 API'den okundu)
     "ring": {"listing": "ring_listing.json", "inventory": "ring_inventory.json"},
     "necklace": {"listing": "necklace_listing.json", "inventory": "necklace_inventory.json"},
+    "bracelet": {"listing": "bracelet_listing.json", "inventory": "bracelet_inventory.json"},  # D-039: 17–23 cm × materyal
 }
 # Şablondan güvenle taşınabilen, ürüne özgü OLMAYAN attribute'lar
 SAFE_PROPS = {"Material multi", "Gold solidity", "Spinner", "Adjustable", "Raw", "Band color"}
@@ -98,7 +99,7 @@ def build(slug):
     up = jload(os.path.join(pdir, "07_FINAL_ETSY_IMAGES", "UPLOAD_ORDER.json"))
     cat = {"medallion": "necklace"}.get(prod.get("category"), prod.get("category"))
     if cat not in TEMPLATES:
-        sys.exit(f"Kategori için API şablonu yok: {cat} (ring/necklace). Ürün WAITING_SOURCE.")
+        sys.exit(f"Kategori için API şablonu yok: {cat} (ring/necklace/bracelet). Ürün WAITING_SOURCE.")
     tl = jload(os.path.join(TPL, TEMPLATES[cat]["listing"]))
     ti = jload(os.path.join(TPL, TEMPLATES[cat]["inventory"]))
     sections = {s["title"]: s["shop_section_id"] for s in jload(os.path.join(TPL, "sections.json"))["results"]}
@@ -115,7 +116,7 @@ def build(slug):
         errs.append(f"başlık {len(title)} > 140")
     if len(tags) != 13 or any(len(t) > 20 for t in tags):
         errs.append("13 tag / ≤20 karakter kuralı bozuk")
-    if lst.get("section") not in sections:
+    if lst.get("section") not in sections and not (cat == "bracelet" and not lst.get("section")):  # bileklik bölümü yok
         errs.append(f"bölüm bulunamadı: {lst.get('section')}")
     imgs = [os.path.join(pdir, "07_FINAL_ETSY_IMAGES", f) for f in up["order"]]
     missing = [i for i in imgs if not os.path.exists(i)]
@@ -158,6 +159,8 @@ def build(slug):
         "tags": ",".join(tags), "should_auto_renew": "true", "is_taxable": "true", "type": "physical",
         "is_supply": "false",
     }
+    if create["shop_section_id"] is None:
+        create.pop("shop_section_id")
     props_tpl = jload(os.path.join(TPL, TEMPLATES[cat]["listing"].replace("listing", "properties")))["results"]
     props = [{"property_id": r["property_id"], "property_name": r["property_name"], "value_ids": r["value_ids"],
               "values": r["values"], "scale_id": r.get("scale_id")} for r in props_tpl if r["property_name"] in SAFE_PROPS]
@@ -198,7 +201,7 @@ def readback(c, lid, b):
         "state_draft": L["state"] in ("draft", "inactive"),
         "title": html.unescape(L["title"]) == b["create"]["title"],  # API başlığı HTML-escape döndürür (&#39;)
         "tags_13": sorted(L["tags"]) == sorted(b["create"]["tags"].split(",")),
-        "section": L["shop_section_id"] == b["create"]["shop_section_id"],
+        "section": L["shop_section_id"] == b["create"].get("shop_section_id"),
         "images": len(L.get("images") or []) == len(b["images"]),
         "video": len(L.get("videos") or []) >= 1,
         "variants": len(inv["products"]) == b["template_variants"],
@@ -274,7 +277,7 @@ def fill_copy(b, lid):
     if dup and str(lid) not in dup and not (old_draft and old_draft in dup):
         sys.exit(f"Mükerrer: {dup}")
     upd = {k: b["create"][k] for k in ("title", "description", "tags", "shop_section_id", "taxonomy_id",
-                                         "shipping_profile_id", "return_policy_id", "who_made", "when_made", "is_supply")}
+                                         "shipping_profile_id", "return_policy_id", "who_made", "when_made", "is_supply") if k in b["create"]}
     c.ok("PATCH", f"/shops/{SHOP}/listings/{lid}", data=upd)
     print("Metin/tag/bölüm güncellendi")
     reg, prod = b["reg"], b["prod"]
@@ -350,7 +353,7 @@ def main():
     if "--dry-run" in a:
         print("HATALAR:", b["errors"] or "yok")
         print("Başlık:", b["create"]["title"])
-        print("Bölüm id:", b["create"]["shop_section_id"], "| taxonomy:", b["create"]["taxonomy_id"])
+        print("Bölüm id:", b["create"].get("shop_section_id"), "| taxonomy:", b["create"]["taxonomy_id"])
         print("Fiyat:", b["price"], "| varyant:", b["n_variants"], "/", b["template_variants"])
         print("Görsel:", len(b["images"]), "| video:", os.path.exists(b["video"]))
         print("Attribute:", [p["property_name"] for p in b["properties"]])
