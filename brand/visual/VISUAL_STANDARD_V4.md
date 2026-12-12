@@ -27,9 +27,10 @@ Temel: V3'ün gerçek piksel koruması + V2'nin gerçek foto slotu + Samet'in ka
 | 10 | THE STORY | SKU_10_STORY.jpg | INFORMATION_CARD (web açıklaması) | — | Yazı YZ'ye yazdırılmaz |
 | 11 | SIZE GUIDE | SKU_11_SIZE_GUIDE.jpg | Yüzük: `info_card.py ring_size` · Kolye: `chain_length` + CHOOSE YOUR CHAIN (tüm kolyeler, D-015) · Bileklik: `bracelet_size` — veri `brand/SIZE_GUIDES.json` (D-014) | — | Yok |
 | 12 | MADE TO ORDER · CARE | SKU_12_ORDER_CARE.jpg | INFORMATION_CARD (üretim + kargo tahmini + bakım) | — | Yok |
-| 13–20 | EK GERÇEK FOTOLAR | SKU_13_RAW.jpg … | Kalan Drive ham fotolar / web görselleri (D-011) | — | Yok |
+| 13–19 | EK GERÇEK FOTOLAR | SKU_13_RAW.jpg … | Kalan Drive ham fotolar / web görselleri (D-011) | — | Yok |
+| **SON** | PACKAGING (D-041) | `brand/reference/PACKAGING_LAST_IMAGE.jpg` | Gerçek ambalaj fotoğrafı (Zip Jewelry çanta, kutular, kart); düzenlenmez | — | **YASAK** — her ilanda zorunlu, hep en sonda |
 
-Sıra kuralı: 01–03 değişmez (arama küçük resmi + güven + Etsy kuralı). Eksik slot atlanır, numaralar kaymaz (dosya adı sabit, Etsy sırası boşluksuz).
+Sıra kuralı: 01–03 değişmez (arama küçük resmi + güven + Etsy kuralı). Ambalaj görseli her zaman son sırada (D-041); bu yüzden ürün görselleri en fazla 19. `etsy_draft.py` bunu otomatik ekler, UPLOAD_ORDER'a yazılmaz. Eksik slot atlanır, numaralar kaymaz (dosya adı sabit, Etsy sırası boşluksuz).
 
 ## Video (Etsy: 3–15 sn, ≤100 MB, ses kaldırılır)
 1. **REAL_VIDEO:** Drive videosu → `video_prepare.py` ile kırpma/ölçek (renk ve şekle dokunmadan).

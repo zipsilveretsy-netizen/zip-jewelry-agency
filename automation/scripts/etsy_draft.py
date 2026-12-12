@@ -119,6 +119,14 @@ def build(slug):
     if lst.get("section") not in sections and not (cat == "bracelet" and not lst.get("section")):  # bileklik bölümü yok
         errs.append(f"bölüm bulunamadı: {lst.get('section')}")
     imgs = [os.path.join(pdir, "07_FINAL_ETSY_IMAGES", f) for f in up["order"]]
+    # D-041: her ilanın SON görseli ambalaj fotoğrafı (çanta + kutular + kart)
+    pack = os.path.join(ROOT, "brand", "reference", "PACKAGING_LAST_IMAGE.jpg")
+    if not os.path.exists(pack):
+        errs.append("ambalaj görseli yok: brand/reference/PACKAGING_LAST_IMAGE.jpg (D-041)")
+    elif len(imgs) >= 20:
+        errs.append("D-041: ambalaj görseli için yer yok (ürün görseli ≤19 olmalı)")
+    else:
+        imgs.append(pack)
     missing = [i for i in imgs if not os.path.exists(i)]
     if missing:
         errs.append(f"eksik görsel: {missing}")

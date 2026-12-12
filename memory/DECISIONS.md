@@ -289,3 +289,9 @@ Samet: "17–23 arası al onlar cm hep materyal yine aynı 925 ayar gümüş ve 
 ## D-040 — 2026-12-12 — Yeni üründe kapak her zaman ChatGPT profesyonel mockup
 Samet: "her yeni üretim başta mockup görsel olacak sıfırdan chatgpt ile üret profesyonel olsun bunu unutma".
 - ZIP-TASK-01: her yeni ürünün 1. görseli ChatGPT ile sıfırdan üretilmiş profesyonel mockup (sadakat kontrolü, ≤3 deneme). Design Lock ve ≥1 düzenlenmemiş gerçek foto kuralı aynen geçerli.
+
+## D-041 — 2026-12-12 — Her ilanın son görseli ambalaj fotoğrafı
+Samet: "her ürün girerken son görsel bunu da ekliyoruz artık unutma" (ambalaj fotoğrafı: Zip Jewelry çanta, bileklik + 2 yüzük kutusu, kartlar).
+- Her yeni Etsy ilanında son görsel `brand/reference/PACKAGING_LAST_IMAGE.jpg` (1600×1200, düzenlenmemiş gerçek foto). `etsy_draft.py` build() otomatik ekler; ürün görselleri en fazla 19.
+- Küçük marka varlığı olduğu için depoda tutulur (medya-depoya-girmez kuralına dar istisna; ürün medyası değil). Samet aksini derse Drive'a taşınır.
+- Kapsam: yeni taslaklar. Mevcut ilanlara/taslaklara geriye dönük ekleme ayrıca onaya tabidir.
