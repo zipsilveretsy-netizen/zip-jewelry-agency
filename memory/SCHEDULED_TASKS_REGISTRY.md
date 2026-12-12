@@ -22,3 +22,4 @@ Mükerrer kontrol: kurulumdan önce zamanlı görev listesi boştu (0 görev) �
 
 ## zip-extra-2026-12-12 — tek seferlik ek üretim (2026-12-12 17:25)
 Samet: "2 saat sonra ürün girişi için check et, ürün linki geldiyse drive 5 adet ürün ekle sadece bugüne özel". Drive linki gelen yeni ürün varsa 5 ürün Etsy Draft (API). Kolyeler yerel hazırlanır, kopya ID beklenir. Çalıştıktan sonra kendiliğinden kapanır. Normal günlük hedef (3–4) değişmedi.
+- GÜNCELLEME 2026-12-12 16:22: Samet "8 ürün eklendi 4 şimdi 4 gece 00:00 da başlasın". zip-extra-2026-12-12 → 1. parti, 4 ürün, 16:25. Yeni: zip-extra-2026-12-13-0000 → 2. parti, 4 ürün, 13.12 00:00 (tek seferlik). İkisi de bitince kapanır; 06:12 normal koşu etkilenmez.
