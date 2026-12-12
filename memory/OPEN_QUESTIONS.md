@@ -76,3 +76,12 @@ Durum: AÇIK / CEVAPLANDI (→ D-xxx) / İPTAL
 
 ## Q-51 — 2026-12-12 — Etsy API'ye sipariş okuma izni (transactions_r)
 Sipariş görevleri (teşekkür taslağı, kargo takibi, memnuniyet taslağı, kâr tablosu) için Etsy API izninin genişletilmesi gerekir. Samet'in bir kez `etsy_api.py auth` ile açılan sayfada "Allow" demesi yeterli. Mesaj gönderimi yine manuel kalır. Durum: AÇIK.
+
+## Q-52 — 2026-12-12 — Mühür Kolye genişliği
+Sheet satır 78–79 genişlik "11m". 11 mm mi? Doğrulanana kadar ilanda/kartta genişlik yok. Firma sahibi teyidi. Durum: AÇIK.
+
+## Q-53 — 2026-12-12 — KIRMIZI: Etsy API kolye varyantları (3 varyasyon)
+Etsy Open API envanteri en fazla 2 varyasyon kabul ediyor (HTTP 409). Kolye şablonu 3 varyasyon (Zincir uzunluğu × Zincir tipi × Materyal). Seçenekler: (a) kolye taslaklarında varyantları Samet elle ekler (API yalnız metin/görsel/video), (b) iki özelliği tek varyasyonda birleştirmek (ör. "Chain: Foxtail 50 cm") — varyant yapısı değişikliği, Samet kararı gerekir, (c) kolyeleri API'ye almamak. Yüzük şablonu (2 varyasyon) etkilenmez. Durum: AÇIK.
+
+## Q-54 — 2026-12-12 — Vitruvius kapağı (ChatGPT reddi)
+ChatGPT, Vitruvius için standart 01 HERO promptunu "fraudulent or scam" gerekçesiyle üretmedi. Reddi aşmak için yeniden yazılmış prompt denenmedi. Seçenekler: Samet ChatGPT'de kendisi dener / gerçek fotoğraf çekimi (kare, koleksiyon sahnesi) / AI kapak şartı bu ürün için kaldırılır. Ayrıca web render'ı gerçek geometriden farklı (oval çerçeve). Durum: AÇIK.

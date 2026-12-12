@@ -2485,9 +2485,19 @@
           "925 Sterling Silver": "19745.42",
           "Micro Gold Plated": "23796.92"
         },
-        "fx": "51.207 USD/TRY (ECB reference, frankfurter.dev, kaynak 2026-12-11, alındı 2026-12-12T06:12:54+03:00)"
+        "fx": "51.207 USD/TRY (ECB reference, frankfurter.dev, kaynak 2026-12-11, alındı 2026-12-12T06:12:54+03:00)",
+        "draft_id": "4638321370",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638321370",
+        "draft_created_at": "2026-12-12T06:20:58+03:00",
+        "images": 8,
+        "video": true,
+        "variants_applied": false,
+        "attributes_applied": false,
+        "draft_issue": "PUT inventory HTTP 409: 'maximum number of supported variations is 2' — kolye şablonu 3 varyasyon (Chain Length × Chain Style × Material & Finish = 20). Taslakta varyant yok, tek fiyat 19745.42 TL; attribute adımı çalışmadı. Yapı değiştirilmedi (VARIATION_LOCK). Q-53."
       },
-      "status": "READY_FOR_DRAFT",
+      "status": "REVISION",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2501,13 +2511,20 @@
           "by": "ZIP-TASK-01",
           "status": "READY_FOR_DRAFT",
           "note": "Kaynak + V4 set (01 AI_MOCKUP KABUL 1/3) + listing + fiyat (D-003/D-019) hazır; genişlik '11m' yazılmadı (Q-52)"
+        },
+        {
+          "at": "2026-12-12T06:22:28+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "REVISION",
+          "note": "Draft 4638321370 oluşturuldu (başlık, 13 tag, açıklama, bölüm, 8 görsel, video). Varyant/attribute API sınırı nedeniyle eksik."
         }
       ],
       "price_etsy_usd": {
         "925_silver": 385.6,
         "micro_gold_plated": 464.72
       },
-      "price_rule": "D-003: Y×2, yuvarlama yok"
+      "price_rule": "D-003: Y×2, yuvarlama yok",
+      "stage": "ETSY_DRAFT"
     }
   ]
 }

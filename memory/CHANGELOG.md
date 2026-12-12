@@ -100,3 +100,4 @@
 - 2026-12-12: D-036 — Pinterest görevi Etsy API ile yeniden açıldı; 46 görsel pinin oluşmadığı tespit edildi, kayıt düzeltildi.
 
 - 2026-12-12: D-037 — zip-api-analytics (00:30) açıldı; Q-51 (sipariş izni) eklendi.
+- 2026-12-12 · ZIP-TASK-01: Mühür Kolye Draft 4638321370 (REVISION: varyantsız, Q-53/A-009); Vitruvius WAITING_SOURCE (Q-54); Q-52.

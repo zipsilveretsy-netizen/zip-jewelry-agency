@@ -8,3 +8,5 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - IB-001 · Python'u Samet PC'ye kur (hat betikleri için zorunlu) — etki yüksek, risk düşük, maliyet 0 · Q-42
 - IB-002 · Yeni draft QC'sine 'gerçek altın attribute yok' kontrolünü ekle (A-002 dersi) — ZIP-05 K-listesi
 - price_match.py: registry yerine o günün Sheet snapshot'ından Y okusun; eski Y ile fark varsa DUR (2026-12-11 hatası).
+- IB-006 · etsy_draft.py: build() aşamasında şablon varyasyon sayısı >2 ise taslak OLUŞTURMADAN dur (Q-53); readback varyantsız ilanda çökmesin.
+- IB-007 · listing_validator.py D-035'e uyarlansın: "24K micro gold plating" / "24K Gold Plated" izinli (etsy_draft.py zaten izinli sayıyor).

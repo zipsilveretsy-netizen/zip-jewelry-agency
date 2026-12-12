@@ -1,0 +1,16 @@
+{
+  "listing_id": "4638321370",
+  "read_at": "2026-12-12T06:22:28+03:00",
+  "state": "draft",
+  "title_ok": true,
+  "tags": 13,
+  "section_id": 61559495,
+  "images": 8,
+  "videos": 1,
+  "variants": 0,
+  "expected_variants": 20,
+  "price": "19745.42 TRY (tek fiyat)",
+  "attributes_applied": false,
+  "all_ok": false,
+  "note": "etsy_draft.py --readback varyantsız ilanda StopIteration ile çöktü; bu okuma Client ile elle yapıldı."
+}

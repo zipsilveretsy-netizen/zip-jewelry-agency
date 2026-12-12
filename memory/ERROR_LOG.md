@@ -25,3 +25,7 @@ Durum: AÇIK
 - Ne: 11 Aralık toplu CSV'sinde 3 satır "Multiples rows with the same title" hatası verdi; 46 satır hatasız görünse de Pinterest hiçbirini oluşturmadı. Kayıt (`pinned_ids.txt`) 46 ürünü pinlenmiş sanıyordu.
 - Ders: "Upload successful"/hatasız satır = oluşturuldu değildir. Pin yalnız Pinterest'te görülünce kaydedilir. CSV başlıkları betikte benzersizleştirilir.
 - Düzeltme: pinned_ids.txt gerçeğe indirildi; ZIP-TASK-11 doğrulama adımı eklendi (D-036).
+
+## 2026-12-12 — ZIP-TASK-01: kolye taslağı varyantsız kaldı
+- Ne: `etsy_draft.py muhur-kolye` → taslak + 8 görsel + video yüklendi, `PUT /inventory` HTTP 409 "maximum number of supported variations is 2". Kolye şablonu 3 varyasyon. Attribute adımı çalışmadı; `--readback` varyantsız ilanda StopIteration ile çöktü.
+- Ders: D-033 kuru testi yalnız yerel kontrol yapıyordu; API'nin varyasyon sınırı ancak canlı çağrıda görüldü. Kolyeler için akış karar bekliyor (Q-53, A-009).
