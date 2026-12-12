@@ -19,3 +19,6 @@ Saat: PC saat dilimi "Turkey Standard Time" = UTC+3 = Europe/Istanbul ✅. Yinel
 Mükerrer kontrol: kurulumdan önce zamanlı görev listesi boştu (0 görev) → mükerrer yok. Eski öneri tablosu `automation/SCHEDULED_TASKS.md` (S01–S11) bu kayıtla değiştirildi.
 | ZIP-TASK-11 | zip-task-11-pinterest | `0 23 * * *` | 2026-12-11 23:00 | Etsy API okuma + Pinterest pin oluşturma (D-026, D-036) | AKTİF 2026-12-12 |
 | ZIP-API-ANALYTICS | zip-api-analytics | `30 0 * * *` | 2026-12-13 00:30 | Etsy API ilan performansı + WebSearch rakip + Pazar SEO önerisi (D-037) | AKTİF 2026-12-12 |
+
+## zip-extra-2026-12-12 — tek seferlik ek üretim (2026-12-12 17:25)
+Samet: "2 saat sonra ürün girişi için check et, ürün linki geldiyse drive 5 adet ürün ekle sadece bugüne özel". Drive linki gelen yeni ürün varsa 5 ürün Etsy Draft (API). Kolyeler yerel hazırlanır, kopya ID beklenir. Çalıştıktan sonra kendiliğinden kapanır. Normal günlük hedef (3–4) değişmedi.
