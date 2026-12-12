@@ -13,3 +13,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-12 · ZIP-TASK-02: Kopya ilanı API ile doldurmak metin/görsel/video/attribute'u değiştirir ama 3 varyasyonlu envanteri (fiyat, SKU) değiştiremez; QC fiyatı readback'ten ayrıca doğrulamalı.
 - 2026-12-12 · Etsy API başlıkları HTML-escape döndürür (`&#39;`); readback karşılaştırması unescape ile yapılmalı (etsy_draft.py düzeltildi).
 - 2026-12-12 · Çok yapraklı çiçek kabartmalarında ChatGPT 5 yapraklı sakura'ya kayıyor; promptta yaprak sayısı + "NOT cherry blossom" + pozu en net referansla eşlemek v2'de çözdü.
+- 2026-12-12 · ZIP-TASK-02 ek p1: yüzük şablonu (2 varyasyon) API ile uçtan uca temiz çıktı — fiyat, varyant, attribute 4/4 doğru; kolyelerdeki fiyat/SKU sorunu yüzüklerde yok. listing_validator yüzüklerde `--ring` bayrağıyla çalıştırılmalı.

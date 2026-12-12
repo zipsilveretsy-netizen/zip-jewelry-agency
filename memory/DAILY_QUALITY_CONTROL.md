@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-12 — ZIP-TASK-02 (parti 2026-12-12-extra-p1, D-028 yerel QC)
+Kontrol 4 · başarılı 4 · revizyon 0 · kritik 0 · ort. 93,0. Kırık Taş 94 · Rüzgar 93 · Lotus 93 · Kaşif 92. Fiyat = Y×2×kur 4/4, 90 varyant, attribute kalıntısı yok, gerçek foto+video 4/4. Notlar: Kaşif başlık API kaçışı (`&#39;`) editörde kontrol, 3 YZ görsel; Lotus Q-55; Rüzgar SKU yazımı (Sheet). Onay A-010…A-013. Rapor: reports/daily/2026-12-12/ZIP-TASK-02-extra-p1.md
+
 ## 2026-12-12 — ZIP-TASK-02 (parti 2026-12-12-0600, D-028 yerel QC)
 Kontrol 2 · başarılı 0 · revizyon 2 · ort. 69,5. Mühür 66 (kritik: fiyat şablondan kalma, 04_web AI arka yüz dokusu gerçekten farklı, eski taslak 4638321370 mükerrer) · Vitruvius 73 (kritik: fiyat). Metin/etiket/attribute/varyant yapısı/görsel sırası doğru. SKU kalıntısı doğrulanamadı. T-0006. Rapor: reports/daily/2026-12-12/ZIP-TASK-02.md
 
