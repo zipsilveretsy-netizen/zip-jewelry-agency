@@ -13,6 +13,7 @@ Kurallar:
 - Ürüne özgü attribute'lar (ölçü, şekil, alıcı, taş…) şablondan KOPYALANMAZ; yalnız listing.json "api_properties" ile verilirse girilir.
 - Mükerrer: aynı başlık veya aynı ürün adlı SKU Active/Draft'ta varsa DUR.
 """
+import html
 import json
 import os
 import sys
@@ -195,7 +196,7 @@ def readback(c, lid, b):
         got_prices.setdefault(mat, set()).add(round(o["amount"] / o["divisor"], 2))
     checks = {
         "state_draft": L["state"] in ("draft", "inactive"),
-        "title": L["title"] == b["create"]["title"],
+        "title": html.unescape(L["title"]) == b["create"]["title"],  # API başlığı HTML-escape döndürür (&#39;)
         "tags_13": sorted(L["tags"]) == sorted(b["create"]["tags"].split(",")),
         "section": L["shop_section_id"] == b["create"]["shop_section_id"],
         "images": len(L.get("images") or []) == len(b["images"]),

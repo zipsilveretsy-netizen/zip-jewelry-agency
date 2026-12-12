@@ -1,0 +1,78 @@
+{
+  "listing_id": "4638569443",
+  "read_at": "2026-12-12T16:46:33+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Explorer&#39;s Seal Ring, 925 Sterling Silver Compass Signet, Baroque Travel Ring, Adventure Gift",
+  "tags": [
+    "compass ring",
+    "explorer ring",
+    "compass signet ring",
+    "travel ring",
+    "nautical ring",
+    "compass rose ring",
+    "adventure ring",
+    "baroque ring",
+    "signet ring",
+    "sterling silver ring",
+    "oxidized ring",
+    "traveler gift",
+    "wanderlust ring"
+  ],
+  "shop_section_id": 61542697,
+  "images": 12,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      25485.72
+    ],
+    "Micro Gold Plated": [
+      31562.97
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

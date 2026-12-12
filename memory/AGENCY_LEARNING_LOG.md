@@ -11,3 +11,5 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-12 · Etsy Open API v3 envanteri en fazla 2 varyasyon kabul eder; 3 varyasyonlu kolye şablonu API ile kurulamaz (Q-53).
 - 2026-12-12 · ChatGPT, "EXACT … Etsy hero … reproduce exactly" kalıbını bazı ürünlerde "fraud/scam" olarak reddedebiliyor (Vitruvius red, Mühür kabul). Red aşılmaya çalışılmaz; Samet'e bildirilir.
 - 2026-12-12 · ZIP-TASK-02: Kopya ilanı API ile doldurmak metin/görsel/video/attribute'u değiştirir ama 3 varyasyonlu envanteri (fiyat, SKU) değiştiremez; QC fiyatı readback'ten ayrıca doğrulamalı.
+- 2026-12-12 · Etsy API başlıkları HTML-escape döndürür (`&#39;`); readback karşılaştırması unescape ile yapılmalı (etsy_draft.py düzeltildi).
+- 2026-12-12 · Çok yapraklı çiçek kabartmalarında ChatGPT 5 yapraklı sakura'ya kayıyor; promptta yaprak sayısı + "NOT cherry blossom" + pozu en net referansla eşlemek v2'de çözdü.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T16:35:00+03:00",
+  "updated": "2026-12-12T17:35:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -2587,17 +2587,58 @@
         ]
       },
       "data_issues": [],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Statement Rings",
+        "price_try": {
+          "925 Sterling Silver": "21095.24",
+          "Micro Gold Plated": "25822.67"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
+        "draft_id": "4638565176",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638565176",
+        "draft_created_at": "2026-12-12T16:41:15+03:00",
+        "images": 13,
+        "video": true,
+        "readback_all_ok": true,
+        "task12": {
+          "at": "2026-12-12T17:35:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T17:10:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kaynak + görsel seti (01 AI KABUL) + video + listing (validator GEÇTİ) + fiyat (price_match GEÇTİ)"
+        },
+        {
+          "at": "2026-12-12T17:35:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Etsy API taslak 4638565176, geri okuma all_ok=True (ek üretim p1). Publish yok."
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KIRIK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-039",
@@ -2641,17 +2682,58 @@
         ]
       },
       "data_issues": [],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Symbolic Rings",
+        "price_try": {
+          "925 Sterling Silver": "19407.45",
+          "Micro Gold Plated": "23122.01"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
+        "draft_id": "4638568729",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638568729",
+        "draft_created_at": "2026-12-12T16:42:23+03:00",
+        "images": 13,
+        "video": true,
+        "readback_all_ok": true,
+        "task12": {
+          "at": "2026-12-12T17:35:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T17:10:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kaynak + görsel seti (01 AI KABUL) + video + listing (validator GEÇTİ) + fiyat (price_match GEÇTİ)"
+        },
+        {
+          "at": "2026-12-12T17:35:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Etsy API taslak 4638568729, geri okuma all_ok=True (ek üretim p1). Publish yok."
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/RUZGAR_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "attempts": 2,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-040",
@@ -2696,7 +2778,9 @@
       },
       "data_issues": [
         "Satır 84: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
-        "Satır 85: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)"
+        "Satır 85: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+        "Etsy API bileklik şablonu yok (etsy_draft.py yalnız ring/necklace) → Q-56",
+        "Drive'da video yok (4 HEIC) — D-023 gerçek video zorunlu"
       ],
       "etsy": {},
       "status": "NEW_PRODUCT",
@@ -2752,17 +2836,58 @@
         ]
       },
       "data_issues": [],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Symbolic Rings",
+        "price_try": {
+          "925 Sterling Silver": "25485.72",
+          "Micro Gold Plated": "31562.97"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
+        "draft_id": "4638569443",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638569443",
+        "draft_created_at": "2026-12-12T16:43:41+03:00",
+        "images": 12,
+        "video": true,
+        "readback_all_ok": true,
+        "task12": {
+          "at": "2026-12-12T17:35:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T17:10:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kaynak + görsel seti (01 AI KABUL) + video + listing (validator GEÇTİ) + fiyat (price_match GEÇTİ)"
+        },
+        {
+          "at": "2026-12-12T17:35:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Etsy API taslak 4638569443, geri okuma all_ok=True (ek üretim p1). Publish yok."
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KASIF_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-042",
@@ -2806,7 +2931,8 @@
       },
       "data_issues": [
         "Satır 88: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
-        "Satır 89: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)"
+        "Satır 89: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+        "Etsy API bileklik şablonu yok (etsy_draft.py yalnız ring/necklace) → Q-56"
       ],
       "etsy": {},
       "status": "NEW_PRODUCT",
@@ -2862,17 +2988,58 @@
         ]
       },
       "data_issues": [],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Symbolic Rings",
+        "price_try": {
+          "925 Sterling Silver": "19745.42",
+          "Micro Gold Plated": "23796.92"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T16:25:43+03:00)",
+        "draft_id": "4638567262",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638567262",
+        "draft_created_at": "2026-12-12T16:44:58+03:00",
+        "images": 13,
+        "video": true,
+        "readback_all_ok": true,
+        "task12": {
+          "at": "2026-12-12T17:35:00+03:00",
+          "trigger": "A",
+          "cover_score": "≥8 (AI tematik kapak zaten rank 1)",
+          "action": "değişiklik yok"
+        }
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-12T17:10:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kaynak + görsel seti (01 AI KABUL) + video + listing (validator GEÇTİ) + fiyat (price_match GEÇTİ)"
+        },
+        {
+          "at": "2026-12-12T17:35:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Etsy API taslak 4638567262, geri okuma all_ok=True (ek üretim p1). Publish yok."
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/LOTUS_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana)"
+      },
+      "stage": "ETSY_DRAFT"
     },
     {
       "id": "ZJ-044",

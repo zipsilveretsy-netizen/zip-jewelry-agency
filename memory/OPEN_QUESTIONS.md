@@ -85,3 +85,9 @@ Etsy Open API envanteri en fazla 2 varyasyon kabul ediyor (HTTP 409). Kolye şab
 
 ## Q-54 — 2026-12-12 — Vitruvius kapağı (ChatGPT reddi)
 ChatGPT, Vitruvius için standart 01 HERO promptunu "fraudulent or scam" gerekçesiyle üretmedi. Reddi aşmak için yeniden yazılmış prompt denenmedi. Seçenekler: Samet ChatGPT'de kendisi dener / gerçek fotoğraf çekimi (kare, koleksiyon sahnesi) / AI kapak şartı bu ürün için kaldırılır. Ayrıca web render'ı gerçek geometriden farklı (oval çerçeve). Durum: AÇIK.
+
+## Q-55 — 2026-12-12 — Japon Lotus & Kanji Yüzük: kanji nerede?
+Site metni "kanji süslemeleri" diyor; incelenen web ve Drive görsellerinde kanji görülmedi (bir yanda düz panel var). Taslak 4638567262'de kanji iddiası yok, başlık "Japanese Lotus Ring". Kanji varsa (ör. iç yüzde/panelde) firma sahibi fotoğrafıyla teyit → başlık/açıklama güncellenir. Durum: AÇIK.
+
+## Q-56 — 2026-12-12 — Bileklikler için Etsy API şablonu yok
+Sheet'e ilk bileklikler geldi (Memento Mori Skull, Kara Lale). `etsy_draft.py` yalnız yüzük/kolye şablonu biliyor; mağazada bileklik ilanı yok → varyant yapısı (bilek ölçüsü × materyal?) uydurulamaz. Seçenek: (a) Samet Etsy'de bir bileklik şablon ilanı/kopyası açar, ajans API ile şablonu okuyup araca ekler, (b) bileklikler elle. Ayrıca Memento Mori'nin Drive klasöründe video yok (D-023). Durum: AÇIK.

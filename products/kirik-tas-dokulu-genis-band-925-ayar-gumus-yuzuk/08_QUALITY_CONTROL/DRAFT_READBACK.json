@@ -1,0 +1,78 @@
+{
+  "listing_id": 4638565176,
+  "read_at": "2026-12-12T16:41:59+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Broken Stone Ring, 925 Sterling Silver Wide Band, Cracked Rock Texture Brutalist Ring for Men",
+  "tags": [
+    "broken stone ring",
+    "cracked rock ring",
+    "brutalist ring",
+    "wide band ring",
+    "textured silver ring",
+    "stone texture ring",
+    "mens silver ring",
+    "oxidized ring",
+    "organic ring",
+    "sterling silver ring",
+    "chunky band ring",
+    "industrial ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21095.24
+    ],
+    "Micro Gold Plated": [
+      25822.67
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -1,0 +1,78 @@
+{
+  "listing_id": 4638567262,
+  "read_at": "2026-12-12T16:45:47+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Japanese Lotus Ring, 925 Sterling Silver Floral Band, Oxidized Lotus Flower Ring",
+  "tags": [
+    "lotus ring",
+    "japanese lotus ring",
+    "lotus flower ring",
+    "floral band ring",
+    "japanese ring",
+    "zen ring",
+    "oxidized band",
+    "flower band ring",
+    "purity symbol ring",
+    "sterling silver ring",
+    "engraved band ring",
+    "spiritual ring",
+    "japanese jewelry"
+  ],
+  "shop_section_id": 61542697,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19745.42
+    ],
+    "Micro Gold Plated": [
+      23796.92
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

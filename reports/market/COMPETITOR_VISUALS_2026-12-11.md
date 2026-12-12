@@ -17,3 +17,6 @@ Ortak: kapakların neredeyse tamamında **video** var; yüzük **yüzü okunur**
 - Bizim kazanan stilimiz zaten var (Medusa tematik sahne, Benedict elde): yeni ürünler bu iki stile hizalanmalı.
 - Fiyat: Zip mitoloji/dinî segmentin üst bandında (10–13k TL, rakipler 5–10k). Görsel kalite bu farkı taşımalı; yorum sayısı 0 → güven görseli (gerçek foto + elde) önemli.
 - Pasted composite (3D render + sahne) amatör duruyor (Samet 2026-12-11) → kullanılmaz.
+
+## 2026-12-12 ek (ZIP-TASK-12 Tetik A, API)
+Brutalist/dokulu band, Japon çiçek bandı, pusula mühür, lotus: rakip kapakların çoğu beyaz/açık gri zemin veya el çekimi, ürün kadrajın ~%30–50'si; tematik sahne az. Koyu, dokulu taş/ahşap sahnede yakın makro kapak farklılaşıyor.

@@ -107,3 +107,4 @@
 - 2026-12-12: Ek üretim ikiye bölündü: 4 ürün 16:25, 4 ürün 13.12 00:00.
 - 2026-12-12: D-038 — ZIP-TASK-12 görsel satış denetimi + AI kapak; TASK-01'e 7b adımı; Saint Mark altın AI kapak örneği üretildi (ilana henüz eklenmedi).
 - 2026-12-12: Saint Mark altın kaplama (4638269203) — AI kapak (listing_image_id 9075727393) Samet onayıyla 1. sıraya eklendi; eski kapak 2. sırada, görsel silinmedi (12 görsel). Çift rank-1 sorunu yeniden sıralamayla düzeltildi.
+- 2026-12-12 (ZIP-00, ek üretim p1): Sheet'e eklenen 8 ürün registry'e girdi (ZJ-038–045). 4 yüzük Etsy Draft (API, all_ok): Kırık Taş 4638565176, Rüzgar ve Çiçekler 4638568729, Kaşifin Mührü 4638569443, Japon Lotus 4638567262. 2 bileklik: API şablonu yok (Q-56). Lotus kanji sorusu Q-55. etsy_draft.py readback: başlık html.unescape.

@@ -1,0 +1,78 @@
+{
+  "listing_id": 4638568729,
+  "read_at": "2026-12-12T16:43:05+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Wind and Flowers Ring, 925 Sterling Silver Japanese Floral Band, Oxidized Nature Ring",
+  "tags": [
+    "wind flowers ring",
+    "japanese ring",
+    "floral band ring",
+    "flower ring",
+    "nature ring",
+    "japanese art ring",
+    "oxidized ring",
+    "silver flower band",
+    "botanical ring",
+    "sterling silver ring",
+    "engraved band ring",
+    "unisex ring",
+    "japanese jewelry"
+  ],
+  "shop_section_id": 61542697,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19407.45
+    ],
+    "Micro Gold Plated": [
+      23122.01
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

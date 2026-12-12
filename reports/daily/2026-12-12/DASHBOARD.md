@@ -5,3 +5,6 @@ KIRMIZI: kolye taslağı varyantsız (API 2-varyasyon sınırı, Q-53). Draft 1 
 
 ## ZIP-TASK-02 (07:01) — DONE · QC
 KIRMIZI: 2/2 kolye taslağında fiyat şablondan kalma (21.050,33 / 25.767,70 TL). Mühür 66 (FAIL: fiyat, 04_web AI arka yüz sadakat, mükerrer taslak 4638321370) · Vitruvius 73 (FAIL: fiyat) · ort. 69,5 · yayına hazır 0 · T-0006. Rapor: ZIP-TASK-02.md
+
+## ZIP-TASK-01 ek p1 (16:25–17:35) — DONE
+Draft 4/4, hepsi all_ok: Kırık Taş 4638565176 · Rüzgar ve Çiçekler 4638568729 · Kaşifin Mührü 4638569443 · Japon Lotus 4638567262. 01 HERO AI (5 deneme, 1 RED). Bileklikler (2) API şablonu yok → Q-56. 2. partiye: Ejderha Taşlı, Antik Roma (+2 bileklik bekliyor). Rapor: ZIP-TASK-01-extra-p1.md
