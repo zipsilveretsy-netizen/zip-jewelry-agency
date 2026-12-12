@@ -1,0 +1,13 @@
+{
+  "listings": {
+    "4612030863": {
+      "title": "Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring",
+      "checked_at": "2026-12-13T02:18:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9030619708",
+      "attempts": 2,
+      "note": "KIRMIZI: v2 kabul, rank 1 OK. Yükleme+overwrite sonrası çift rank-1 kaldı; eski kapağı (8862887155, elde gerçek foto) rank=2 overwrite ile taşıma denemesi HTTP 400 \"inconsistent order\" döndü ve görsel ilandan düştü (GET 404). Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ESKI_KAPAK_r01_8862887155_fullxfull.jpg olarak saklandı; geri ekleme Samet onayına bırakıldı. Görsel sayısı 14 (önce 14+yeni=15 olmalıydı)."
+    }
+  }
+}

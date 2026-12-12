@@ -1,1 +1,2 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-13-gece","start":"2026-12-13T02:10:28+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-13-gece","end":"2026-12-13T02:18:05+03:00","status":"FAILED","processed":1,"remaining_unrecorded":58,"note":"KIRMIZI: 4612030863 eski kapak düştü; A-017"}

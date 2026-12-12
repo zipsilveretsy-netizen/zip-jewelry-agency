@@ -33,3 +33,5 @@ Durum: AÇIK
 - Ne: 4638325368 (Mühür) ve 4638328062 (Vitruvius) readback fiyatı 21.050,33 / 25.767,70 TL (şablon); beklenen Y×2×kur değerleri farklı. readback checks.prices=false.
 - Ek: Mühür 04_web.jpg (web AI) gerçek arka yüzle doku uyuşmazlığı; eski taslak 4638321370 duruyor.
 - Ders/Önlem: IB-008, IB-009. Düzeltme T-0006 (Samet elle).
+
+- 2026-12-13 02:17 · ZIP-TASK-12 gece · 4612030863: Yeni kapak `rank=1` + `listing_image_id=<yeni>&rank=1&overwrite=true` sonrası çift rank-1 sürdü. Görev dışı ek adım `listing_image_id=<eski kapak>&rank=2&overwrite=true` → HTTP 400 "inconsistent order" ve eski kapak (8862887155) ilandan düştü (404). Ders: bu uç noktada eski görseli yeniden sıralamaya çalışma; görev dosyasında olmayan canlı adım atma. Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ altında korundu; A-017.
