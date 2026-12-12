@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-044",
+  "slug": "ejderha-kare-kirmizi-tasli-925-ayar-gumus-dragon-yuzuk",
+  "name_tr": "Ejderha Taşlı Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/ejderha-kare-kirmizi-tasli-925-ayar-gumus-dragon-yuzuk",
+  "sheet_rows": [
+    92,
+    93
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ejderha Taşlı Yüzük-925",
+    "Mikro Altın Kaplama": "Ejderha Taşlı Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "22mm",
+    "height_cm": null,
+    "weight_g": "21 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 271.93,
+    "micro_gold_plated": 347.76
+  },
+  "data_issues": []
+}

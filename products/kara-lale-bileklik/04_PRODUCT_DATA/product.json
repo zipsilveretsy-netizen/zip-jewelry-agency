@@ -1,0 +1,36 @@
+{
+  "id": "ZJ-042",
+  "slug": "kara-lale-bileklik",
+  "name_tr": "Kara Lale Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/kara-lale-bileklik",
+  "sheet_rows": [
+    88,
+    89
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kara Lale Bileklik-925",
+    "Mikro Altın Kaplama": "Kara Lale Bileklik-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9,5mm",
+    "height_cm": "4mm",
+    "weight_g": "16 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 245.55,
+    "micro_gold_plated": 304.9
+  },
+  "data_issues": [
+    "Satır 88: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+    "Satır 89: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+    "Etsy API bileklik şablonu yok (etsy_draft.py yalnız ring/necklace) → Q-56"
+  ]
+}

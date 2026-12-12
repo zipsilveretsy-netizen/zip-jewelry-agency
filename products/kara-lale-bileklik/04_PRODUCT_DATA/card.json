@@ -1,0 +1,15 @@
+{
+  "name_en": "BLACK TULIP BRACELET",
+  "measures": {
+    "width": {
+      "value": 9.5,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 16,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

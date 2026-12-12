@@ -11,3 +11,6 @@ Draft 4/4, hepsi all_ok: Kırık Taş 4638565176 · Rüzgar ve Çiçekler 463856
 
 ## ZIP-TASK-02 ek p1 (18:01) — DONE · QC
 4/4 READY_FOR_APPROVAL, kritik yok · ort. 93,0: Kırık Taş 94 · Rüzgar 93 · Lotus 93 · Kaşif 92. Fiyat/varyant/attribute 4/4 doğru. Yayın onayı A-010…A-013 (Samet elle). Notlar: Kaşif başlık `&#39;` kontrolü, Lotus Q-55. Rapor: ZIP-TASK-02-extra-p1.md
+
+## ZIP-TASK-11 Pinterest
+30 görsel pin yüklendi (zamanlı, doğrulama yarın). Kontrolde panoda 3 video pin.
