@@ -101,3 +101,4 @@
 
 - 2026-12-12: D-037 — zip-api-analytics (00:30) açıldı; Q-51 (sipariş izni) eklendi.
 - 2026-12-12 · ZIP-TASK-01: Mühür Kolye Draft 4638321370 (REVISION: varyantsız, Q-53/A-009); Vitruvius WAITING_SOURCE (Q-54); Q-52.
+- 2026-12-12 (ZIP-00): Q-53 geçici çözüm — Samet Vestal ilanını Etsy'de kopyaladı (4638325368, kopya aktif açıldı; Samet "bu üründen güncelleme yap direkt"). API ile önce inactive'e alındı, sonra `etsy_draft.py --into` ile Mühür Kolye içeriği yazıldı: metin/13 tag/bölüm, 8 görsel (Vestal'ın 11'i silindi), video, 3 attribute; 20 varyant yapısı korundu. Fiyat API 409 (3 varyasyon) → Samet elle girecek (gümüş 19.745,42 / mikro altın 23.796,92 TL). Eski varyantsız taslak 4638321370 silme onayı bekliyor.

@@ -269,13 +269,16 @@ def fill_copy(b, lid):
     if names != tnames or len(inv["products"]) != b["template_variants"]:
         sys.exit(f"Kopyanın varyant yapısı şablonla aynı değil: {names} / {len(inv['products'])}")
     dup = duplicate_check(c, b["create"]["title"], None)
-    if dup and str(lid) not in dup:
+    old_draft = str((b["prod"].get("etsy") or {}).get("draft_id") or "")
+    if dup and str(lid) not in dup and not (old_draft and old_draft in dup):
         sys.exit(f"Mükerrer: {dup}")
     upd = {k: b["create"][k] for k in ("title", "description", "tags", "shop_section_id", "taxonomy_id",
-                                         "shipping_profile_id", "return_policy_id", "who_made", "when_made")}
+                                         "shipping_profile_id", "return_policy_id", "who_made", "when_made", "is_supply")}
     c.ok("PATCH", f"/shops/{SHOP}/listings/{lid}", data=upd)
     print("Metin/tag/bölüm güncellendi")
     reg, prod = b["reg"], b["prod"]
+    if old_draft and old_draft != str(lid):
+        prod.setdefault("etsy", {})["replaced_draft_id"] = old_draft
     prod.setdefault("etsy", {}).update({"draft_id": str(lid), "state": L["state"], "via": "copy+api",
                                         "draft_url": f"https://www.etsy.com/your/shops/me/listing-editor/edit/{lid}",
                                         "draft_created_at": now()})

@@ -1,16 +1,63 @@
 {
-  "listing_id": "4638321370",
-  "read_at": "2026-12-12T06:22:28+03:00",
-  "state": "draft",
-  "title_ok": true,
-  "tags": 13,
-  "section_id": 61559495,
+  "listing_id": 4638325368,
+  "read_at": "2026-12-12T06:32:17+03:00",
+  "via": "Etsy Open API v3",
+  "state": "inactive",
+  "title": "Seal Necklace, 925 Sterling Silver Textured Bar Pendant, Stitched Crack Tag Necklace, Gift for Him",
+  "tags": [
+    "seal necklace",
+    "textured bar pendant",
+    "oxidized silver tag",
+    "mens silver necklace",
+    "rustic bar necklace",
+    "stitched pendant",
+    "sterling bar pendant",
+    "minimalist pendant",
+    "hammered silver tag",
+    "symbolic necklace",
+    "brutalist pendant",
+    "silver tag necklace",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
   "images": 8,
   "videos": 1,
-  "variants": 0,
-  "expected_variants": 20,
-  "price": "19745.42 TRY (tek fiyat)",
-  "attributes_applied": false,
-  "all_ok": false,
-  "note": "etsy_draft.py --readback varyantsız ilanda StopIteration ile çöktü; bu okuma Client ile elle yapıldı."
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      21050.33
+    ],
+    "Micro Gold Plated": [
+      25767.7
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
 }
