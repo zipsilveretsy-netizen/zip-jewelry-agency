@@ -2,3 +2,6 @@
 
 ## ZIP-TASK-01 ek p2 (23:07–23:50, 12.12)
 3 Etsy Draft (all_ok): 4638824864 Ejderha Taşlı · 4638829561 Antik Roma · 4638826070 Kara Lale Bileklik. Memento Mori atlandı (video yok). 6 ilan Active → Sheet boyama 06:00 Adım 0. Rapor: ZIP-TASK-01-extra-p2.md
+
+## ZIP-API-ANALYTICS (00:41, 13.12)
+59 aktif ilan · görüntülenme 482 (+35) · favori 15 (+0) · oran %3,11. Olası mükerrer Dragon Ring (4637866971/4638268055). Pazar SEO: 18 başlık >15 kelime; A-014..A-016 onayda. Raporlar: STORE_PERFORMANCE_DAILY, COMPETITOR_INTELLIGENCE_DAILY, SALES_GROWTH_RECOMMENDATIONS, SEO_AUDIT_WEEKLY.

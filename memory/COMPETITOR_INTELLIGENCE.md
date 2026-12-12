@@ -2,3 +2,4 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+- 2026-12-13 (men's jewelry) · el yapımı sterling erkek signet $60–160, temalı $115–165; dini erkek kolye $70–170, Saint Michael ~$128. Başlık kalıbı bizimle aynı. Ayrıntı: reports/daily/2026-12-13/COMPETITOR_INTELLIGENCE_DAILY.md
