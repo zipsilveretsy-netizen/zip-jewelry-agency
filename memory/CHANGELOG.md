@@ -118,3 +118,4 @@
 - 2026-12-12 23:45 ZIP-00: Ejderha Taşlı, Antik Roma, Kara Lale Active doğrulandı (API) → Sheet 88–89, 92–95 sarı, SHEET_MARKED. Yeni bölüm Gothic Bracelets (61973228) sections.jsona işlendi. Ambalaj fotosu 3 ilanda görünmedi.
 
 - 2026-12-13 — D-042: ZIP-TASK-12 var olan ilanlara yükleme durduruldu; gece görevi yalnız puan + kapak hazırlığı (pending_upload).
+- 2026-12-13 — A-017/A-018/A-019 uygulandı (Samet onayı). Antik Roma ağırlığı: ilanda zaten Sheet değeri 7 g — değişiklik yok. ZIP-TASK-12 adım 6: overwrite yasaklandı.

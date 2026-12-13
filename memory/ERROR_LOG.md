@@ -35,3 +35,5 @@ Durum: AÇIK
 - Ders/Önlem: IB-008, IB-009. Düzeltme T-0006 (Samet elle).
 
 - 2026-12-13 02:17 · ZIP-TASK-12 gece · 4612030863: Yeni kapak `rank=1` + `listing_image_id=<yeni>&rank=1&overwrite=true` sonrası çift rank-1 sürdü. Görev dışı ek adım `listing_image_id=<eski kapak>&rank=2&overwrite=true` → HTTP 400 "inconsistent order" ve eski kapak (8862887155) ilandan düştü (404). Ders: bu uç noktada eski görseli yeniden sıralamaya çalışma; görev dosyasında olmayan canlı adım atma. Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ altında korundu; A-017.
+
+- 2026-12-13 — ZIP-TASK-12 gece: Benedict eski kapak kaybı. Kök neden: Etsy `uploadListingImage` `overwrite=true` = "verilen sıradaki görseli değiştirir" (belgede yazıyor); görev dosyasındaki 'Ders' adımı yanlıştı. Düzeltme: görsel `listing_image_id` ile geri eklendi; görev dosyasından overwrite kaldırıldı; D-042 ile var olan ilana gece yüklemesi durduruldu.
