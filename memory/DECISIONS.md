@@ -301,3 +301,9 @@ Samet: "Evet, yüklemeyi durdur". Gece kapak taramasında (ZIP-TASK-12) Benedict
 
 ## D-043 — 2026-12-13 — Gece kapak görevi yeniden yüklemeli (güvenli yöntem)
 Samet: "Gece görevi yüklemeli moda alınsın". Kök neden bulundu (Etsy `overwrite=true` görseli değiştirir/siler). ZIP-TASK-12 yükleme yeniden açık; yalnız ZIP-TASK-12.md adım 6 güvenli yöntemi: önce görsel listesi yedeklenir, `overwrite` asla gönderilmez, DELETE yok, her adım geri okunur, kayıp görsel `listing_image_id` ile hemen geri eklenir ve koşu KIRMIZI ile durur. D-042 GEÇERSİZ; D-038 istisnası yeniden geçerli.
+
+## D-044 — 2026-12-13 — Bileklik boyu her zaman 17–23 cm; teknik bilgi her zaman Sheet'ten
+Samet: "bilekliklerde her zaman 17 - 23 al diğer tüm bilgileri ağırlık genişlik vs. hep tablodan çek".
+- Tüm bilekliklerde boy varyantı ve boy kartı 17–23 cm (brand/SIZE_GUIDES.json güncellendi; eski 18–23 GEÇERSİZ). Sitede farklı boy yazsa da 17–23.
+- Ağırlık, genişlik, yükseklik vb. tüm teknik bilgiler HER ZAMAN Google Sheet'ten alınır; site ile çelişirse Sheet esas, raporda yalnız not düşülür (soru açılmaz).
+- Memento Mori Skull Bileklik (Samet, aynı gün): 925 gümüş seçeneğinde kafatası mikro altın kaplamalı gelir; Micro Gold Plated seçeneğinde bilekliğin tamamı kaplamalı.

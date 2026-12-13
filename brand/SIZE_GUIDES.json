@@ -134,6 +134,7 @@
   },
   "chain_note_en": "Pendant position varies with neck size and body shape. Illustrative guide - not to scale.",
   "bracelet_lengths_cm": [
+    17,
     18,
     19,
     20,
@@ -142,6 +143,7 @@
     23
   ],
   "bracelet_lengths_in": {
+    "17": 6.7,
     "18": 7.1,
     "19": 7.5,
     "20": 7.9,
@@ -185,5 +187,6 @@
       "DOC",
       "Tilki Kuyruğu"
     ]
-  }
+  },
+  "_bracelet_status": "Bileklik boyları HER ZAMAN 17–23 cm (Samet, 2026-12-13, D-044)"
 }
