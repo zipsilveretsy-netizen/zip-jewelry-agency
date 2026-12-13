@@ -19,3 +19,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-12 · brand/SIZE_GUIDES.json bileklik boyları (18–23 + "+1 cm") D-039 varyantıyla (17–23) uyuşmuyor; bileklik boy kartı güncellenmeden üretilmemeli.
 - 2026-12-12 Etsy API: bölüm (section) oluşturmak shops_w scope ister; mevcut token listings_r listings_w shops_r.
 - 2026-12-13 ZIP-API-ANALYTICS: "Gold Plated" öneki şablon başlıkları 16–20 kelimeye çıkarıyor (18 ilan); API başlıklarda apostrofu &#39; olarak döndürüyor.
+- 2026-12-13 ZIP-TASK-01: Sheet'teki aday havuzu bitti (satır 95); yeni ürün gelmeden günlük üretim boş koşar. Registry stage alanı Sheet boyamasıyla birlikte güncellenmeli (9 kayıt eski kalmıştı).

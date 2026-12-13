@@ -5,3 +5,6 @@
 
 ## ZIP-API-ANALYTICS (00:41, 13.12)
 59 aktif ilan · görüntülenme 482 (+35) · favori 15 (+0) · oran %3,11. Olası mükerrer Dragon Ring (4637866971/4638268055). Pazar SEO: 18 başlık >15 kelime; A-014..A-016 onayda. Raporlar: STORE_PERFORMANCE_DAILY, COMPETITOR_INTELLIGENCE_DAILY, SALES_GROWTH_RECOMMENDATIONS, SEO_AUDIT_WEEKLY.
+
+## ZIP-TASK-01 (06:00) — 2026-12-13
+PARTIAL: ön koşullar ✅, yeni Draft 0. Sheet'te uygun aday yok (yalnız Memento Mori — video yok, WAITING_SOURCE). 14 ilan Active + sarı doğrulandı; 9 registry kaydı SHEET_MARKED'e güncellendi.

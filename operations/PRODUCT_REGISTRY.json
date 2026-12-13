@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12T23:45:00+03:00",
+  "updated": "2026-12-13T06:20:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -2363,7 +2363,7 @@
         76,
         77
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Vitruvius Kolye-925",
         "Mikro Altın Kaplama": "Vitruvius Kolye-gold"
@@ -2412,7 +2412,8 @@
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638328062",
         "draft_created_at": "2026-12-12T06:36:23+03:00",
         "listing_url": "https://www.etsy.com/listing/4638328062",
-        "active_verified_at": "2026-12-12T23:45:00+03:00"
+        "active_verified_at": "2026-12-12T23:45:00+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": null,
@@ -2447,7 +2448,7 @@
         "micro_gold_plated": 438.34
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
-      "stage": "PUBLISHED_VERIFIED",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
@@ -2461,7 +2462,7 @@
         78,
         79
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Mühür Kolye-925",
         "Mikro Altın Kaplama": "Mühür Kolye-gold"
@@ -2519,7 +2520,8 @@
         "draft_issue": "PUT inventory HTTP 409: 'maximum number of supported variations is 2' — kolye şablonu 3 varyasyon (Chain Length × Chain Style × Material & Finish = 20). Taslakta varyant yok, tek fiyat 19745.42 TL; attribute adımı çalışmadı. Yapı değiştirilmedi (VARIATION_LOCK). Q-53.",
         "replaced_draft_id": "4638321370",
         "listing_url": "https://www.etsy.com/listing/4638325368",
-        "active_verified_at": "2026-12-12T23:45:00+03:00"
+        "active_verified_at": "2026-12-12T23:45:00+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2560,7 +2562,7 @@
         "micro_gold_plated": 464.72
       },
       "price_rule": "D-003: Y×2, yuvarlama yok",
-      "stage": "PUBLISHED_VERIFIED",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
@@ -2573,7 +2575,7 @@
         80,
         81
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Kırık Taş Dokulu Yüzük-925",
         "Mikro Altın Kaplama": "Kırık Taş Dokulu Yüzük-GOLD"
@@ -2627,7 +2629,8 @@
           "action": "değişiklik yok"
         },
         "listing_url": "https://www.etsy.com/listing/4638565176",
-        "active_verified_at": "2026-12-12T23:45:00+03:00"
+        "active_verified_at": "2026-12-12T23:45:00+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2670,7 +2673,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
@@ -2683,7 +2686,7 @@
         82,
         83
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Rüzgar ve Çiçekler YüzüğÜ-925",
         "Mikro Altın Kaplama": "Rüzgar ve Çiçekler YüzüğÜ-GOLD"
@@ -2737,7 +2740,8 @@
           "action": "değişiklik yok"
         },
         "listing_url": "https://www.etsy.com/listing/4638568729",
-        "active_verified_at": "2026-12-12T23:45:00+03:00"
+        "active_verified_at": "2026-12-12T23:45:00+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2780,7 +2784,7 @@
         "attempts": 2,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
@@ -2852,7 +2856,7 @@
         86,
         87
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Kaşifin Mührü Yüzüğü-925",
         "Mikro Altın Kaplama": "Kaşifin Mührü Yüzüğü-gold"
@@ -2906,7 +2910,8 @@
           "action": "değişiklik yok"
         },
         "listing_url": "https://www.etsy.com/listing/4638569443",
-        "active_verified_at": "2026-12-12T23:45:00+03:00"
+        "active_verified_at": "2026-12-12T23:45:00+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -2949,7 +2954,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
@@ -2962,7 +2967,7 @@
         88,
         89
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Kara Lale Bileklik-925",
         "Mikro Altın Kaplama": "Kara Lale Bileklik-gold"
@@ -3005,7 +3010,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T23:15:41+03:00)",
         "draft_id": "4638826070",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638826070",
         "draft_created_at": "2026-12-12T23:21:54+03:00",
@@ -3020,7 +3025,8 @@
         },
         "listing_id": "4638826070",
         "url": "https://www.etsy.com/listing/4638826070",
-        "published_verified": "2026-12-12T23:42+03:00"
+        "published_verified": "2026-12-12T23:42+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -3051,7 +3057,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:45+03:00",
       "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
     },
@@ -3065,7 +3071,7 @@
         90,
         91
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Japon Lotus & Kanji Yüzük-925",
         "Mikro Altın Kaplama": "Japon Lotus & Kanji Yüzük-gold"
@@ -3119,7 +3125,8 @@
           "action": "değişiklik yok"
         },
         "listing_url": "https://www.etsy.com/listing/4638567262",
-        "active_verified_at": "2026-12-12T23:45:00+03:00"
+        "active_verified_at": "2026-12-12T23:45:00+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -3162,7 +3169,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "PUBLISHED_VERIFIED",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:40+03:00"
     },
     {
@@ -3175,7 +3182,7 @@
         92,
         93
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Ejderha Taşlı Yüzük-925",
         "Mikro Altın Kaplama": "Ejderha Taşlı Yüzük-gold"
@@ -3215,7 +3222,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T23:15:41+03:00)",
         "draft_id": "4638824864",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638824864",
         "draft_created_at": "2026-12-12T23:20:06+03:00",
@@ -3230,7 +3237,8 @@
         },
         "listing_id": "4638824864",
         "url": "https://www.etsy.com/listing/4638824864",
-        "published_verified": "2026-12-12T23:42+03:00"
+        "published_verified": "2026-12-12T23:42+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -3261,7 +3269,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:45+03:00",
       "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
     },
@@ -3275,7 +3283,7 @@
         94,
         95
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Antik Roma Yüzüğü-925",
         "Mikro Altın Kaplama": "Antik Roma Yüzüğü-gold"
@@ -3315,7 +3323,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-12T23:15:41+03:00)",
         "draft_id": "4638829561",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4638829561",
         "draft_created_at": "2026-12-12T23:20:59+03:00",
@@ -3330,7 +3338,8 @@
         },
         "listing_id": "4638829561",
         "url": "https://www.etsy.com/listing/4638829561",
-        "published_verified": "2026-12-12T23:42+03:00"
+        "published_verified": "2026-12-12T23:42+03:00",
+        "state_verified_at": "2026-12-13T06:15:00+03:00"
       },
       "status": "SHEET_MARKED",
       "owner": "ZIP-06",
@@ -3361,7 +3370,7 @@
         "attempts": 1,
         "decision": "KABUL (referansla yan yana)"
       },
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:45+03:00",
       "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
     }
