@@ -20,3 +20,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-12 Etsy API: bölüm (section) oluşturmak shops_w scope ister; mevcut token listings_r listings_w shops_r.
 - 2026-12-13 ZIP-API-ANALYTICS: "Gold Plated" öneki şablon başlıkları 16–20 kelimeye çıkarıyor (18 ilan); API başlıklarda apostrofu &#39; olarak döndürüyor.
 - 2026-12-13 ZIP-TASK-01: Sheet'teki aday havuzu bitti (satır 95); yeni ürün gelmeden günlük üretim boş koşar. Registry stage alanı Sheet boyamasıyla birlikte güncellenmeli (9 kayıt eski kalmıştı).
+- 2026-12-13 ZIP-TASK-02: p2 partisi QC eşiğinden (00:05) önce yayınlandı; QC yayın sonrası yapıldı. `py -I` PYTHONIOENCODING yok sayar → betikler `py -I -X utf8` ile çalıştırılmalı.

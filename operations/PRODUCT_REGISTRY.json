@@ -3048,6 +3048,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4638826070 — geri okuma all_ok; ZIP-TASK-12 Tetik A: AI tematik kare kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-13T09:34:37+03:00",
+          "by": "ZIP-TASK-02",
+          "status": "SHEET_MARKED",
+          "note": "QC (yayın sonrası, D-028 yerel) 92/100 GEÇTİ, kritik yok. Bölüm ataması teyit. KONTROL.md"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -3260,6 +3266,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4638824864 — geri okuma all_ok; ZIP-TASK-12 Tetik A: AI tematik kare kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-13T09:34:37+03:00",
+          "by": "ZIP-TASK-02",
+          "status": "SHEET_MARKED",
+          "note": "QC (yayın sonrası, D-028 yerel) 88/100 REVISION, kritik yok: 'Twin Dragon' iddiası kaynakta yok, teyit gerekli (A-018). KONTROL.md"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -3361,6 +3373,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4638829561 — geri okuma all_ok; ZIP-TASK-12 Tetik A: AI tematik kare kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-13T09:34:37+03:00",
+          "by": "ZIP-TASK-02",
+          "status": "SHEET_MARKED",
+          "note": "QC (yayın sonrası, D-028 yerel) 89/100 REVISION, kritik yok: 01 HERO kenar bordürleri gerçekten kalın/dokulu (A-019). KONTROL.md"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",

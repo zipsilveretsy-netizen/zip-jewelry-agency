@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-13T09:34:37+03:00",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -139,6 +139,36 @@
           "SKU kontrolü (Mühür Kolye-925/-gold, Vitruvius Kolye-925/-gold)",
           "Mühür 04_web.jpg taslaktan kaldırılsın (Design Lock)",
           "Yeni readback + QC tekrar"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0007",
+      "product_slug": "antik-roma-yuzugu, ejderha-kare-kirmizi-tasli-925-ayar-gumus-dragon-yuzuk",
+      "stage": "REVISION (QC 2026-12-13, yayın sonrası)",
+      "department": "ZIP-03 / ZIP-04",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": true,
+      "approval_id": "A-018, A-019",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet kararı: A-018 (Ejderha 'Twin' teyidi), A-019 (Roma kapak yenileme)"
+      ],
+      "handoff": {
+        "completed": [
+          "ZIP-TASK-02 QC 2026-12-13 (Roma 89, Ejderha 88; kritik yok)"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-13/ZIP-TASK-02.md",
+          "products/antik-roma-yuzugu/08_QUALITY_CONTROL/KONTROL.md",
+          "products/ejderha-kare-kirmizi-tasli-925-ayar-gumus-dragon-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "Ejderha: ejderha sayısı teyidi → başlık/etiket/açıklama düzeltme metni (ZIP-04)",
+          "Roma: ince parlak bordürlü yeni 01 HERO (ZIP-03, ≤3 deneme) — Samet isterse",
+          "Roma ağırlık 7 g (Sheet) vs site ~12 g → firma sahibine soru"
         ]
       }
     }

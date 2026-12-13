@@ -8,3 +8,6 @@
 
 ## ZIP-TASK-01 (06:00) — 2026-12-13
 PARTIAL: ön koşullar ✅, yeni Draft 0. Sheet'te uygun aday yok (yalnız Memento Mori — video yok, WAITING_SOURCE). 14 ilan Active + sarı doğrulandı; 9 registry kaydı SHEET_MARKED'e güncellendi.
+
+## ZIP-TASK-02 QC (09:31–09:35) — parti ek p2
+3 ilan (yayın sonrası, yerel): Kara Lale 92 GEÇTİ · Antik Roma 89 REVISION · Ejderha 88 REVISION · kritik 0 · ort. 89,7. Onay A-018 (Ejderha "Twin" teyidi), A-019 (Roma kapak). Rapor: ZIP-TASK-02.md

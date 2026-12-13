@@ -12,3 +12,4 @@
 | 2026-12-11 | Şablon kopyalamada attribute kalıntısı tekrarladı (Stone source=Natural 5/5, kolyede Shape=Cross/Minimalist/Anniversary/Valentine's Day). TASK-01 doğrulaması başlık/etiket/fiyata baktı, attribute'lara bakmadı. | ZIP-TASK-02 QC | IB-004, ZIP-06 |
 | 2026-12-11 | QC atlanıp yayınlanan partide kritik doğruluk bulgusu çıktı (Dragon taş beyanı) → yayından önce QC şart. | ZIP-TASK-02 QC | D-018 ZIP-TASK-02 |
 | 2026-12-12 | Kopya-doldurma (--into) akışında inventory yazılamayınca fiyat ve SKU kopyalanan ilandan kalıyor; readback prices=false olduğu halde ürün 'dolduruldu' sayıldı. Şablon kalıntısı 2. gün üst üste (dün attribute). | ZIP-TASK-02 QC | IB-008, ZIP-06 K28 |
+| 2026-12-13 | Parti QC'den önce yayınlandı (2. kez, ilki 11.12 test5). AI üretim metni hero görselden türeyince kaynakta olmayan ayrıntı ('twin dragon') ilana girebiliyor; AI kapakta ince detay (bordür kalınlığı) kayıyor. | ZIP-TASK-02 QC | IB-011, ZIP-04/ZIP-03 |

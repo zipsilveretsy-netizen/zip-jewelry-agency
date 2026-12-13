@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-13 — ZIP-TASK-02 (parti 2026-12-13-extra-p2, D-028 yerel QC, yayın sonrası)
+Kontrol 3 · başarılı 1 · revizyon 2 · kritik 0 · ort. 89,7. Kara Lale 92 · Antik Roma 89 (kapak bordür sadakati) · Ejderha 88 ('Twin Dragon' teyitsiz). Fiyat = Y×2×kur 3/3, varyant 90/90/14, attribute kalıntısı yok, gerçek foto+video 3/3. İlanlar QC'den önce yayınlandı. Onay A-018, A-019 · T-0007. Rapor: reports/daily/2026-12-13/ZIP-TASK-02.md
+
 ## 2026-12-12 — ZIP-TASK-02 (parti 2026-12-12-extra-p1, D-028 yerel QC)
 Kontrol 4 · başarılı 4 · revizyon 0 · kritik 0 · ort. 93,0. Kırık Taş 94 · Rüzgar 93 · Lotus 93 · Kaşif 92. Fiyat = Y×2×kur 4/4, 90 varyant, attribute kalıntısı yok, gerçek foto+video 4/4. Notlar: Kaşif başlık API kaçışı (`&#39;`) editörde kontrol, 3 YZ görsel; Lotus Q-55; Rüzgar SKU yazımı (Sheet). Onay A-010…A-013. Rapor: reports/daily/2026-12-12/ZIP-TASK-02-extra-p1.md
 
