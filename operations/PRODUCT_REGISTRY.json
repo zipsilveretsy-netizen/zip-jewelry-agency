@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T17:05:00+03:00",
+  "updated": "2026-12-14",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -207,7 +207,16 @@
         "925_silver": 379.0,
         "micro_gold_plated": 477.92
       },
-      "price_rule": "D-003: Y×2, yuvarlama yok"
+      "price_rule": "D-003: Y×2, yuvarlama yok",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MIKAIL_SILVER_01_HERO_AI_v1.jpg",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana + zoom)",
+        "listing_id": "4612280896",
+        "listing_image_id": "9083611279",
+        "set_by": "ZIP-TASK-12 gece 2026-12-14 (D-038/D-043)"
+      }
     },
     {
       "id": "ZJ-004",
@@ -266,7 +275,16 @@
         "925_silver": 477.92,
         "micro_gold_plated": 590.02
       },
-      "price_rule": "D-003: Y×2, yuvarlama yok"
+      "price_rule": "D-003: Y×2, yuvarlama yok",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_KARTALI_SILVER_01_HERO_AI_v1.jpg",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL (referansla yan yana + zoom)",
+        "listing_id": "4612285646",
+        "listing_image_id": "9035800526",
+        "set_by": "ZIP-TASK-12 gece 2026-12-14 (D-038/D-043)"
+      }
     },
     {
       "id": "ZJ-005",

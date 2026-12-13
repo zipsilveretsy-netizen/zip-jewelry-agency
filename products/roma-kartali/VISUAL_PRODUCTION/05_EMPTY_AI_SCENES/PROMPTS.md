@@ -1,0 +1,4 @@
+# Roma Kartalı Yüzüğü — AI kapak kayıtları
+## HERO AI v1 (2026-12-14, ZIP-TASK-12 gece) — ChatGPT web (Zip Silver, GPT-6.2), 3 referans: ilan r5 stüdyo render (8816912740), r4 render (8816912724), r1 gerçek elde foto (8864728197)
+Prompt özeti: §01 HERO; antik Roma traverten/mermer blok, bulanık Roma sütun ve kemerleri, altın saat, uzakta bulanık lejyon sancağı; ürün ~%75, ortalı, 1:1; soğuk gümüş. STRICT PRODUCT FIDELITY: geniş düz parlak yuvarlak çerçeve, açık kanatlı aquila, burgulu yıldırım, iki yanda ok uçlu zikzak şimşekler, defne çelengi + üstte dört yapraklı rozet, çentikli levhada birebir "SPQR", omuzda Roma miğferi + kıvrımlar; ekleme yok.
+ChatGPT 2 seçenek verdi; opt1 seçildi. Sadakat (yan yana + zoom): tüm öğeler + SPQR harfleri ✅, ekleme yok ✅ (arka plandaki sancak sahnenin parçası, ürün değil). Deneme 1/3 → KABUL. Dosya: 10_AI_MOCKUPS/ROMA_KARTALI_SILVER_01_HERO_AI_v1.jpg. İlan 4612285646 image 9035800526 rank 1.

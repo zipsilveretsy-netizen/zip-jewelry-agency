@@ -1,0 +1,4 @@
+# Başmelek Mikail Yüzüğü — AI kapak kayıtları
+## HERO AI v1 (2026-12-14, ZIP-TASK-12 gece) — ChatGPT web (Zip Silver, GPT-6.2), 3 referans: ilan r6 stüdyo render (8864689067), r5 detay render (8816873738), r4 gerçek elde foto (8816873746)
+Prompt özeti: §01 HERO; eski katedral taş çıkıntısı, bulanık gotik kemerler + mum bokeh + ışık huzmesi; sıcak ışık sol üst; ürün ~%75, ortalı, 1:1; soğuk gümüş (altın değil). STRICT PRODUCT FIDELITY: kanatlı Mikail, başın üstünde kılıç, kalkan, açık tüylü kanatlar, arkada ışınlar, iki yanda barok kıvrımlar, alt/üst halat kenar, düz kenarlar; ekleme yok; el/insan/yazı yok.
+Sadakat (yan yana + zoom): figür/kılıç/hale/ışınlar/kanatlar/ayak altı ejder başı/kıvrımlar/halat kenar ✅, ekleme yok ✅. Deneme 1/3 → KABUL. Dosya: 10_AI_MOCKUPS/MIKAIL_SILVER_01_HERO_AI_v1.jpg (2000², Lanczos). İlan 4612280896 image 9083611279 rank 1.

@@ -1,3 +1,4 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-13-gece","start":"2026-12-13T02:10:28+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-13-gece","end":"2026-12-13T02:18:05+03:00","status":"FAILED","processed":1,"remaining_unrecorded":58,"note":"KIRMIZI: 4612030863 eski kapak düştü; A-017"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-14-gece","start":"2026-12-14T02:10:50+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-14-gece","end":"2026-12-14T02:32:40+03:00","status":"PARTIAL","processed":15,"kept":11,"replaced":2,"skipped":2,"remaining_unrecorded":48,"note":"Chrome chatgpt.com indirme engeli"}
