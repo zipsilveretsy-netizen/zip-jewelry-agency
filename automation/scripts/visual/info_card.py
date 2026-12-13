@@ -94,13 +94,13 @@ elif k == "chain_length":
 elif k == "bracelet_size":
     y = header("BRACELET SIZE GUIDE", "CHOOSE YOUR LENGTH") + 70
     d.text((560, y), "LENGTH", font=font(SANS, 48), fill=GOLD); d.text((1180, y), "INCHES", font=font(SANS, 48), fill=GOLD)
-    yy = y + 110
+    yy = y + 100; step = 130 if len(SIZES["bracelet_lengths_cm"]) <= 6 else 110
     for cm in SIZES["bracelet_lengths_cm"]:
         d.text((560, yy), f"{cm} cm", font=font(SERIF, 64), fill=CREAM)
         d.text((1180, yy + 8), f"{SIZES['bracelet_lengths_in'][str(cm)]} in", font=font(SANS, 52), fill=GREY)
-        d.line((520, yy + 100, S - 520, yy + 100), fill=(45, 42, 45), width=2); yy += 130
-    center(SIZES["bracelet_extra"]["text_en"], yy + 40, font(SERIF, 96), GOLD)
-    center("AVAILABLE FOR EVERY LENGTH", yy + 160, font(SANS, 38), GREY)
+        d.line((520, yy + step - 25, S - 520, yy + step - 25), fill=(45, 42, 45), width=2); yy += step
+    center(SIZES["bracelet_extra"]["text_en"], yy + 20, font(SERIF, 88), GOLD)
+    center("AVAILABLE FOR EVERY LENGTH", yy + 130, font(SANS, 36), GREY)
     footer([("Not sure of your size? Message us on Etsy.", GOLD, 44)])
 elif k == "choose_chain":
     ct = SIZES["chain_types"]; src = Image.open(ROOT / ct["source_image"].split(" ")[0]).convert("RGB")

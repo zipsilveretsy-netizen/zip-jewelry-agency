@@ -122,3 +122,4 @@
 - 2026-12-13 — D-043: gece kapak görevi yeniden yüklemeli (overwrite/DELETE yok, yedek liste + geri okuma). D-042 GEÇERSİZ.
 - 2026-12-13 17:05 ZIP-00 (ZIP-TASK-01 ek p3): 3 API Draft — Akrep 4639270801, Pençelerin Gücü 4639272073, Memento Mori Bileklik 4639269328 (all_ok). Registry ZJ-046/ZJ-047 eklendi. Maça Ası, Hayatın Kökü, Hayat Güzeldir, Mısır'ın Sırrı atlandı (Y boş).
 - 2026-12-13 — D-044: bileklik 17–23 cm, teknik bilgi Sheet'ten; SIZE_GUIDES 17 eklendi; Memento taslak açıklaması kafatası kaplaması netleştirildi.
+- 2026-12-13 — Memento Mori taslağı (4639269328): 17–23 cm bileklik boy kartı 12. sıraya eklendi (image 9081106859), ambalaj 13. sırada; 13 görsel. info_card.py bracelet_size 7 satıra sığacak şekilde sıkılaştırıldı. Not: mevcut bir görseli listing_image_id + rank ile yeniden POST etmek onu silmeden yeni sıraya taşır (201).
