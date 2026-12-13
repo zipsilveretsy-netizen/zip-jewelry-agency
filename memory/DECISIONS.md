@@ -296,5 +296,8 @@ Samet: "her ürün girerken son görsel bunu da ekliyoruz artık unutma" (ambala
 - Küçük marka varlığı olduğu için depoda tutulur (medya-depoya-girmez kuralına dar istisna; ürün medyası değil). Samet aksini derse Drive'a taşınır.
 - Kapsam: yeni taslaklar. Mevcut ilanlara/taslaklara geriye dönük ekleme ayrıca onaya tabidir.
 
-## D-042 — 2026-12-13 — Var olan ilanlara kapak yüklemesi durduruldu
+## D-042 — 2026-12-13 — Var olan ilanlara kapak yüklemesi durduruldu — GEÇERSİZ (D-043)
 Samet: "Evet, yüklemeyi durdur". Gece kapak taramasında (ZIP-TASK-12) Benedict ilanında çift rank-1 oluştu, düzeltme denemesinde eski kapak silindi (A-017). Sıralama yöntemi netleşene kadar ZIP-TASK-12 (Tetik A ve B) var olan ilanlara görsel yüklemez/sıralamaz; yalnız puanlar ve kapağı hazırlayıp `pending_upload` olarak bekletir. D-038'in "AI kapağı 1. sıraya ekleme" istisnası askıya alındı. Yeni taslak oluşturma etkilenmez. Zamanlı görev `zip-task-12-cover-audit` buna göre güncellendi (salt okuma, kilit almaz).
+
+## D-043 — 2026-12-13 — Gece kapak görevi yeniden yüklemeli (güvenli yöntem)
+Samet: "Gece görevi yüklemeli moda alınsın". Kök neden bulundu (Etsy `overwrite=true` görseli değiştirir/siler). ZIP-TASK-12 yükleme yeniden açık; yalnız ZIP-TASK-12.md adım 6 güvenli yöntemi: önce görsel listesi yedeklenir, `overwrite` asla gönderilmez, DELETE yok, her adım geri okunur, kayıp görsel `listing_image_id` ile hemen geri eklenir ve koşu KIRMIZI ile durur. D-042 GEÇERSİZ; D-038 istisnası yeniden geçerli.
