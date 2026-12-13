@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T09:34:37+03:00",
+  "updated": "2026-12-13T17:35:00+03:00",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -169,6 +169,36 @@
           "Ejderha: ejderha sayısı teyidi → başlık/etiket/açıklama düzeltme metni (ZIP-04)",
           "Roma: ince parlak bordürlü yeni 01 HERO (ZIP-03, ≤3 deneme) — Samet isterse",
           "Roma ağırlık 7 g (Sheet) vs site ~12 g → firma sahibine soru"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0008",
+      "product_slug": "pencelerin-gucu-yuzuk",
+      "stage": "REVISION (QC 2026-12-13 ek p3, taslak)",
+      "department": "ZIP-03 / ZIP-04",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-022",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet kararı: A-022 (yeni AI kapak)"
+      ],
+      "handoff": {
+        "completed": [
+          "ZIP-TASK-02 QC 2026-12-13 ek p3 (Pençe 86, kritik K13)"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-13/ZIP-TASK-02-extra-p3.md",
+          "products/pencelerin-gucu-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "ZIP-03: yeni 01 HERO — kısa, aşağı kıvrık tırnaklar + parmaklarda girdap/göz kabartması (≤3 deneme, zoom KABUL)",
+          "ZIP-06: taslakta eski AI kapak kaldır, yenisi rank 1 (D-043, overwrite yok), readback",
+          "ZIP-04: açıklamada 'long, smooth, pointed talon' → 'curved, pointed talon'",
+          "ZIP-05: yeniden QC"
         ]
       }
     }

@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-13 — ZIP-TASK-02 (parti 2026-12-13-extra-p3, D-028 yerel QC, taslak)
+Kontrol 3 · başarılı 2 · revizyon 1 · kritik 1 · ort. 90,0. Akrep 93 GEÇTİ · Memento 91 GEÇTİ (readback değişikliklerden önce) · Pençe 86 KRİTİK (AI kapak tırnak geometrisi). Fiyat = Y×2×kur 3/3, varyant 90/90/14, attribute kalıntısı yok, gerçek foto+video+ambalaj 3/3. Onay A-020, A-021 (yayına hazır), A-022 · T-0008. Rapor: reports/daily/2026-12-13/ZIP-TASK-02-extra-p3.md
+
 ## 2026-12-13 — ZIP-TASK-02 (parti 2026-12-13-extra-p2, D-028 yerel QC, yayın sonrası)
 Kontrol 3 · başarılı 1 · revizyon 2 · kritik 0 · ort. 89,7. Kara Lale 92 · Antik Roma 89 (kapak bordür sadakati) · Ejderha 88 ('Twin Dragon' teyitsiz). Fiyat = Y×2×kur 3/3, varyant 90/90/14, attribute kalıntısı yok, gerçek foto+video 3/3. İlanlar QC'den önce yayınlandı. Onay A-018, A-019 · T-0007. Rapor: reports/daily/2026-12-13/ZIP-TASK-02.md
 

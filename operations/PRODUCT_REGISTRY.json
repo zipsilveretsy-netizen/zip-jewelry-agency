@@ -2857,7 +2857,7 @@
         "images": 12,
         "video": true
       },
-      "status": "ETSY_DRAFT",
+      "status": "WAITING_APPROVAL",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2883,6 +2883,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4639269328 — geri okuma all_ok; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-13T17:35:00+03:00",
+          "by": "ZIP-05",
+          "status": "WAITING_APPROVAL",
+          "note": "ZIP-TASK-02 QC 91/100 GEÇTİ, kritik yok — A-021 YAYINA HAZIR; yayından önce editörde 13 görsel + yeni açıklama kontrolü"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -3506,7 +3512,7 @@
         "images": 14,
         "video": true
       },
-      "status": "ETSY_DRAFT",
+      "status": "REVISION",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3526,6 +3532,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4639272073 — geri okuma all_ok; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-13T17:35:00+03:00",
+          "by": "ZIP-05",
+          "status": "REVISION",
+          "note": "ZIP-TASK-02 QC 86/100 KRİTİK FAIL (K13 sadakat: AI kapakta tırnaklar uzun/düz, gerçekte kısa/kıvrık) — T-0008, A-022"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -3601,7 +3613,7 @@
         "images": 14,
         "video": true
       },
-      "status": "ETSY_DRAFT",
+      "status": "WAITING_APPROVAL",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3621,6 +3633,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4639270801 — geri okuma all_ok; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-13T17:35:00+03:00",
+          "by": "ZIP-05",
+          "status": "WAITING_APPROVAL",
+          "note": "ZIP-TASK-02 QC 93/100 GEÇTİ, kritik yok — A-020 YAYINA HAZIR (Samet elle yayınlar)"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",

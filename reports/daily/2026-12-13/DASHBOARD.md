@@ -14,3 +14,6 @@ PARTIAL: ön koşullar ✅, yeni Draft 0. Sheet'te uygun aday yok (yalnız Memen
 
 ## ZIP-TASK-02 QC (09:31–09:35) — parti ek p2
 3 ilan (yayın sonrası, yerel): Kara Lale 92 GEÇTİ · Antik Roma 89 REVISION · Ejderha 88 REVISION · kritik 0 · ort. 89,7. Onay A-018 (Ejderha "Twin" teyidi), A-019 (Roma kapak). Rapor: ZIP-TASK-02.md
+
+## ZIP-TASK-02 QC (17:31–17:35) — parti ek p3
+3 taslak (yerel): Akrep 93 GEÇTİ · Memento 91 GEÇTİ · Pençe 86 KRİTİK FAIL (AI kapak tırnak geometrisi) · ort. 90,0. Yayına hazır: A-020, A-021. Revizyon: A-022 / T-0008. Rapor: ZIP-TASK-02-extra-p3.md
