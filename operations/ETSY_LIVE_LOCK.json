@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "A-020 Kara Lale boy kartı",
+  "since": "2026-12-13T14:45:06+00:00",
+  "expires": "2026-12-13T16:45:06+00:00"
 }
