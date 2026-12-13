@@ -3,5 +3,5 @@
 ## ZIP-API-ANALYTICS (00:41, 14.12)
 64 aktif ilan · görüntülenme 544 (+62) · favori 16 (+1) · oran %2,94. Saint Michael ailesi 92 görüntülenme/0 fav. Yeni olası mükerrer başlık: Seal Necklace 4638325368/4639546616. Raporlar: STORE_PERFORMANCE_DAILY, COMPETITOR_INTELLIGENCE_DAILY, SALES_GROWTH_RECOMMENDATIONS.
 
-## ZIP-TASK-12 gece (02:10–03:00, 14.12)
+## ZIP-TASK-12 gece (02:10–02:33, 14.12)
 15 kapak: 11 kept · 2 replaced (Saint Michael Ring 4612280896, Roman Eagle 4612285646 — AI kapak 1. sırada, kayıp yok) · 2 skipped (Chrome chatgpt.com indirme engeli). Kalan kayıtsız 48. Rapor: ZIP-TASK-12-gece.md

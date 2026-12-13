@@ -38,4 +38,4 @@ Durum: AÇIK
 
 - 2026-12-13 — ZIP-TASK-12 gece: Benedict eski kapak kaybı. Kök neden: Etsy `uploadListingImage` `overwrite=true` = "verilen sıradaki görseli değiştirir" (belgede yazıyor); görev dosyasındaki 'Ders' adımı yanlıştı. Düzeltme: görsel `listing_image_id` ile geri eklendi; görev dosyasından overwrite kaldırıldı; D-042 ile var olan ilana gece yüklemesi durduruldu.
 - 2026-12-13 17:35 · ZIP-TASK-02 QC ek p3 · pencelerin-gucu-yuzuk (Draft 4639272073): 01 HERO AI tırnak geometrisi gerçekten farklı (uzun/düz ↔ kısa/kıvrık); TASK-01 kapağı 'web-5 ile birebir' diye KABUL etmişti. Taslakta, canlı değil. A-022 / T-0008.
-- 2026-12-14 02:50 · ZIP-TASK-12 gece: Chrome chatgpt.com için otomatik çoklu indirmeyi engelledi (iki görsel art arda indirilince). 2 ilan skipped; tarayıcı ayarı Samet'te. navigator.clipboard denemesi sekmeyi 45 sn dondurdu — tekrar kullanılmamalı.
+- 2026-12-14 ~02:28 · ZIP-TASK-12 gece: Chrome chatgpt.com için otomatik çoklu indirmeyi engelledi (iki görsel art arda indirilince). 2 ilan skipped; tarayıcı ayarı Samet'te. navigator.clipboard denemesi sekmeyi 45 sn dondurdu — tekrar kullanılmamalı.

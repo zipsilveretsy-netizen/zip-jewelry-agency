@@ -20,7 +20,7 @@ Kuyruk: 64 aktif ilan, 63 kayıtsız → en eski 15 işlendi. Etsy kilidi alınd
 | 14 | Chinese Dragon Necklace · 4620824749 | 8 | koyu stüdyo + yeşim | kept | — | 0 | — |
 | 15 | Wolf Moon Necklace · 4620840873 | 6 | beyaz/renkli stüdyo | skipped | — | 0 | yükleme yok |
 
-Yükleme ayrıntısı (her ikisi aynı): POST rank=1 (overwrite yok) 201 → yeni görsel eski kapakla aynı sırada, eski kapak altta değil üstte listelendi → eski kapak `listing_image_id` rank=2 (overwrite yok) 201 → geri okuma: 1. = yeni kapak, eski görsellerin tamamı yerinde, ilan active. DELETE yok. Son kontrol 02:58 geri okuma ✅.
+Yükleme ayrıntısı (her ikisi aynı): POST rank=1 (overwrite yok) 201 → yeni görsel eski kapakla aynı sırada, eski kapak altta değil üstte listelendi → eski kapak `listing_image_id` rank=2 (overwrite yok) 201 → geri okuma: 1. = yeni kapak, eski görsellerin tamamı yerinde, ilan active. DELETE yok. Son kontrol ~02:30 geri okuma ✅.
 Rakip özeti: `reports/market/COMPETITOR_VISUALS_2026-12-14.md`. Prompt/karar: `products/{basmelek-mikail-yuzugu,roma-kartali}/VISUAL_PRODUCTION/05_EMPTY_AI_SCENES/PROMPTS.md`.
 
 **Atlanan 2 ilanın nedeni:** ChatGPT görseli üretiyor, ancak 3. indirmeden sonra Chrome chatgpt.com için "otomatik çoklu indirme"yi engelledi (ChatGPT'nin kendi İndir düğmesi de dosya bırakmadı). Tarayıcı ayarını değiştirmedim. Greek Gods için v1 görsel ChatGPT sohbetinde duruyor (chatgpt.com/c/6b1f29e9-3be0-83eb-8dc8-50dde27004ec), tam çözünürlükte sadakat kontrolü yapılamadı. Etsy'ye hiçbir şey yüklenmedi.
