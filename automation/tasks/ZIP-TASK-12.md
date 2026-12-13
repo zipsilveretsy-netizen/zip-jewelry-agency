@@ -2,6 +2,8 @@
 Sorumlu: ZIP-03 (görsel) + ZIP-01 (rakip). Samet: "her ürün girişi yaptıktan sonra site görsellerini tara, bu görseldeki ürünlere göre rakiplere bak, bu görseller satış yapmaz ise yapay zekâ kullanarak profesyonel görsel oluştur ve ürüne ekle, ilk başa gelsin … ben ürünleri aktif ettim dediğimde tara … profesyonel olmalı."
 Onaylı örnek (stil referansı): Saint Mark altın kaplama → `products/saintmark-aslani-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/SAINTMARK_GOLD_01_HERO_AI_v1.jpg` (prompt aşağıda).
 
+> **YÜKLEME DURDURULDU (D-042, 2026-12-13):** Var olan bir ilana (aktif ya da taslak) görsel yükleme/sıralama yapılmaz. Görev yalnız puanlar ve ChatGPT kapağını hazırlayıp `10_AI_MOCKUPS/` altına kaydeder (COVER_AUDIT action: `pending_upload`). Sebep: 12–13 Aralık gecesi Benedict'te `rank=1` + `overwrite` çift rank-1 bıraktı, düzeltme denemesinde eski kapak silindi (A-017). Yeni taslak oluşturma (`etsy_draft.py`, kapak baştan 1. sırada) bundan etkilenmez. Samet yeniden açana kadar geçerli.
+
 ## Tetikleme
 - **D-040:** Yeni üretimde kapak zaten ZIP-TASK-01'de her zaman ChatGPT mockup'ıdır; Tetik A'da puan ≥8 olsa bile kapak ChatGPT mockup değilse üretilir.
 - **A — Her ürün girişi (taslak):** ZIP-TASK-01 her ürün için Etsy Draft'ı oluşturup geri okuduktan sonra bu görevi o ürün için çalıştırır (ek koşular dahil). Taslakta değişiklik serbesttir (Draft).

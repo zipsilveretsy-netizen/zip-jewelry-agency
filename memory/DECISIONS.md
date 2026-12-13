@@ -295,3 +295,6 @@ Samet: "her ürün girerken son görsel bunu da ekliyoruz artık unutma" (ambala
 - Her yeni Etsy ilanında son görsel `brand/reference/PACKAGING_LAST_IMAGE.jpg` (1600×1200, düzenlenmemiş gerçek foto). `etsy_draft.py` build() otomatik ekler; ürün görselleri en fazla 19.
 - Küçük marka varlığı olduğu için depoda tutulur (medya-depoya-girmez kuralına dar istisna; ürün medyası değil). Samet aksini derse Drive'a taşınır.
 - Kapsam: yeni taslaklar. Mevcut ilanlara/taslaklara geriye dönük ekleme ayrıca onaya tabidir.
+
+## D-042 — 2026-12-13 — Var olan ilanlara kapak yüklemesi durduruldu
+Samet: "Evet, yüklemeyi durdur". Gece kapak taramasında (ZIP-TASK-12) Benedict ilanında çift rank-1 oluştu, düzeltme denemesinde eski kapak silindi (A-017). Sıralama yöntemi netleşene kadar ZIP-TASK-12 (Tetik A ve B) var olan ilanlara görsel yüklemez/sıralamaz; yalnız puanlar ve kapağı hazırlayıp `pending_upload` olarak bekletir. D-038'in "AI kapağı 1. sıraya ekleme" istisnası askıya alındı. Yeni taslak oluşturma etkilenmez. Zamanlı görev `zip-task-12-cover-audit` buna göre güncellendi (salt okuma, kilit almaz).
