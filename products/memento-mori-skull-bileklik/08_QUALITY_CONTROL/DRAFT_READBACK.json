@@ -1,0 +1,58 @@
+{
+  "listing_id": 4639269328,
+  "read_at": "2026-12-13T16:52:51+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Memento Mori Bracelet, 925 Sterling Silver Skull Bracelet, Gothic Link Bracelet for Men, Gift",
+  "tags": [
+    "memento mori",
+    "skull bracelet",
+    "memento mori jewelry",
+    "gothic bracelet",
+    "mens bracelet",
+    "link bracelet",
+    "silver link bracelet",
+    "chain bracelet",
+    "sterling bracelet",
+    "statement bracelet",
+    "skull jewelry",
+    "oxidized bracelet",
+    "gothic jewelry gift"
+  ],
+  "shop_section_id": 61973228,
+  "images": 12,
+  "videos": 1,
+  "variants": 14,
+  "prices": {
+    "925 Sterling Silver": [
+      44732.39
+    ],
+    "Micro Gold Plated": [
+      57563.84
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-040",
+  "slug": "memento-mori-skull-bileklik",
+  "name_tr": "Memento Mori Skull Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/memento-mori-skull-bileklik",
+  "sheet_rows": [
+    84,
+    85
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Memento Mori Skull Bileklik-925",
+    "Mikro Altın Kaplama": "Memento Mori Skull Bileklik-GOLD"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "20mm",
+    "height_cm": "4mm",
+    "weight_g": "35 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 436.78,
+    "micro_gold_plated": 562.07
+  },
+  "data_issues": [
+    "Satır 84: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
+    "Satır 85: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)"
+  ]
+}

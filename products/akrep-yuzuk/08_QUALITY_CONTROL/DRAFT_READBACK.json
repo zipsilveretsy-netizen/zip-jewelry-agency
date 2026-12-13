@@ -1,0 +1,78 @@
+{
+  "listing_id": 4639270801,
+  "read_at": "2026-12-13T16:45:02+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Scorpion Ring, 925 Sterling Silver Gothic Scorpion Band, Oxidized Animal Ring, Gift for Him",
+  "tags": [
+    "scorpion ring",
+    "scorpion jewelry",
+    "gothic ring",
+    "mens silver ring",
+    "animal ring",
+    "oxidized ring",
+    "sterling silver ring",
+    "statement ring",
+    "wide band ring",
+    "relief band ring",
+    "antique style ring",
+    "dark jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61755321,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21095.24
+    ],
+    "Micro Gold Plated": [
+      25822.67
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

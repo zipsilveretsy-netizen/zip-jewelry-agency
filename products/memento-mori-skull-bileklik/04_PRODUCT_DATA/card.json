@@ -1,0 +1,15 @@
+{
+  "name_en": "MEMENTO MORI BRACELET",
+  "measures": {
+    "width": {
+      "value": 20,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 35,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# 01 HERO AI_MOCKUP — memento-mori-skull-bileklik (2026-12-13 ~16:55, ek üretim p3)
+Araç: ChatGPT web · refs: web-3 (elde, yakın medalyon), web-4 (stüdyo), IMG_3595 (gerçek)
+Prompt: §01 HERO + STRICT PRODUCT FIDELITY (yuvarlak medalyon, tek altın tonlu kafatası, V ışın halkası, burgu çerçeve, rolo halkalar, kutu kilit) · sahne: mum ışığı, arduvaz taş, kum saati (memento mori natürmort)
+v1: RED — kafatası dik/önden (gerçekte 90° yan yatık, çene sağa)
+v2: RED — kafatası doğru ama zincir medalyona sağ/soldan bağlı (gerçekte üst/alt; çene zincire dik)
+v3: KABUL 3/3 — medalyon, yan kafatası, ışın halkası, bağlantı yönü web-3 ile eşleşti; kilit kutu tipi + yan emniyet mandalı (gerçek kilidin desenli yüzü görünmüyor)
+Çıktı: 10_AI_MOCKUPS/MEMENTO_01_HERO_AI_v3.png → 07/01_hero.jpg (Lanczos 2000 px + doygunluk %90; kafatası altın tonu referansta var)

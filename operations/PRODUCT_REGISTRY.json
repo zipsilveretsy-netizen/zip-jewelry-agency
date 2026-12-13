@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T06:20:00+03:00",
+  "updated": "2026-12-13T17:05:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -2825,26 +2825,74 @@
           "IMG_3594.HEIC",
           "IMG_3595.HEIC",
           "IMG_3596.HEIC",
-          "IMG_3598.HEIC"
+          "IMG_3598.HEIC",
+          "IMG_3616.MOV"
         ]
       },
       "data_issues": [
         "Satır 84: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
         "Satır 85: height_cm sütunu cm tanımlı ama değer '4mm' (mm yazılmış)",
-        "Etsy API bileklik şablonu yok (etsy_draft.py yalnız ring/necklace) → Q-56",
-        "Drive'da video yok (4 HEIC) — D-023 gerçek video zorunlu"
+        "Sheet genişlik 20 mm / ağırlık 35 g ↔ site ~10 mm / 40-45 g (ilanda Sheet kullanıldı)",
+        "Kafatası fotoğraflarda altın tonlu; 925 varyantında kafatası kaplaması doğrulanmadı (açıklamada 'mesajla teyit' notu)"
       ],
-      "etsy": {},
-      "status": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "etsy": {
+        "section": "Gothic Bracelets",
+        "price_try": {
+          "925 Sterling Silver": "44732.39",
+          "Micro Gold Plated": "57563.84"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-13T16:43:35+03:00)",
+        "draft_id": "4639269328",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4639269328",
+        "draft_created_at": "2026-12-13T16:52:15+03:00",
+        "task12": {
+          "at": "2026-12-13T17:05:00+03:00",
+          "trigger": "A",
+          "cover_score": "AI tematik kare kapak rank 1",
+          "action": "değişiklik yok"
+        },
+        "readback_all_ok": true,
+        "images": 12,
+        "video": true
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-12T16:35:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p1 taraması; Etsy API mükerrer kontrolü (52 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-13T16:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "p3: Drive'a video geldi (IMG_3616.MOV); bileklik şablonu D-039 ile mevcut; API mükerrer yok"
+        },
+        {
+          "at": "2026-12-13T16:50:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p3: kaynak, V4 görsel (01 AI KABUL 3/3 (v1 RED dik kafatası; v2 RED zincir yönü)), video 12 sn, metin (validator 8/8), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-13T17:05:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4639269328 — geri okuma all_ok; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
         }
-      ]
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "stage": "ETSY_DRAFT",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MEMENTO_01_HERO_AI_v3.png",
+        "type": "AI_MOCKUP",
+        "attempts": 3,
+        "decision": "KABUL 3/3 (v1 RED dik kafatası; v2 RED zincir yönü)"
+      }
     },
     {
       "id": "ZJ-041",
@@ -3391,6 +3439,198 @@
       "stage": "SHEET_MARKED",
       "sheet_marked": "2026-12-12T23:45+03:00",
       "note_packaging": "D-041 ambalaj fotosu API okumasında görünmedi (2026-12-12 23:42); Samet kontrol edecek."
+    },
+    {
+      "id": "ZJ-046",
+      "slug": "pencelerin-gucu-yuzuk",
+      "name_tr": "Pençelerin Gücü Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/pencelerin-gucu-yuzuk",
+      "sheet_rows": [
+        96,
+        97
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Pençelerin Gücü Yüzük-925",
+        "Mikro Altın Kaplama": "Pençelerin Gücü Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "17mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 252.14
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1D0IN93k4G-1HXOf8vEWK-1rZ-YakU7GF",
+        "files": [
+          "IMG_3617.HEIC",
+          "IMG_3618.HEIC",
+          "IMG_3619.HEIC",
+          "IMG_3620.MOV"
+        ]
+      },
+      "data_issues": [
+        "Site EN ağırlık 14 g ↔ Sheet 12 g (ilanda Sheet)"
+      ],
+      "etsy": {
+        "section": "Gothic Rings",
+        "price_try": {
+          "925 Sterling Silver": "21095.24",
+          "Micro Gold Plated": "25822.67"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-13T16:43:35+03:00)",
+        "draft_id": "4639272073",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4639272073",
+        "draft_created_at": "2026-12-13T16:46:36+03:00",
+        "task12": {
+          "at": "2026-12-13T17:05:00+03:00",
+          "trigger": "A",
+          "cover_score": "AI tematik kare kapak rank 1",
+          "action": "değişiklik yok"
+        },
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-13T16:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p3 taraması; Etsy API mükerrer kontrolü (59 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-13T16:50:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p3: kaynak, V4 görsel (01 AI KABUL 2/3 (v1 RED: 4 tırnak ucu + kapalı halka)), video 12 sn, metin (validator 8/8), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-13T17:05:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4639272073 — geri okuma all_ok; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "stage": "ETSY_DRAFT",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/PENCE_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "attempts": 2,
+        "decision": "KABUL 2/3 (v1 RED: 4 tırnak ucu + kapalı halka)"
+      }
+    },
+    {
+      "id": "ZJ-047",
+      "slug": "akrep-yuzuk",
+      "name_tr": "Akrep Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/akrep-yuzuk",
+      "sheet_rows": [
+        98,
+        99
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Akrep Yüzük-925",
+        "Mikro Altın Kaplama": "Akrep Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": null,
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": false,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 252.14
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1TLPsZnbgQLNz0Pn_ZZHYS4ewGKHQDL4T",
+        "files": [
+          "IMG_3621.HEIC",
+          "IMG_3622.HEIC",
+          "IMG_3623.HEIC",
+          "IMG_3624.MOV"
+        ]
+      },
+      "data_issues": [],
+      "etsy": {
+        "section": "Animal Rings",
+        "price_try": {
+          "925 Sterling Silver": "21095.24",
+          "Micro Gold Plated": "25822.67"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-13T16:43:35+03:00)",
+        "draft_id": "4639270801",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4639270801",
+        "draft_created_at": "2026-12-13T16:44:15+03:00",
+        "task12": {
+          "at": "2026-12-13T17:05:00+03:00",
+          "trigger": "A",
+          "cover_score": "AI tematik kare kapak rank 1",
+          "action": "değişiklik yok"
+        },
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
+      },
+      "status": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-13T16:45:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p3 taraması; Etsy API mükerrer kontrolü (59 aktif, taslak/inaktif 0): SKU/başlık eşleşmesi yok"
+        },
+        {
+          "at": "2026-12-13T16:50:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p3: kaynak, V4 görsel (01 AI KABUL 1/3 (web-7 ile yan yana)), video 12 sn, metin (validator 8/8), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-13T17:05:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4639270801 — geri okuma all_ok; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "stage": "ETSY_DRAFT",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/AKREP_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web-7 ile yan yana)"
+      }
     }
   ]
 }

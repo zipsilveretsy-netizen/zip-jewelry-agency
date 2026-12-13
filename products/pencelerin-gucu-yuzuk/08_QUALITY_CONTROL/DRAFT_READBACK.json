@@ -1,0 +1,78 @@
+{
+  "listing_id": 4639272073,
+  "read_at": "2026-12-13T16:47:24+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Claw Ring, 925 Sterling Silver Gothic Talon Ring, Oxidized Mens Ring, Gift for Him",
+  "tags": [
+    "claw ring",
+    "talon ring",
+    "claw jewelry",
+    "gothic ring",
+    "mens silver ring",
+    "animal ring",
+    "oxidized ring",
+    "sterling silver ring",
+    "statement ring",
+    "wrap ring",
+    "dark jewelry",
+    "antique style ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21095.24
+    ],
+    "Micro Gold Plated": [
+      25822.67
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
