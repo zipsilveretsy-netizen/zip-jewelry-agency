@@ -1,6 +1,11 @@
 {
   "name_en": "STORMFLOWER RING",
   "measures": {
+    "width": {
+      "value": 14,
+      "unit": "mm",
+      "source": "Sheet + Samet doğrulaması"
+    },
     "weight": {
       "value": 9.0,
       "unit": "g",
