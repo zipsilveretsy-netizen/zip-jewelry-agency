@@ -91,6 +91,7 @@ def scan():
                             "method": "api" if nvar <= 2 else "panel_copy",  # 3 varyant: API 409
                             "duplicates": [x["id"] for x in silver if x["id"] != s0["id"]],
                             "status": "PENDING", "gold_id": None})
+    missing.sort(key=lambda m: m["silver_id"])  # D-046: en eski üründen başla (ilan id = açılış sırası)
     os.makedirs(GT, exist_ok=True)
     qp = os.path.join(GT, "GOLD_TWIN_QUEUE.json")
     old = {m["silver_id"]: m for m in (ed.jload(qp)["missing"] if os.path.exists(qp) else [])}
@@ -181,7 +182,7 @@ def readback(c, lid, src, g, n_img):
               "tags_13": sorted(L["tags"]) == sorted(g["tags"]),
               "section": L["shop_section_id"] == src["listing"]["shop_section_id"],
               "images": len(L.get("images") or []) == n_img,
-              "video": len(L.get("videos") or []) >= min(1, len(src["videos"])),
+              "video": len(L.get("videos") or []) >= 1,
               "inventory_same_as_silver": sp(inv) == sp(src["inventory"])}
     return {"listing_id": lid, "read_at": ed.now(), "state": L["state"], "images": len(L.get("images") or []),
             "videos": len(L.get("videos") or []), "checks": checks, "all_ok": all(checks.values())}
@@ -202,11 +203,23 @@ def create(sid, dry):
     nvar = len({v["property_name"] for p in src["inventory"]["products"] for v in p["property_values"]})
     if nvar > 2:
         errs.append(f"{nvar} varyasyon: API envanteri yazamaz (409) -> Samet panelde kopyalasın, sonra 'fill'")
-    imgs = src["images"][:]
-    if cover:
-        imgs = [cover] + imgs
+    mdir = os.path.join(MEDIA, str(sid))
+    order = os.path.join(d, "order.json")  # isteğe bağlı: ["cover_gold.jpg","img_03.jpg","raw_01.jpg",...] (medya klasöründeki adlar)
+    if os.path.isfile(order):
+        imgs = [os.path.join(mdir, n) for n in ed.jload(order)]
+    else:
+        imgs = src["images"][:]
+        if cover:
+            imgs = [cover] + imgs
+        if len(imgs) > 20:
+            imgs = [cover] + src["images"][1:20]  # gümüş kapak düşer, sınır 20
     if len(imgs) > 20:
-        imgs = [cover] + src["images"][1:20]  # gümüş kapak düşer, sınır 20
+        errs.append(f"görsel {len(imgs)} > 20")
+    raw_vid = os.path.join(mdir, "video_raw.mp4")  # gümüş ilanda video yoksa Drive'dan ham video
+    if not src["videos"] and os.path.isfile(raw_vid):
+        src["videos"] = [raw_vid]
+    if not src["videos"]:
+        errs.append("video yok (gümüş ilanda da yok): Drive ham videosunu video_raw.mp4 olarak koy")
     missing = [p for p in imgs + src["videos"][:1] if not os.path.isfile(p)]
     if missing:
         errs.append(f"yerel dosya yok: {missing}")

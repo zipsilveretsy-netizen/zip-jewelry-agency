@@ -135,3 +135,4 @@
 
 - 2026-12-14 — ZIP-TASK-13 haftalık gidişat raporu eklendi (D-045), Pazartesi 09:00.
 - 2026-12-15 — ZIP-00: D-046 altın ikiz. gold_twin.py (scan/fetch/create/fill) yazıldı; tarama: 76 ilan, 15 eşli, 43 eksik (37 API, 6 kolye panel). Pilot Medusa altın taslak 4640350415 (altın kapak, 18 görsel, video, geri okuma TAMAM).
+- 2026-12-15 — ZIP-00: ZIP-TASK-14 güncellendi (en eski üründen sıra, Sheet revizyonu, ham foto + video zorunlu, order.json); 14:00 görevi yeniden açıldı. Samet 'durdur' sonrası yanlış yapılmış ilan YOK (Etsy'de yeni kayıt açılmadı).
