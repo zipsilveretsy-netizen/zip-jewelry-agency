@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "A-021 kopya ilan pasif",
-  "since": "2026-12-14T11:04:28+00:00",
-  "expires": "2026-12-14T13:04:28+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
