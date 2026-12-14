@@ -1,0 +1,58 @@
+{
+  "listing_id": 4640096319,
+  "read_at": "2026-12-14T18:27:24+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Guild Bracelet, 925 Sterling Silver Gothic Link Bracelet, Engraved Medieval Chain Bracelet for Men",
+  "tags": [
+    "guild bracelet",
+    "gothic bracelet",
+    "medieval bracelet",
+    "link bracelet",
+    "mens bracelet",
+    "silver link bracelet",
+    "chain bracelet",
+    "sterling bracelet",
+    "engraved bracelet",
+    "statement bracelet",
+    "oxidized bracelet",
+    "heavy bracelet",
+    "gift for him"
+  ],
+  "shop_section_id": 61973228,
+  "images": 13,
+  "videos": 1,
+  "variants": 14,
+  "prices": {
+    "925 Sterling Silver": [
+      34602.62
+    ],
+    "Micro Gold Plated": [
+      44732.39
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
