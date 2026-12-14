@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-053",
+  "slug": "son-aksam-yemegi-yuzugu-ii",
+  "name_tr": "Son Akşam Yemeği Yüzüğü ll",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/son-aksam-yemegi-yuzugu-ll",
+  "sheet_rows": [
+    112,
+    113
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Son Akşam Yemeği Yüzüğü lI-925",
+    "Mikro Altın Kaplama": "Son Akşam Yemeği Yüzüğü lI-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "16mm",
+    "height_cm": null,
+    "weight_g": "13 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 212.58,
+    "micro_gold_plated": 268.63
+  },
+  "data_issues": []
+}

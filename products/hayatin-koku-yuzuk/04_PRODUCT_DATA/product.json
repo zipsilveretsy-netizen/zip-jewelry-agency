@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-049",
+  "slug": "hayatin-koku-yuzuk",
+  "name_tr": "Hayatın Kökü Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/hayatin-koku-yuzuk",
+  "sheet_rows": [
+    102,
+    103
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Hayatın Kökü Yüzük-925",
+    "Mikro Altın Kaplama": "Hayatın Kökü Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "8mm",
+    "height_cm": null,
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.8,
+    "micro_gold_plated": 232.36
+  },
+  "data_issues": []
+}

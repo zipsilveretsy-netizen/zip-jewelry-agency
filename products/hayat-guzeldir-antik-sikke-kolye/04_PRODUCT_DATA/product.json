@@ -1,0 +1,36 @@
+{
+  "id": "ZJ-057",
+  "slug": "hayat-guzeldir-antik-sikke-kolye",
+  "name_tr": "Hayat Güzeldir Antik Sikke Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/hayat-guzeldir-antik-sikke-altin-kaplama-kolye",
+  "sheet_rows": [
+    104,
+    105
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Hayat Güzeldir Antik Sikke Kolye-925",
+    "Mikro Altın Kaplama": "Hayat Güzeldir Antik Sikke Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "25mm",
+    "height_cm": "27mm",
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 202.69,
+    "micro_gold_plated": 245.55
+  },
+  "data_issues": [
+    "Satır 104: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+    "Satır 105: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+    "Satır 107 bu ürünün linkini taşıyor ama Mısır'ın Sırrı gold satırı (link hatası)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name_en": "ACE OF SPADES RING",
+  "measures": {
+    "width": {
+      "value": 20.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 12.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

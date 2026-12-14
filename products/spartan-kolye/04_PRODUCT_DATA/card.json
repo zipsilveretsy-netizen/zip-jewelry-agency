@@ -1,0 +1,20 @@
+{
+  "name_en": "SPARTAN WARRIOR NECKLACE",
+  "measures": {
+    "width": {
+      "value": 23.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 28.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 11.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

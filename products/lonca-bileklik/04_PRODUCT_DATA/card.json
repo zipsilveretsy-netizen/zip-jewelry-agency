@@ -1,0 +1,15 @@
+{
+  "name_en": "GUILD BRACELET",
+  "measures": {
+    "width": {
+      "value": 9.5,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 25.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

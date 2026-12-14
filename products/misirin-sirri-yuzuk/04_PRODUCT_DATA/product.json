@@ -1,0 +1,34 @@
+{
+  "id": "ZJ-050",
+  "slug": "misirin-sirri-yuzuk",
+  "name_tr": "Mısır’ın Sırrı Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/misirin-sirri-yuzuk",
+  "sheet_rows": [
+    106,
+    107
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Mısır’ın Sırrı Yüzük-925",
+    "Mikro Altın Kaplama": "Mısır’ın Sırrı Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "8mm",
+    "height_cm": null,
+    "weight_g": "7 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 186.2,
+    "micro_gold_plated": 219.17
+  },
+  "data_issues": [
+    "Sheet satır 107 A (Ürün Linki) hücresi Hayat Güzeldir kolye linki; ad/SKU/ölçü Mısır'ın Sırrı gold varyantı → 107 Mısır'ın Sırrı gold sayıldı (koordinatör talimatı 2026-12-14). Sheet'e yazılmadı."
+  ]
+}

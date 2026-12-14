@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-054",
+  "slug": "firtina-cicegi-yuzuk",
+  "name_tr": "Fırtına Çiçeği Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/firtina-cicegi-yuzuk",
+  "sheet_rows": [
+    114,
+    115
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Fırtına Çiçeği Yüzük-925",
+    "Mikro Altın Kaplama": "Fırtına Çiçeği Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "14m",
+    "height_cm": null,
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.8,
+    "micro_gold_plated": 232.36
+  },
+  "data_issues": [
+    "Satır 114: genişlik '14m' — 'm' birimi şüpheli (mm olabilir)",
+    "Satır 115: genişlik '14m' — 'm' birimi şüpheli (mm olabilir)"
+  ]
+}

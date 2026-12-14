@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-059",
+  "slug": "kuru-kafa-zirhli-kolye",
+  "name_tr": "Kuru Kafa Zırhlı Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/kuru-kafa-zirhli-kolye",
+  "sheet_rows": [
+    122,
+    123
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kuru Kafa Zırhlı Kolye-925",
+    "Mikro Altın Kaplama": "Kuru Kafa Zırhlı Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "12mm",
+    "height_cm": "39mm",
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.8,
+    "micro_gold_plated": 232.36
+  },
+  "data_issues": [
+    "Satır 122: height_cm sütunu cm tanımlı ama değer '39mm' (mm yazılmış)",
+    "Satır 123: height_cm sütunu cm tanımlı ama değer '39mm' (mm yazılmış)"
+  ]
+}

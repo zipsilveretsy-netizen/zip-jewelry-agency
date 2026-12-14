@@ -1,0 +1,20 @@
+{
+  "name_en": "LIFE IS BEAUTIFUL COIN NECKLACE",
+  "measures": {
+    "width": {
+      "value": 25.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 27.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 11.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-058",
+  "slug": "spartan-kolye",
+  "name_tr": "Spartan Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/spartan-kolye",
+  "sheet_rows": [
+    118,
+    119
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Spartan Kolye-925",
+    "Mikro Altın Kaplama": "Spartan Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "23mm",
+    "height_cm": "28mm",
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 202.69,
+    "micro_gold_plated": 245.55
+  },
+  "data_issues": [
+    "Satır 118: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)",
+    "Satır 119: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
+  ]
+}

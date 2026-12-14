@@ -1,0 +1,63 @@
+{
+  "slug": "kuru-kafa-zirhli-kolye",
+  "order": [
+    "01_hero.jpg",
+    "02_studio.jpg",
+    "03_real_unedited.jpg",
+    "04_web.jpg",
+    "13_real.jpg"
+  ],
+  "manifest": [
+    [
+      "01",
+      "HERO",
+      "WEBSITE_IMAGE",
+      "01_hero.jpg",
+      [
+        1024,
+        769
+      ]
+    ],
+    [
+      "02",
+      "STUDIO",
+      "WEBSITE_IMAGE",
+      "02_studio.jpg",
+      [
+        1024,
+        769
+      ]
+    ],
+    [
+      "03",
+      "REAL_UNEDITED",
+      "REAL_PHOTO",
+      "03_real_unedited.jpg",
+      [
+        2000,
+        2000
+      ]
+    ],
+    [
+      "04",
+      "EXTRA_WEB",
+      "WEBSITE_IMAGE",
+      "04_web.jpg",
+      [
+        1024,
+        769
+      ]
+    ],
+    [
+      "13",
+      "EXTRA_REAL",
+      "REAL_PHOTO",
+      "13_real.jpg",
+      [
+        2000,
+        2000
+      ]
+    ]
+  ],
+  "note": "V4-lite deneme seti: 01 kompozit sahne yok (Samet onaylı boş sahne bekliyor), AI_MOCKUP yok."
+}

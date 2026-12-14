@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-056",
+  "slug": "lonca-bileklik",
+  "name_tr": "Lonca Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/lonca-bilekligi",
+  "sheet_rows": [
+    120,
+    121
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Lonca Bileklik-925",
+    "Mikro Altın Kaplama": "Lonca Bileklik-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9.5mm",
+    "height_cm": null,
+    "weight_g": "25 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 337.87,
+    "micro_gold_plated": 436.78
+  },
+  "data_issues": []
+}

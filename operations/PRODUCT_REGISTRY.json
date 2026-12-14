@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T06:15:00+03:00",
+  "updated": "2026-12-14T17:55:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -3711,6 +3711,777 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-7 ile yan yana)"
+      }
+    },
+    {
+      "id": "ZJ-048",
+      "slug": "maca-asi-oymali-muhur-yuzuk",
+      "name_tr": "Maça Ası Oymalı Mühür Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/maca-asi-oymali-erkek-gumus-muhur-yuzuk",
+      "sheet_rows": [
+        100,
+        101
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Maça Ası Oymalı Mühür Yüzük-925",
+        "Mikro Altın Kaplama": "Maça Ası Oymalı Mühür Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 252.14
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1pQS27N5YMTigVBZi9A9rLbApN6Me5Wtx",
+        "files": [
+          "IMG_3625.HEIC",
+          "IMG_3626.HEIC",
+          "IMG_3627.HEIC",
+          "IMG_3628.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Gothic Rings",
+        "price_try": {
+          "925 Sterling Silver": "21095.24",
+          "Micro Gold Plated": "25822.67"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-049",
+      "slug": "hayatin-koku-yuzuk",
+      "name_tr": "Hayatın Kökü Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/hayatin-koku-yuzuk",
+      "sheet_rows": [
+        102,
+        103
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Hayatın Kökü Yüzük-925",
+        "Mikro Altın Kaplama": "Hayatın Kökü Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8mm",
+        "height_cm": null,
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1GtTNbFTPeBUVWoXzIACDCyN71EZrxftb",
+        "files": [
+          "IMG_3629.HEIC",
+          "IMG_3630.HEIC",
+          "IMG_3631.HEIC",
+          "IMG_3632.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Symbolic Rings",
+        "price_try": {
+          "925 Sterling Silver": "19745.42",
+          "Micro Gold Plated": "23796.92"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-050",
+      "slug": "misirin-sirri-yuzuk",
+      "name_tr": "Mısır’ın Sırrı Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/misirin-sirri-yuzuk",
+      "sheet_rows": [
+        106,
+        107
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Mısır’ın Sırrı Yüzük-925",
+        "Mikro Altın Kaplama": "Mısır’ın Sırrı Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8mm",
+        "height_cm": null,
+        "weight_g": "7 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 186.2,
+        "micro_gold_plated": 219.17
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1qfW7d88DDjkGE1KbQFYa-ZNAslp5cVfu",
+        "files": [
+          "IMG_3638.HEIC",
+          "IMG_3639.HEIC",
+          "IMG_3640.HEIC",
+          "IMG_3641.MOV"
+        ]
+      },
+      "data_issues": [
+        "Sheet satır 107 A (Ürün Linki) hücresi Hayat Güzeldir kolye linki; ad/SKU/ölçü Mısır'ın Sırrı gold varyantı → 107 Mısır'ın Sırrı gold sayıldı (koordinatör talimatı 2026-12-14). Sheet'e yazılmadı."
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Historical Rings",
+        "price_try": {
+          "925 Sterling Silver": "19069.49",
+          "Micro Gold Plated": "22446.08"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-051",
+      "slug": "roma-lejyonu-kafatasi-yuzugu",
+      "name_tr": "Roma Lejyonu Kafatası Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/roma-lejyonu-kafatasi-yuzugu",
+      "sheet_rows": [
+        108,
+        109
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Roma Lejyonu Kafatası Yüzüğü-925",
+        "Mikro Altın Kaplama": "Roma Lejyonu Kafatası Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 252.14
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "16Z_PNoNZueOcNUbsHjMT4V1rf-5buIsD",
+        "files": [
+          "IMG_3657.HEIC",
+          "IMG_3658.HEIC",
+          "IMG_3659.HEIC",
+          "IMG_3660.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Historical Rings",
+        "price_try": {
+          "925 Sterling Silver": "21095.24",
+          "Micro Gold Plated": "25822.67"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-052",
+      "slug": "defne-celengi-kafatasi-yuzugu",
+      "name_tr": "Defne Çelengi Kafatası Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/defne-celengi-kafatasi-yuzugu",
+      "sheet_rows": [
+        110,
+        111
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Defne Çelengi Kafatası Yüzüğü-925",
+        "Mikro Altın Kaplama": "Defne Çelengi Kafatası Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "21mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 252.14
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1YFqV7cWoVxuJ9sU6Fo183N4Py9vx6ITE",
+        "files": [
+          "IMG_3661.HEIC",
+          "IMG_3662.HEIC",
+          "IMG_3663.HEIC",
+          "IMG_3664.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Gothic Rings",
+        "price_try": {
+          "925 Sterling Silver": "21095.24",
+          "Micro Gold Plated": "25822.67"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-053",
+      "slug": "son-aksam-yemegi-yuzugu-ii",
+      "name_tr": "Son Akşam Yemeği Yüzüğü ll",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/son-aksam-yemegi-yuzugu-ll",
+      "sheet_rows": [
+        112,
+        113
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Son Akşam Yemeği Yüzüğü lI-925",
+        "Mikro Altın Kaplama": "Son Akşam Yemeği Yüzüğü lI-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "16mm",
+        "height_cm": null,
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 212.58,
+        "micro_gold_plated": 268.63
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1pTSsYfLP1VE2Y69huNl_U4yPkV1snqPJ",
+        "files": [
+          "IMG_3666.HEIC",
+          "IMG_3667.HEIC",
+          "IMG_3669.HEIC",
+          "IMG_3670.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok — mevcut Last Supper ilanları 4612278322/4630639250 ile görsel karşılaştırma gerekli"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Religious Rings",
+        "price_try": {
+          "925 Sterling Silver": "21771.17",
+          "Micro Gold Plated": "27511.47"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-054",
+      "slug": "firtina-cicegi-yuzuk",
+      "name_tr": "Fırtına Çiçeği Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/firtina-cicegi-yuzuk",
+      "sheet_rows": [
+        114,
+        115
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Fırtına Çiçeği Yüzük-925",
+        "Mikro Altın Kaplama": "Fırtına Çiçeği Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "14m",
+        "height_cm": null,
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1CzNjXC7ClCYU91Vj_AzIPlLKfye46NRV",
+        "files": [
+          "IMG_3671.HEIC",
+          "IMG_3672.HEIC",
+          "IMG_3673.HEIC",
+          "IMG_3674.HEIC",
+          "IMG_3675.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 114: genişlik '14m' — 'm' birimi şüpheli (mm olabilir)",
+        "Satır 115: genişlik '14m' — 'm' birimi şüpheli (mm olabilir)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Statement Rings",
+        "price_try": {
+          "925 Sterling Silver": "19745.42",
+          "Micro Gold Plated": "23796.92"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-055",
+      "slug": "isyanin-kanatlari-yuzugu",
+      "name_tr": "İsyanın Kanatları Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/isyanin-kanatlari-yuzugu",
+      "sheet_rows": [
+        116,
+        117
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "İsyanın Kanatları Yüzüğü-925",
+        "Mikro Altın Kaplama": "İsyanın Kanatları Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9.5mm",
+        "height_cm": null,
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 212.58,
+        "micro_gold_plated": 268.63
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1ShUrh4A6kOgPxCS1kCfAouVsmxGYuYEQ",
+        "files": [
+          "IMG_3676.HEIC",
+          "IMG_3677.HEIC",
+          "IMG_3678.HEIC",
+          "IMG_3680.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Gothic Rings",
+        "price_try": {
+          "925 Sterling Silver": "21771.17",
+          "Micro Gold Plated": "27511.47"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-056",
+      "slug": "lonca-bileklik",
+      "name_tr": "Lonca Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/lonca-bilekligi",
+      "sheet_rows": [
+        120,
+        121
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Lonca Bileklik-925",
+        "Mikro Altın Kaplama": "Lonca Bileklik-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9.5mm",
+        "height_cm": null,
+        "weight_g": "25 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 337.87,
+        "micro_gold_plated": 436.78
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1tLjfSiQ02cnYfGTqqvK-8qPTFFrSkbmN",
+        "files": [
+          "IMG_3685.HEIC",
+          "IMG_3686.HEIC",
+          "IMG_3687.HEIC",
+          "IMG_3688.MOV"
+        ]
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Gothic Bracelets",
+        "price_try": {
+          "925 Sterling Silver": "34602.62",
+          "Micro Gold Plated": "44732.39"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-057",
+      "slug": "hayat-guzeldir-antik-sikke-kolye",
+      "name_tr": "Hayat Güzeldir Antik Sikke Kolye",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/hayat-guzeldir-antik-sikke-altin-kaplama-kolye",
+      "sheet_rows": [
+        104,
+        105
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Hayat Güzeldir Antik Sikke Kolye-925",
+        "Mikro Altın Kaplama": "Hayat Güzeldir Antik Sikke Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "25mm",
+        "height_cm": "27mm",
+        "weight_g": "11 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 202.69,
+        "micro_gold_plated": 245.55
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1wBYae5GqS41fzUC5JnzIoc00DqXC_SJJ",
+        "files": [
+          "IMG_3634.HEIC",
+          "IMG_3635.HEIC",
+          "IMG_3636.HEIC",
+          "IMG_3637.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 104: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+        "Satır 105: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+        "Satır 107 bu ürünün linkini taşıyor ama Mısır'ın Sırrı gold satırı (link hatası)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Symbolic Necklaces",
+        "price_try": {
+          "925 Sterling Silver": "20758.29",
+          "Micro Gold Plated": "25147.76"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-058",
+      "slug": "spartan-kolye",
+      "name_tr": "Spartan Kolye",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/spartan-kolye",
+      "sheet_rows": [
+        118,
+        119
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Spartan Kolye-925",
+        "Mikro Altın Kaplama": "Spartan Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "23mm",
+        "height_cm": "28mm",
+        "weight_g": "11 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 202.69,
+        "micro_gold_plated": 245.55
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1k8JQL7nSuwAubvkA01sbnq8MDubeLnuX",
+        "files": [
+          "IMG_3681.HEIC",
+          "IMG_3682.HEIC",
+          "IMG_3683.HEIC",
+          "IMG_3684.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 118: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)",
+        "Satır 119: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Symbolic Necklaces",
+        "price_try": {
+          "925 Sterling Silver": "20758.29",
+          "Micro Gold Plated": "25147.76"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+      }
+    },
+    {
+      "id": "ZJ-059",
+      "slug": "kuru-kafa-zirhli-kolye",
+      "name_tr": "Kuru Kafa Zırhlı Kolye",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/kuru-kafa-zirhli-kolye",
+      "sheet_rows": [
+        122,
+        123
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kuru Kafa Zırhlı Kolye-925",
+        "Mikro Altın Kaplama": "Kuru Kafa Zırhlı Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "12mm",
+        "height_cm": "39mm",
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.8,
+        "micro_gold_plated": 232.36
+      },
+      "drive": {
+        "location": "root",
+        "folder_id": "1s6-PnB4a7AT55Rbq1Ar4wK41gMA76Ky3",
+        "files": [
+          "IMG_3689.HEIC",
+          "IMG_3690.HEIC",
+          "IMG_3692.MOV"
+        ]
+      },
+      "data_issues": [
+        "Satır 122: height_cm sütunu cm tanımlı ama değer '39mm' (mm yazılmış)",
+        "Satır 123: height_cm sütunu cm tanımlı ama değer '39mm' (mm yazılmış)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": "ZIP-00",
+      "history": [
+        {
+          "at": "2026-12-14T17:55:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok"
+        }
+      ],
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "etsy": {
+        "section": "Symbolic Necklaces",
+        "price_try": {
+          "925 Sterling Silver": "19745.42",
+          "Micro Gold Plated": "23796.92"
+        },
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
       }
     }
   ]

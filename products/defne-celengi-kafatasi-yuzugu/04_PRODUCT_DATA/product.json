@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-052",
+  "slug": "defne-celengi-kafatasi-yuzugu",
+  "name_tr": "Defne Çelengi Kafatası Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/defne-celengi-kafatasi-yuzugu",
+  "sheet_rows": [
+    110,
+    111
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Defne Çelengi Kafatası Yüzüğü-925",
+    "Mikro Altın Kaplama": "Defne Çelengi Kafatası Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "21mm",
+    "height_cm": null,
+    "weight_g": "12 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.98,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": []
+}
