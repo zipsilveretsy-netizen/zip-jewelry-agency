@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640077400,
+  "read_at": "2026-12-14T18:10:08+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Egyptian Hieroglyph Ring, 925 Sterling Silver Ancient Egypt Band, Oxidized History Ring",
+  "tags": [
+    "egyptian ring",
+    "hieroglyph ring",
+    "ancient egypt ring",
+    "egypt jewelry",
+    "history ring",
+    "mens silver ring",
+    "silver band ring",
+    "oxidized ring",
+    "sterling silver ring",
+    "symbol band ring",
+    "archaeology gift",
+    "unisex band ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19069.49
+    ],
+    "Micro Gold Plated": [
+      22446.08
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
