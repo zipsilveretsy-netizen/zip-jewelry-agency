@@ -25,3 +25,5 @@ Samet: "2 saat sonra ürün girişi için check et, ürün linki geldiyse drive 
 - GÜNCELLEME 2026-12-12 16:22: Samet "8 ürün eklendi 4 şimdi 4 gece 00:00 da başlasın". zip-extra-2026-12-12 → 1. parti, 4 ürün, 16:25. Yeni: zip-extra-2026-12-13-0000 → 2. parti, 4 ürün, 13.12 00:00 (tek seferlik). İkisi de bitince kapanır; 06:12 normal koşu etkilenmez.
 
 - 2026-12-12 23:05 — `zip-task-12-cover-audit` kuruldu: her gün 02:00 (cron `0 2 * * *`, ~02:10), Auto mod. ZIP-TASK-12 Tetik B gecelik: ≤15 aktif ilan/gece, kapak <8/10 ise ChatGPT AI kapak rank 1. Samet onayı: "Evet, başlat".
+
+| zip-task-13-weekly | ZIP-TASK-13 Haftalık gidişat ve yönlendirme | Pazartesi 09:00 (cron 0 9 * * 1) | AÇIK, Auto | D-045, salt okuma |

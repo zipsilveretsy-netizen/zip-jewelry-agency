@@ -132,3 +132,5 @@
 - 12 yeni ürün kaydı (ZJ-048–ZJ-059). 9 Etsy Draft (8 yüzük + Lonca bileklik; API, geri okuma all_ok). 3 kolye yerel paket READY_FOR_DRAFT (Q-53 kopya ID bekliyor). 12/12 AI kapak ilk denemede KABUL. Rapor: reports/daily/2026-12-14/ZIP-TASK-01-extra-p4.md
 
 - 2026-12-14 — etsy_draft.py fill_copy: eski görseller artık yüklemeden ÖNCE siliniyor (20 görsel sınırı, HTTP 400). Silmeden önce yerel dosya + ≤20 kontrolü. Samet onayı.
+
+- 2026-12-14 — ZIP-TASK-13 haftalık gidişat raporu eklendi (D-045), Pazartesi 09:00.

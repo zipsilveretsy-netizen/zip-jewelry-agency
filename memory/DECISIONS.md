@@ -307,3 +307,6 @@ Samet: "bilekliklerde her zaman 17 - 23 al diğer tüm bilgileri ağırlık geni
 - Tüm bilekliklerde boy varyantı ve boy kartı 17–23 cm (brand/SIZE_GUIDES.json güncellendi; eski 18–23 GEÇERSİZ). Sitede farklı boy yazsa da 17–23.
 - Ağırlık, genişlik, yükseklik vb. tüm teknik bilgiler HER ZAMAN Google Sheet'ten alınır; site ile çelişirse Sheet esas, raporda yalnız not düşülür (soru açılmaz).
 - Memento Mori Skull Bileklik (Samet, aynı gün): 925 gümüş seçeneğinde kafatası mikro altın kaplamalı gelir; Micro Gold Plated seçeneğinde bilekliğin tamamı kaplamalı.
+
+## D-045 — 2026-12-14 — Haftalık gidişat ve yönlendirme raporu (ZIP-TASK-13)
+Samet: "yeni görev ekle bunu her hafta tarasın ve bilgi versin bizi yönlendirsin". Her Pazartesi 09:00 önceki haftayı tarayan, salt okuma, Türkçe yönlendirme raporu → `automation/tasks/ZIP-TASK-13.md`, `reports/weekly/`. Öneriler karar değildir; canlı değişiklikler onay kuyruğuna gider.
