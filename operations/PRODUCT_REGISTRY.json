@@ -4202,15 +4202,27 @@
         ]
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "NEW_PRODUCT",
-      "owner": "ZIP-00",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "history": [
         {
           "at": "2026-12-14T17:55:00+03:00",
           "by": "ZIP-00",
           "status": "NEW_PRODUCT",
           "note": "Ek üretim p4 taraması; Etsy API mükerrer kontrolü (64 aktif, taslak/inaktif 0): başlık/SKU eşleşmesi yok — mevcut Last Supper ilanları 4612278322/4630639250 ile görsel karşılaştırma gerekli"
+        },
+        {
+          "at": "2026-12-14T18:18:56+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim p4: kaynak, V4 görsel (01 AI KABUL 1/3 (web-7/6 ile yan yana, LAST SUPPER yazısı zoom ile doğrulandı)), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-14T18:18:56+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4640090367 — geri okuma all_ok=True; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -4220,7 +4232,21 @@
           "925 Sterling Silver": "21771.17",
           "Micro Gold Plated": "27511.47"
         },
-        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)"
+        "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
+        "draft_id": "4640090367",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640090367",
+        "draft_created_at": "2026-12-14T18:18:12+03:00",
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
+      },
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SAY2_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web-7/6 ile yan yana, LAST SUPPER yazısı zoom ile doğrulandı)"
       }
     },
     {

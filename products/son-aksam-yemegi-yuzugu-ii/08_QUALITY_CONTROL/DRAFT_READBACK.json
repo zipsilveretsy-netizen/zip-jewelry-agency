@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640090367,
+  "read_at": "2026-12-14T18:18:56+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Last Supper Signet Ring, 925 Sterling Silver Pray For Us Ring, Christian Rectangle Signet",
+  "tags": [
+    "last supper ring",
+    "last supper signet",
+    "pray for us ring",
+    "christian ring",
+    "religious ring",
+    "catholic ring",
+    "jesus ring",
+    "cross ring",
+    "signet ring men",
+    "mens silver ring",
+    "faith jewelry",
+    "oxidized ring",
+    "christian gift"
+  ],
+  "shop_section_id": 61333630,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21771.17
+    ],
+    "Micro Gold Plated": [
+      27511.47
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
