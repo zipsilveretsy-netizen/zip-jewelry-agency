@@ -3,3 +3,4 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-14-gece","start":"2026-12-14T02:10:50+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-14-gece","end":"2026-12-14T02:32:40+03:00","status":"PARTIAL","processed":15,"kept":11,"replaced":2,"skipped":2,"remaining_unrecorded":48,"note":"Chrome chatgpt.com indirme engeli"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-15-gece","start":"2026-12-15T02:11:12+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-15-gece","end":"2026-12-15T02:28:07+03:00","status":"PARTIAL","processed":15,"kept":6,"replaced":0,"skipped":9,"remaining_unrecorded":45,"note":"Chrome chatgpt.com indirme engeli sürüyor"}

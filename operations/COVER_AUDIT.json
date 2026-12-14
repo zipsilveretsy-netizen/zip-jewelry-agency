@@ -1,163 +1,293 @@
 {
-  "listings": {
-    "4612030863": {
-      "title": "Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring",
-      "checked_at": "2026-12-13T02:18:00+03:00",
-      "old_cover_score": 6,
-      "action": "replaced",
-      "new_image_id": "9030619708",
-      "attempts": 2,
-      "note": "KIRMIZI: v2 kabul, rank 1 OK. Yükleme+overwrite sonrası çift rank-1 kaldı; eski kapağı (8862887155, elde gerçek foto) rank=2 overwrite ile taşıma denemesi HTTP 400 \"inconsistent order\" döndü ve görsel ilandan düştü (GET 404). Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ESKI_KAPAK_r01_8862887155_fullxfull.jpg olarak saklandı; geri ekleme Samet onayına bırakıldı. Görsel sayısı 14 (önce 14+yeni=15 olmalıydı)."
-    },
-    "4612278322": {
-      "title": "Last Supper Ring, 925 Sterling Silver Jesus Ring",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 8,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Elde net makro gerçek foto, kare, ürün ~%80, Son Akşam Yemeği figürleri okunur; rakip ilk 12 ortalamasından iyi"
-    },
-    "4614258465": {
-      "title": "Dragon and Koi Fish Ring, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 8,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Japon tematik sahne (akçaağaç, torii), ortalı; rakipler çoğunlukla düz stüdyo"
-    },
-    "4614277573": {
-      "title": "Lion Head Signet Ring, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 9,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Barok sahne, ürün ~%70, aslan yüzü net"
-    },
-    "4620103290": {
-      "title": "Chi Rho Ring, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 8,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Koyu stüdyo makro, Chi Rho/Alfa-Omega okunur"
-    },
-    "4620119694": {
-      "title": "Eagle Ring, 925 Sterling Silver Gothic Eagle",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 8,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Eski kitap/pusula sahnesi, kartal net"
-    },
-    "4620132780": {
-      "title": "Saint George Ring, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 9,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Haçlı sahnesi, kalkan yüz net, ürün ~%75"
-    },
-    "4620145290": {
-      "title": "Japanese Happiness Kanji Ring, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 8,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Japon tematik sahne, kanji net"
-    },
-    "4620146869": {
-      "title": "Ragnarok Viking Ring, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 9,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Viking sahnesi (drakkar, rün taşı), Helm of Awe net"
-    },
-    "4620811152": {
-      "title": "Baroque Cross Necklace, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 9,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Koyu taş üzerinde makro, haç kadrajı dolduruyor"
-    },
-    "4620815387": {
-      "title": "Saint Michael Necklace, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 9,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Miğfer/İncil sahnesi, kolye net"
-    },
-    "4620824749": {
-      "title": "Chinese Dragon Necklace, 925 Sterling Silver",
-      "checked_at": "2026-12-14T02:30:00+03:00",
-      "old_cover_score": 8,
-      "action": "kept",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Doğu tematik sahne, madalyon ortalı (~%45; sınırda)"
-    },
-    "4612280896": {
-      "title": "Saint Michael Ring, 925 Sterling Silver Archangel Michael Ring",
-      "checked_at": "2026-12-14T02:33:00+03:00",
-      "old_cover_score": 6,
-      "action": "replaced",
-      "new_image_id": "9083611279",
-      "cover_file": "products/basmelek-mikail-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/MIKAIL_SILVER_01_HERO_AI_v1.jpg",
-      "attempts": 1,
-      "note": "Eski kapak 900px elde eğik foto. v1 KABUL (figür/kılıç/hale/ışın/kanat/ejder başı/kıvrımlar/halat kenar birebir). Yükleme: rank1 POST 201 → eski kapak 8816873740 rank=2 (overwrite yok) 201 → 1. sıra yeni, 7 eski görselin hepsi yerinde, toplam 8"
-    },
-    "4612285646": {
-      "title": "Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring",
-      "checked_at": "2026-12-14T02:45:00+03:00",
-      "old_cover_score": 6,
-      "action": "replaced",
-      "new_image_id": "9035800526",
-      "cover_file": "products/roma-kartali/VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_KARTALI_SILVER_01_HERO_AI_v1.jpg",
-      "attempts": 1,
-      "note": "Eski kapak elde gerçek foto, ürün ~%40. v1 (ChatGPT 2 seçenekten opt1, Roma sütunları/traverten) KABUL: kartal, defne, rozet, şimşek+oklar, SPQR levha, omuzda miğfer birebir. Yükleme rank1 201 → eski kapak 8864728197 rank=2 201 → yeni 1. sırada, 12 eski görsel yerinde, toplam 13"
-    },
-    "4614245049": {
-      "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band",
-      "checked_at": "2026-12-14T02:55:00+03:00",
-      "old_cover_score": 5,
-      "action": "skipped",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 1,
-      "note": "Eski kapak elde/parmakta foto, ürün ~%20. ChatGPT v1 üretildi (Yunan tapınağı, mermer sütun; sohbet chatgpt.com/c/6b1f29e9-3be0-83eb-8dc8-50dde27004ec) ancak Chrome chatgpt.com için ardışık otomatik indirmeyi engelledi; dosya kaydedilemedi, sadakat kontrolü tam çözünürlükte yapılamadı. Etsy'ye hiçbir şey yüklenmedi. Ertesi gece tekrar."
-    },
-    "4620840873": {
-      "title": "Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant",
-      "checked_at": "2026-12-14T02:55:00+03:00",
-      "old_cover_score": 6,
-      "action": "skipped",
-      "new_image_id": null,
-      "cover_file": null,
-      "attempts": 0,
-      "note": "Eski kapak 900px elde foto (ilanda r5/r7 tematik ay sahneleri zaten var). Chrome indirme engeli nedeniyle AI kapak üretilmedi; Etsy'ye yükleme yok. Ertesi gece tekrar."
-    }
+ "listings": {
+  "4612030863": {
+   "title": "Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring",
+   "checked_at": "2026-12-13T02:18:00+03:00",
+   "old_cover_score": 6,
+   "action": "replaced",
+   "new_image_id": "9030619708",
+   "attempts": 2,
+   "note": "KIRMIZI: v2 kabul, rank 1 OK. Yükleme+overwrite sonrası çift rank-1 kaldı; eski kapağı (8862887155, elde gerçek foto) rank=2 overwrite ile taşıma denemesi HTTP 400 \"inconsistent order\" döndü ve görsel ilandan düştü (GET 404). Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ESKI_KAPAK_r01_8862887155_fullxfull.jpg olarak saklandı; geri ekleme Samet onayına bırakıldı. Görsel sayısı 14 (önce 14+yeni=15 olmalıydı)."
+  },
+  "4612278322": {
+   "title": "Last Supper Ring, 925 Sterling Silver Jesus Ring",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde net makro gerçek foto, kare, ürün ~%80, Son Akşam Yemeği figürleri okunur; rakip ilk 12 ortalamasından iyi"
+  },
+  "4614258465": {
+   "title": "Dragon and Koi Fish Ring, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Japon tematik sahne (akçaağaç, torii), ortalı; rakipler çoğunlukla düz stüdyo"
+  },
+  "4614277573": {
+   "title": "Lion Head Signet Ring, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Barok sahne, ürün ~%70, aslan yüzü net"
+  },
+  "4620103290": {
+   "title": "Chi Rho Ring, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Koyu stüdyo makro, Chi Rho/Alfa-Omega okunur"
+  },
+  "4620119694": {
+   "title": "Eagle Ring, 925 Sterling Silver Gothic Eagle",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Eski kitap/pusula sahnesi, kartal net"
+  },
+  "4620132780": {
+   "title": "Saint George Ring, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Haçlı sahnesi, kalkan yüz net, ürün ~%75"
+  },
+  "4620145290": {
+   "title": "Japanese Happiness Kanji Ring, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Japon tematik sahne, kanji net"
+  },
+  "4620146869": {
+   "title": "Ragnarok Viking Ring, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Viking sahnesi (drakkar, rün taşı), Helm of Awe net"
+  },
+  "4620811152": {
+   "title": "Baroque Cross Necklace, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Koyu taş üzerinde makro, haç kadrajı dolduruyor"
+  },
+  "4620815387": {
+   "title": "Saint Michael Necklace, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Miğfer/İncil sahnesi, kolye net"
+  },
+  "4620824749": {
+   "title": "Chinese Dragon Necklace, 925 Sterling Silver",
+   "checked_at": "2026-12-14T02:30:00+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Doğu tematik sahne, madalyon ortalı (~%45; sınırda)"
+  },
+  "4612280896": {
+   "title": "Saint Michael Ring, 925 Sterling Silver Archangel Michael Ring",
+   "checked_at": "2026-12-14T02:33:00+03:00",
+   "old_cover_score": 6,
+   "action": "replaced",
+   "new_image_id": "9083611279",
+   "cover_file": "products/basmelek-mikail-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/MIKAIL_SILVER_01_HERO_AI_v1.jpg",
+   "attempts": 1,
+   "note": "Eski kapak 900px elde eğik foto. v1 KABUL (figür/kılıç/hale/ışın/kanat/ejder başı/kıvrımlar/halat kenar birebir). Yükleme: rank1 POST 201 → eski kapak 8816873740 rank=2 (overwrite yok) 201 → 1. sıra yeni, 7 eski görselin hepsi yerinde, toplam 8"
+  },
+  "4612285646": {
+   "title": "Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring",
+   "checked_at": "2026-12-14T02:45:00+03:00",
+   "old_cover_score": 6,
+   "action": "replaced",
+   "new_image_id": "9035800526",
+   "cover_file": "products/roma-kartali/VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_KARTALI_SILVER_01_HERO_AI_v1.jpg",
+   "attempts": 1,
+   "note": "Eski kapak elde gerçek foto, ürün ~%40. v1 (ChatGPT 2 seçenekten opt1, Roma sütunları/traverten) KABUL: kartal, defne, rozet, şimşek+oklar, SPQR levha, omuzda miğfer birebir. Yükleme rank1 201 → eski kapak 8864728197 rank=2 201 → yeni 1. sırada, 12 eski görsel yerinde, toplam 13"
+  },
+  "4614245049": {
+   "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek Jewelry, Zeus Inspired Gift for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 5,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 1,
+   "note": "Eski kapak parmakta, ürün ~%20. ChatGPT v1 sohbette duruyor (chatgpt.com/c/6b1f29e9-...). Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4620840873": {
+   "title": "Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant, Floral Wolf Jewelry, Gift for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 6,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Eski kapak 900px elde kolye fotosu, ürün ~%45. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4622831926": {
+   "title": "Twin Serpent Ring, 925 Sterling Silver Green Stone Ring, Ornate Snake Jewelry, Fantasy Statement Ring",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 6,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Eski kapak 900px elde, ürün ~%35, parmak baskın. İlanda r6/r10 tematik AI sahneleri zaten var. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4623297799": {
+   "title": "Gothic Knight Ring, 925 Sterling Silver Medieval Warrior Signet, Armored Knight Jewelry, Gift for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 7,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde net makro 900px, şövalye okunur, ürün ~%55, sahne yok. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4623317717": {
+   "title": "Crown of Thorns Ring, 925 Sterling Silver Gothic Thorn Band, Christian Symbolic Jewelry for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 7,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde net makro 900px, diken örgüsü okunur, ürün ~%60, sahne yok. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4623348780": {
+   "title": "Roman Emperor Ring, 925 Sterling Silver Caesar Column Band, Ancient Rome Jewelry for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde net makro, Sezar profili + sütunlar okunur, band kadrajı yatay dolduruyor; rakipler çoğunlukla stüdyo/sikke."
+  },
+  "4626238148": {
+   "title": "Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Band, Renaissance Art Jewelry for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "AI tematik sahne (Davut büstü, Sistine fresk), 2000px, eller okunur; ürün ~%45 (sınırda)."
+  },
+  "4626252956": {
+   "title": "Athena Coin Necklace, 24K Gold Plated Sterling Silver, Greek Goddess Nike Double Sided Pendant",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 8,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Altın kaplama ilan → altın renkli tematik sahne (Atina büstü, tapınak), sikke yüzü okunur. Başlıkta \"24K Gold Plated\" ifadesi var (materyal kuralı açısından ZIP-04 kontrol etsin)."
+  },
+  "4626288576": {
+   "title": "Compass Rose Ring for Men, 925 Sterling Silver Nautical Signet, Baroque Traveler Jewelry",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "AI sahne (halat, pusula, harita), ürün ~%70, pusula gülü net."
+  },
+  "4628253592": {
+   "title": "Gothic Shadow Ring for Men, 925 Sterling Silver Hooded Figures Signet, Dark Fantasy Jewelry",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 5,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Parmakta foto, ürün ~%25, kukuletalı figürler okunmuyor. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4628281132": {
+   "title": "Eve and Serpent Ring, 925 Sterling Silver Garden of Eden Signet, Gothic Biblical Jewelry",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 6,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde 900px, ürün ~%45, Havva/yılan okunur, sahne yok. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4628896387": {
+   "title": "Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Oxidized Wildlife Jewelry for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 7,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde net makro 900px, koşan kurtlar okunur, ürün ~%65, sahne yok. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4628906603": {
+   "title": "Medusa Signet Ring, 925 Sterling Silver Greek Mythology Ring, Gothic Gorgon Jewelry for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "AI Yunan tapınağı/gün batımı sahnesi, Medusa yüzü net, ürün ~%55."
+  },
+  "4628927568": {
+   "title": "Tree of Life Signet Ring, 925 Sterling Silver Vita Aeterna Ring, Nature Inspired Jewelry",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 6,
+   "action": "skipped",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Elde 900px, ürün ~%40, VITA AETERNA okunur, sahne yok. Chrome chatgpt.com indirme engeli sürüyor (2026-12-15); AI kapak diske alınamadığı için üretilmedi, Etsy'ye yükleme yok — ertesi gece tekrar."
+  },
+  "4630638392": {
+   "title": "Gold Plated Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring, Two Tone Religious Jewelry, Christian Gift for Men",
+   "checked_at": "2026-12-15T02:27+03:00",
+   "old_cover_score": 9,
+   "action": "kept",
+   "new_image_id": null,
+   "cover_file": null,
+   "attempts": 0,
+   "note": "Altın kaplama ilan → altın AI sahne (İncil, mum), madalya yazıları net, ürün ~%70."
   }
+ }
 }

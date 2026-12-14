@@ -30,3 +30,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-14 p4: 12 AI kapak ilk denemede kabul — sahne+STRICT FIDELITY promptu ve 2 web + 1 gerçek referans iyi çalışıyor; Last Supper gibi aynı adlı farklı tasarımlarda başlıkta form farkı (Signet/Band) mükerrer görünümü önlüyor.
 - 2026-12-14 ZIP-TASK-02: 12 ürünlük partiyi 3 bağımsız zip-05 alt-ajanına bölmek ~5 dk sürdü; Sheet Y değerleri yerel snapshot xlsx'ten okunabiliyor (openpyxl için tools/python312).
 - 2026-12-15 · A-033 kritik QC bulgusu açıkken 3 kolye Active oldu; analytics görevi fiyat okumadığından yalnız state üzerinden yakalayabildi → yayın öncesi kuyruk kapanışı ile Active listesi çapraz kontrol faydalı.
+- 2026-12-15 ZIP-TASK-12: chatgpt.com indirme engeli varken blob görsel pano/yerel aktarımla da alınamıyor; tek çözüm Samet'in site izni. Engel sürerken puanlama yine yapılıyor, skipped birikiyor.

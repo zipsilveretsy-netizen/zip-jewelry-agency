@@ -40,3 +40,4 @@ Durum: AÇIK
 - 2026-12-13 17:35 · ZIP-TASK-02 QC ek p3 · pencelerin-gucu-yuzuk (Draft 4639272073): 01 HERO AI tırnak geometrisi gerçekten farklı (uzun/düz ↔ kısa/kıvrık); TASK-01 kapağı 'web-5 ile birebir' diye KABUL etmişti. Taslakta, canlı değil. A-022 / T-0008.
 - 2026-12-14 ~02:28 · ZIP-TASK-12 gece: Chrome chatgpt.com için otomatik çoklu indirmeyi engelledi (iki görsel art arda indirilince). 2 ilan skipped; tarayıcı ayarı Samet'te. navigator.clipboard denemesi sekmeyi 45 sn dondurdu — tekrar kullanılmamalı.
 - 2026-12-14 19:08 · ZIP-TASK-02 QC ek p4 · 3 kolye kopyası (4640063098, 4640069541, 4640069413): fiyat 21.050,33/25.767,70 ve SKU 'Örtülü Vestal Kolye' şablondan kalmış; doğru Y×2 değerleri A-033'te. Taslakta, canlı değil.
+- 2026-12-15 ZIP-TASK-12: Chrome chatgpt.com otomatik indirme engeli 2. gece — 9 ilan skipped, AI kapak yok (Samet izni bekleniyor).
