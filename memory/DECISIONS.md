@@ -310,3 +310,6 @@ Samet: "bilekliklerde her zaman 17 - 23 al diğer tüm bilgileri ağırlık geni
 
 ## D-045 — 2026-12-14 — Haftalık gidişat ve yönlendirme raporu (ZIP-TASK-13)
 Samet: "yeni görev ekle bunu her hafta tarasın ve bilgi versin bizi yönlendirsin". Her Pazartesi 09:00 önceki haftayı tarayan, salt okuma, Türkçe yönlendirme raporu → `automation/tasks/ZIP-TASK-13.md`, `reports/weekly/`. Öneriler karar değildir; canlı değişiklikler onay kuyruğuna gider.
+
+## D-046 — 2026-12-15 — Her ürünün altın ikizi (Gold Plated ilanı)
+Samet: "ürün hem normal 925 ayar olarak açılmalı hem de micro altın kaplama olarak… geçmiş ürünleri tarayıp micro altın kaplama olarak açılmamışsa drafta ekle." Her ürün için gümüş ilanın yanında ayrı bir "Gold Plated …" TASLAK ilanı açılır: varyant ve fiyat gümüşle birebir aynı; başlık, 13 etiket ve açıklama altın vurgulu; 1. görsel ChatGPT altın kapak (D-040). Yayını Samet yapar (D-021). 3 varyantlı kolyelerde Samet panelde kopyalar, ajan doldurur. Ayrıntı: `automation/tasks/ZIP-TASK-14.md`, araç `automation/scripts/gold_twin.py`.
