@@ -10,3 +10,6 @@
 - Ön koşullar ✅. Draft: 0 (Sheet'te Y fiyatı tamam olan aday yok; satır 100–107 WAITING_SOURCE).
 - Adım 0: Memento Mori, Pençelerin Gücü, Akrep Active → Sheet 84–85, 96–99 sarı, registry SHEET_MARKED.
 - Risk: Pençelerin Gücü QC KRİTİK FAIL (A-022) ile yayında.
+
+## ZIP-TASK-11 Pinterest (15:28–15:40, 14.12)
+12 Aralık'ın 30 pini panolarda doğrulandı (pinned_ids 33). Bugün 30 görsel pin yüklendi (16:03–20:53 İstanbul zamanlı, hata yok). Kalan ~4 görsel + video. Rapor: ZIP-TASK-11.md
