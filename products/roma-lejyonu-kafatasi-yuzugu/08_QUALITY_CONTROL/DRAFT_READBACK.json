@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640079440,
+  "read_at": "2026-12-14T18:13:03+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Roman Legion Skull Ring, 925 Sterling Silver SPQR Centurion Band, Ancient Rome Ring for Men",
+  "tags": [
+    "roman legion ring",
+    "spqr ring",
+    "centurion ring",
+    "roman skull ring",
+    "ancient rome ring",
+    "skull band ring",
+    "mens silver ring",
+    "history ring",
+    "roman jewelry",
+    "warrior ring",
+    "oxidized ring",
+    "military history",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 11,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21095.24
+    ],
+    "Micro Gold Plated": [
+      25822.67
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
