@@ -3933,7 +3933,8 @@
         ]
       },
       "data_issues": [
-        "Sheet satır 107 A (Ürün Linki) hücresi Hayat Güzeldir kolye linki; ad/SKU/ölçü Mısır'ın Sırrı gold varyantı → 107 Mısır'ın Sırrı gold sayıldı (koordinatör talimatı 2026-12-14). Sheet'e yazılmadı."
+        "Sheet satır 107 A (Ürün Linki) hücresi Hayat Güzeldir kolye linki; ad/SKU/ölçü Mısır'ın Sırrı gold varyantı → 107 Mısır'ın Sırrı gold sayıldı (koordinatör talimatı 2026-12-14). Sheet'e yazılmadı.",
+        "Samet 2026-12-14: link satır 106'dan alınır (misirin-sirri-yuzuk); satır 107 = Mısır'ın Sırrı gold — onaylandı"
       ],
       "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
@@ -4292,8 +4293,8 @@
         ]
       },
       "data_issues": [
-        "Satır 114: genişlik '14m' — 'm' birimi şüpheli (mm olabilir)",
-        "Satır 115: genişlik '14m' — 'm' birimi şüpheli (mm olabilir)"
+        "Satır 114: genişlik '14m' — 'm' birimi şüpheli (mm olabilir) → ÇÖZÜLDÜ: Samet 14 mm doğruladı (2026-12-14)",
+        "Satır 115: genişlik '14m' — 'm' birimi şüpheli (mm olabilir) → ÇÖZÜLDÜ: Samet 14 mm doğruladı (2026-12-14)"
       ],
       "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
@@ -4316,6 +4317,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4640085456 — geri okuma all_ok=True; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-14T18:40:28+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Samet doğruladı: genişlik 14 mm → açıklama + 09 detay kartı güncellendi, taslak 4640085456 yeniden dolduruldu (görsel limiti hatası sonrası düzeltildi), geri okuma all_ok, 15 görsel"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -4328,9 +4335,9 @@
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640085456",
         "state": "draft",
-        "via": "api",
+        "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640085456",
-        "draft_created_at": "2026-12-14T18:21:05+03:00",
+        "draft_created_at": "2026-12-14T18:35:11+03:00",
         "readback_all_ok": true,
         "images": 15,
         "video": true
@@ -4567,7 +4574,7 @@
         "Satır 107 bu ürünün linkini taşıyor ama Mısır'ın Sırrı gold satırı (link hatası)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-00",
       "history": [
         {
@@ -4581,6 +4588,12 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Ek üretim p4: yerel paket tam (kaynak, V4 görsel 01 AI KABUL 1/3 (web-3 ile yan yana, Yunanca yazı referansla aynı), video, metin validator GEÇTİ, price_match GEÇTİ, dry-run HATA yok). Etsy'ye eklenmedi — Samet'ten kolye kopya ID'si bekleniyor (Q-53)"
+        },
+        {
+          "at": "2026-12-14T18:40:28+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Samet kopyası 4640063098 --into ile dolduruldu (metin/tag/bölüm/görsel/video doğru, state=draft). Fiyat/SKU API 409 → Samet panelden girecek"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -4591,7 +4604,16 @@
           "Micro Gold Plated": "25147.76"
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
-        "waiting": "Q-53: API kolye taslağı açamaz (3 varyasyon → 409). Samet mevcut bir kolyeyi Etsy'de kopyalayıp ID verecek → etsy_draft.py --into <ID> hayat-guzeldir-antik-sikke-kolye"
+        "draft_id": "4640063098",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640063098",
+        "draft_created_at": "2026-12-14T18:38:59+03:00",
+        "readback_all_ok": false,
+        "readback_note": "prices=false: API 409 (kolye 3 varyasyon). Kopyada fiyat 21050.33/25767.70 ve SKU 'Örtülü Vestal Kolye' kopyalanan ilandan kaldı → Samet panelden fiyat+SKU girecek",
+        "price_pending_manual": true,
+        "images": 14,
+        "video": true
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/HAYAT_01_HERO_AI_v1.png",
@@ -4646,7 +4668,7 @@
         "Satır 119: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-00",
       "history": [
         {
@@ -4660,6 +4682,12 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Ek üretim p4: yerel paket tam (kaynak, V4 görsel 01 AI KABUL 1/3 (gerçek IMG_3682 ile yan yana), video, metin validator GEÇTİ, price_match GEÇTİ, dry-run HATA yok). Etsy'ye eklenmedi — Samet'ten kolye kopya ID'si bekleniyor (Q-53)"
+        },
+        {
+          "at": "2026-12-14T18:40:28+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Samet kopyası 4640069541 --into ile dolduruldu (metin/tag/bölüm/görsel/video doğru, state=draft). Fiyat/SKU API 409 → Samet panelden girecek"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -4670,7 +4698,16 @@
           "Micro Gold Plated": "25147.76"
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
-        "waiting": "Q-53: API kolye taslağı açamaz (3 varyasyon → 409). Samet mevcut bir kolyeyi Etsy'de kopyalayıp ID verecek → etsy_draft.py --into <ID> spartan-kolye"
+        "draft_id": "4640069541",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640069541",
+        "draft_created_at": "2026-12-14T18:36:54+03:00",
+        "readback_all_ok": false,
+        "readback_note": "prices=false: API 409 (kolye 3 varyasyon). Kopyada fiyat 21050.33/25767.70 ve SKU 'Örtülü Vestal Kolye' kopyalanan ilandan kaldı → Samet panelden fiyat+SKU girecek",
+        "price_pending_manual": true,
+        "images": 11,
+        "video": true
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SPARTAN_01_HERO_AI_v1.png",
@@ -4724,7 +4761,7 @@
         "Satır 123: height_cm sütunu cm tanımlı ama değer '39mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-00",
       "history": [
         {
@@ -4738,6 +4775,12 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Ek üretim p4: yerel paket tam (kaynak, V4 görsel 01 AI KABUL 1/3 (kk3/kk1 ve gerçek IMG_3690 ile yan yana), video, metin validator GEÇTİ, price_match GEÇTİ, dry-run HATA yok). Etsy'ye eklenmedi — Samet'ten kolye kopya ID'si bekleniyor (Q-53)"
+        },
+        {
+          "at": "2026-12-14T18:40:28+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Samet kopyası 4640069413 --into ile dolduruldu (metin/tag/bölüm/görsel/video doğru, state=draft). Fiyat/SKU API 409 → Samet panelden girecek"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -4748,7 +4791,16 @@
           "Micro Gold Plated": "23796.92"
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
-        "waiting": "Q-53: API kolye taslağı açamaz (3 varyasyon → 409). Samet mevcut bir kolyeyi Etsy'de kopyalayıp ID verecek → etsy_draft.py --into <ID> kuru-kafa-zirhli-kolye"
+        "draft_id": "4640069413",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640069413",
+        "draft_created_at": "2026-12-14T18:37:53+03:00",
+        "readback_all_ok": false,
+        "readback_note": "prices=false: API 409 (kolye 3 varyasyon). Kopyada fiyat 21050.33/25767.70 ve SKU 'Örtülü Vestal Kolye' kopyalanan ilandan kaldı → Samet panelden fiyat+SKU girecek",
+        "price_pending_manual": true,
+        "images": 11,
+        "video": true
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KURUKAFA_01_HERO_AI_v1.png",

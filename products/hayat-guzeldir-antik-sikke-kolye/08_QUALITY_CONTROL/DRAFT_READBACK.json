@@ -1,0 +1,63 @@
+{
+  "listing_id": 4640063098,
+  "read_at": "2026-12-14T18:39:52+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Life is Beautiful Coin Necklace, 925 Sterling Silver Ancient Greek Coin Pendant, Music Gift",
+  "tags": [
+    "coin necklace",
+    "greek coin pendant",
+    "ancient coin pendant",
+    "life is beautiful",
+    "double sided pendant",
+    "greek jewelry",
+    "music lover gift",
+    "lyre necklace",
+    "medallion necklace",
+    "sterling coin",
+    "antique style coin",
+    "unisex necklace",
+    "meaningful gift"
+  ],
+  "shop_section_id": 61559495,
+  "images": 14,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      21050.33
+    ],
+    "Micro Gold Plated": [
+      25767.7
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

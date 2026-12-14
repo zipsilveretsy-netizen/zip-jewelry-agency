@@ -48,3 +48,15 @@ Fiyat: Sheet Y × 2 × 51,207 (price_match GEÇTİ). Yüzük varyant 90/90, bile
 - Recipient attribute girilmedi. CAPTCHA/429 yok (API log 429 = 0). Sheet/Drive'a yazılmadı. Etsy sayfası Chrome'da açılmadı (yalnız ChatGPT). Görsel yüklemede overwrite gönderilmedi.
 
 Taslakta bekleyen (boyanmadı): 9 taslak yukarıda. QC: ZIP-TASK-02 (production_end 18:40 + 15 dk).
+
+## Ek (koordinatör notu, Samet cevapları — ~18:50–19:10)
+- Mısır'ın Sırrı: link satır 106'dan (misirin-sirri-yuzuk) — kayıtta zaten bu link vardı; satır 107 = gold onaylandı.
+- Fırtına Çiçeği: Samet 14 mm doğruladı → açıklamaya "Width: 14 mm", 09 detay kartı yenilendi, taslak 4640085456 yeniden dolduruldu. `--into` önce yükleyip sonra sildiği için 20 görsel limitine takıldı; eski 15 görsel silinip eksik 10 sırayla yüklendi → geri okuma all_ok, 15 görsel, 1. AI kapak, son ambalaj.
+- Kolye kopyaları `--into` ile dolduruldu (state=draft; başlık/açıklama/tag/bölüm/görsel/video doğru, Vitruvius içeriği kalmadı). Açıklamadaki iade bölümü yayındaki Vitruvius kolye metninden alındı. Hayat Güzeldir'de 7+14 > 20 olacağı için önce 1 eski görsel silindi.
+- **Fiyat + SKU API ile yazılamadı (409, 3 varyasyon)** → Samet panelden girecek. Kopyalarda şu an kaynak ilandan kalan fiyat 21.050,33 / 25.767,70 TL ve SKU "Örtülü Vestal Kolye" var — YAYINDAN ÖNCE DEĞİŞTİRİLMELİ:
+
+| Kolye | Draft ID | 925 Sterling Silver (tüm zincir/boy varyantları) | Micro Gold Plated | SKU |
+|---|---|---|---|---|
+| Hayat Güzeldir | [4640063098](https://www.etsy.com/your/shops/me/listing-editor/edit/4640063098) | 20.758,29 TL (Y 202,69×2) | 25.147,76 TL (Y 245,55×2) | Hayat Güzeldir Antik Sikke Kolye |
+| Spartan | [4640069541](https://www.etsy.com/your/shops/me/listing-editor/edit/4640069541) | 20.758,29 TL (Y 202,69×2) | 25.147,76 TL (Y 245,55×2) | Spartan Kolye |
+| Kuru Kafa Zırhlı | [4640069413](https://www.etsy.com/your/shops/me/listing-editor/edit/4640069413) | 19.745,42 TL (Y 192,8×2) | 23.796,92 TL (Y 232,36×2) | Kuru Kafa Zırhlı Kolye |

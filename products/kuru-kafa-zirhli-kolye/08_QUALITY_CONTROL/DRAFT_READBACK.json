@@ -1,0 +1,63 @@
+{
+  "listing_id": 4640069413,
+  "read_at": "2026-12-14T18:38:39+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Armored Skull Necklace, 925 Sterling Silver Gothic Skull Pendant, Lattice Armor Pendant for Men",
+  "tags": [
+    "skull necklace",
+    "armored skull",
+    "skull pendant",
+    "gothic necklace",
+    "gothic pendant",
+    "mens skull necklace",
+    "mens necklace",
+    "biker necklace",
+    "dark jewelry",
+    "sterling pendant",
+    "oxidized pendant",
+    "statement pendant",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 11,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      21050.33
+    ],
+    "Micro Gold Plated": [
+      25767.7
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}
