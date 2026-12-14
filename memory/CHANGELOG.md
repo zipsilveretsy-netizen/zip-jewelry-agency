@@ -127,3 +127,6 @@
 - 2026-12-14 — A-021: Mühür kolyenin yanlışlıkla açılan kopyası 4639546616 inactive yapıldı (silinmedi); asıl ilan 4638325368 aktif. Not: 4 kolye ilanında SKU 'Örtülü Vestal Kolye' (şablondan taşınmış) — Samet kararı bekliyor.
 - 2026-12-14 — A-022: 4639546616 yeniden active (Samet: ikinci Mühür ve Gold Plated Vitruvius ilanlarını bilerek açtı). A-021 geri alındı.
 - 2026-12-14 — A-023 uygulanamadı: 3 varyantlı kolye envanterine API PUT 409 'maximum number of supported variations is 2' (Q-53 kök nedeni). SKU Etsy panelinden elle düzeltilmeli. İlanlar değişmedi (geri okundu).
+
+## 2026-12-14 — ZIP-TASK-01 ek üretim p4
+- 12 yeni ürün kaydı (ZJ-048–ZJ-059). 9 Etsy Draft (8 yüzük + Lonca bileklik; API, geri okuma all_ok). 3 kolye yerel paket READY_FOR_DRAFT (Q-53 kopya ID bekliyor). 12/12 AI kapak ilk denemede KABUL. Rapor: reports/daily/2026-12-14/ZIP-TASK-01-extra-p4.md

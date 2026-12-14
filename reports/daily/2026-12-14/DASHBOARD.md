@@ -13,3 +13,6 @@
 
 ## ZIP-TASK-11 Pinterest (15:28–15:40, 14.12)
 12 Aralık'ın 30 pini panolarda doğrulandı (pinned_ids 33). Bugün 30 görsel pin yüklendi (16:03–20:53 İstanbul zamanlı, hata yok). Kalan ~4 görsel + video. Rapor: ZIP-TASK-11.md
+
+## ZIP-TASK-01 ek p4 (17:40–18:40)
+DONE · 9 Etsy Draft (4640080319, 4640082275, 4640077400, 4640079440, 4640088143, 4640090367, 4640085456, 4640094377, 4640096319) · 3 kolye yerel paket (kopya ID bekliyor) · Sheet satır 107 link hatası.
