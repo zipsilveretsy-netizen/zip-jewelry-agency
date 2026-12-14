@@ -7,7 +7,7 @@ Her ürün mağazada iki ilanla durur: gümüş ilan + **"Gold Plated …"** ila
 Araç: `automation/scripts/gold_twin.py` · Kuyruk: `operations/gold_twins/GOLD_TWIN_QUEUE.json` · Medya: `~/zip-media/gold_twins/<silver_id>/` (depo dışı).
 
 ## Zamanlama
-Önerilen zamanlı görev `zip-task-14-gold-twins` (Samet onayı bekliyor, kurulmadı): her gün 14:00, koşu başına **en çok 8 ürün** (ChatGPT görsel sınırı + Etsy hızı). Yeni gelen gümüş ilanlar tarama ile kendiliğinden kuyruğa girer, yani her yeni ürünün altın ikizi de bu görevle açılır.
+Zamanlı görev `zip-task-14-gold-twins` (Samet onayı 2026-12-15, Auto mod): her gün 14:00, koşu başına **en çok 8 ürün** (ChatGPT görsel sınırı + Etsy hızı). Yeni gelen gümüş ilanlar tarama ile kendiliğinden kuyruğa girer, yani her yeni ürünün altın ikizi de bu görevle açılır.
 
 ## Adımlar (ürün başına)
 0. Koşu başında: `git pull`, `python gold_twin.py scan` (salt okuma, ilerleme korunur). Sıra: `method=api` ve `status=PENDING`, önce aktif olanlar.

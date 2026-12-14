@@ -27,3 +27,4 @@ Samet: "2 saat sonra ürün girişi için check et, ürün linki geldiyse drive 
 - 2026-12-12 23:05 — `zip-task-12-cover-audit` kuruldu: her gün 02:00 (cron `0 2 * * *`, ~02:10), Auto mod. ZIP-TASK-12 Tetik B gecelik: ≤15 aktif ilan/gece, kapak <8/10 ise ChatGPT AI kapak rank 1. Samet onayı: "Evet, başlat".
 
 | zip-task-13-weekly | ZIP-TASK-13 Haftalık gidişat ve yönlendirme | Pazartesi 09:00 (cron 0 9 * * 1) | AÇIK, Auto | D-045, salt okuma |
+| zip-task-14-gold-twins | ZIP-TASK-14 altın ikiz | 0 14 * * * | Auto | 2026-12-15 Samet: "Evet, kur" |
