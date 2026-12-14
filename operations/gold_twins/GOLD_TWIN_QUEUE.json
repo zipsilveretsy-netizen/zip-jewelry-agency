@@ -166,8 +166,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4640360950
     },
     {
       "key": "dragon and koi fish ring",
@@ -178,8 +178,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4640362380
     },
     {
       "key": "eagle ring",
@@ -190,8 +190,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4640363900
     },
     {
       "key": "saint george ring",

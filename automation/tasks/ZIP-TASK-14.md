@@ -24,6 +24,9 @@ Zamanlı görev `zip-task-14-gold-twins` (Samet onayı 2026-12-15, Auto mod): he
 5. `python gold_twin.py create <silver_id> --dry-run`, hata yoksa `python gold_twin.py create <silver_id>`. ETSY_LIVE_LOCK alınır ve push edilir; koşu sonunda bırakılır. Geri okuma `TAMAM` olmalı; değilse rapor.
 6. Ürünler arası ≥60 sn bekle. 429 / unusual activity → dur, KIRMIZI.
 
+## Sheet boyama (her koşu sonunda)
+`sheet_scan.py --download` → `sheet_mark_candidates.py` → istekleri Sheets bağlayıcısıyla uygula → doğrula (ZIP-TASK-01 "Boyama kontrolü"). Yalnız ACTIVE ürünler.
+
 ## Kolyeler (3 varyant, `method=panel_copy`)
 Etsy API 3 varyasyonlu envanteri yazamaz (409). Samet gümüş kolyeyi panelde **Copy** yapar ve kopyanın ID'sini iletir; ajan `fetch` + gold.json + altın kapak hazırlar, sonra `python gold_twin.py fill <silver_id> <copy_id>`. Bu komut yalnız başlık, açıklama ve etiketi yazar, altın kapağı 1. sıraya ekler; envantere dokunmaz. Görev, panel kopyası bekleyen kolyeler için metni ve kapağı önceden hazırlar.
 
