@@ -5,3 +5,8 @@
 
 ## ZIP-TASK-12 gece (02:10–02:33, 14.12)
 15 kapak: 11 kept · 2 replaced (Saint Michael Ring 4612280896, Roman Eagle 4612285646 — AI kapak 1. sırada, kayıp yok) · 2 skipped (Chrome chatgpt.com indirme engeli). Kalan kayıtsız 48. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 üretim (06:13–06:17, 14.12)
+- Ön koşullar ✅. Draft: 0 (Sheet'te Y fiyatı tamam olan aday yok; satır 100–107 WAITING_SOURCE).
+- Adım 0: Memento Mori, Pençelerin Gücü, Akrep Active → Sheet 84–85, 96–99 sarı, registry SHEET_MARKED.
+- Risk: Pençelerin Gücü QC KRİTİK FAIL (A-022) ile yayında.

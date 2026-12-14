@@ -92,3 +92,6 @@ Site metni "kanji süslemeleri" diyor; incelenen web ve Drive görsellerinde kan
 ## Q-56 — 2026-12-12 — Bileklikler için Etsy API şablonu yok — KAPANDI (D-039)
 Sheet'e ilk bileklikler geldi (Memento Mori Skull, Kara Lale). `etsy_draft.py` yalnız yüzük/kolye şablonu biliyor; mağazada bileklik ilanı yok → varyant yapısı (bilek ölçüsü × materyal?) uydurulamaz. Seçenek: (a) Samet Etsy'de bir bileklik şablon ilanı/kopyası açar, ajans API ile şablonu okuyup araca ekler, (b) bileklikler elle. Ayrıca Memento Mori'nin Drive klasöründe video yok (D-023). Durum: AÇIK.
 2026-12-12 22:55 — Mağazada kopyalanacak bileklik ilanı yok. Sitede boy seçenekleri: Memento Mori 17–23, Kara Lale 18–23 (birim yazmıyor, cm varsayımı Samet'e soruldu). Samet tek bir bileklik şablon taslağını (Boy × Materyal) Etsy'de elle açıp ID gönderecek; ajans API ile okuyup bileklik şablonu olarak kullanacak.
+
+## Q-57 — 2026-12-14 — Sheet satır 100–107: fiyat (Y) eksik
+Maça Ası (100–101), Hayatın Kökü (102–103): Y iki satırda boş. Hayat Güzeldir (104): 925 satırında Y boş. Mısır'ın Sırrı (106): 925 satırında Y boş; 107 (altın) URL'si Hayat Güzeldir'i gösteriyor ve altın maliyeti (J) 0. Firma sahibi hesaplamayı tamamlayınca ZIP-TASK-01 üretir. Durum: AÇIK.

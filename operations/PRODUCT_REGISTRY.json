@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-14T06:15:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -2815,7 +2815,7 @@
         84,
         85
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Memento Mori Skull Bileklik-925",
         "Mikro Altın Kaplama": "Memento Mori Skull Bileklik-GOLD"
@@ -2861,7 +2861,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-13T16:43:35+03:00)",
         "draft_id": "4639269328",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4639269328",
         "draft_created_at": "2026-12-13T16:52:15+03:00",
@@ -2873,9 +2873,12 @@
         },
         "readback_all_ok": true,
         "images": 12,
-        "video": true
+        "video": true,
+        "listing_id": "4639269328",
+        "public_url": "https://www.etsy.com/listing/4639269328",
+        "published_verified_at": "2026-12-14T06:15:00+03:00 (API state=active; yayın Samet elle)"
       },
-      "status": "WAITING_APPROVAL",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -2907,10 +2910,22 @@
           "by": "ZIP-05",
           "status": "WAITING_APPROVAL",
           "note": "ZIP-TASK-02 QC 91/100 GEÇTİ, kritik yok — A-021 YAYINA HAZIR; yayından önce editörde 13 görsel + yeni açıklama kontrolü"
+        },
+        {
+          "at": "2026-12-14T06:15:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "ZIP-TASK-01 Adım 0: API /listings/4639269328 state=active"
+        },
+        {
+          "at": "2026-12-14T06:15:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020: Sheet satır 84-85 A–Z sarı (C SKU doğrulandı, yeniden okundu)"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MEMENTO_01_HERO_AI_v3.png",
         "type": "AI_MOCKUP",
@@ -3474,7 +3489,7 @@
         96,
         97
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Pençelerin Gücü Yüzük-925",
         "Mikro Altın Kaplama": "Pençelerin Gücü Yüzük-gold"
@@ -3516,7 +3531,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-13T16:43:35+03:00)",
         "draft_id": "4639272073",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4639272073",
         "draft_created_at": "2026-12-13T16:46:36+03:00",
@@ -3528,9 +3543,12 @@
         },
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4639272073",
+        "public_url": "https://www.etsy.com/listing/4639272073",
+        "published_verified_at": "2026-12-14T06:15:00+03:00 (API state=active; yayın Samet elle)"
       },
-      "status": "REVISION",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3556,10 +3574,22 @@
           "by": "ZIP-05",
           "status": "REVISION",
           "note": "ZIP-TASK-02 QC 86/100 KRİTİK FAIL (K13 sadakat: AI kapakta tırnaklar uzun/düz, gerçekte kısa/kıvrık) — T-0008, A-022"
+        },
+        {
+          "at": "2026-12-14T06:15:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "ZIP-TASK-01 Adım 0: API /listings/4639272073 state=active"
+        },
+        {
+          "at": "2026-12-14T06:15:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020: Sheet satır 96-97 A–Z sarı (C SKU doğrulandı, yeniden okundu)"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/PENCE_01_HERO_AI_v2.png",
         "type": "AI_MOCKUP",
@@ -3577,7 +3607,7 @@
         98,
         99
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Akrep Yüzük-925",
         "Mikro Altın Kaplama": "Akrep Yüzük-gold"
@@ -3617,7 +3647,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-13T16:43:35+03:00)",
         "draft_id": "4639270801",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4639270801",
         "draft_created_at": "2026-12-13T16:44:15+03:00",
@@ -3629,9 +3659,12 @@
         },
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4639270801",
+        "public_url": "https://www.etsy.com/listing/4639270801",
+        "published_verified_at": "2026-12-14T06:15:00+03:00 (API state=active; yayın Samet elle)"
       },
-      "status": "WAITING_APPROVAL",
+      "status": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3657,10 +3690,22 @@
           "by": "ZIP-05",
           "status": "WAITING_APPROVAL",
           "note": "ZIP-TASK-02 QC 93/100 GEÇTİ, kritik yok — A-020 YAYINA HAZIR (Samet elle yayınlar)"
+        },
+        {
+          "at": "2026-12-14T06:15:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "ZIP-TASK-01 Adım 0: API /listings/4639270801 state=active"
+        },
+        {
+          "at": "2026-12-14T06:15:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020: Sheet satır 98-99 A–Z sarı (C SKU doğrulandı, yeniden okundu)"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/AKREP_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
