@@ -16,3 +16,6 @@
 
 ## ZIP-TASK-01 ek p4 (17:40–18:40)
 DONE · 9 Etsy Draft (4640080319, 4640082275, 4640077400, 4640079440, 4640088143, 4640090367, 4640085456, 4640094377, 4640096319) · 3 kolye yerel paket (kopya ID bekliyor) · Sheet satır 107 link hatası.
+
+## ZIP-TASK-02 QC (19:01–19:08) — parti ek p4
+KIRMIZI: 3 kolye taslağı fiyat/SKU şablondan (A-033, T-0009). 12 taslak (yerel): 9 GEÇTİ (Maça 94, Kök 95, Mısır 93, Roma Lejyonu 94, Defne 92, Son Akşam II 93, Fırtına 90, İsyan 94, Lonca 91) · 3 KRİTİK FAIL (Hayat Güzeldir 74, Spartan 77, Kuru Kafa 75) · ort. 88,5. Yayına hazır: A-024…A-032. Rapor: ZIP-TASK-02-extra-p4.md

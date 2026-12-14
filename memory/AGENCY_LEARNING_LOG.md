@@ -28,3 +28,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-14 ZIP-TASK-01: etsy_api.py get yolu /application öneksiz verilmeli (/listings/<id>); önekli yol 404 döner.
 - 2026-12-14 ZIP-TASK-11: hata içermeyen toplu CSV (12.12) Pinterest'te 30/30 oluştu; pano pin sayısı manifest dağılımıyla karşılaştırılarak doğrulama yapılabiliyor.
 - 2026-12-14 p4: 12 AI kapak ilk denemede kabul — sahne+STRICT FIDELITY promptu ve 2 web + 1 gerçek referans iyi çalışıyor; Last Supper gibi aynı adlı farklı tasarımlarda başlıkta form farkı (Signet/Band) mükerrer görünümü önlüyor.
+- 2026-12-14 ZIP-TASK-02: 12 ürünlük partiyi 3 bağımsız zip-05 alt-ajanına bölmek ~5 dk sürdü; Sheet Y değerleri yerel snapshot xlsx'ten okunabiliyor (openpyxl için tools/python312).

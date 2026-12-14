@@ -16,3 +16,4 @@
 - 2026-12-13 · Etsy API: var olan görseli `listing_image_id` + `rank` ile yeniden POST etmek görseli silmeden o sıraya taşır (Memento taslağında doğrulandı). overwrite gerekmez.
 | 2026-12-13 | AI kapakta ana motif geometrisi kayıyor ve hazırlayan KABUL veriyor: Roma bordürü (p2) → Pençe tırnak uzunluğu/kavisi (p3). Sayı/yön kontrol ediliyor, ölçek/kavis edilmiyor. | ZIP-TASK-02 QC | IB-012, ZIP-03 |
 - 2026-12-14 · Etsy API: 3 varyantlı (zincir+uzunluk+malzeme) ilanlarda inventory PUT 409 'max 2 variations' — kolyelerde fiyat/SKU yalnız Etsy panelinden (Q-53).
+| 2026-12-14 | Kolye kopya-doldurmada fiyat/SKU şablondan kaldı (2. kez; 12.12 Mühür/Vitruvius). Log 'price_manual: true' ve commit 'fiyat/SKU panelden' yapılmamış bir işi yapılmış gibi anlattı; elle girişten sonra readback yoktu. Ders: checks.prices=false olan taslak 'dolduruldu' sayılmaz; elle giriş ancak yeni readback ile kapanır. |

@@ -201,6 +201,43 @@
           "ZIP-05: yeniden QC"
         ]
       }
+    },
+    {
+      "task_id": "T-0009",
+      "product_slug": "hayat-guzeldir-antik-sikke-kolye, spartan-kolye, kuru-kafa-zirhli-kolye",
+      "stage": "REVISION (QC 2026-12-14 ek p4, taslak)",
+      "department": "ZIP-06 / ZIP-04",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-033",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: panelden fiyat+SKU girişi (A-033)"
+      ],
+      "result": {
+        "qc": "2026-12-14 ek p4",
+        "scores": {
+          "hayat-guzeldir-antik-sikke-kolye": 74,
+          "spartan-kolye": 77,
+          "kuru-kafa-zirhli-kolye": 75
+        },
+        "critical": [
+          "K24/K25 fiyat şablondan (necklace_inventory.json 2105033/2576770)",
+          "K28 SKU 'Örtülü Vestal Kolye'",
+          "K30 all_ok=false"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-14/ZIP-TASK-02-extra-p4.md"
+        ],
+        "missing": [
+          "Samet: 20 varyant fiyat + SKU (A-033)",
+          "ZIP-06: yeni readback (prices true)",
+          "ZIP-04: Kuru Kafa açıklaması 'bail set with red stones' → 'band of small red stones below the U-shaped bail'",
+          "ZIP-05: K24/K25/K28/K30 yeniden QC"
+        ]
+      }
     }
   ]
 }

@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-14 — ZIP-TASK-02 (parti 2026-12-14-extra-p4, D-028 yerel QC, taslak)
+Kontrol 12 · başarılı 9 · revizyon 3 · kritik 3 · ort. 88,5. Maça 94 · Hayatın Kökü 95 · Mısır 93 · Roma Lejyonu 94 · Defne 92 · Son Akşam II 93 · Fırtına 90 · İsyan 94 · Lonca 91 GEÇTİ; Hayat Güzeldir 74 · Spartan 77 · Kuru Kafa 75 KRİTİK (kolye kopyası fiyat/SKU şablondan). AI kapak sadakati 12/12. Onay A-024…A-032 (yayına hazır), A-033 · T-0009. Rapor: reports/daily/2026-12-14/ZIP-TASK-02-extra-p4.md
+
 ## 2026-12-13 — ZIP-TASK-02 (parti 2026-12-13-extra-p3, D-028 yerel QC, taslak)
 Kontrol 3 · başarılı 2 · revizyon 1 · kritik 1 · ort. 90,0. Akrep 93 GEÇTİ · Memento 91 GEÇTİ (readback değişikliklerden önce) · Pençe 86 KRİTİK (AI kapak tırnak geometrisi). Fiyat = Y×2×kur 3/3, varyant 90/90/14, attribute kalıntısı yok, gerçek foto+video+ambalaj 3/3. Onay A-020, A-021 (yayına hazır), A-022 · T-0008. Rapor: reports/daily/2026-12-13/ZIP-TASK-02-extra-p3.md
 
