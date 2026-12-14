@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640094377,
+  "read_at": "2026-12-14T18:24:48+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Wings of Rebellion Ring, 925 Sterling Silver Skull and Wings Band, Gothic Ring for Men",
+  "tags": [
+    "skull wings ring",
+    "winged skull ring",
+    "skull band ring",
+    "gothic ring",
+    "wings ring",
+    "mens skull ring",
+    "mens silver ring",
+    "biker ring",
+    "rebel ring",
+    "oxidized ring",
+    "statement ring",
+    "dark jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21771.17
+    ],
+    "Micro Gold Plated": [
+      27511.47
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
