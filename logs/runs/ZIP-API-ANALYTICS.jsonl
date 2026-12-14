@@ -2,3 +2,5 @@
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-13-0041","start":"2026-12-13T00:41:00+03:00","end":"2026-12-13T00:43:28+03:00","status":"DONE","listings":59,"views":482,"views_delta":35,"favorites":15,"approvals":["A-014","A-015","A-016"]}
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-14-0041","start":"2026-12-14T00:41:00+03:00","status":"RUNNING"}
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-14-0041","start":"2026-12-14T00:41:00+03:00","end":"2026-12-14T00:42:45+03:00","status":"DONE","listings":64,"views":544,"views_delta":62,"favorites":16,"approvals":[]}
+{"task":"ZIP-API-ANALYTICS","run_id":"2026-12-15-0041","start":"2026-12-15T00:41:00+03:00","status":"RUNNING"}
+{"task":"ZIP-API-ANALYTICS","run_id":"2026-12-15-0041","start":"2026-12-15T00:41:00+03:00","end":"2026-12-15T00:43:02+03:00","status":"DONE","listings":74,"views":618,"views_delta":74,"favorites":18,"approvals":[],"red":"A-033 kolyeleri Active, fiyat/SKU teyitsiz"}

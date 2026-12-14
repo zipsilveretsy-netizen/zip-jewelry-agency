@@ -4,3 +4,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 
 - 2026-12-13 (men's jewelry) · el yapımı sterling erkek signet $60–160, temalı $115–165; dini erkek kolye $70–170, Saint Michael ~$128. Başlık kalıbı bizimle aynı. Ayrıntı: reports/daily/2026-12-13/COMPETITOR_INTELLIGENCE_DAILY.md
 - 2026-12-14 (sterling silver rings) · düz bant $27–70, statement/gotik $90–250, made-to-order signet $130–400+; Türk rakip SavisSilver ~3.500 işlem (teyitsiz). Rakipler 'Handmade'ı başlık başına koyuyor. Ayrıntı: reports/daily/2026-12-14/COMPETITOR_INTELLIGENCE_DAILY.md
+- 2026-12-15 (signet rings) · düz/minimal $45–75, el yapımı oksitli $120–150, taşlı/tasarım $140–290, mitolojik figürlü ~$436; rakipler sale fiyat çapası + iç gravür kişiselleştirme kullanıyor. Ayrıntı: reports/daily/2026-12-15/COMPETITOR_INTELLIGENCE_DAILY.md
