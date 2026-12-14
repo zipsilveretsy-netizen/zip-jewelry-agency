@@ -297,13 +297,20 @@ def fill_copy(b, lid):
     prod["stage"] = "ETSY_DRAFT"
     jsave(os.path.join(ROOT, "operations", "PRODUCT_REGISTRY.json"), reg)
     # eski (şablon ürünün) görsel ve videolarını kaldır, yenilerini yükle
+    # Önce eskileri sil, sonra yükle: tersi Etsy'nin 20 görsel sınırına takılır (HTTP 400, 2026-12-14).
+    # Silmeden önce yerel dosyalar ve sınır doğrulanır; yalnız draft/inactive kopyada çalışır (yukarıda kontrol).
+    if len(b["images"]) > 20:
+        sys.exit(f"Görsel sayısı {len(b['images'])} > 20 (Etsy sınırı); hiçbir şey silinmedi.")
+    missing = [p for p in b["images"] + [b["video"]] if not (p and os.path.isfile(p))]
+    if missing:
+        sys.exit(f"Yerel dosya yok, hiçbir şey silinmedi: {missing}")
     old_imgs = [i["listing_image_id"] for i in (L.get("images") or [])]
+    for iid in old_imgs:
+        c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/images/{iid}")
     for rank, img in enumerate(b["images"], 1):
         with open(img, "rb") as f:
             c.ok("POST", f"/shops/{SHOP}/listings/{lid}/images",
                  files={"image": (os.path.basename(img), f, "image/jpeg")}, data={"rank": rank})
-    for iid in old_imgs:
-        c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/images/{iid}")
     print("Görseller:", len(b["images"]), "| eski kaldırılan:", len(old_imgs))
     for v in (L.get("videos") or []):
         c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/videos/{v['video_id']}")
