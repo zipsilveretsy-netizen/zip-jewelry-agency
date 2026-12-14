@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640088143,
+  "read_at": "2026-12-14T18:15:46+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Laurel Wreath Skull Ring, 925 Sterling Silver Memento Mori Skull, Gothic Roman Ring for Men",
+  "tags": [
+    "laurel skull ring",
+    "skull ring",
+    "laurel wreath ring",
+    "memento mori ring",
+    "gothic skull ring",
+    "mens skull ring",
+    "mens silver ring",
+    "biker ring",
+    "gothic ring",
+    "caesar skull ring",
+    "oxidized ring",
+    "dark jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21095.24
+    ],
+    "Micro Gold Plated": [
+      25822.67
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
