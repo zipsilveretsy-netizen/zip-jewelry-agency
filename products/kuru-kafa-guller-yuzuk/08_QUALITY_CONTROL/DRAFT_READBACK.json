@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640978178,
+  "read_at": "2026-12-15T19:46:27+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Skull and Roses Signet Ring, 925 Sterling Silver Gothic Memento Mori Ring for Men",
+  "tags": [
+    "skull and roses",
+    "skull signet ring",
+    "rose signet ring",
+    "memento mori ring",
+    "gothic signet ring",
+    "mens skull ring",
+    "skull rose ring",
+    "gothic ring",
+    "mens silver ring",
+    "oxidized ring",
+    "biker ring",
+    "dark romantic ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      27196.33
+    ],
+    "Micro Gold Plated": [
+      34968.9
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
