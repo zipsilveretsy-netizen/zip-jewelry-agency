@@ -31,3 +31,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-14 ZIP-TASK-02: 12 ürünlük partiyi 3 bağımsız zip-05 alt-ajanına bölmek ~5 dk sürdü; Sheet Y değerleri yerel snapshot xlsx'ten okunabiliyor (openpyxl için tools/python312).
 - 2026-12-15 · A-033 kritik QC bulgusu açıkken 3 kolye Active oldu; analytics görevi fiyat okumadığından yalnız state üzerinden yakalayabildi → yayın öncesi kuyruk kapanışı ile Active listesi çapraz kontrol faydalı.
 - 2026-12-15 ZIP-TASK-12: chatgpt.com indirme engeli varken blob görsel pano/yerel aktarımla da alınamıyor; tek çözüm Samet'in site izni. Engel sürerken puanlama yine yapılıyor, skipped birikiyor.
+- 2026-12-15 ZIP-TASK-01: Sheet kuyruğu boşaldı (2–123 tamam); günlük üretim artık firma sahibinin yeni satır eklemesine bağlı — 1000+ hedefi için asıl darboğaz kaynak girişi.
