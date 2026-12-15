@@ -1,6 +1,11 @@
 {
   "name_en": "MYSTIC GARDEN RING",
   "measures": {
+    "width": {
+      "value": 10.0,
+      "unit": "mm",
+      "source": "Sheet '10m' — Samet 2026-12-15: 10 mm"
+    },
     "weight": {
       "value": 11.0,
       "unit": "g",

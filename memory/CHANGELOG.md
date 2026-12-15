@@ -142,3 +142,4 @@
 - 2026-12-15 — ZIP-00 (TASK-01 ek p5): 5 yüzük taslağı (Mistik Bahçe 4640975496, Maça Ası Banner 4640986175, Kuru Kafa & Güller 4640978178, Barok 4640988879, Viking Kurukafa 4640980752; geri okuma TAMAM). 2 kolye yerel paket (Samurai Moon, Ouroboros) — kopya ID bekliyor. 7/7 ChatGPT kapak 1/3 KABUL. Boyanan yok.
 - 2026-12-15 — ZIP-00 (p5 ek): Samurai Moon kolye kopyası 4640966272 dolduruldu (fiyat/SKU panelden). Ouroboros 4640975647 doldurulmadı (izin reddi). etsy_draft fill_copy: son eski görsel yeni yüklemeden sonra siliniyor (Etsy min 1 görsel).
 - 2026-12-15 20:10 — Ouroboros kolye kopyası 4640975647 dolduruldu (fiyat/SKU panelden bekliyor).
+- 2026-12-15 — Mistik Bahçe genişlik 10 mm (Samet onayı): taslak 4640975496 açıklaması ve detay kartı güncellendi; Q-58 kapandı.
