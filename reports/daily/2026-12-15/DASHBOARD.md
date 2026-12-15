@@ -7,3 +7,6 @@ KIRMIZI (teyitsiz): A-033 kolyeleri (4640063098, 4640069541, 4640069413) Active 
 
 ## ZIP-TASK-01 (06:00)
 Ön koşullar ✅ · Yeni aday yok (Sheet 2–123 tümü Active/taslak) · Draft 0 · Boyanacak satır yok · Taslakta bekleyen: Mısır'ın Sırrı, Roma Lejyonu. Rapor: `ZIP-TASK-01.md`.
+
+## ZIP-TASK-01 ek p5 (19:25–19:55)
+Draft 5 (Mistik Bahçe, Maça Ası Banner, Kuru Kafa & Güller, Barok, Viking — geri okuma TAMAM) · Kolye paketi 2 (Samurai Moon, Ouroboros; kopya ID bekliyor) · Kapak 7/7 KABUL · Boyanan yok. Rapor: `ZIP-TASK-01-extra-p5.md`.
