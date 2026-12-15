@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
+  "locked": true,
+  "owner": "ZIP-00",
   "reason": null,
-  "since": null,
-  "expires": null
+  "since": "2026-12-15T16:24:59+00:00",
+  "expires": "2026-12-15T18:24:59+00:00"
 }
