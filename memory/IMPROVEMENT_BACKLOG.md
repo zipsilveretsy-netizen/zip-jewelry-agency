@@ -20,3 +20,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - IB-0xx · etsy_stats_snapshot.py: Active ilanları APPROVAL_QUEUE açık KRİTİK kayıtlarıyla eşleştirip uyar; isteğe bağlı salt okuma fiyat/SKU özeti (inventory GET) eklenmesi değerlendirilsin (Samet onayı).
 - IB-016 · sheet_scan.py / price_match.py: bitişik ürün satırlarında I/J/G (maliyet/ağırlık) birebir aynıysa ve site ağırlığı ±%20'den fazla farklıysa uyarı ver (2026-12-15 QC p5; ZIP-07/ZIP-02).
 - IB-017 · ZIP-06: taslak içeriği readback'ten sonra değişirse (ör. açıklama/09 kart güncellemesi) yeni readback zorunlu + registry history kaydı; readback açıklamanın hash'ini de saklasın (2026-12-15 Mistik 10 mm).
+- 2026-12-16 (ZIP-API-ANALYTICS): etsy_stats_snapshot.py'ye salt okuma fiyat/SKU alanı (inventory GET) eklenirse, Active olan ama readback'i başarısız ilanlar otomatik doğrulanabilir (A-033/A-039 vakası). Öneri; uygulanmadı.
