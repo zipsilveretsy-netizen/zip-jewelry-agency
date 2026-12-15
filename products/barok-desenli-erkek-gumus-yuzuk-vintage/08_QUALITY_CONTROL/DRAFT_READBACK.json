@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640988879,
+  "read_at": "2026-12-15T19:48:09+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Baroque Scroll Ring, 925 Sterling Silver Wide Openwork Band, Vintage Filigree Ring for Men",
+  "tags": [
+    "baroque ring",
+    "scroll ring",
+    "filigree ring",
+    "openwork band",
+    "vintage mens ring",
+    "wide band ring",
+    "ornate band ring",
+    "acanthus ring",
+    "mens silver ring",
+    "statement ring",
+    "oxidized ring",
+    "gothic ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21789.45
+    ],
+    "Micro Gold Plated": [
+      27534.58
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
