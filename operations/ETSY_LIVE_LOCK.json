@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-14",
+  "reason": "altın ikiz",
+  "since": "2026-12-15T11:02:56+00:00",
+  "expires": "2026-12-15T13:02:56+00:00"
 }

@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-15T00:23:13+03:00",
-  "listings": 77,
+  "scanned_at": "2026-12-15T14:02:38+03:00",
+  "listings": 80,
   "paired": [
     {
       "key": "baroque cross necklace",
@@ -21,12 +21,39 @@
       ]
     },
     {
+      "key": "dragon and koi fish ring",
+      "silver": [
+        4614258465
+      ],
+      "gold": [
+        4640362380
+      ]
+    },
+    {
+      "key": "eagle ring",
+      "silver": [
+        4620119694
+      ],
+      "gold": [
+        4640363900
+      ]
+    },
+    {
       "key": "flora goddess ring",
       "silver": [
         4632179785
       ],
       "gold": [
         4632193051
+      ]
+    },
+    {
+      "key": "greek gods ring",
+      "silver": [
+        4614245049
+      ],
+      "gold": [
+        4640360950
       ]
     },
     {
@@ -157,42 +184,6 @@
     }
   ],
   "missing": [
-    {
-      "key": "greek gods ring",
-      "silver_id": 4614245049,
-      "silver_state": "active",
-      "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek Jewelry, Zeus Inspired Gift for Men",
-      "sku": "Tanrıların Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640360950
-    },
-    {
-      "key": "dragon and koi fish ring",
-      "silver_id": 4614258465,
-      "silver_state": "active",
-      "title": "Dragon and Koi Fish Ring, 925 Sterling Silver Japanese Inspired Band, Symbolic Jewelry for Men",
-      "sku": "Ejderha ve Koi Balığı Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640362380
-    },
-    {
-      "key": "eagle ring",
-      "silver_id": 4620119694,
-      "silver_state": "active",
-      "title": "Eagle Ring, 925 Sterling Silver Gothic Eagle Statement Ring, Baroque Bird Jewelry, Gift for Men",
-      "sku": "Görkemli Kartal Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640363900
-    },
     {
       "key": "saint george ring",
       "silver_id": 4620132780,
