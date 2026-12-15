@@ -1,0 +1,63 @@
+{
+  "listing_id": 4640975647,
+  "read_at": "2026-12-15T20:05:52+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Ouroboros Dragon Necklace, 925 Sterling Silver Infinity Dragon Pendant, Norse Mythology Gift",
+  "tags": [
+    "ouroboros necklace",
+    "ouroboros pendant",
+    "dragon necklace",
+    "dragon pendant",
+    "infinity dragon",
+    "mythology necklace",
+    "norse necklace",
+    "jormungandr",
+    "mens necklace",
+    "dragon jewelry",
+    "sterling pendant",
+    "oxidized pendant",
+    "gift for him"
+  ],
+  "shop_section_id": 61559229,
+  "images": 14,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19745.0
+    ],
+    "Micro Gold Plated": [
+      23796.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

@@ -5361,7 +5361,7 @@
         "Satır 137: height_cm sütunu cm tanımlı ama değer '29mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5396,7 +5396,12 @@
         },
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "section": "Mythology Necklaces",
-        "copy_id_pending_fill": "4640975647"
+        "copy_id_pending_fill": "4640975647",
+        "draft_id": "4640975647",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640975647",
+        "draft_created_at": "2026-12-15T20:04:54+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {

@@ -36,3 +36,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-15 p5: Etsy API ilanda en az 1 görsel bırakılmasını şart koşuyor (DELETE son görsel → 400). fill_copy artık son eski görseli yeni yüklemeden sonra siliyor.
 - 2026-12-15 QC p5: 3 paralel zip-05 alt-ajanı 7 ürünü ~5 dk'da kontrol etti; Python PATH'te yok → C:\Users\Administrator\tools\python312\python.exe.
 - 2026-12-16 analytics: snapshot fiyat alanı içermediği için 'Active ama fiyatı teyitsiz' durumları (A-033, A-039) 2 gündür KIRMIZI kalıyor; readback'e fiyat eklenmesi IMPROVEMENT_BACKLOG'da.
+- 2026-12-16 ZIP-TASK-12: ChatGPT'de aynı sayfada art arda 2 JS indirmesi Chrome'un çoklu indirme engelini tetikliyor; her sekmede tek indirme + gerekirse yeni sekmede aynı sohbet. 3 sekmede paralel üretim 15 ilanı ~70 dk'da bitirdi.

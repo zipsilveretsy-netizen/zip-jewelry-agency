@@ -5,3 +5,4 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-15-gece","start":"2026-12-15T02:11:12+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-15-gece","end":"2026-12-15T02:28:07+03:00","status":"PARTIAL","processed":15,"kept":6,"replaced":0,"skipped":9,"remaining_unrecorded":45,"note":"Chrome chatgpt.com indirme engeli sürüyor"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-16-gece","start":"2026-12-16T02:11:00+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-16-gece","end":"2026-12-16T03:20:00+03:00","status":"DONE","processed":15,"kept":2,"replaced":13,"skipped":0,"remaining_unrecorded":53,"note":"indirme engeli kalktı; 13 AI kapak 1. sırada"}
