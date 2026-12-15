@@ -65,3 +65,6 @@ Senden bekleyen (güncel):
 2. Ouroboros kopyası 4640975647: doldurma için izin ver (ya da sohbette "Ouroboros'u doldur" de); sonra fiyat 20.437,48 / 24.830,63 TL + SKU "Ouroboros Ejderha Kolye" panelden.
 3. Mistik Bahçe genişliği 10 mm mi?
 4. 5 yüzük taslağını kontrol edip yayınla.
+
+## Ek 2 — Ouroboros kopyası dolduruldu (~20:10, koordinatör, Samet'in verdiği ID ile)
+4640975647: `etsy_draft.py --into` → metin/13 tag/bölüm güncellendi, 14 görsel (11 eski Armored Skull görseli kaldırıldı), video yüklendi, state=draft. Geri okuma: başlık/tag/bölüm/görsel/video/varyant TAMAM; fiyat beklendiği gibi yazılamadı (API 409, 3 varyasyon) → panelden 925: 20.437,48 / Micro Gold Plated: 24.830,63 TL, SKU "Ouroboros Ejderha Kolye". Kilit alındı/bırakıldı. Yayın yok.
