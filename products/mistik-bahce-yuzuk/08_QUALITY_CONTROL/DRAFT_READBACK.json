@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640975496,
+  "read_at": "2026-12-15T19:42:50+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Mystic Garden Ring, 925 Sterling Silver Skull and Roses Band, Gothic Floral Ring for Men",
+  "tags": [
+    "skull rose ring",
+    "skull band ring",
+    "gothic floral ring",
+    "rose band ring",
+    "mens skull ring",
+    "gothic ring",
+    "skull ring",
+    "floral skull band",
+    "mens silver ring",
+    "oxidized ring",
+    "dark jewelry",
+    "baroque ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 12,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20437.48
+    ],
+    "Micro Gold Plated": [
+      24830.63
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

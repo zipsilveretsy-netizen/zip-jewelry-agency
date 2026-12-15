@@ -1,0 +1,15 @@
+{
+  "name_en": "SKULL AND ROSES RING",
+  "measures": {
+    "width": {
+      "value": 23.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 20.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

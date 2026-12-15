@@ -1,0 +1,20 @@
+{
+  "name_en": "SAMURAI MOON NECKLACE",
+  "measures": {
+    "width": {
+      "value": 27.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 29.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 7.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

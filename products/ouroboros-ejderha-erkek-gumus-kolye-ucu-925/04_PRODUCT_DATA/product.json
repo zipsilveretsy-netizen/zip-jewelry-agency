@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-066",
+  "slug": "ouroboros-ejderha-erkek-gumus-kolye-ucu-925",
+  "name_tr": "Ouroboros Ejderha Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/ouroboros-ejderha-erkek-gumus-kolye-ucu-925",
+  "sheet_rows": [
+    136,
+    137
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ouroboros Ejderha Kolye-925",
+    "Mikro Altın Kaplama": "Ouroboros Ejderha Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "25mm",
+    "height_cm": "29mm",
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 199.39,
+    "micro_gold_plated": 242.25
+  },
+  "data_issues": [
+    "Satır 136: height_cm sütunu cm tanımlı ama değer '29mm' (mm yazılmış)",
+    "Satır 137: height_cm sütunu cm tanımlı ama değer '29mm' (mm yazılmış)"
+  ]
+}

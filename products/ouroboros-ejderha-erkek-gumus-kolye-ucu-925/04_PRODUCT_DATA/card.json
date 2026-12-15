@@ -1,0 +1,20 @@
+{
+  "name_en": "OUROBOROS DRAGON NECKLACE",
+  "measures": {
+    "width": {
+      "value": 25.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 29.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 11.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

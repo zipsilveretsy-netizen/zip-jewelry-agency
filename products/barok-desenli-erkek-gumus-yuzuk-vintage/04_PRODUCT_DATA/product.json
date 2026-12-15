@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-063",
+  "slug": "barok-desenli-erkek-gumus-yuzuk-vintage",
+  "name_tr": "Barok Desenli Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/barok-desenli-erkek-gumus-yuzuk-vintage",
+  "sheet_rows": [
+    130,
+    131
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Barok Desenli Yüzük-925",
+    "Mikro Altın Kaplama": "Barok Desenli Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "14mm",
+    "height_cm": null,
+    "weight_g": "13 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 212.58,
+    "micro_gold_plated": 268.63
+  },
+  "data_issues": []
+}

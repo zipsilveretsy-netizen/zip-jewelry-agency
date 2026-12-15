@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-061",
+  "slug": "maca-asi-muhur-yuzuk",
+  "name_tr": "Maça Ası Mühür Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/maca-asi-muhur-yuzuk",
+  "sheet_rows": [
+    126,
+    127
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Maça Ası Mühür Yüzük-925",
+    "Mikro Altın Kaplama": "Maça Ası Mühür Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "22mm",
+    "height_cm": null,
+    "weight_g": "20 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 265.33,
+    "micro_gold_plated": 341.16
+  },
+  "data_issues": []
+}

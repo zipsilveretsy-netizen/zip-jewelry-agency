@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-060",
+  "slug": "mistik-bahce-yuzuk",
+  "name_tr": "Mistik Bahçe Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/mistik-bahce-yuzuk",
+  "sheet_rows": [
+    124,
+    125
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Mistik Bahçe Yüzük-925",
+    "Mikro Altın Kaplama": "Mistik Bahçe Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "10m",
+    "height_cm": null,
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 199.39,
+    "micro_gold_plated": 242.25
+  },
+  "data_issues": [
+    "Satır 124: genişlik '10m' — 'm' birimi şüpheli (mm olabilir)",
+    "Satır 125: genişlik '10m' — 'm' birimi şüpheli (mm olabilir)"
+  ]
+}

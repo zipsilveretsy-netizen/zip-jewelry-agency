@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-062",
+  "slug": "kuru-kafa-guller-yuzuk",
+  "name_tr": "Kuru Kafa & Güller Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kuru-kafa-guller-yuzuk",
+  "sheet_rows": [
+    128,
+    129
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kuru Kafa & Güller Yüzük-925",
+    "Mikro Altın Kaplama": "Kuru Kafa & Güller Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "23mm",
+    "height_cm": null,
+    "weight_g": "20 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 265.33,
+    "micro_gold_plated": 341.16
+  },
+  "data_issues": []
+}
