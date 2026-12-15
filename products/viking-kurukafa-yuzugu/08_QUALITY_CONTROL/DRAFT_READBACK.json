@@ -1,0 +1,78 @@
+{
+  "listing_id": 4640980752,
+  "read_at": "2026-12-15T19:50:14+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Viking Skull Ring, 925 Sterling Silver Norse Axe Celtic Knot Band, Warrior Ring for Men",
+  "tags": [
+    "viking skull ring",
+    "viking ring",
+    "norse ring",
+    "skull band ring",
+    "celtic knot ring",
+    "viking axe ring",
+    "warrior ring",
+    "mens skull ring",
+    "norse jewelry",
+    "mens silver ring",
+    "oxidized ring",
+    "biker ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21789.45
+    ],
+    "Micro Gold Plated": [
+      27534.58
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
