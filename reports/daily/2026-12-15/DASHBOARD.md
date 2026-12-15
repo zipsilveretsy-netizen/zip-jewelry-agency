@@ -10,3 +10,6 @@ KIRMIZI (teyitsiz): A-033 kolyeleri (4640063098, 4640069541, 4640069413) Active 
 
 ## ZIP-TASK-01 ek p5 (19:25–19:55)
 Draft 5 (Mistik Bahçe, Maça Ası Banner, Kuru Kafa & Güller, Barok, Viking — geri okuma TAMAM) · Kolye paketi 2 (Samurai Moon, Ouroboros; kopya ID bekliyor) · Kapak 7/7 KABUL · Boyanan yok. Rapor: `ZIP-TASK-01-extra-p5.md`.
+
+## ZIP-TASK-02 QC ek p5 (20:31–20:36)
+Kontrol 7 · GEÇTİ 5 (Mistik 90, Maça Mühür 93, Kuru Kafa & Güller 91, Barok 93, Viking 96 → A-034…A-038 yayına hazır) · KRİTİK 2 (Samurai 76, Ouroboros 74: fiyat/SKU kaynaktan → A-039, T-0010) · ort. 87,6. Rapor: `ZIP-TASK-02-extra-p5.md`.

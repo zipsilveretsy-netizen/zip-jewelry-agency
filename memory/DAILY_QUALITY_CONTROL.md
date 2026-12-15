@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-15 — ZIP-TASK-02 (parti 2026-12-15-extra-p5, D-028 yerel QC, taslak)
+Kontrol 7 · başarılı 5 · revizyon 2 · kritik 2 · ort. 87,6. Mistik Bahçe 90 (sınırda; readback 10 mm güncellemesinden önce) · Maça Ası Mühür 93 · Kuru Kafa & Güller 91 · Barok 93 · Viking 96 GEÇTİ; Samurai Moon 76 · Ouroboros 74 KRİTİK (kolye kopyası fiyat/SKU kaynak ilandan, 3. kez). AI kapak sadakati 7/7. Onay A-034…A-038 (yayına hazır), A-039 · T-0010. Rapor: reports/daily/2026-12-15/ZIP-TASK-02-extra-p5.md
+
 ## 2026-12-14 — ZIP-TASK-02 (parti 2026-12-14-extra-p4, D-028 yerel QC, taslak)
 Kontrol 12 · başarılı 9 · revizyon 3 · kritik 3 · ort. 88,5. Maça 94 · Hayatın Kökü 95 · Mısır 93 · Roma Lejyonu 94 · Defne 92 · Son Akşam II 93 · Fırtına 90 · İsyan 94 · Lonca 91 GEÇTİ; Hayat Güzeldir 74 · Spartan 77 · Kuru Kafa 75 KRİTİK (kolye kopyası fiyat/SKU şablondan). AI kapak sadakati 12/12. Onay A-024…A-032 (yayına hazır), A-033 · T-0009. Rapor: reports/daily/2026-12-14/ZIP-TASK-02-extra-p4.md
 

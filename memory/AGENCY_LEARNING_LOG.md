@@ -34,3 +34,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-15 ZIP-TASK-01: Sheet kuyruğu boşaldı (2–123 tamam); günlük üretim artık firma sahibinin yeni satır eklemesine bağlı — 1000+ hedefi için asıl darboğaz kaynak girişi.
 - 2026-12-15 ek p5: iki ChatGPT sekmesinde paralel kapak üretimi + sekme başına tek indirme sorunsuz çalıştı (7/7 ilk deneme KABUL, ~25 dk). Aynı adlı farklı tasarımda (Maça Ası) site metni ('yazısız' ↔ 'ACE OF SPADES bandı') + foto yan yana ayrımı kesinleştiriyor.
 - 2026-12-15 p5: Etsy API ilanda en az 1 görsel bırakılmasını şart koşuyor (DELETE son görsel → 400). fill_copy artık son eski görseli yeni yüklemeden sonra siliyor.
+- 2026-12-15 QC p5: 3 paralel zip-05 alt-ajanı 7 ürünü ~5 dk'da kontrol etti; Python PATH'te yok → C:\Users\Administrator\tools\python312\python.exe.

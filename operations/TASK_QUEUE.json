@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13T17:35:00+03:00",
+  "updated": "2026-12-15T20:35:40+03:00",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -235,6 +235,41 @@
           "Samet: 20 varyant fiyat + SKU (A-033)",
           "ZIP-06: yeni readback (prices true)",
           "ZIP-04: Kuru Kafa açıklaması 'bail set with red stones' → 'band of small red stones below the U-shaped bail'",
+          "ZIP-05: K24/K25/K28/K30 yeniden QC"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0010",
+      "product_slug": "samurai-moon-kolye, ouroboros-ejderha-erkek-gumus-kolye-ucu-925",
+      "stage": "REVISION (QC 2026-12-15 ek p5, taslak)",
+      "department": "ZIP-06 / ZIP-04",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-039",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: panelden fiyat+SKU girişi (A-039)"
+      ],
+      "result": {
+        "qc": "2026-12-15 ek p5",
+        "scores": {
+          "samurai-moon-kolye": 76,
+          "ouroboros-ejderha-erkek-gumus-kolye-ucu-925": 74
+        },
+        "critical": [
+          "K24/K25 fiyat kaynak ilandan (19.745 / 23.796 TL, Kuru Kafa Zırhlı)",
+          "K28 SKU 'Kuru Kafa Zırhlı Kolye'",
+          "K30 all_ok=false"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-15/ZIP-TASK-02-extra-p5.md"
+        ],
+        "missing": [
+          "Samet: 20 varyant fiyat + SKU (A-039)",
+          "ZIP-06: yeni readback (prices true) + Ouroboros registry history/status düzeltmesi",
           "ZIP-05: K24/K25/K28/K30 yeniden QC"
         ]
       }
