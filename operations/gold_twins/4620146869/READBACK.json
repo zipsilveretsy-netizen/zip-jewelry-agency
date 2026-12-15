@@ -1,0 +1,18 @@
+{
+  "listing_id": 4640769574,
+  "read_at": "2026-12-15T14:14:38+03:00",
+  "state": "draft",
+  "images": 16,
+  "videos": 1,
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "inventory_same_as_silver": true
+  },
+  "all_ok": true,
+  "cover_gold": true
+}

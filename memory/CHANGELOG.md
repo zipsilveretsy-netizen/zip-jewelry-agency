@@ -138,3 +138,4 @@
 - 2026-12-15 — ZIP-00: ZIP-TASK-14 güncellendi (en eski üründen sıra, Sheet revizyonu, ham foto + video zorunlu, order.json); 14:00 görevi yeniden açıldı. Samet 'durdur' sonrası yanlış yapılmış ilan YOK (Etsy'de yeni kayıt açılmadı).
 - 2026-12-15 — ZIP-00: Sheet boyama düzeltildi (10 aktif ürün boyandı; sheet_mark_candidates.py eklendi). Altın ikiz manuel: Greek Gods 4640360950, Dragon&Koi 4640362380, Eagle 4640363900 (geri okuma TAMAM).
 - 2026-12-15 — ZIP-00: A-023 gümüş Kartal 4620119694 açıklamasından '[X] mm' satırı silindi (yalnız o satır; geri okuma doğrulandı).
+- 2026-12-15 — ZIP-14 (14:00): 8 altın taslak (Saint George 4640766360, Kanji 4640767808, Ragnarok 4640769574, Twin Serpent 4640773636, Gothic Knight 4640775608, Crown of Thorns 4640777562, Roman Emperor 4640779432, Creation of Adam 4640788585; geri okuma TAMAM). Chinese Dragon kolye metni+kapağı hazır (panel kopyası bekliyor). Roman Emperor ağırlık Sheet'e göre 10 g. Kalan: 25 API + 6 kolye.

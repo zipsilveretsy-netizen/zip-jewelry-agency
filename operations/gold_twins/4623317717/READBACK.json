@@ -1,0 +1,18 @@
+{
+  "listing_id": 4640777562,
+  "read_at": "2026-12-15T14:28:51+03:00",
+  "state": "draft",
+  "images": 17,
+  "videos": 1,
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "inventory_same_as_silver": true
+  },
+  "all_ok": true,
+  "cover_gold": true
+}
