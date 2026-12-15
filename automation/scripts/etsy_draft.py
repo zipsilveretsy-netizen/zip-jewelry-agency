@@ -305,12 +305,17 @@ def fill_copy(b, lid):
     if missing:
         sys.exit(f"Yerel dosya yok, hiçbir şey silinmedi: {missing}")
     old_imgs = [i["listing_image_id"] for i in (L.get("images") or [])]
-    for iid in old_imgs:
+    # Etsy en az 1 görsel ister (HTTP 400, 2026-12-15): sonuncusu yeni yüklemelerden sonra silinir.
+    if old_imgs and len(b["images"]) > 19:
+        sys.exit("Yeni görsel 20 — son eski görsel için yer yok; hiçbir şey silinmedi.")
+    for iid in old_imgs[:-1]:
         c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/images/{iid}")
     for rank, img in enumerate(b["images"], 1):
         with open(img, "rb") as f:
             c.ok("POST", f"/shops/{SHOP}/listings/{lid}/images",
                  files={"image": (os.path.basename(img), f, "image/jpeg")}, data={"rank": rank})
+    if old_imgs:
+        c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/images/{old_imgs[-1]}")
     print("Görseller:", len(b["images"]), "| eski kaldırılan:", len(old_imgs))
     for v in (L.get("videos") or []):
         c.ok("DELETE", f"/shops/{SHOP}/listings/{lid}/videos/{v['video_id']}")

@@ -1,0 +1,63 @@
+{
+  "listing_id": 4640966272,
+  "read_at": "2026-12-15T19:55:11+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Samurai Moon Necklace, 925 Sterling Silver Samurai Warrior Crescent Pendant, Gift for Him",
+  "tags": [
+    "samurai necklace",
+    "samurai pendant",
+    "crescent pendant",
+    "japanese necklace",
+    "warrior necklace",
+    "samurai jewelry",
+    "moon necklace",
+    "mens necklace",
+    "katana pendant",
+    "japanese jewelry",
+    "sterling pendant",
+    "oxidized pendant",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 14,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19745.0
+    ],
+    "Micro Gold Plated": [
+      23796.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

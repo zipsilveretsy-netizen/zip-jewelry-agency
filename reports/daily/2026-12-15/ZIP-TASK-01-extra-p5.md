@@ -50,3 +50,18 @@ Senden bekleyen:
 1. Samurai Moon ve Ouroboros için mevcut bir kolyeyi panelde Copy yapıp 2 kopya ID'si ver.
 2. Mistik Bahçe genişliği 10 mm mi? Onaylarsan açıklamaya ve detay kartına eklenir.
 3. 5 yüzük taslağını kontrol edip yayınla (yayını sen yaparsın).
+
+## Ek — kolye kopyaları (~20:05, koordinatör notu: Samet kopya ID'leri verdi)
+| Kolye | Kopya ID | Durum | 925 Sterling Silver (tüm zincir/boy varyantları) | Micro Gold Plated | SKU (panelden) |
+|---|---|---|---|---|---|
+| Samurai Moon | [4640966272](https://www.etsy.com/your/shops/me/listing-editor/edit/4640966272) | DOLDURULDU — draft; başlık/açıklama/13 tag/bölüm Symbolic Necklaces; 14 görsel (ChatGPT kapak 1., ambalaj son), video; Armored Skull metni/görseli kalmadı | 19.085,50 TL (Y 186,2×2) | 22.464,93 TL (Y 219,17×2) | Samurai Moon Kolye |
+| Ouroboros | [4640975647](https://www.etsy.com/your/shops/me/listing-editor/edit/4640975647) | **DOLDURULMADI** — `--into` komutu bu oturumda izin sistemi tarafından reddedildi; kopya hâlâ Armored Skull içeriğiyle (11 görsel), dokunulmadı | 20.437,48 TL (Y 199,39×2) | 24.830,63 TL (Y 242,25×2) | Ouroboros Ejderha Kolye |
+- **Fiyat + SKU API ile yazılamadı (409, 3 varyasyon).** Samurai kopyasında şu an kaynak ilandan kalan fiyat 19.745 / 23.796 TL ve SKU "Kuru Kafa Zırhlı Kolye" var — YAYINDAN ÖNCE panelden yukarıdaki değerlerle DEĞİŞTİRİLMELİ.
+- Araç düzeltmesi: `etsy_draft.py fill_copy` tüm eski görselleri silmeye çalışınca Etsy "en az 1 görsel" kuralıyla 400 verdi (Samurai ilk deneme; metin güncellenmiş, 10 eski görsel silinmişti). Son eski görsel artık yeni görseller yüklendikten sonra siliniyor; ikinci denemede sorunsuz.
+- Etsy kilidi yeniden alındı (push) → bırakıldı. Yayın yok.
+
+Senden bekleyen (güncel):
+1. Samurai kopyası 4640966272: panelden 20 varyant fiyatını (925: 19.085,50 / gold: 22.464,93 TL) ve SKU'yu ("Samurai Moon Kolye") gir.
+2. Ouroboros kopyası 4640975647: doldurma için izin ver (ya da sohbette "Ouroboros'u doldur" de); sonra fiyat 20.437,48 / 24.830,63 TL + SKU "Ouroboros Ejderha Kolye" panelden.
+3. Mistik Bahçe genişliği 10 mm mi?
+4. 5 yüzük taslağını kontrol edip yayınla.
