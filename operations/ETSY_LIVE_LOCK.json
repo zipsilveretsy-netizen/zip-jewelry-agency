@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "Ouroboros kolye kopyasi doldurma (Samet ID verdi)",
+  "since": "2026-12-15T17:04:39+00:00",
+  "expires": "2026-12-15T19:04:39+00:00"
 }
