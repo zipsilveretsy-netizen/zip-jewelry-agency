@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14T17:55:00+03:00",
+  "updated": "2026-12-16T06:40:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -3756,7 +3756,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3787,19 +3787,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640080319",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640080319",
         "draft_created_at": "2026-12-14T18:03:42+03:00",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4640080319",
+        "listing_url": "https://www.etsy.com/listing/4640080319",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MACA_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-3 ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          100,
+          101
+        ]
       }
     },
     {
@@ -3845,7 +3854,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3876,19 +3885,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640082275",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640082275",
         "draft_created_at": "2026-12-14T18:06:42+03:00",
         "readback_all_ok": true,
         "images": 13,
-        "video": true
+        "video": true,
+        "listing_id": "4640082275",
+        "listing_url": "https://www.etsy.com/listing/4640082275",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KOK_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web st-629753 ve gerçek foto ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          102,
+          103
+        ]
       }
     },
     {
@@ -4115,7 +4133,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4146,19 +4164,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640088143",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640088143",
         "draft_created_at": "2026-12-14T18:14:56+03:00",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4640088143",
+        "listing_url": "https://www.etsy.com/listing/4640088143",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/DEFNE_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-4/5 ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          110,
+          111
+        ]
       }
     },
     {
@@ -4204,7 +4231,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4235,19 +4262,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640090367",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640090367",
         "draft_created_at": "2026-12-14T18:18:12+03:00",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4640090367",
+        "listing_url": "https://www.etsy.com/listing/4640090367",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SAY2_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-7/6 ile yan yana, LAST SUPPER yazısı zoom ile doğrulandı)"
+      },
+      "sheet": {
+        "marked_rows": [
+          112,
+          113
+        ]
       }
     },
     {
@@ -4297,7 +4333,7 @@
         "Satır 115: genişlik '14m' — 'm' birimi şüpheli (mm olabilir) → ÇÖZÜLDÜ: Samet 14 mm doğruladı (2026-12-14)"
       ],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4334,19 +4370,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640085456",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640085456",
         "draft_created_at": "2026-12-14T18:35:11+03:00",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4640085456",
+        "listing_url": "https://www.etsy.com/listing/4640085456",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/FIRTINA_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (gerçek IMG_3671 ve web ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          114,
+          115
+        ]
       }
     },
     {
@@ -4392,7 +4437,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4423,19 +4468,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640094377",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640094377",
         "draft_created_at": "2026-12-14T18:23:51+03:00",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4640094377",
+        "listing_url": "https://www.etsy.com/listing/4640094377",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ISYAN_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-6/4 ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          116,
+          117
+        ]
       }
     },
     {
@@ -4481,7 +4535,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4512,19 +4566,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640096319",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640096319",
         "draft_created_at": "2026-12-14T18:26:43+03:00",
         "readback_all_ok": true,
         "images": 13,
-        "video": true
+        "video": true,
+        "listing_id": "4640096319",
+        "listing_url": "https://www.etsy.com/listing/4640096319",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/LONCA_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web lonca-bilekligi-2 ve 9.webp ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          120,
+          121
+        ]
       }
     },
     {
@@ -4574,7 +4637,7 @@
         "Satır 107 bu ürünün linkini taşıyor ama Mısır'ın Sırrı gold satırı (link hatası)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "history": [
         {
@@ -4605,7 +4668,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640063098",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640063098",
         "draft_created_at": "2026-12-14T18:38:59+03:00",
@@ -4613,13 +4676,22 @@
         "readback_note": "prices=false: API 409 (kolye 3 varyasyon). Kopyada fiyat 21050.33/25767.70 ve SKU 'Örtülü Vestal Kolye' kopyalanan ilandan kaldı → Samet panelden fiyat+SKU girecek",
         "price_pending_manual": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4640063098",
+        "listing_url": "https://www.etsy.com/listing/4640063098",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/HAYAT_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-3 ile yan yana, Yunanca yazı referansla aynı)"
+      },
+      "sheet": {
+        "marked_rows": [
+          104,
+          105
+        ]
       }
     },
     {
@@ -4668,7 +4740,7 @@
         "Satır 119: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "history": [
         {
@@ -4699,7 +4771,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640069541",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640069541",
         "draft_created_at": "2026-12-14T18:36:54+03:00",
@@ -4707,13 +4779,22 @@
         "readback_note": "prices=false: API 409 (kolye 3 varyasyon). Kopyada fiyat 21050.33/25767.70 ve SKU 'Örtülü Vestal Kolye' kopyalanan ilandan kaldı → Samet panelden fiyat+SKU girecek",
         "price_pending_manual": true,
         "images": 11,
-        "video": true
+        "video": true,
+        "listing_id": "4640069541",
+        "listing_url": "https://www.etsy.com/listing/4640069541",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SPARTAN_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (gerçek IMG_3682 ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          118,
+          119
+        ]
       }
     },
     {
@@ -4761,7 +4842,7 @@
         "Satır 123: height_cm sütunu cm tanımlı ama değer '39mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "history": [
         {
@@ -4792,7 +4873,7 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640069413",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640069413",
         "draft_created_at": "2026-12-14T18:37:53+03:00",
@@ -4800,13 +4881,22 @@
         "readback_note": "prices=false: API 409 (kolye 3 varyasyon). Kopyada fiyat 21050.33/25767.70 ve SKU 'Örtülü Vestal Kolye' kopyalanan ilandan kaldı → Samet panelden fiyat+SKU girecek",
         "price_pending_manual": true,
         "images": 11,
-        "video": true
+        "video": true,
+        "listing_id": "4640069413",
+        "listing_url": "https://www.etsy.com/listing/4640069413",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KURUKAFA_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (kk3/kk1 ve gerçek IMG_3690 ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          122,
+          123
+        ]
       }
     },
     {
@@ -4849,7 +4939,7 @@
         "Satır 125: genişlik '10m' — 'm' birimi şüpheli (mm olabilir)"
       ],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4878,14 +4968,17 @@
         },
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "draft_id": "4640975496",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640975496",
         "draft_created_at": "2026-12-15T19:42:09+03:00",
         "section": "Gothic Rings",
         "readback_all_ok": true,
         "images": 12,
-        "video": true
+        "video": true,
+        "listing_id": "4640975496",
+        "listing_url": "https://www.etsy.com/listing/4640975496",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -4893,6 +4986,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-1/2 + gerçek foto ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          124,
+          125
+        ]
       }
     },
     {
@@ -4932,7 +5031,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4961,14 +5060,17 @@
         },
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "draft_id": "4640986175",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640986175",
         "draft_created_at": "2026-12-15T19:43:40+03:00",
         "section": "Gothic Rings",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4640986175",
+        "listing_url": "https://www.etsy.com/listing/4640986175",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -4976,6 +5078,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-5/6 + gerçek foto ile yan yana; ACE OF SPADES yazısı zoom ile birebir)"
+      },
+      "sheet": {
+        "marked_rows": [
+          126,
+          127
+        ]
       }
     },
     {
@@ -5015,7 +5123,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5044,14 +5152,17 @@
         },
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "draft_id": "4640978178",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640978178",
         "draft_created_at": "2026-12-15T19:45:40+03:00",
         "section": "Gothic Rings",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4640978178",
+        "listing_url": "https://www.etsy.com/listing/4640978178",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -5059,6 +5170,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (stüdyo + gerçek foto zoom ile yan yana; kapşonlu kafatası/omurga/güller birebir)"
+      },
+      "sheet": {
+        "marked_rows": [
+          128,
+          129
+        ]
       }
     },
     {
@@ -5098,7 +5215,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5127,14 +5244,17 @@
         },
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "draft_id": "4640988879",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640988879",
         "draft_created_at": "2026-12-15T19:47:19+03:00",
         "section": "Statement Rings",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4640988879",
+        "listing_url": "https://www.etsy.com/listing/4640988879",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -5142,6 +5262,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-3/4 + gerçek foto ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          130,
+          131
+        ]
       }
     },
     {
@@ -5181,7 +5307,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5210,14 +5336,17 @@
         },
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "draft_id": "4640980752",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640980752",
         "draft_created_at": "2026-12-15T19:49:24+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4640980752",
+        "listing_url": "https://www.etsy.com/listing/4640980752",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -5225,6 +5354,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-2/1 + gerçek foto ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          132,
+          133
+        ]
       }
     },
     {
@@ -5267,7 +5402,7 @@
         "Satır 135: height_cm sütunu cm tanımlı ama değer '29mm' (mm yazılmış)"
       ],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5303,7 +5438,7 @@
         "fx": "51.25 USD/TRY (ECB reference (frankfurter.dev), 2026-12-15; alındı 2026-12-15T19:24:54+03:00)",
         "section": "Symbolic Necklaces",
         "draft_id": "4640966272",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640966272",
         "draft_created_at": "2026-12-15T19:54:22+03:00",
@@ -5311,7 +5446,10 @@
         "video": true,
         "readback_all_ok": false,
         "price_manual": true,
-        "sku_manual": true
+        "sku_manual": true,
+        "listing_id": "4640966272",
+        "listing_url": "https://www.etsy.com/listing/4640966272",
+        "published_verified_at": "2026-12-16T06:40:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -5319,6 +5457,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (gerçek foto 3/13 + stüdyo ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          134,
+          135
+        ]
       }
     },
     {
@@ -5361,7 +5505,7 @@
         "Satır 137: height_cm sütunu cm tanımlı ama değer '29mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5398,10 +5542,14 @@
         "section": "Mythology Necklaces",
         "copy_id_pending_fill": "4640975647",
         "draft_id": "4640975647",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640975647",
-        "draft_created_at": "2026-12-15T20:04:54+03:00"
+        "draft_created_at": "2026-12-15T20:04:54+03:00",
+        "listing_id": "4640975647",
+        "listing_url": "https://www.etsy.com/listing/4640975647",
+        "published_verified_at": "2026-12-16T06:40:00+03:00",
+        "price_issue": "2026-12-16 API okuma: gold varyant 22.464 TL (beklenen 24.830,63 = Y 242.25*2*51.25); A-039/A-040"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -5409,6 +5557,12 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-4/1 + gerçek foto ile yan yana)"
+      },
+      "sheet": {
+        "marked_rows": [
+          136,
+          137
+        ]
       }
     }
   ]
