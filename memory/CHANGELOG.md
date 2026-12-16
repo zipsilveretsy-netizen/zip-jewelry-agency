@@ -146,3 +146,4 @@
 - 2026-12-16 — ZIP-TASK-14 (14:00): 8 altın taslak (Pusula 4641636352, Gölge 4641649477, Havva 4641639430, Kurt 4641652693, Hayat Ağacı 4641653979, Ejderha 4641643748, Kırık Taş 4641659635, Lotus 4641646524; geri okuma TAMAM). Kolye hazırlık: Madalyon, Mühür (panel kopyası bekliyor). Pusula ağırlığı Sheet'e göre 10 g.
 - 2026-12-16: D-047 — etsy_api.py kapsamına transactions_r eklendi, yeniden yetkilendirildi (sipariş okuma doğrulandı, 200).
 - 2026-12-16: A-040 onaylandı; kolyeler 3 varyasyonlu olduğu için API fiyat yazamıyor, Samet panelden girecek (canlı fiyatlar okundu: Ouroboros gold 22.464, Hayat Güzeldir gold 25.747).
+- 2026-12-17: ZIP-TASK-01'e tek gün istisnası — 17.12 koşusu Sheet 138–153'teki 8 ürünün hepsini girecek (Samet). 18.12'den itibaren yine 3–4.

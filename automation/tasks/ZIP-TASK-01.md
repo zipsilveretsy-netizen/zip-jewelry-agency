@@ -1,6 +1,8 @@
 # ZIP-TASK-01 — Daily Product Production (her gün 06:00)
 Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hedef: 3–4 Etsy **Draft** (D-029; Samet artırana kadar). Kalite > adet.
 
+> **TEK GÜN İSTİSNASI — 2026-12-17 (Samet: "Yarın hepsini gir", 2026-12-17 00:40):** Bu günün koşusunda hedef 3–4 değil, **Sheet satır 138–153'teki 8 ürünün hepsi**: 5 yüzük (Spartalı'nın Mirası, İskelet Pençesi, Kurukafa Mühür, İskelet Bağı, Kraliyet Külleri) + Armory Chain bileklik (D-039, 17–23 cm) → Etsy Draft; Memento Mori Kolyesi ve Kıpçak Kolye → yerel paket (kolye API yazamaz; Samet panel kopyası ID'si gönderince `etsy_draft.py --into`). Kolye yüksekliği Sheet'te cm sütununda '27mm'/'33mm' → mm olarak kullan. Diğer tüm kurallar (D-022 kalite kapısı, D-040 ChatGPT kapak, D-041 ambalaj son, mükerrer kontrol, geri okuma, sarı boyama) aynen geçerli. Kalite > adet: bir ürün kapıdan geçmezse atla ve raporla. **2026-12-18'den itibaren hedef yine 3–4; bu blok o gün geçersizdir.**
+
 ## Ön koşul kontrolü (biri eksikse üretim yapma, BLOCKED raporla)
 - Python: `C:\Users\Administrator\tools\python312\python.exe` (kullanıcı PATH'inde `python`; zamanlı oturum PATH'i görmezse tam yolu kullan). ffmpeg yoksa (Q-45) video kırpma/PHOTO_MOTION yapılmaz; Drive'daki gerçek video olduğu gibi yüklenebiliyorsa yüklenir, yoksa ürün WAITING_SOURCE.
 - Fiyat (D-019): önce `python automation/scripts/fx_rate.py` (kur alınamazsa fiyat girilmez → draft yok). Etsy TL fiyatı = `price_match.py <slug>` çıktısındaki "ETSY FİYATI TL"; kur, kaynak ve tarih ürün kaydına yazılır.
