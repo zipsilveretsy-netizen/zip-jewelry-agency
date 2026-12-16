@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-TASK-12",
-  "reason": "gece kapak taramasi 2026-12-17",
-  "since": "2026-12-16T23:10:46+00:00",
-  "expires": "2026-12-17T01:10:46+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
