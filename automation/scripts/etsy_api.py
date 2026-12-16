@@ -25,7 +25,7 @@ import keyring
 import requests
 
 SERVICE = "zip-etsy-api"
-SCOPES = "listings_r listings_w shops_r"
+SCOPES = "listings_r listings_w shops_r transactions_r"  # transactions_r: D-047 sipariş okuma (salt okuma)
 AUTH_URL = "https://www.etsy.com/oauth/connect"
 TOKEN_URL = "https://api.etsy.com/v3/public/oauth/token"
 API = "https://api.etsy.com/v3/application"
