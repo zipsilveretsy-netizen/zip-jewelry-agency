@@ -1,0 +1,4201 @@
+{
+  "silver_id": 4638567262,
+  "fetched_at": "2026-12-16T14:05:15+03:00",
+  "listing": {
+    "title": "Japanese Lotus Ring, 925 Sterling Silver Floral Band, Oxidized Lotus Flower Ring",
+    "description": "The Japanese Lotus Ring wraps lotus flowers and leaves in relief around an oxidized 925 sterling silver band, framed by polished rims. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nCombining aesthetics and meaning, this ring reflects the elegant symbolism of Japanese culture. The lotus flower, a symbol of nature&#39;s purity, circles the band in an elegant loop.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 10 mm\n• Weight: approx. 9 g\n• Design details: relief lotus blossoms, buds and leaves over a cloud-scroll background on a dark oxidized ground, raised polished rims, a smooth plain panel on one side, smooth polished inner band\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized finish that deepens the lotus relief.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nRING SIZE GUIDE\nChoose your size from the ring size menu (US sizes, in quarter steps). If you know your Turkish (TR) size, approximate US equivalents are: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.\n\nRETURNS & CANCELLATIONS\nEach Zip Jewelry ring is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns for a change of mind or an incorrectly selected ring size, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we produce a size different from the size ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nWe encourage all customers to confirm their ring size before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "lotus ring",
+      "japanese lotus ring",
+      "lotus flower ring",
+      "floral band ring",
+      "japanese ring",
+      "zen ring",
+      "oxidized band",
+      "flower band ring",
+      "purity symbol ring",
+      "sterling silver ring",
+      "engraved band ring",
+      "spiritual ring",
+      "japanese jewelry"
+    ],
+    "taxonomy_id": 2152,
+    "shop_section_id": 61542697,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Japon Lotus & Kanji Yüzük"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 36438647539,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101892,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710762,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636921,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647537,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636919,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710760,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101890,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647535,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636917,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647533,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101888,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647529,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636915,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647527,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101886,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647525,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636913,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647523,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636911,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710758,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101878,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647521,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101876,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710756,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636907,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647519,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636905,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710754,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636903,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647517,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101872,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710752,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636901,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647515,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636899,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647513,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101870,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647511,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636897,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710750,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636895,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710748,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101868,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647509,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636893,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647507,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636891,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647505,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636889,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647503,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101866,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710746,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636885,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647501,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636881,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647499,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101864,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710744,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636875,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647495,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636871,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647493,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101862,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647491,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101860,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710742,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101856,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647489,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101852,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647487,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636861,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647485,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101848,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647483,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636857,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710740,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101844,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710738,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636853,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647481,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636849,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647479,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101838,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710736,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636845,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710734,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636841,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647477,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101834,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710732,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101830,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647475,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101828,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710730,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636835,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710728,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636829,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647473,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636827,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647471,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636823,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647469,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101824,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710726,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636817,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647467,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101820,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647465,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636813,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647463,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636811,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647461,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636807,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647459,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636805,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647457,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636801,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647455,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636799,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647453,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101812,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647451,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636797,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710724,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101810,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647449,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636795,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710722,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101808,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710720,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101806,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647447,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636793,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647445,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636791,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710718,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101804,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710716,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636789,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647443,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101802,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647441,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636787,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647439,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101800,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647437,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636785,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710714,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636783,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710712,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636781,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710710,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101798,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647435,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636779,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647433,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101796,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647431,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101794,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710708,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636777,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710706,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101792,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710704,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101790,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710702,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101788,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710700,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636775,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647429,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636773,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647427,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636771,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710698,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36592636769,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36816710696,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101786,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974542,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36438647425,
+        "sku": "Japon Lotus & Kanji Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36747101784,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379692,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      513
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 99837394348,
+      "property_name": "Adjustable",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1067
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 105721677642,
+      "property_name": "Band color",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1215
+      ],
+      "values": [
+        "Silver"
+      ]
+    },
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901867152,
+      "property_name": "Raw",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1167
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108,
+        5105
+      ],
+      "values": [
+        "Gold plated",
+        "Solid gold"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_11.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\img_12.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4638567262\\video_0.mp4"
+  ]
+}

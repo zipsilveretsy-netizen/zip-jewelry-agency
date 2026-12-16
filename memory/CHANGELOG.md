@@ -143,3 +143,4 @@
 - 2026-12-15 — ZIP-00 (p5 ek): Samurai Moon kolye kopyası 4640966272 dolduruldu (fiyat/SKU panelden). Ouroboros 4640975647 doldurulmadı (izin reddi). etsy_draft fill_copy: son eski görsel yeni yüklemeden sonra siliniyor (Etsy min 1 görsel).
 - 2026-12-15 20:10 — Ouroboros kolye kopyası 4640975647 dolduruldu (fiyat/SKU panelden bekliyor).
 - 2026-12-15 — Mistik Bahçe genişlik 10 mm (Samet onayı): taslak 4640975496 açıklaması ve detay kartı güncellendi; Q-58 kapandı.
+- 2026-12-16 — ZIP-TASK-14 (14:00): 8 altın taslak (Pusula 4641636352, Gölge 4641649477, Havva 4641639430, Kurt 4641652693, Hayat Ağacı 4641653979, Ejderha 4641643748, Kırık Taş 4641659635, Lotus 4641646524; geri okuma TAMAM). Kolye hazırlık: Madalyon, Mühür (panel kopyası bekliyor). Pusula ağırlığı Sheet'e göre 10 g.

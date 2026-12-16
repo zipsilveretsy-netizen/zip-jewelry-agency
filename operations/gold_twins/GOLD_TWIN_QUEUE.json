@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-15T14:02:38+03:00",
-  "listings": 80,
+  "scanned_at": "2026-12-16T14:02:04+03:00",
+  "listings": 95,
   "paired": [
     {
       "key": "baroque cross necklace",
@@ -18,6 +18,24 @@
       ],
       "gold": [
         4631531405
+      ]
+    },
+    {
+      "key": "creation of adam ring",
+      "silver": [
+        4626238148
+      ],
+      "gold": [
+        4640788585
+      ]
+    },
+    {
+      "key": "crown of thorns ring",
+      "silver": [
+        4623317717
+      ],
+      "gold": [
+        4640777562
       ]
     },
     {
@@ -48,12 +66,30 @@
       ]
     },
     {
+      "key": "gothic knight ring",
+      "silver": [
+        4623297799
+      ],
+      "gold": [
+        4640775608
+      ]
+    },
+    {
       "key": "greek gods ring",
       "silver": [
         4614245049
       ],
       "gold": [
         4640360950
+      ]
+    },
+    {
+      "key": "japanese happiness kanji ring",
+      "silver": [
+        4620145290
+      ],
+      "gold": [
+        4640767808
       ]
     },
     {
@@ -84,12 +120,30 @@
       ]
     },
     {
+      "key": "ragnarok viking ring",
+      "silver": [
+        4620146869
+      ],
+      "gold": [
+        4640769574
+      ]
+    },
+    {
       "key": "roman eagle ring",
       "silver": [
         4612285646
       ],
       "gold": [
         4630630069
+      ]
+    },
+    {
+      "key": "roman emperor ring",
+      "silver": [
+        4623348780
+      ],
+      "gold": [
+        4640779432
       ]
     },
     {
@@ -108,6 +162,15 @@
       ],
       "gold": [
         4630638392
+      ]
+    },
+    {
+      "key": "saint george ring",
+      "silver": [
+        4620132780
+      ],
+      "gold": [
+        4640766360
       ]
     },
     {
@@ -135,6 +198,15 @@
       ],
       "gold": [
         4630628997
+      ]
+    },
+    {
+      "key": "twin serpent ring",
+      "silver": [
+        4622831926
+      ],
+      "gold": [
+        4640773636
       ]
     },
     {
@@ -185,42 +257,6 @@
   ],
   "missing": [
     {
-      "key": "saint george ring",
-      "silver_id": 4620132780,
-      "silver_state": "active",
-      "title": "Saint George Ring, 925 Sterling Silver Dragon Slayer Signet, Christian Knight Shield Ring for Men",
-      "sku": "Kutsal Kalkan Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640766360
-    },
-    {
-      "key": "japanese happiness kanji ring",
-      "silver_id": 4620145290,
-      "silver_state": "active",
-      "title": "Japanese Happiness Kanji Ring, 925 Sterling Silver Signet, Oxidized Symbolic Jewelry, Meaningful Gift for Men",
-      "sku": "Mutluluk Kanji Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640767808
-    },
-    {
-      "key": "ragnarok viking ring",
-      "silver_id": 4620146869,
-      "silver_state": "active",
-      "title": "Ragnarok Viking Ring, 925 Sterling Silver Norse Signet, Helm of Awe, Nordic Mythology Jewelry",
-      "sku": "Ragnarök Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640769574
-    },
-    {
       "key": "chinese dragon necklace",
       "silver_id": 4620824749,
       "silver_state": "active",
@@ -233,66 +269,6 @@
       "gold_id": null
     },
     {
-      "key": "twin serpent ring",
-      "silver_id": 4622831926,
-      "silver_state": "active",
-      "title": "Twin Serpent Ring, 925 Sterling Silver Green Stone Ring, Ornate Snake Jewelry, Fantasy Statement Ring",
-      "sku": "Barahir Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640773636
-    },
-    {
-      "key": "gothic knight ring",
-      "silver_id": 4623297799,
-      "silver_state": "active",
-      "title": "Gothic Knight Ring, 925 Sterling Silver Medieval Warrior Signet, Armored Knight Jewelry, Gift for Men",
-      "sku": "Gotik Şövalye Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640775608
-    },
-    {
-      "key": "crown of thorns ring",
-      "silver_id": 4623317717,
-      "silver_state": "active",
-      "title": "Crown of Thorns Ring, 925 Sterling Silver Gothic Thorn Band, Christian Symbolic Jewelry for Men",
-      "sku": "Dikenli Taç Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640777562
-    },
-    {
-      "key": "roman emperor ring",
-      "silver_id": 4623348780,
-      "silver_state": "active",
-      "title": "Roman Emperor Ring, 925 Sterling Silver Caesar Column Band, Ancient Rome Jewelry for Men",
-      "sku": "Roma İmparatorluğu Sezar Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640779432
-    },
-    {
-      "key": "creation of adam ring",
-      "silver_id": 4626238148,
-      "silver_state": "active",
-      "title": "Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Band, Renaissance Art Jewelry for Men",
-      "sku": "Tanrının Dokunuşu",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4640788585
-    },
-    {
       "key": "compass rose ring",
       "silver_id": 4626288576,
       "silver_state": "active",
@@ -301,8 +277,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641636352
     },
     {
       "key": "gothic shadow ring",
@@ -313,8 +289,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641649477
     },
     {
       "key": "eve and serpent ring",
@@ -325,8 +301,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641639430
     },
     {
       "key": "wolf pack ring",
@@ -337,8 +313,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641652693
     },
     {
       "key": "tree of life signet ring",
@@ -349,8 +325,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641653979
     },
     {
       "key": "miraculous medal necklace",
@@ -375,8 +351,8 @@
       "duplicates": [
         4638268055
       ],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641643748
     },
     {
       "key": "seal necklace",
@@ -401,8 +377,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641659635
     },
     {
       "key": "japanese lotus ring",
@@ -413,8 +389,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4641646524
     },
     {
       "key": "wind and flowers ring",
@@ -650,6 +626,90 @@
       "silver_state": "active",
       "title": "Guild Bracelet, 925 Sterling Silver Gothic Link Bracelet, Engraved Medieval Chain Bracelet for Men",
       "sku": "Lonca Bileklik",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "samurai moon necklace",
+      "silver_id": 4640966272,
+      "silver_state": "active",
+      "title": "Samurai Moon Necklace, 925 Sterling Silver Samurai Warrior Crescent Pendant, Gift for Him",
+      "sku": "Samurai Moon",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "mystic garden ring",
+      "silver_id": 4640975496,
+      "silver_state": "active",
+      "title": "Mystic Garden Ring, 925 Sterling Silver Skull and Roses Band, Gothic Floral Ring for Men",
+      "sku": "Mistik Bahçe Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "ouroboros dragon necklace",
+      "silver_id": 4640975647,
+      "silver_state": "active",
+      "title": "Ouroboros Dragon Necklace, 925 Sterling Silver Infinity Dragon Pendant, Norse Mythology Gift",
+      "sku": "Ouroboros",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "skull and roses signet ring",
+      "silver_id": 4640978178,
+      "silver_state": "active",
+      "title": "Skull and Roses Signet Ring, 925 Sterling Silver Gothic Memento Mori Ring for Men",
+      "sku": "Kuru Kafa & Güller Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "viking skull ring",
+      "silver_id": 4640980752,
+      "silver_state": "active",
+      "title": "Viking Skull Ring, 925 Sterling Silver Norse Axe Celtic Knot Band, Warrior Ring for Men",
+      "sku": "Viking Kurukafa Yüzüğü",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "ace of spades banner ring",
+      "silver_id": 4640986175,
+      "silver_state": "active",
+      "title": "Ace of Spades Banner Ring, 925 Sterling Silver Spade Signet, Poker Biker Ring for Men",
+      "sku": "Maça Ası Mühür Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "baroque scroll ring",
+      "silver_id": 4640988879,
+      "silver_state": "active",
+      "title": "Baroque Scroll Ring, 925 Sterling Silver Wide Openwork Band, Vintage Filigree Ring for Men",
+      "sku": "Barok Desenli Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
