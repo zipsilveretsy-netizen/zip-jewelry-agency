@@ -97,4 +97,4 @@ Sheet'e ilk bileklikler geldi (Memento Mori Skull, Kara Lale). `etsy_draft.py` y
 Maça Ası (100–101), Hayatın Kökü (102–103): Y iki satırda boş. Hayat Güzeldir (104): 925 satırında Y boş. Mısır'ın Sırrı (106): 925 satırında Y boş; 107 (altın) URL'si Hayat Güzeldir'i gösteriyor ve altın maliyeti (J) 0. Firma sahibi hesaplamayı tamamlayınca ZIP-TASK-01 üretir. Durum: AÇIK.
 
 ## Q-58 — 2026-12-15 — Mistik Bahçe genişliği — KAPANDI 2026-12-15: Samet "Evet, 10 mm"; taslak 4640975496 açıklama + detay kartı güncellendi.
-Sheet satır 124–125 genişlik "10m" (birim şüpheli). Site yalnız ağırlık veriyor (~10 gr). Taslak 4640975496'da genişlik yazılmadı. Samet "10 mm" derse açıklama + 09 kartı güncellenir. Durum: AÇIK.
+Sheet satır 124–125 genişlik "10m" (birim şüpheli). Site yalnız ağırlık veriyor (~10 gr). Taslak 4640975496'da genişlik yazılmadı. Samet "10 mm" derse açıklama + 09 kartı güncellenir. Durum: KAPANDI (2026-12-15; 2026-12-17 API geri okuma: ilan 4640975496 active, açıklamada "approx. 10 mm" var).
