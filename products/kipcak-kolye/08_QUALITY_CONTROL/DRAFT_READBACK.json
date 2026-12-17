@@ -1,0 +1,63 @@
+{
+  "listing_id": 4642306159,
+  "read_at": "2026-12-17T07:08:39+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Kipchak Warrior Necklace, 925 Sterling Silver Helmet Mask Pendant, Turkic Steppe Warrior Gift",
+  "tags": [
+    "kipchak necklace",
+    "warrior pendant",
+    "helmet pendant",
+    "steppe warrior",
+    "turkic jewelry",
+    "cuman warrior",
+    "warrior mask pendant",
+    "chainmail pendant",
+    "mens necklace",
+    "history necklace",
+    "sterling pendant",
+    "oxidized pendant",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 14,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19085.0
+    ],
+    "Micro Gold Plated": [
+      22464.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}
