@@ -1,0 +1,63 @@
+{
+  "listing_id": 4642295564,
+  "read_at": "2026-12-17T07:07:00+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Memento Mori Necklace, 925 Sterling Silver Half Face Half Skull Pendant, Hourglass Medallion",
+  "tags": [
+    "memento mori",
+    "memento mori pendant",
+    "half skull pendant",
+    "skull necklace",
+    "hourglass pendant",
+    "greek key pendant",
+    "stoic necklace",
+    "skull medallion",
+    "mens necklace",
+    "gothic necklace",
+    "sterling pendant",
+    "oxidized pendant",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 11,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19085.0
+    ],
+    "Micro Gold Plated": [
+      22464.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

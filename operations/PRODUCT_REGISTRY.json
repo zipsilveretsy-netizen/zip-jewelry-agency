@@ -6109,7 +6109,7 @@
         "Satır 151: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)"
       ],
       "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "history": [
         {
@@ -6136,7 +6136,12 @@
           "925 Sterling Silver": "20112.17",
           "Micro Gold Plated": "24170.70"
         },
-        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)"
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642295564",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642295564",
+        "draft_created_at": "2026-12-17T07:05:55+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
