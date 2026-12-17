@@ -54,3 +54,11 @@ Senden bekleyen:
 1. Memento Mori ve Kıpçak için mevcut bir kolyeyi panelde Copy yapıp 2 kopya ID'si ver.
 2. Armory Chain ağırlığı 45 g mı (Sheet), 18 g mı (site)? Yanlışsa ilan açıklaması + detay kartı düzeltilir.
 3. 6 taslağı (5 yüzük + Armory) kontrol edip yayınla (yayını sen yaparsın).
+
+## Ek — kolye kopyaları + boyama (Samet, 2026-12-17 öğleden sonra)
+- Samet kopyaları: **4642295564 → Memento Mori**, **4642306159 → Kıpçak** (ikisi de Samurai Moon kopyası, draft). `etsy_draft.py --into` ile dolduruldu: başlık, açıklama, 13 tag, bölüm (Symbolic Necklaces), görsel (11 / 14, kapak ChatGPT, son ambalaj), video, attribute. Geri okuma: state=draft ✅, başlık ✅, tag ✅, bölüm ✅, görsel ✅, video ✅, varyant 20/20 ✅, **fiyat ❌** (API 409: "maximum number of supported variations is 2"). Samurai/Moon metni kalmadı.
+- Fiyat + SKU panelden (kopyada şu an Samurai Moon değerleri ve SKU "Samurai Moon"):
+  - Memento Mori: 925 = 20.112,17 TL · Micro Gold = 24.170,70 TL · SKU "Memento Mori Kolyesi"
+  - Kıpçak: 925 = 19.436,26 TL · Micro Gold = 22.817,86 TL · SKU "Kıpçak Kolye"
+- Boyama: 6 taslak (Spartalı, İskelet Pençesi, Kurukafa Mühür, İskelet Bağı, Kraliyet Külleri, Armory) API'de **active** → Sheet satır **138–149** sarıya boyandı (yalnız arka plan, A–Z). Yeniden indirildi: to_mark boş ✅.
+- Kilit: alındı (a553f9e) → bırakıldı. Publish yok.

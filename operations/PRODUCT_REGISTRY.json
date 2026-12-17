@@ -5632,7 +5632,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5652,6 +5652,10 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4642282584 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "API active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
         }
       ],
       "etsy": {
@@ -5661,7 +5665,7 @@
         },
         "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
         "draft_id": "4642282584",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642282584",
         "draft_created_at": "2026-12-17T06:38:09+03:00"
@@ -5711,7 +5715,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5731,6 +5735,10 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4642283420 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "API active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
         }
       ],
       "etsy": {
@@ -5740,7 +5748,7 @@
         },
         "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
         "draft_id": "4642283420",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642283420",
         "draft_created_at": "2026-12-17T06:39:56+03:00"
@@ -5790,7 +5798,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5810,6 +5818,10 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4642284352 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "API active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
         }
       ],
       "etsy": {
@@ -5819,7 +5831,7 @@
         },
         "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
         "draft_id": "4642284352",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642284352",
         "draft_created_at": "2026-12-17T06:41:39+03:00"
@@ -5869,7 +5881,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5889,6 +5901,10 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4642285162 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "API active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
         }
       ],
       "etsy": {
@@ -5898,7 +5914,7 @@
         },
         "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
         "draft_id": "4642285162",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642285162",
         "draft_created_at": "2026-12-17T06:43:18+03:00"
@@ -5948,7 +5964,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -5968,6 +5984,10 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4642285958 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "API active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
         }
       ],
       "etsy": {
@@ -5977,7 +5997,7 @@
         },
         "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
         "draft_id": "4642285958",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642285958",
         "draft_created_at": "2026-12-17T06:45:00+03:00"
@@ -6027,7 +6047,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -6047,6 +6067,10 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4642297471 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "API active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
         }
       ],
       "etsy": {
@@ -6056,7 +6080,7 @@
         },
         "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
         "draft_id": "4642297471",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642297471",
         "draft_created_at": "2026-12-17T06:46:37+03:00"
@@ -6129,6 +6153,10 @@
           "by": "ZIP-06",
           "status": "READY_FOR_DRAFT",
           "note": "Kolye: API yeni kolye taslağı yazamıyor (Q-53) — yerel paket tam; Samet panel kopyası ID'si verince etsy_draft.py --into"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "Samet kopyası 4642295564 dolduruldu (metin/13 tag/bölüm/görsel/video); fiyat+SKU bekliyor"
         }
       ],
       "etsy": {
@@ -6141,7 +6169,13 @@
         "state": "draft",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642295564",
-        "draft_created_at": "2026-12-17T07:05:55+03:00"
+        "draft_created_at": "2026-12-17T07:05:55+03:00",
+        "price_manual": {
+          "925 Sterling Silver": 20112.17,
+          "Micro Gold Plated": 24170.7
+        },
+        "sku_manual": "Memento Mori Kolyesi",
+        "note": "Kopya Samurai Moon'dan; API 409 (3 varyasyon) → fiyat/SKU Samet panelden girer (şu an Samurai Moon değerleri)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6211,6 +6245,10 @@
           "by": "ZIP-06",
           "status": "READY_FOR_DRAFT",
           "note": "Kolye: API yeni kolye taslağı yazamıyor (Q-53) — yerel paket tam; Samet panel kopyası ID'si verince etsy_draft.py --into"
+        },
+        {
+          "at": "2026-12-17T07:10:05+03:00",
+          "event": "Samet kopyası 4642306159 dolduruldu (metin/13 tag/bölüm/görsel/video); fiyat+SKU bekliyor"
         }
       ],
       "etsy": {
@@ -6223,7 +6261,13 @@
         "state": "draft",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642306159",
-        "draft_created_at": "2026-12-17T07:07:39+03:00"
+        "draft_created_at": "2026-12-17T07:07:39+03:00",
+        "price_manual": {
+          "925 Sterling Silver": 19436.26,
+          "Micro Gold Plated": 22817.86
+        },
+        "sku_manual": "Kıpçak Kolye",
+        "note": "Kopya Samurai Moon'dan; API 409 (3 varyasyon) → fiyat/SKU Samet panelden girer (şu an Samurai Moon değerleri)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
