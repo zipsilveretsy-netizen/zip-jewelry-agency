@@ -9,3 +9,4 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-17-gece","start":"2026-12-17T02:10:35+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-17-gece","end":"2026-12-17T02:45:16+03:00","status":"DONE","processed":15,"kept":7,"replaced":8,"skipped":0,"remaining_unrecorded":53,"note":"8 AI kapak 1. sırada, kayıp görsel yok"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-18-gece","start":"2026-12-18T02:10:48+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-18-gece","end":"2026-12-18T02:19:08+03:00","status":"DONE","processed":15,"kept":13,"replaced":0,"skipped":2,"remaining_unrecorded":53,"note":"Etsy yazma yok; Vitruvian ikizi Q-54 nedeniyle skipped"}

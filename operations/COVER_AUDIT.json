@@ -1,503 +1,653 @@
 {
- "listings": {
-  "4612030863": {
-   "title": "Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring",
-   "checked_at": "2026-12-13T02:18:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9030619708",
-   "attempts": 2,
-   "note": "KIRMIZI: v2 kabul, rank 1 OK. Yükleme+overwrite sonrası çift rank-1 kaldı; eski kapağı (8862887155, elde gerçek foto) rank=2 overwrite ile taşıma denemesi HTTP 400 \"inconsistent order\" döndü ve görsel ilandan düştü (GET 404). Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ESKI_KAPAK_r01_8862887155_fullxfull.jpg olarak saklandı; geri ekleme Samet onayına bırakıldı. Görsel sayısı 14 (önce 14+yeni=15 olmalıydı)."
-  },
-  "4612278322": {
-   "title": "Last Supper Ring, 925 Sterling Silver Jesus Ring",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Elde net makro gerçek foto, kare, ürün ~%80, Son Akşam Yemeği figürleri okunur; rakip ilk 12 ortalamasından iyi"
-  },
-  "4614258465": {
-   "title": "Dragon and Koi Fish Ring, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Japon tematik sahne (akçaağaç, torii), ortalı; rakipler çoğunlukla düz stüdyo"
-  },
-  "4614277573": {
-   "title": "Lion Head Signet Ring, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Barok sahne, ürün ~%70, aslan yüzü net"
-  },
-  "4620103290": {
-   "title": "Chi Rho Ring, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Koyu stüdyo makro, Chi Rho/Alfa-Omega okunur"
-  },
-  "4620119694": {
-   "title": "Eagle Ring, 925 Sterling Silver Gothic Eagle",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Eski kitap/pusula sahnesi, kartal net"
-  },
-  "4620132780": {
-   "title": "Saint George Ring, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Haçlı sahnesi, kalkan yüz net, ürün ~%75"
-  },
-  "4620145290": {
-   "title": "Japanese Happiness Kanji Ring, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Japon tematik sahne, kanji net"
-  },
-  "4620146869": {
-   "title": "Ragnarok Viking Ring, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Viking sahnesi (drakkar, rün taşı), Helm of Awe net"
-  },
-  "4620811152": {
-   "title": "Baroque Cross Necklace, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Koyu taş üzerinde makro, haç kadrajı dolduruyor"
-  },
-  "4620815387": {
-   "title": "Saint Michael Necklace, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Miğfer/İncil sahnesi, kolye net"
-  },
-  "4620824749": {
-   "title": "Chinese Dragon Necklace, 925 Sterling Silver",
-   "checked_at": "2026-12-14T02:30:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Doğu tematik sahne, madalyon ortalı (~%45; sınırda)"
-  },
-  "4612280896": {
-   "title": "Saint Michael Ring, 925 Sterling Silver Archangel Michael Ring",
-   "checked_at": "2026-12-14T02:33:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9083611279",
-   "cover_file": "products/basmelek-mikail-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/MIKAIL_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 900px elde eğik foto. v1 KABUL (figür/kılıç/hale/ışın/kanat/ejder başı/kıvrımlar/halat kenar birebir). Yükleme: rank1 POST 201 → eski kapak 8816873740 rank=2 (overwrite yok) 201 → 1. sıra yeni, 7 eski görselin hepsi yerinde, toplam 8"
-  },
-  "4612285646": {
-   "title": "Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring",
-   "checked_at": "2026-12-14T02:45:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9035800526",
-   "cover_file": "products/roma-kartali/VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_KARTALI_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde gerçek foto, ürün ~%40. v1 (ChatGPT 2 seçenekten opt1, Roma sütunları/traverten) KABUL: kartal, defne, rozet, şimşek+oklar, SPQR levha, omuzda miğfer birebir. Yükleme rank1 201 → eski kapak 8864728197 rank=2 201 → yeni 1. sırada, 12 eski görsel yerinde, toplam 13"
-  },
-  "4614245049": {
-   "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek Jewelry, Zeus Inspired Gift for Men",
-   "checked_at": "2026-12-16T02:35:00+03:00",
-   "old_cover_score": 5,
-   "action": "replaced",
-   "new_image_id": "9047768918",
-   "cover_file": "products/yunan-tanrilari-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/GREEKGODS_SILVER_01_HERO_AI_v1o1.jpg",
-   "attempts": 2,
-   "note": "Eski kapak parmakta (puan 5). 2026-12-14 v1 indirilemedi; bu gece yeni sohbet v1 (ChatGPT 2 seçenekten opt1) KABUL: Zeus yüzü, gemi/miğfer figürü, diğer tanrı yüzleri, iki burgu kenar, iç menderes birebir. Sahne: Yunan mermeri + zeytin dalı, tapınak sütunları. Yükleme rank1 201 → eski kapak 8881062893 rank=2 201 → 1. sıra yeni kapak, 13 eski görsel duruyor, state=active."
-  },
-  "4620840873": {
-   "title": "Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant, Floral Wolf Jewelry, Gift for Men",
-   "checked_at": "2026-12-16T02:25:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9095576779",
-   "cover_file": "products/kurt-ay-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/WOLFMOON_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 900px elde kolye fotosu (puan 6). v1 KABUL (hilal çerçeve, kurt duruşu/yele/kuyruk, çiçek+yaprak kıvrımları, halka birebir; ekleme yok). Sahne: ay ışığında yosunlu kaya, gece orman. Yükleme rank1 POST 201 → eski kapak 8935277387 rank=2 201 → 1. sıra yeni kapak, 18 eski görselin hepsi duruyor, state=active."
-  },
-  "4622831926": {
-   "title": "Twin Serpent Ring, 925 Sterling Silver Green Stone Ring, Ornate Snake Jewelry, Fantasy Statement Ring",
-   "checked_at": "2026-12-16T02:30:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9095582221",
-   "cover_file": "products/ikiz-yilan-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/TWINSERPENT_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 900px elde (puan 6). v1 KABUL (tek yeşil markiz taş + burgu yuva, taçlı iki yılan başı, kuyruklar, yivli gövde birebir; ekleme yok). Sahne: yosunlu orman taşı, fener bokeh. Yükleme rank1 POST 201 → eski kapak 8951591777 rank=2 201 → 1. sıra yeni kapak, 18 eski görsel duruyor, state=active."
-  },
-  "4623297799": {
-   "title": "Gothic Knight Ring, 925 Sterling Silver Medieval Warrior Signet, Armored Knight Jewelry, Gift for Men",
-   "checked_at": "2026-12-16T02:45:00+03:00",
-   "old_cover_score": 7,
-   "action": "replaced",
-   "new_image_id": "9095592247",
-   "cover_file": "products/gotik-sovalye-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/KNIGHT_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde makro 900px (puan 7). v1 KABUL (uzun altıgen yüz + çerçeve, tam zırhlı şövalye, kılıç üzerinde eller, omuzda Kelt düğümü/zincir birebir; ekleme yok; arka planda bulanık haç flamalı kale salonu sahnesi). Yükleme rank1 201 → eski kapak 8908007722 rank=2 201 → 1. sıra yeni kapak, 19 eski görsel duruyor (toplam 20 — sınırda, bu ilana artık görsel eklenemez), state=active."
-  },
-  "4623317717": {
-   "title": "Crown of Thorns Ring, 925 Sterling Silver Gothic Thorn Band, Christian Symbolic Jewelry for Men",
-   "checked_at": "2026-12-16T02:46:00+03:00",
-   "old_cover_score": 7,
-   "action": "replaced",
-   "new_image_id": "9095596863",
-   "cover_file": "products/dikenli-tac-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/CROWNTHORNS_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde makro 900px (puan 7). v1 KABUL (iç içe diken örgüsü + küçük dikenler, iki düz parlak kenar, oksitli zemin, bant oranı birebir; ekleme yok). Sahne: şapel taşı, kuru dikenli dal, mum ışığı. Yükleme rank1 201 → eski kapak 8955943433 rank=2 201 → 1. sıra yeni kapak, 16 eski görsel duruyor, state=active."
-  },
-  "4623348780": {
-   "title": "Roman Emperor Ring, 925 Sterling Silver Caesar Column Band, Ancient Rome Jewelry for Men",
-   "checked_at": "2026-12-15T02:27+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Elde net makro, Sezar profili + sütunlar okunur, band kadrajı yatay dolduruyor; rakipler çoğunlukla stüdyo/sikke."
-  },
-  "4626238148": {
-   "title": "Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Band, Renaissance Art Jewelry for Men",
-   "checked_at": "2026-12-15T02:27+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "AI tematik sahne (Davut büstü, Sistine fresk), 2000px, eller okunur; ürün ~%45 (sınırda)."
-  },
-  "4626252956": {
-   "title": "Athena Coin Necklace, 24K Gold Plated Sterling Silver, Greek Goddess Nike Double Sided Pendant",
-   "checked_at": "2026-12-15T02:27+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Altın kaplama ilan → altın renkli tematik sahne (Atina büstü, tapınak), sikke yüzü okunur. Başlıkta \"24K Gold Plated\" ifadesi var (materyal kuralı açısından ZIP-04 kontrol etsin)."
-  },
-  "4626288576": {
-   "title": "Compass Rose Ring for Men, 925 Sterling Silver Nautical Signet, Baroque Traveler Jewelry",
-   "checked_at": "2026-12-15T02:27+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "AI sahne (halat, pusula, harita), ürün ~%70, pusula gülü net."
-  },
-  "4628253592": {
-   "title": "Gothic Shadow Ring for Men, 925 Sterling Silver Hooded Figures Signet, Dark Fantasy Jewelry",
-   "checked_at": "2026-12-16T02:56:00+03:00",
-   "old_cover_score": 5,
-   "action": "replaced",
-   "new_image_id": "9095611479",
-   "cover_file": "products/golge-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/SHADOW_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak parmakta (puan 5). v1 KABUL (altıgen yüz, kukuletalı pelerinli figür kümesi + kıvrımlar, düz fırçalı omuz/bant birebir; ekleme yok). Sahne: eski kitap, gotik harabe, ay + mum. Yükleme rank1 201 → eski kapak 8948790374 rank=2 201 → 1. sıra yeni kapak, 16 eski görsel duruyor, state=active."
-  },
-  "4628281132": {
-   "title": "Eve and Serpent Ring, 925 Sterling Silver Garden of Eden Signet, Gothic Biblical Jewelry",
-   "checked_at": "2026-12-16T02:52:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9095600467",
-   "cover_file": "products/havva-ve-yilan-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/EVESERPENT_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde 900px (puan 6). v1 KABUL (Havva yüzü/saç, sarılan yılan ve baş konumu, elma, omuzlarda yaprak oyması birebir; ekleme yok). Sahne: yosunlu bahçe taşı, elma, taş kemerler, güneş huzmesi. Yükleme rank1 201 → eski kapak 8949022650 rank=2 201 → 1. sıra yeni kapak, 18 eski görsel duruyor, state=active."
-  },
-  "4628896387": {
-   "title": "Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Oxidized Wildlife Jewelry for Men",
-   "checked_at": "2026-12-16T02:53:00+03:00",
-   "old_cover_score": 7,
-   "action": "replaced",
-   "new_image_id": "9095604901",
-   "cover_file": "products/kurt-surusu-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/WOLFPACK_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde makro 900px (puan 7). v1 KABUL (koşan kurtlar sırası/pozları, kayalık zemin dokusu, düz kenarlar, iç bant birebir; ekleme yok). Sahne: likenli granit, çam ormanı, karlı dağlar. Yükleme rank1 201 → eski kapak 8954155478 rank=2 201 → 1. sıra yeni kapak, 15 eski görsel duruyor, state=active."
-  },
-  "4628906603": {
-   "title": "Medusa Signet Ring, 925 Sterling Silver Greek Mythology Ring, Gothic Gorgon Jewelry for Men",
-   "checked_at": "2026-12-15T02:27+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "AI Yunan tapınağı/gün batımı sahnesi, Medusa yüzü net, ürün ~%55."
-  },
-  "4628927568": {
-   "title": "Tree of Life Signet Ring, 925 Sterling Silver Vita Aeterna Ring, Nature Inspired Jewelry",
-   "checked_at": "2026-12-16T03:05:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9047794592",
-   "cover_file": "products/vita-aeterna-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/TREEOFLIFE_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde 900px (puan 6). v1 KABUL (yuvarlak yüz + çerçeve, hayat ağacı gövde/kök/taç, spiral kıvrımlar, VITA AETERNA yazısı harfi harfine, omuz yaprak oyması birebir; ekleme yok). Sahne: yosunlu ağaç kökü, orman güneş huzmesi. Yükleme rank1 201 → eski kapak 8954325686 rank=2 201 → 1. sıra yeni kapak, 18 eski görsel duruyor, state=active."
-  },
-  "4630638392": {
-   "title": "Gold Plated Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring, Two Tone Religious Jewelry, Christian Gift for Men",
-   "checked_at": "2026-12-15T02:27+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Altın kaplama ilan → altın AI sahne (İncil, mum), madalya yazıları net, ürün ~%70."
-  },
-  "4630628997": {
-   "title": "Gold Plated Saint Michael Ring, 925 Sterling Silver Archangel Michael",
-   "checked_at": "2026-12-16T02:40:00+03:00",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Kapak altın render makro (1254 kare), figür/kanat/kıvrımlar küçük resimde okunur, ürün >%70; koyu stüdyo. Rakipler: stüdyo/taş, çoğu gümüş. Altın ilanda altın renk — doğru."
-  },
-  "4630630069": {
-   "title": "Gold Plated Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring",
-   "checked_at": "2026-12-16T02:40:00+03:00",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Kapak altın render (1254 kare), ortalı, ürün ~%75, kartal+SPQR okunur, koyu stüdyo. Rakipler: taş/ahşap stüdyo. Altın ilanda altın renk — doğru."
-  },
-  "4630639250": {
-   "title": "Gold Plated Last Supper Ring, 925 Sterling Silver Jesus Ring, Christian",
-   "checked_at": "2026-12-16T03:06:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9095619165",
-   "cover_file": "products/son-aksam-yemegi-yuzugu-ii/VISUAL_PRODUCTION/10_AI_MOCKUPS/LASTSUPPER_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak elde altın gerçek foto, 4:5 değil (1149x1368), ürün ~%45. Rakipler: beyaz/gri stüdyo ağırlıklı. v1 (altın kaplama rengi) KABUL: Son Akşam Yemeği figürleri/jestleri, örtülü masa, sehpa ayakları, düz kenarlar gerçek altın fotoyla birebir; ekleme yok. Sahne: ahşap yemekhane masası, ekmek/kadeh bulanık, mum. Yükleme rank1 201 → eski kapak 8816922342 rank=2 201 → 1. sıra yeni kapak, 14 eski görsel duruyor, state=active."
-  },
-  "4630643928": {
-   "title": "Gold Plated Lion Head Signet Ring, 925 Sterling Silver Baroque Ring",
-   "checked_at": "2026-12-16T03:07:00+03:00",
-   "old_cover_score": 3,
-   "action": "replaced",
-   "new_image_id": "9047803616",
-   "cover_file": "products/aslan-basi-muhur-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/LIONHEAD_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 3:4 karanlık telefon fotosu, altın yüzük ~%15. Rakipler: taş/kumaş/ahşap stüdyo. v1 (altın kaplama rengi) KABUL: sekizgen çerçeve, kükreyen aslan başı/yele, omuzda barok akantus oyması birebir; ekleme yok. Sahne: damarlı koyu mermer + bordo kadife, barok saray, mum. Yükleme rank1 201 → eski kapak 8833522796 rank=2 201 → 1. sıra yeni kapak, 13 eski görsel duruyor, state=active."
-  },
-  "4631531405": {
-   "title": "Gold Plated Chi Rho Ring, 925 Sterling Silver Christian Signet Ring",
-   "checked_at": "2026-12-16T03:09:00+03:00",
-   "old_cover_score": 4,
-   "action": "replaced",
-   "new_image_id": "9047807592",
-   "cover_file": "products/chi-rho-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/CHIRHO_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 3:4 eldivende altın yüzük, ürün ~%25. Rakipler: beyaz/gri stüdyo, 1 mumlu sahne. v1 (altın kaplama rengi) KABUL: boncuklu çerçeve, XP monogram, A ve Ω yerinde, omuzlarda haç + kıvrımlar birebir; ekleme yok (kitap kapağındaki haç sahne öğesi). Sahne: eski İncil, mumlu şapel, vitray. Yükleme rank1 201 → eski kapak 8881493128 rank=2 201 → 1. sıra yeni kapak, 12 eski görsel duruyor, state=active."
-  },
-  "4631532927": {
-   "title": "Gold Plated Baroque Cross Necklace, 925 Sterling Silver Ornate Cross Pendant",
-   "checked_at": "2026-12-16T03:13:00+03:00",
-   "old_cover_score": 3,
-   "action": "replaced",
-   "new_image_id": "9095630067",
-   "cover_file": "products/barok-hac-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/BAROQUECROSS_GOLD_01_HERO_AI_v2.jpg",
-   "attempts": 2,
-   "note": "Eski kapak 3:4 eldivende altın haç, ZIP tabelası önde, ürün ~%20. Rakipler: beyaz/siyah stüdyo, inci kolyeler. v1 RED (zincir altın; gerçek fotoda zincir gümüş renkli). v2 KABUL: altın pendant + halka, gümüş zincir; haç hatları, sivri kol uçları, barok kıvrım oyması, boncuklu iç haç birebir; ekleme yok. Sahne: koyu taş + eski kitap, barok kilise mumları. Yükleme rank1 201 → eski kapak 8887184884 rank=2 201 → 1. sıra yeni kapak, 14 eski görsel duruyor, state=active."
-  },
-  "4632193051": {
-   "title": "Gold Plated Flora Goddess Ring, 925 Sterling Silver Botanical Jewelry, Floral Statement Ri",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "Altın kaplama Flora; 900x900 kare, koyu taş üzerinde altın render, ürün ~%65, yüz/çiçek okunur. Rakipler: kahverengi ahşap/kumaş mühür yüzükleri. Altın ilan=altın kapak doğru.",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4637860772": {
-   "title": "Valkyrie Ring, 925 Sterling Silver Norse Warrior Signet Ring, Viking Mythology Jewelry, Gi",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "2048 kare koyu stüdyo AI render (D-040), yüzük kadrajın ~%85'i, valkür yüzü/kanat/mızrak okunur. Rakipler: ahşap/kum stüdyo. Gümüş ilan=gümüş kapak.",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4637866971": {
-   "title": "Dragon Ring, 925 Sterling Silver Japanese Ryu Dragon Band, Red Stone Mythology Ring for Me",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "2048 kare siyah stüdyo, ejder başı + kırmızı taş okunur, ürün ~%80. Rakipler: karışık beyaz/koyu stüdyo. Gümüş.",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4637865285": {
-   "title": "Saint Mark Lion Ring, 925 Sterling Silver Winged Lion Signet, Christian Evangelist Jewelry",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "2000 kare Venedik sahnesi AI kapak (onaylı Saint Mark stili), ST. MARK yazısı okunur. Rakipler: koyu/taş stüdyo. Gümüş.",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4638267055": {
-   "title": "Gold Plated Valkyrie Ring, 925 Sterling Silver Norse Warrior Maiden Ring, Viking Mythology",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "1254 kare koyu stüdyo altın render, ürün ~%85. Altın ilan=altın kapak.",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4638268055": {
-   "title": "Dragon Ring, 925 Sterling Silver Japanese Ryu Dragon Band, Red Stone Mythology Ring for Me",
-   "old_cover_score": 8,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "1254 kare siyah stüdyo altın ejder yüzüğü, kırmızı taş okunur. Not: başlık 'Dragon Ring, 925 Sterling Silver' — altın kaplama ifadesi yok, kapak altın; başlık/kapak tutarlılığı ZIP-04'e not (değiştirilmedi).",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4638269203": {
-   "title": "Gold Plated Saint Mark Lion Ring, 925 Sterling Silver Winged Lion Signet, Venetian Christi",
-   "old_cover_score": 9,
-   "action": "kept",
-   "new_image_id": null,
-   "cover_file": null,
-   "attempts": 0,
-   "note": "2000 kare Venedik sahnesi, onaylı Saint Mark altın kapak (stil referansı). Altın.",
-   "checked_at": "2026-12-17T02:20:10+03:00"
-  },
-  "4631541242": {
-   "title": "Gold Plated Saint Michael Necklace, 925 Sterling Silver Archangel Shield Pendant, Catholic",
-   "checked_at": "2026-12-17T02:23:23+03:00",
-   "old_cover_score": 3,
-   "action": "replaced",
-   "new_image_id": "9053850236",
-   "cover_file": "products/basmelek-mikail-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/SAINTMICHAEL_NECK_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 3:4 eldivende altın kolye, ZIP tabelası önde, ürün ~%15. Rakipler: beyaz/ahşap stüdyo, 1 boyunda; sahne az. v1 (altın kaplama pendant, gümüş zincir — gerçek fotodaki gibi) KABUL: kalkan + perçinli kenar, yıldız, haçlı halka, hale, kanatlar, kılıç, kalkan, ejder birebir; ekleme yok. Sahne: koyu taş + eski kitap, mumlu katedral, vitray. Yükleme rank1 201 → eski kapak 8887280498 rank=2 201 → 1. sıra yeni kapak (eski kapak 3. konumda, eşit rank sıralaması), 14 eski görsel duruyor, state=active."
-  },
-  "4631542536": {
-   "title": "Gold Plated Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant, Celestial Anima",
-   "checked_at": "2026-12-17T02:26:01+03:00",
-   "old_cover_score": 3,
-   "action": "replaced",
-   "new_image_id": "9101673571",
-   "cover_file": "products/kurt-ay-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/WOLFMOON_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 3:4 eldivende altın kolye, ZIP tabelası önde, ürün ~%15. Rakipler: koyu/ahşap/kumaş stüdyo, renkli taşlı hilal-kurt. v1 (altın kaplama pendant, gümüş zincir — gerçek fotodaki gibi) KABUL: hilal + iç hilal kenarı, sağa yürüyen yeleli kurt, 3 çiçek, akantus kıvrımları, oluklu halka birebir; ekleme yok. Sahne: gece ay ışığında kaya, çam ormanı, dolunay. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
-  },
-  "4632176651": {
-   "title": "Gold Running Horses Ring, Gold Plated 925 Sterling Silver Equestrian Band, Wild Horse Jewe",
-   "checked_at": "2026-12-17T02:28:40+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9053873654",
-   "cover_file": "products/kosan-atlar-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/RUNNINGHORSES_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 1254 kare, parmaklar arasında altın yüzük, gri fon, sahne yok, parmaklar kadrajın yarısı. Rakipler: koyu/beyaz stüdyo, el çekimi; tematik sahne yok. v1 (altın kaplama) KABUL: geniş bant, alt-üst iki parlak düz kenar, sağa koşan yeleli at frizi, oksitli zemin birebir; ekleme yok. Sahne: eski deri eyer, gün batımında çayır ve dağlar. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
-  },
-  "4632181990": {
-   "title": "Running Horses Ring, 925 Sterling Silver Horse Band Ring, Equestrian Jewelry, Wild Horse R",
-   "checked_at": "2026-12-17T02:31:00+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9101696019",
-   "cover_file": "products/kosan-atlar-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/RUNNINGHORSES_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 900 kare, parmaklar arasında gümüş yüzük, gri fon, sahne yok. Rakipler: koyu/beyaz stüdyo, el çekimi; tematik sahne yok. v1 (gümüş) KABUL: geniş bant, iki parlak düz kenar, sağa koşan yeleli at frizi, oksitli zemin birebir; ekleme yok. Sahne: altın ilanla eş — eski deri eyer, gün batımında çayır. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
-  },
-  "4632179785": {
-   "title": "Flora Goddess Ring, 925 Sterling Silver Floral Signet Ring, Roman Mythology Jewelry, Botan",
-   "checked_at": "2026-12-17T02:35:32+03:00",
-   "old_cover_score": 4,
-   "action": "replaced",
-   "new_image_id": "9101715705",
-   "cover_file": "products/flora-tanrica-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/FLORA_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 900 kare, ahşap kutu üstünde parmaklar arasında gümüş yüzük, ürün ~%25, yüz küçük resimde zayıf okunuyor. Rakipler: ahşap/kahverengi kumaş üzerinde mühür tipi tanrıça yüzükleri. v1 (gümüş) KABUL: gözleri çiçek tacıyla örtülü yüz, kapalı dudaklar, oval parlak çerçeve, sarmal + boncuk detaylar, omuzlarda çiçek kabartma birebir; ekleme yok. Sahne: Roma mermeri, zeytin dalı, kuru yapraklar, sütunlu bahçe. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
-  },
-  "4637866390": {
-   "title": "Miraculous Medal Necklace, 925 Sterling Silver Virgin Mary Pendant, Catholic Jewelry, Reli",
-   "checked_at": "2026-12-17T02:38:18+03:00",
-   "old_cover_score": 3,
-   "action": "replaced",
-   "new_image_id": "9101727461",
-   "cover_file": "products/mucizevi-madalyon/VISUAL_PRODUCTION/10_AI_MOCKUPS/MIRACULOUS_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 1600x900 geniş 16:9 beyaz/gri stüdyo render, ürün küçük; Etsy kırpmasında zayıf. Rakipler: çoğu altın, beyaz/krem stüdyo ve el çekimi; birkaç koyu sahne. v1 (gümüş) KABUL: oval + parlak kenar, oluklu halka, yıldız haleli Meryem, açık eller, ışınlar, ayak altında yılan; yazı harf harf 'O MARY CONCEIVED WITHOUT SIN PRAY FOR US WHO HAVE RECOURSE TO THEE' + '1830' doğru; ekleme yok. Sahne: bordo kadife, eski dua kitabı, mumlu şapel, vitray. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
-  },
-  "4637867784": {
-   "title": "Veiled Vestal Necklace, 925 Sterling Silver Veiled Lady Pendant, Ancient Sculpture Inspire",
-   "checked_at": "2026-12-17T02:41:09+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9101739713",
-   "cover_file": "products/ortulu-vestal-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/VESTAL_SILVER_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 2048 kare kırmızı deri üzerinde gümüş kolye + uzun zincir, pendant kadrajın ~%25'i, küçük resimde yüz/peçe okunmuyor. Rakipler (2 sonuç): koyu stüdyo, yansımalı, dar kadraj. v1 (gümüş) KABUL: düz kesik büst, yüzü örten ince peçe kıvrımları, alında çiçek tacı, omuz drapesi, süslü halka birebir; ekleme yok. Sahne: Carrara mermer parçası, heykelli müze galerisi. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
-  },
-  "4638271517": {
-   "title": "Gold Plated Veiled Vestal Necklace, 925 Sterling Silver Veiled Lady Pendant, Classical Scu",
-   "checked_at": "2026-12-17T02:43:58+03:00",
-   "old_cover_score": 6,
-   "action": "replaced",
-   "new_image_id": "9053937272",
-   "cover_file": "products/ortulu-vestal-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/VESTAL_GOLD_01_HERO_AI_v1.jpg",
-   "attempts": 1,
-   "note": "Eski kapak 1254 kare kırmızı deri üzerinde altın kolye + uzun altın zincir (AI mockup), pendant ~%25, küçük resimde peçe okunmuyor. Rakipler (2): koyu stüdyo dar kadraj. v1 (altın kaplama pendant; zincir gümüş foxtail — gerçek fotolardaki zincir; altın ilanların gerçek fotolarında da zincir gümüş) KABUL: büst, peçe kıvrımları, çiçek tacı, omuz drapesi birebir; halkadaki çiçek motifi mevcut altın referansla aynı; ekleme yok. Sahne: gümüş ilanla eş — Carrara mermer, heykelli müze galerisi. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+  "listings": {
+    "4612030863": {
+      "title": "Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring",
+      "checked_at": "2026-12-13T02:18:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9030619708",
+      "attempts": 2,
+      "note": "KIRMIZI: v2 kabul, rank 1 OK. Yükleme+overwrite sonrası çift rank-1 kaldı; eski kapağı (8862887155, elde gerçek foto) rank=2 overwrite ile taşıma denemesi HTTP 400 \"inconsistent order\" döndü ve görsel ilandan düştü (GET 404). Dosya products/aziz-benedict-niyet-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/ESKI_KAPAK_r01_8862887155_fullxfull.jpg olarak saklandı; geri ekleme Samet onayına bırakıldı. Görsel sayısı 14 (önce 14+yeni=15 olmalıydı)."
+    },
+    "4612278322": {
+      "title": "Last Supper Ring, 925 Sterling Silver Jesus Ring",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Elde net makro gerçek foto, kare, ürün ~%80, Son Akşam Yemeği figürleri okunur; rakip ilk 12 ortalamasından iyi"
+    },
+    "4614258465": {
+      "title": "Dragon and Koi Fish Ring, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Japon tematik sahne (akçaağaç, torii), ortalı; rakipler çoğunlukla düz stüdyo"
+    },
+    "4614277573": {
+      "title": "Lion Head Signet Ring, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Barok sahne, ürün ~%70, aslan yüzü net"
+    },
+    "4620103290": {
+      "title": "Chi Rho Ring, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Koyu stüdyo makro, Chi Rho/Alfa-Omega okunur"
+    },
+    "4620119694": {
+      "title": "Eagle Ring, 925 Sterling Silver Gothic Eagle",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Eski kitap/pusula sahnesi, kartal net"
+    },
+    "4620132780": {
+      "title": "Saint George Ring, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Haçlı sahnesi, kalkan yüz net, ürün ~%75"
+    },
+    "4620145290": {
+      "title": "Japanese Happiness Kanji Ring, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Japon tematik sahne, kanji net"
+    },
+    "4620146869": {
+      "title": "Ragnarok Viking Ring, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Viking sahnesi (drakkar, rün taşı), Helm of Awe net"
+    },
+    "4620811152": {
+      "title": "Baroque Cross Necklace, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Koyu taş üzerinde makro, haç kadrajı dolduruyor"
+    },
+    "4620815387": {
+      "title": "Saint Michael Necklace, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Miğfer/İncil sahnesi, kolye net"
+    },
+    "4620824749": {
+      "title": "Chinese Dragon Necklace, 925 Sterling Silver",
+      "checked_at": "2026-12-14T02:30:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Doğu tematik sahne, madalyon ortalı (~%45; sınırda)"
+    },
+    "4612280896": {
+      "title": "Saint Michael Ring, 925 Sterling Silver Archangel Michael Ring",
+      "checked_at": "2026-12-14T02:33:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9083611279",
+      "cover_file": "products/basmelek-mikail-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/MIKAIL_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 900px elde eğik foto. v1 KABUL (figür/kılıç/hale/ışın/kanat/ejder başı/kıvrımlar/halat kenar birebir). Yükleme: rank1 POST 201 → eski kapak 8816873740 rank=2 (overwrite yok) 201 → 1. sıra yeni, 7 eski görselin hepsi yerinde, toplam 8"
+    },
+    "4612285646": {
+      "title": "Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring",
+      "checked_at": "2026-12-14T02:45:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9035800526",
+      "cover_file": "products/roma-kartali/VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_KARTALI_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde gerçek foto, ürün ~%40. v1 (ChatGPT 2 seçenekten opt1, Roma sütunları/traverten) KABUL: kartal, defne, rozet, şimşek+oklar, SPQR levha, omuzda miğfer birebir. Yükleme rank1 201 → eski kapak 8864728197 rank=2 201 → yeni 1. sırada, 12 eski görsel yerinde, toplam 13"
+    },
+    "4614245049": {
+      "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek Jewelry, Zeus Inspired Gift for Men",
+      "checked_at": "2026-12-16T02:35:00+03:00",
+      "old_cover_score": 5,
+      "action": "replaced",
+      "new_image_id": "9047768918",
+      "cover_file": "products/yunan-tanrilari-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/GREEKGODS_SILVER_01_HERO_AI_v1o1.jpg",
+      "attempts": 2,
+      "note": "Eski kapak parmakta (puan 5). 2026-12-14 v1 indirilemedi; bu gece yeni sohbet v1 (ChatGPT 2 seçenekten opt1) KABUL: Zeus yüzü, gemi/miğfer figürü, diğer tanrı yüzleri, iki burgu kenar, iç menderes birebir. Sahne: Yunan mermeri + zeytin dalı, tapınak sütunları. Yükleme rank1 201 → eski kapak 8881062893 rank=2 201 → 1. sıra yeni kapak, 13 eski görsel duruyor, state=active."
+    },
+    "4620840873": {
+      "title": "Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant, Floral Wolf Jewelry, Gift for Men",
+      "checked_at": "2026-12-16T02:25:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9095576779",
+      "cover_file": "products/kurt-ay-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/WOLFMOON_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 900px elde kolye fotosu (puan 6). v1 KABUL (hilal çerçeve, kurt duruşu/yele/kuyruk, çiçek+yaprak kıvrımları, halka birebir; ekleme yok). Sahne: ay ışığında yosunlu kaya, gece orman. Yükleme rank1 POST 201 → eski kapak 8935277387 rank=2 201 → 1. sıra yeni kapak, 18 eski görselin hepsi duruyor, state=active."
+    },
+    "4622831926": {
+      "title": "Twin Serpent Ring, 925 Sterling Silver Green Stone Ring, Ornate Snake Jewelry, Fantasy Statement Ring",
+      "checked_at": "2026-12-16T02:30:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9095582221",
+      "cover_file": "products/ikiz-yilan-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/TWINSERPENT_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 900px elde (puan 6). v1 KABUL (tek yeşil markiz taş + burgu yuva, taçlı iki yılan başı, kuyruklar, yivli gövde birebir; ekleme yok). Sahne: yosunlu orman taşı, fener bokeh. Yükleme rank1 POST 201 → eski kapak 8951591777 rank=2 201 → 1. sıra yeni kapak, 18 eski görsel duruyor, state=active."
+    },
+    "4623297799": {
+      "title": "Gothic Knight Ring, 925 Sterling Silver Medieval Warrior Signet, Armored Knight Jewelry, Gift for Men",
+      "checked_at": "2026-12-16T02:45:00+03:00",
+      "old_cover_score": 7,
+      "action": "replaced",
+      "new_image_id": "9095592247",
+      "cover_file": "products/gotik-sovalye-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/KNIGHT_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde makro 900px (puan 7). v1 KABUL (uzun altıgen yüz + çerçeve, tam zırhlı şövalye, kılıç üzerinde eller, omuzda Kelt düğümü/zincir birebir; ekleme yok; arka planda bulanık haç flamalı kale salonu sahnesi). Yükleme rank1 201 → eski kapak 8908007722 rank=2 201 → 1. sıra yeni kapak, 19 eski görsel duruyor (toplam 20 — sınırda, bu ilana artık görsel eklenemez), state=active."
+    },
+    "4623317717": {
+      "title": "Crown of Thorns Ring, 925 Sterling Silver Gothic Thorn Band, Christian Symbolic Jewelry for Men",
+      "checked_at": "2026-12-16T02:46:00+03:00",
+      "old_cover_score": 7,
+      "action": "replaced",
+      "new_image_id": "9095596863",
+      "cover_file": "products/dikenli-tac-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/CROWNTHORNS_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde makro 900px (puan 7). v1 KABUL (iç içe diken örgüsü + küçük dikenler, iki düz parlak kenar, oksitli zemin, bant oranı birebir; ekleme yok). Sahne: şapel taşı, kuru dikenli dal, mum ışığı. Yükleme rank1 201 → eski kapak 8955943433 rank=2 201 → 1. sıra yeni kapak, 16 eski görsel duruyor, state=active."
+    },
+    "4623348780": {
+      "title": "Roman Emperor Ring, 925 Sterling Silver Caesar Column Band, Ancient Rome Jewelry for Men",
+      "checked_at": "2026-12-15T02:27+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Elde net makro, Sezar profili + sütunlar okunur, band kadrajı yatay dolduruyor; rakipler çoğunlukla stüdyo/sikke."
+    },
+    "4626238148": {
+      "title": "Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Band, Renaissance Art Jewelry for Men",
+      "checked_at": "2026-12-15T02:27+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI tematik sahne (Davut büstü, Sistine fresk), 2000px, eller okunur; ürün ~%45 (sınırda)."
+    },
+    "4626252956": {
+      "title": "Athena Coin Necklace, 24K Gold Plated Sterling Silver, Greek Goddess Nike Double Sided Pendant",
+      "checked_at": "2026-12-15T02:27+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Altın kaplama ilan → altın renkli tematik sahne (Atina büstü, tapınak), sikke yüzü okunur. Başlıkta \"24K Gold Plated\" ifadesi var (materyal kuralı açısından ZIP-04 kontrol etsin)."
+    },
+    "4626288576": {
+      "title": "Compass Rose Ring for Men, 925 Sterling Silver Nautical Signet, Baroque Traveler Jewelry",
+      "checked_at": "2026-12-15T02:27+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI sahne (halat, pusula, harita), ürün ~%70, pusula gülü net."
+    },
+    "4628253592": {
+      "title": "Gothic Shadow Ring for Men, 925 Sterling Silver Hooded Figures Signet, Dark Fantasy Jewelry",
+      "checked_at": "2026-12-16T02:56:00+03:00",
+      "old_cover_score": 5,
+      "action": "replaced",
+      "new_image_id": "9095611479",
+      "cover_file": "products/golge-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/SHADOW_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak parmakta (puan 5). v1 KABUL (altıgen yüz, kukuletalı pelerinli figür kümesi + kıvrımlar, düz fırçalı omuz/bant birebir; ekleme yok). Sahne: eski kitap, gotik harabe, ay + mum. Yükleme rank1 201 → eski kapak 8948790374 rank=2 201 → 1. sıra yeni kapak, 16 eski görsel duruyor, state=active."
+    },
+    "4628281132": {
+      "title": "Eve and Serpent Ring, 925 Sterling Silver Garden of Eden Signet, Gothic Biblical Jewelry",
+      "checked_at": "2026-12-16T02:52:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9095600467",
+      "cover_file": "products/havva-ve-yilan-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/EVESERPENT_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde 900px (puan 6). v1 KABUL (Havva yüzü/saç, sarılan yılan ve baş konumu, elma, omuzlarda yaprak oyması birebir; ekleme yok). Sahne: yosunlu bahçe taşı, elma, taş kemerler, güneş huzmesi. Yükleme rank1 201 → eski kapak 8949022650 rank=2 201 → 1. sıra yeni kapak, 18 eski görsel duruyor, state=active."
+    },
+    "4628896387": {
+      "title": "Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Oxidized Wildlife Jewelry for Men",
+      "checked_at": "2026-12-16T02:53:00+03:00",
+      "old_cover_score": 7,
+      "action": "replaced",
+      "new_image_id": "9095604901",
+      "cover_file": "products/kurt-surusu-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/WOLFPACK_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde makro 900px (puan 7). v1 KABUL (koşan kurtlar sırası/pozları, kayalık zemin dokusu, düz kenarlar, iç bant birebir; ekleme yok). Sahne: likenli granit, çam ormanı, karlı dağlar. Yükleme rank1 201 → eski kapak 8954155478 rank=2 201 → 1. sıra yeni kapak, 15 eski görsel duruyor, state=active."
+    },
+    "4628906603": {
+      "title": "Medusa Signet Ring, 925 Sterling Silver Greek Mythology Ring, Gothic Gorgon Jewelry for Men",
+      "checked_at": "2026-12-15T02:27+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI Yunan tapınağı/gün batımı sahnesi, Medusa yüzü net, ürün ~%55."
+    },
+    "4628927568": {
+      "title": "Tree of Life Signet Ring, 925 Sterling Silver Vita Aeterna Ring, Nature Inspired Jewelry",
+      "checked_at": "2026-12-16T03:05:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9047794592",
+      "cover_file": "products/vita-aeterna-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/TREEOFLIFE_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde 900px (puan 6). v1 KABUL (yuvarlak yüz + çerçeve, hayat ağacı gövde/kök/taç, spiral kıvrımlar, VITA AETERNA yazısı harfi harfine, omuz yaprak oyması birebir; ekleme yok). Sahne: yosunlu ağaç kökü, orman güneş huzmesi. Yükleme rank1 201 → eski kapak 8954325686 rank=2 201 → 1. sıra yeni kapak, 18 eski görsel duruyor, state=active."
+    },
+    "4630638392": {
+      "title": "Gold Plated Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring, Two Tone Religious Jewelry, Christian Gift for Men",
+      "checked_at": "2026-12-15T02:27+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Altın kaplama ilan → altın AI sahne (İncil, mum), madalya yazıları net, ürün ~%70."
+    },
+    "4630628997": {
+      "title": "Gold Plated Saint Michael Ring, 925 Sterling Silver Archangel Michael",
+      "checked_at": "2026-12-16T02:40:00+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Kapak altın render makro (1254 kare), figür/kanat/kıvrımlar küçük resimde okunur, ürün >%70; koyu stüdyo. Rakipler: stüdyo/taş, çoğu gümüş. Altın ilanda altın renk — doğru."
+    },
+    "4630630069": {
+      "title": "Gold Plated Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring",
+      "checked_at": "2026-12-16T02:40:00+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Kapak altın render (1254 kare), ortalı, ürün ~%75, kartal+SPQR okunur, koyu stüdyo. Rakipler: taş/ahşap stüdyo. Altın ilanda altın renk — doğru."
+    },
+    "4630639250": {
+      "title": "Gold Plated Last Supper Ring, 925 Sterling Silver Jesus Ring, Christian",
+      "checked_at": "2026-12-16T03:06:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9095619165",
+      "cover_file": "products/son-aksam-yemegi-yuzugu-ii/VISUAL_PRODUCTION/10_AI_MOCKUPS/LASTSUPPER_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak elde altın gerçek foto, 4:5 değil (1149x1368), ürün ~%45. Rakipler: beyaz/gri stüdyo ağırlıklı. v1 (altın kaplama rengi) KABUL: Son Akşam Yemeği figürleri/jestleri, örtülü masa, sehpa ayakları, düz kenarlar gerçek altın fotoyla birebir; ekleme yok. Sahne: ahşap yemekhane masası, ekmek/kadeh bulanık, mum. Yükleme rank1 201 → eski kapak 8816922342 rank=2 201 → 1. sıra yeni kapak, 14 eski görsel duruyor, state=active."
+    },
+    "4630643928": {
+      "title": "Gold Plated Lion Head Signet Ring, 925 Sterling Silver Baroque Ring",
+      "checked_at": "2026-12-16T03:07:00+03:00",
+      "old_cover_score": 3,
+      "action": "replaced",
+      "new_image_id": "9047803616",
+      "cover_file": "products/aslan-basi-muhur-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/LIONHEAD_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 3:4 karanlık telefon fotosu, altın yüzük ~%15. Rakipler: taş/kumaş/ahşap stüdyo. v1 (altın kaplama rengi) KABUL: sekizgen çerçeve, kükreyen aslan başı/yele, omuzda barok akantus oyması birebir; ekleme yok. Sahne: damarlı koyu mermer + bordo kadife, barok saray, mum. Yükleme rank1 201 → eski kapak 8833522796 rank=2 201 → 1. sıra yeni kapak, 13 eski görsel duruyor, state=active."
+    },
+    "4631531405": {
+      "title": "Gold Plated Chi Rho Ring, 925 Sterling Silver Christian Signet Ring",
+      "checked_at": "2026-12-16T03:09:00+03:00",
+      "old_cover_score": 4,
+      "action": "replaced",
+      "new_image_id": "9047807592",
+      "cover_file": "products/chi-rho-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/CHIRHO_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 3:4 eldivende altın yüzük, ürün ~%25. Rakipler: beyaz/gri stüdyo, 1 mumlu sahne. v1 (altın kaplama rengi) KABUL: boncuklu çerçeve, XP monogram, A ve Ω yerinde, omuzlarda haç + kıvrımlar birebir; ekleme yok (kitap kapağındaki haç sahne öğesi). Sahne: eski İncil, mumlu şapel, vitray. Yükleme rank1 201 → eski kapak 8881493128 rank=2 201 → 1. sıra yeni kapak, 12 eski görsel duruyor, state=active."
+    },
+    "4631532927": {
+      "title": "Gold Plated Baroque Cross Necklace, 925 Sterling Silver Ornate Cross Pendant",
+      "checked_at": "2026-12-16T03:13:00+03:00",
+      "old_cover_score": 3,
+      "action": "replaced",
+      "new_image_id": "9095630067",
+      "cover_file": "products/barok-hac-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/BAROQUECROSS_GOLD_01_HERO_AI_v2.jpg",
+      "attempts": 2,
+      "note": "Eski kapak 3:4 eldivende altın haç, ZIP tabelası önde, ürün ~%20. Rakipler: beyaz/siyah stüdyo, inci kolyeler. v1 RED (zincir altın; gerçek fotoda zincir gümüş renkli). v2 KABUL: altın pendant + halka, gümüş zincir; haç hatları, sivri kol uçları, barok kıvrım oyması, boncuklu iç haç birebir; ekleme yok. Sahne: koyu taş + eski kitap, barok kilise mumları. Yükleme rank1 201 → eski kapak 8887184884 rank=2 201 → 1. sıra yeni kapak, 14 eski görsel duruyor, state=active."
+    },
+    "4632193051": {
+      "title": "Gold Plated Flora Goddess Ring, 925 Sterling Silver Botanical Jewelry, Floral Statement Ri",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Altın kaplama Flora; 900x900 kare, koyu taş üzerinde altın render, ürün ~%65, yüz/çiçek okunur. Rakipler: kahverengi ahşap/kumaş mühür yüzükleri. Altın ilan=altın kapak doğru.",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4637860772": {
+      "title": "Valkyrie Ring, 925 Sterling Silver Norse Warrior Signet Ring, Viking Mythology Jewelry, Gi",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "2048 kare koyu stüdyo AI render (D-040), yüzük kadrajın ~%85'i, valkür yüzü/kanat/mızrak okunur. Rakipler: ahşap/kum stüdyo. Gümüş ilan=gümüş kapak.",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4637866971": {
+      "title": "Dragon Ring, 925 Sterling Silver Japanese Ryu Dragon Band, Red Stone Mythology Ring for Me",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "2048 kare siyah stüdyo, ejder başı + kırmızı taş okunur, ürün ~%80. Rakipler: karışık beyaz/koyu stüdyo. Gümüş.",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4637865285": {
+      "title": "Saint Mark Lion Ring, 925 Sterling Silver Winged Lion Signet, Christian Evangelist Jewelry",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "2000 kare Venedik sahnesi AI kapak (onaylı Saint Mark stili), ST. MARK yazısı okunur. Rakipler: koyu/taş stüdyo. Gümüş.",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4638267055": {
+      "title": "Gold Plated Valkyrie Ring, 925 Sterling Silver Norse Warrior Maiden Ring, Viking Mythology",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "1254 kare koyu stüdyo altın render, ürün ~%85. Altın ilan=altın kapak.",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4638268055": {
+      "title": "Dragon Ring, 925 Sterling Silver Japanese Ryu Dragon Band, Red Stone Mythology Ring for Me",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "1254 kare siyah stüdyo altın ejder yüzüğü, kırmızı taş okunur. Not: başlık 'Dragon Ring, 925 Sterling Silver' — altın kaplama ifadesi yok, kapak altın; başlık/kapak tutarlılığı ZIP-04'e not (değiştirilmedi).",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4638269203": {
+      "title": "Gold Plated Saint Mark Lion Ring, 925 Sterling Silver Winged Lion Signet, Venetian Christi",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "2000 kare Venedik sahnesi, onaylı Saint Mark altın kapak (stil referansı). Altın.",
+      "checked_at": "2026-12-17T02:20:10+03:00"
+    },
+    "4631541242": {
+      "title": "Gold Plated Saint Michael Necklace, 925 Sterling Silver Archangel Shield Pendant, Catholic",
+      "checked_at": "2026-12-17T02:23:23+03:00",
+      "old_cover_score": 3,
+      "action": "replaced",
+      "new_image_id": "9053850236",
+      "cover_file": "products/basmelek-mikail-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/SAINTMICHAEL_NECK_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 3:4 eldivende altın kolye, ZIP tabelası önde, ürün ~%15. Rakipler: beyaz/ahşap stüdyo, 1 boyunda; sahne az. v1 (altın kaplama pendant, gümüş zincir — gerçek fotodaki gibi) KABUL: kalkan + perçinli kenar, yıldız, haçlı halka, hale, kanatlar, kılıç, kalkan, ejder birebir; ekleme yok. Sahne: koyu taş + eski kitap, mumlu katedral, vitray. Yükleme rank1 201 → eski kapak 8887280498 rank=2 201 → 1. sıra yeni kapak (eski kapak 3. konumda, eşit rank sıralaması), 14 eski görsel duruyor, state=active."
+    },
+    "4631542536": {
+      "title": "Gold Plated Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant, Celestial Anima",
+      "checked_at": "2026-12-17T02:26:01+03:00",
+      "old_cover_score": 3,
+      "action": "replaced",
+      "new_image_id": "9101673571",
+      "cover_file": "products/kurt-ay-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/WOLFMOON_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 3:4 eldivende altın kolye, ZIP tabelası önde, ürün ~%15. Rakipler: koyu/ahşap/kumaş stüdyo, renkli taşlı hilal-kurt. v1 (altın kaplama pendant, gümüş zincir — gerçek fotodaki gibi) KABUL: hilal + iç hilal kenarı, sağa yürüyen yeleli kurt, 3 çiçek, akantus kıvrımları, oluklu halka birebir; ekleme yok. Sahne: gece ay ışığında kaya, çam ormanı, dolunay. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4632176651": {
+      "title": "Gold Running Horses Ring, Gold Plated 925 Sterling Silver Equestrian Band, Wild Horse Jewe",
+      "checked_at": "2026-12-17T02:28:40+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9053873654",
+      "cover_file": "products/kosan-atlar-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/RUNNINGHORSES_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 1254 kare, parmaklar arasında altın yüzük, gri fon, sahne yok, parmaklar kadrajın yarısı. Rakipler: koyu/beyaz stüdyo, el çekimi; tematik sahne yok. v1 (altın kaplama) KABUL: geniş bant, alt-üst iki parlak düz kenar, sağa koşan yeleli at frizi, oksitli zemin birebir; ekleme yok. Sahne: eski deri eyer, gün batımında çayır ve dağlar. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4632181990": {
+      "title": "Running Horses Ring, 925 Sterling Silver Horse Band Ring, Equestrian Jewelry, Wild Horse R",
+      "checked_at": "2026-12-17T02:31:00+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9101696019",
+      "cover_file": "products/kosan-atlar-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/RUNNINGHORSES_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 900 kare, parmaklar arasında gümüş yüzük, gri fon, sahne yok. Rakipler: koyu/beyaz stüdyo, el çekimi; tematik sahne yok. v1 (gümüş) KABUL: geniş bant, iki parlak düz kenar, sağa koşan yeleli at frizi, oksitli zemin birebir; ekleme yok. Sahne: altın ilanla eş — eski deri eyer, gün batımında çayır. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4632179785": {
+      "title": "Flora Goddess Ring, 925 Sterling Silver Floral Signet Ring, Roman Mythology Jewelry, Botan",
+      "checked_at": "2026-12-17T02:35:32+03:00",
+      "old_cover_score": 4,
+      "action": "replaced",
+      "new_image_id": "9101715705",
+      "cover_file": "products/flora-tanrica-yuzugu/VISUAL_PRODUCTION/10_AI_MOCKUPS/FLORA_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 900 kare, ahşap kutu üstünde parmaklar arasında gümüş yüzük, ürün ~%25, yüz küçük resimde zayıf okunuyor. Rakipler: ahşap/kahverengi kumaş üzerinde mühür tipi tanrıça yüzükleri. v1 (gümüş) KABUL: gözleri çiçek tacıyla örtülü yüz, kapalı dudaklar, oval parlak çerçeve, sarmal + boncuk detaylar, omuzlarda çiçek kabartma birebir; ekleme yok. Sahne: Roma mermeri, zeytin dalı, kuru yapraklar, sütunlu bahçe. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4637866390": {
+      "title": "Miraculous Medal Necklace, 925 Sterling Silver Virgin Mary Pendant, Catholic Jewelry, Reli",
+      "checked_at": "2026-12-17T02:38:18+03:00",
+      "old_cover_score": 3,
+      "action": "replaced",
+      "new_image_id": "9101727461",
+      "cover_file": "products/mucizevi-madalyon/VISUAL_PRODUCTION/10_AI_MOCKUPS/MIRACULOUS_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 1600x900 geniş 16:9 beyaz/gri stüdyo render, ürün küçük; Etsy kırpmasında zayıf. Rakipler: çoğu altın, beyaz/krem stüdyo ve el çekimi; birkaç koyu sahne. v1 (gümüş) KABUL: oval + parlak kenar, oluklu halka, yıldız haleli Meryem, açık eller, ışınlar, ayak altında yılan; yazı harf harf 'O MARY CONCEIVED WITHOUT SIN PRAY FOR US WHO HAVE RECOURSE TO THEE' + '1830' doğru; ekleme yok. Sahne: bordo kadife, eski dua kitabı, mumlu şapel, vitray. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4637867784": {
+      "title": "Veiled Vestal Necklace, 925 Sterling Silver Veiled Lady Pendant, Ancient Sculpture Inspire",
+      "checked_at": "2026-12-17T02:41:09+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9101739713",
+      "cover_file": "products/ortulu-vestal-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/VESTAL_SILVER_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 2048 kare kırmızı deri üzerinde gümüş kolye + uzun zincir, pendant kadrajın ~%25'i, küçük resimde yüz/peçe okunmuyor. Rakipler (2 sonuç): koyu stüdyo, yansımalı, dar kadraj. v1 (gümüş) KABUL: düz kesik büst, yüzü örten ince peçe kıvrımları, alında çiçek tacı, omuz drapesi, süslü halka birebir; ekleme yok. Sahne: Carrara mermer parçası, heykelli müze galerisi. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4638271517": {
+      "title": "Gold Plated Veiled Vestal Necklace, 925 Sterling Silver Veiled Lady Pendant, Classical Scu",
+      "checked_at": "2026-12-17T02:43:58+03:00",
+      "old_cover_score": 6,
+      "action": "replaced",
+      "new_image_id": "9053937272",
+      "cover_file": "products/ortulu-vestal-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/VESTAL_GOLD_01_HERO_AI_v1.jpg",
+      "attempts": 1,
+      "note": "Eski kapak 1254 kare kırmızı deri üzerinde altın kolye + uzun altın zincir (AI mockup), pendant ~%25, küçük resimde peçe okunmuyor. Rakipler (2): koyu stüdyo dar kadraj. v1 (altın kaplama pendant; zincir gümüş foxtail — gerçek fotolardaki zincir; altın ilanların gerçek fotolarında da zincir gümüş) KABUL: büst, peçe kıvrımları, çiçek tacı, omuz drapesi birebir; halkadaki çiçek motifi mevcut altın referansla aynı; ekleme yok. Sahne: gümüş ilanla eş — Carrara mermer, heykelli müze galerisi. Yükleme rank1 201 → eski kapak rank=2 → 1. sıra yeni kapak, eski görseller duruyor, state=active."
+    },
+    "4638325368": {
+      "title": "Seal Necklace, 925 Sterling Silver Textured Bar Pendant, Stitched Crack Tag Necklace, Gift for Him",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI lav taşı sahnesi, kare, ürün ~%60; rakip ilk 10'dan iyi"
+    },
+    "4638328062": {
+      "title": "Vitruvian Man Necklace, 925 Sterling Silver Da Vinci Pendant, Renaissance Art Jewelry, Gift for Him",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 5,
+      "action": "skipped",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Kapak siyah kumaş üzerinde telefon fotoğrafı. Q-54 AÇIK: ChatGPT standart HERO promptunu reddetti (2026-12-12), yeniden yazılmış prompt Samet kararı olmadan denenmez; AI kapak üretilmedi, Etsy'ye dokunulmadı"
+    },
+    "4638565176": {
+      "title": "Broken Stone Ring, 925 Sterling Silver Wide Band, Cracked Rock Texture Brutalist Ring for Men",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI beton/taş sahnesi, kare, ürün ~%65"
+    },
+    "4638568729": {
+      "title": "Wind and Flowers Ring, 925 Sterling Silver Japanese Floral Band, Oxidized Nature Ring",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI Japon sahnesi (sakura bokeh), kare"
+    },
+    "4638569443": {
+      "title": "Explorer's Seal Ring, 925 Sterling Silver Compass Signet, Baroque Travel Ring, Adventure Gift",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI denizci haritası/sekstant sahnesi, kare"
+    },
+    "4638567262": {
+      "title": "Japanese Lotus Ring, 925 Sterling Silver Floral Band, Oxidized Lotus Flower Ring",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI nilüfer/su sahnesi, kare"
+    },
+    "4638824864": {
+      "title": "Dragon Ring with Red Stone, 925 Sterling Silver Gothic Dragon Ring, Fantasy Statement Ring",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI gotik katedral/mum sahnesi, kırmızı taş net"
+    },
+    "4638829561": {
+      "title": "Ancient Roman Ring, 925 Sterling Silver Classical Figures Band, Roman History Ring, Gift for Him",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI Roma harabesi/mermer sahnesi"
+    },
+    "4638826070": {
+      "title": "Fleur de Lis Bracelet, 925 Sterling Silver Gothic Link Bracelet, Black Tulip Chain Bracelet, Gift",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI kadife/mum sahnesi, bileklik kadrajın ~%60'ı"
+    },
+    "4639270801": {
+      "title": "Scorpion Ring, 925 Sterling Silver Gothic Scorpion Band, Oxidized Animal Ring, Gift for Him",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI çöl gün batımı sahnesi"
+    },
+    "4639272073": {
+      "title": "Claw Ring, 925 Sterling Silver Gothic Talon Ring, Oxidized Mens Ring, Gift for Him",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI mum/eski kitap sahnesi"
+    },
+    "4639269328": {
+      "title": "Memento Mori Bracelet, 925 Sterling Silver Skull Bracelet, Gothic Link Bracelet for Men, Gift",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI kum saati/mum sahnesi; kafatası pirinç rengi gerçek fotoyla uyumlu"
+    },
+    "4639546616": {
+      "title": "Seal Necklace, 925 Sterling Silver Textured Bar Pendant, Stitched Crack Tag Necklace, Gift for Him",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 8,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI lav taşı sahnesi, altın kaplama render. NOT: başlık altın kaplama demiyor (gümüş ikizle aynı başlık) — ZIP-04 kontrolü"
+    },
+    "4639548732": {
+      "title": "Gold Plated Vitruvian Man Necklace, 925 Sterling Silver Da Vinci Pendant, Two Tone Renaissance Art Jewelry for Men",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 5,
+      "action": "skipped",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "Kapak gerçek fotonun altın tonlu hali, siyah kumaş, telefon kadrajı. Q-54 AÇIK (Vitruvius ChatGPT reddi) — AI kapak üretilmedi, Etsy'ye dokunulmadı"
+    },
+    "4640069413": {
+      "title": "Armored Skull Necklace, 925 Sterling Silver Gothic Skull Pendant, Lattice Armor Pendant for Men",
+      "checked_at": "2026-12-18T02:18:31+03:00",
+      "old_cover_score": 9,
+      "action": "kept",
+      "new_image_id": null,
+      "cover_file": null,
+      "attempts": 0,
+      "note": "AI ortaçağ şövalye/mum sahnesi"
+    }
   }
- }
 }
