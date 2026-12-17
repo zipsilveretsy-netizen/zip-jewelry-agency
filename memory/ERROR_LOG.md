@@ -42,3 +42,4 @@ Durum: AÇIK
 - 2026-12-14 19:08 · ZIP-TASK-02 QC ek p4 · 3 kolye kopyası (4640063098, 4640069541, 4640069413): fiyat 21.050,33/25.767,70 ve SKU 'Örtülü Vestal Kolye' şablondan kalmış; doğru Y×2 değerleri A-033'te. Taslakta, canlı değil.
 - 2026-12-15 ZIP-TASK-12: Chrome chatgpt.com otomatik indirme engeli 2. gece — 9 ilan skipped, AI kapak yok (Samet izni bekleniyor).
 - 2026-12-16 06:40 · ZIP-TASK-01 Adım 0 · Elle girilen kolye fiyatlarında 2 hata canlıya çıktı: Ouroboros gold = Samurai gold (22.464; doğru 24.830,63), Hayat Güzeldir gold 25.747 (doğru 25.147,76). A-040. Kök neden: panelden elle fiyat girişi sonrası readback yapılmadan yayın.
+- 2026-12-17 07:38 · ZIP-TASK-02 QC · 2 kolye kopyası (4642295564 Memento Mori, 4642306159 Kıpçak): readback fiyatı Samurai Moon'dan (19.085/22.464), SKU kalıntısı; panel girişi kaydı yok. Taslakta, canlı değil. A-041. 6 ilan QC'den önce yayınlandı.

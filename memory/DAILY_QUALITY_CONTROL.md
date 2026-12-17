@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-17 — ZIP-TASK-02 (parti 2026-12-17-0600, D-028 yerel QC; 6 ilan QC'den önce yayında)
+Kontrol 8 · başarılı 5 · revizyon 3 · kritik 2 · ort. 90,0. Spartalı 95 · İskelet Pençesi 97 · Kurukafa Mühür 97 · İskelet Bağı 93 · Kraliyet Külleri 96 GEÇTİ; Armory 89 REVISION (ağırlık 45↔18 g, 02 render); Memento Mori 76 · Kıpçak 77 KRİTİK (kolye kopyası fiyat/SKU Samurai'den, 4. kez). AI kapak sadakati 8/8. Onay A-041…A-043 · T-0011. Rapor: reports/daily/2026-12-17/ZIP-TASK-02.md
+
 ## 2026-12-15 — ZIP-TASK-02 (parti 2026-12-15-extra-p5, D-028 yerel QC, taslak)
 Kontrol 7 · başarılı 5 · revizyon 2 · kritik 2 · ort. 87,6. Mistik Bahçe 90 (sınırda; readback 10 mm güncellemesinden önce) · Maça Ası Mühür 93 · Kuru Kafa & Güller 91 · Barok 93 · Viking 96 GEÇTİ; Samurai Moon 76 · Ouroboros 74 KRİTİK (kolye kopyası fiyat/SKU kaynak ilandan, 3. kez). AI kapak sadakati 7/7. Onay A-034…A-038 (yayına hazır), A-039 · T-0010. Rapor: reports/daily/2026-12-15/ZIP-TASK-02-extra-p5.md
 

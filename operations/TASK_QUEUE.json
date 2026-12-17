@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T20:35:40+03:00",
+  "updated": "2026-12-17T07:38:06+03:00",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -271,6 +271,44 @@
           "Samet: 20 varyant fiyat + SKU (A-039)",
           "ZIP-06: yeni readback (prices true) + Ouroboros registry history/status düzeltmesi",
           "ZIP-05: K24/K25/K28/K30 yeniden QC"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0011",
+      "product_slug": "memento-mori-kolyesi, kipcak-kolye, armory-chain-bileklik",
+      "stage": "REVISION (QC 2026-12-17)",
+      "department": "ZIP-06 / ZIP-04",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-041, A-042",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: kolye panel fiyat+SKU (A-041)",
+        "Samet/firma sahibi: Armory ağırlık (A-042)"
+      ],
+      "result": {
+        "qc": "2026-12-17",
+        "scores": {
+          "memento-mori-kolyesi": 76,
+          "kipcak-kolye": 77,
+          "armory-chain-bileklik": 89
+        },
+        "critical": [
+          "K24/K25 kolye fiyatı Samurai Moon'dan (19.085/22.464 TL)",
+          "K28 SKU 'Samurai Moon'",
+          "K30 all_ok=false"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-17/ZIP-TASK-02.md"
+        ],
+        "missing": [
+          "Samet: 2×20 varyant fiyat + SKU (A-041)",
+          "ZIP-06: yeni readback (prices true) + ZJ-073/074 registry status/history düzeltmesi",
+          "ZIP-05: K24/K25/K28/K30 yeniden QC",
+          "Armory ağırlık teyidi → gerekirse açıklama + 09 kartı"
         ]
       }
     }

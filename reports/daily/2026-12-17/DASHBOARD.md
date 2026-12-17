@@ -8,3 +8,6 @@ KIRMIZI (teyitsiz): A-040 (Ouroboros, Hayat Güzeldir gold fiyatı) onaylı, dü
 
 ## ZIP-TASK-01 (06:13–06:48, 17.12 istisna)
 8/8 hazır · **6 Etsy Draft** (Spartalı, İskelet Pençesi, Kurukafa Mühür, İskelet Bağı, Kraliyet Külleri, Armory Chain) geri okuma TAMAM · 2 kolye yerel paket (kopya ID bekliyor). Boyanan: Sheet 106–109 (Mısır'ın Sırrı, Roma Lejyonu active). Risk: Armory ağırlık Sheet 45 g ↔ site 18 g. Rapor: ZIP-TASK-01.md
+
+## ZIP-TASK-02 QC (07:31–07:38, 17.12)
+KIRMIZI: 2 kolye kopyası fiyat/SKU Samurai'den (A-041). 8 kontrol · 5 GEÇTİ (95/97/97/93/96, canlı) · Armory 89 REVISION (ağırlık 45↔18 g, A-042) · Memento 76 / Kıpçak 77 KRİTİK · ort. 90,0. QC yayından sonra çalıştı. Rapor: ZIP-TASK-02.md
