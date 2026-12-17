@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-073",
+  "slug": "memento-mori-kolyesi",
+  "name_tr": "Memento Mori Kolyesi",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/memento-mori-kolyesi",
+  "sheet_rows": [
+    150,
+    151
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Memento Mori Kolyesi-925",
+    "Mikro Altın Kaplama": "Memento Mori Kolyesi-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "27mm",
+    "height_cm": "27mm",
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 235.66
+  },
+  "data_issues": [
+    "Satır 150: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+    "Satır 151: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)"
+  ]
+}

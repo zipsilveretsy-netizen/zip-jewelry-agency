@@ -1,0 +1,15 @@
+{
+  "name_en": "SKELETON BOND RING",
+  "measures": {
+    "width": {
+      "value": 9.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 9.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

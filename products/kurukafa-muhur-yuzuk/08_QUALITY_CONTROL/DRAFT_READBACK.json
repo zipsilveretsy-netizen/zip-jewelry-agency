@@ -1,0 +1,78 @@
+{
+  "listing_id": 4642284352,
+  "read_at": "2026-12-17T06:42:25+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Double Skull Signet Ring, 925 Sterling Silver Rectangular Skull Bar Ring, Gothic Ring for Men",
+  "tags": [
+    "double skull ring",
+    "skull signet ring",
+    "skull bar ring",
+    "gothic signet ring",
+    "rectangle signet",
+    "twin skull ring",
+    "skull ring men",
+    "gothic ring",
+    "biker ring",
+    "mens silver ring",
+    "dark jewelry",
+    "oxidized ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20112.17
+    ],
+    "Micro Gold Plated": [
+      24170.7
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -5,3 +5,6 @@ KIRMIZI (teyitsiz): A-040 (Ouroboros, Hayat Güzeldir gold fiyatı) onaylı, dü
 
 ## ZIP-TASK-12 gece (17.12)
 15 ilan: 8 AI kapak 1. sıraya (Saint Michael G, Wolf Moon G, Running Horses G+S, Flora S, Miraculous Medal, Vestal S+G), 7 kept. Kayıp görsel yok, 429 yok. 53 kayıtsız ilan kaldı. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:13–06:48, 17.12 istisna)
+8/8 hazır · **6 Etsy Draft** (Spartalı, İskelet Pençesi, Kurukafa Mühür, İskelet Bağı, Kraliyet Külleri, Armory Chain) geri okuma TAMAM · 2 kolye yerel paket (kopya ID bekliyor). Boyanan: Sheet 106–109 (Mısır'ın Sırrı, Roma Lejyonu active). Risk: Armory ağırlık Sheet 45 g ↔ site 18 g. Rapor: ZIP-TASK-01.md

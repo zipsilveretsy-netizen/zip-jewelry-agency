@@ -1,0 +1,78 @@
+{
+  "listing_id": 4642283420,
+  "read_at": "2026-12-17T06:40:47+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Skeleton Claw Skull Ring, 925 Sterling Silver Skull Signet, Gothic Bone Hand Ring for Men",
+  "tags": [
+    "skeleton claw ring",
+    "skull signet ring",
+    "skeleton hand ring",
+    "gothic skull ring",
+    "bone hand ring",
+    "skull ring men",
+    "biker skull ring",
+    "gothic signet ring",
+    "mens skull ring",
+    "dark jewelry",
+    "memento mori ring",
+    "oxidized ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      22479.39
+    ],
+    "Micro Gold Plated": [
+      28566.68
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

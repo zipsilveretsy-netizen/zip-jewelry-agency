@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-TASK-01",
-  "reason": "uretim 2026-12-17 (API draft, 5 yuzuk + 1 bileklik)",
-  "since": "2026-12-17T03:37:52+00:00",
-  "expires": "2026-12-17T05:37:52+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }

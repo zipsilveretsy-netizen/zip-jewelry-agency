@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-072",
+  "slug": "armory-chain-bileklik",
+  "name_tr": "Armory Chain Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/armory-chain-bileklik",
+  "sheet_rows": [
+    148,
+    149
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Armory Chain Bileklik-925",
+    "Mikro Altın Kaplama": "Armory Chain Bileklik-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9mm",
+    "height_cm": null,
+    "weight_g": "45 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 469.75,
+    "micro_gold_plated": 608.22
+  },
+  "data_issues": []
+}

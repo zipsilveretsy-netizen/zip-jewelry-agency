@@ -1,0 +1,20 @@
+{
+  "name_en": "MEMENTO MORI NECKLACE",
+  "measures": {
+    "width": {
+      "value": 27.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 27.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 10.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

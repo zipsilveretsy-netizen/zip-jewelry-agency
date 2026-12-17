@@ -1,0 +1,78 @@
+{
+  "listing_id": 4642282584,
+  "read_at": "2026-12-17T06:38:55+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Spartan Skull Ring, 925 Sterling Silver Spartan Helmet Shield Band, Greek Warrior Ring for Men",
+  "tags": [
+    "spartan ring",
+    "spartan helmet ring",
+    "greek warrior ring",
+    "hoplite ring",
+    "sparta jewelry",
+    "greek key ring",
+    "meander ring",
+    "spartan shield",
+    "warrior ring",
+    "mens silver ring",
+    "oxidized ring",
+    "history ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21803.48
+    ],
+    "Micro Gold Plated": [
+      27552.3
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -1,0 +1,58 @@
+{
+  "listing_id": 4642297471,
+  "read_at": "2026-12-17T06:47:11+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Armory Chain Bracelet, 925 Sterling Silver Lightning Link Bracelet, Heavy Edgy Chain for Men",
+  "tags": [
+    "armory bracelet",
+    "lightning bracelet",
+    "zigzag chain",
+    "edgy chain bracelet",
+    "heavy chain bracelet",
+    "mens bracelet",
+    "silver link bracelet",
+    "chain bracelet",
+    "sterling bracelet",
+    "biker bracelet",
+    "statement bracelet",
+    "oxidized bracelet",
+    "gift for him"
+  ],
+  "shop_section_id": 61973228,
+  "images": 10,
+  "videos": 1,
+  "variants": 14,
+  "prices": {
+    "925 Sterling Silver": [
+      48180.38
+    ],
+    "Micro Gold Plated": [
+      62382.69
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

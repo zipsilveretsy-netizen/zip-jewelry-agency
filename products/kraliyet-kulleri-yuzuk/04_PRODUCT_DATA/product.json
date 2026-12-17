@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-071",
+  "slug": "kraliyet-kulleri-yuzuk",
+  "name_tr": "Kraliyet Külleri Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kraliyet-kulleri-yuzuk",
+  "sheet_rows": [
+    146,
+    147
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kraliyet Külleri Yüzük-925",
+    "Mikro Altın Kaplama": "Kraliyet Külleri Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "8.5mm",
+    "height_cm": null,
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 235.66
+  },
+  "data_issues": []
+}

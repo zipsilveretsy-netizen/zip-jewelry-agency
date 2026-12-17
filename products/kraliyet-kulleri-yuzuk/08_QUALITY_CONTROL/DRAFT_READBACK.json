@@ -1,0 +1,78 @@
+{
+  "listing_id": 4642285958,
+  "read_at": "2026-12-17T06:45:45+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Fleur de Lis Skull Ring, 925 Sterling Silver Gothic Skull Band, Royal Lily Mens Ring",
+  "tags": [
+    "fleur de lis ring",
+    "skull band ring",
+    "royal skull ring",
+    "gothic skull ring",
+    "royal lily ring",
+    "skull ring men",
+    "gothic band ring",
+    "medieval ring",
+    "biker ring",
+    "mens silver ring",
+    "dark jewelry",
+    "oxidized ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20112.17
+    ],
+    "Micro Gold Plated": [
+      24170.7
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

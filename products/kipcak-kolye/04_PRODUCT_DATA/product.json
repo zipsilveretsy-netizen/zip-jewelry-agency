@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-074",
+  "slug": "kipcak-kolye",
+  "name_tr": "Kıpçak Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/kipcak-925-ayar-gumus-kolye",
+  "sheet_rows": [
+    152,
+    153
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kıpçak Kolye-925",
+    "Mikro Altın Kaplama": "Kıpçak Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "17mm",
+    "height_cm": "33mm",
+    "weight_g": "8 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 189.5,
+    "micro_gold_plated": 222.47
+  },
+  "data_issues": [
+    "Satır 152: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
+    "Satır 153: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
+  ]
+}

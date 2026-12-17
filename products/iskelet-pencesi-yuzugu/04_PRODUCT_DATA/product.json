@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-068",
+  "slug": "iskelet-pencesi-yuzugu",
+  "name_tr": "İskelet Pençesi Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/iskelet-pencesi-yuzugu",
+  "sheet_rows": [
+    140,
+    141
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "İskelet Pençesi Yüzüğü-925",
+    "Mikro Altın Kaplama": "İskelet Pençesi Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "19mm",
+    "height_cm": null,
+    "weight_g": "14 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 219.17,
+    "micro_gold_plated": 278.52
+  },
+  "data_issues": []
+}

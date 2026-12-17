@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T06:40:00+03:00",
+  "updated": "2026-12-17T06:48:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -3919,7 +3919,7 @@
         106,
         107
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Mısır’ın Sırrı Yüzük-925",
         "Mikro Altın Kaplama": "Mısır’ın Sırrı Yüzük-gold"
@@ -3954,8 +3954,8 @@
         "Sheet satır 107 A (Ürün Linki) hücresi Hayat Güzeldir kolye linki; ad/SKU/ölçü Mısır'ın Sırrı gold varyantı → 107 Mısır'ın Sırrı gold sayıldı (koordinatör talimatı 2026-12-14). Sheet'e yazılmadı.",
         "Samet 2026-12-14: link satır 106'dan alınır (misirin-sirri-yuzuk); satır 107 = Mısır'ın Sırrı gold — onaylandı"
       ],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "COMPLETED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -3975,6 +3975,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4640077400 — geri okuma all_ok=True; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-17T06:20:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "API state=active doğrulandı; Sheet [106, 107] sarı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -3986,19 +3992,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640077400",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640077400",
         "draft_created_at": "2026-12-14T18:09:24+03:00",
         "readback_all_ok": true,
         "images": 13,
-        "video": true
+        "video": true,
+        "listing_id": "4640077400",
+        "listing_url": "https://www.etsy.com/listing/4640077400",
+        "published_verified_at": "2026-12-17T06:20:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MISIR_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web-3 ile yan yana, sembol dizilimi eşleşti)"
+      },
+      "sheet": {
+        "marked_rows": [
+          106,
+          107
+        ]
       }
     },
     {
@@ -4011,7 +4026,7 @@
         108,
         109
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Roma Lejyonu Kafatası Yüzüğü-925",
         "Mikro Altın Kaplama": "Roma Lejyonu Kafatası Yüzüğü-gold"
@@ -4043,8 +4058,8 @@
         ]
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "COMPLETED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
         {
@@ -4064,6 +4079,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4640079440 — geri okuma all_ok=True; TASK-12 Tetik A: AI kapak 1. sırada, değişiklik yok"
+        },
+        {
+          "at": "2026-12-17T06:20:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "API state=active doğrulandı; Sheet [108, 109] sarı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
@@ -4075,19 +4096,28 @@
         },
         "fx": "51.207 USD/TRY (ECB, 2026-12-11; alındı 2026-12-14T17:40:07+03:00)",
         "draft_id": "4640079440",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4640079440",
         "draft_created_at": "2026-12-14T18:12:25+03:00",
         "readback_all_ok": true,
         "images": 11,
-        "video": true
+        "video": true,
+        "listing_id": "4640079440",
+        "listing_url": "https://www.etsy.com/listing/4640079440",
+        "published_verified_at": "2026-12-17T06:20:00+03:00"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ROMA_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL 1/3 (web 891c/delp ile yan yana, SPQR harfleri birebir)"
+      },
+      "sheet": {
+        "marked_rows": [
+          108,
+          109
+        ]
       }
     },
     {
@@ -5563,6 +5593,634 @@
           136,
           137
         ]
+      }
+    },
+    {
+      "id": "ZJ-067",
+      "slug": "spartalinin-mirasi-yuzuk",
+      "name_tr": "Spartalı’nın Mirası Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/spartalinin-mirasi-yuzuk",
+      "sheet_rows": [
+        138,
+        139
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Spartalı’nın Mirası Yüzük-925",
+        "Mikro Altın Kaplama": "Spartalı’nın Mirası Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 212.58,
+        "micro_gold_plated": 268.63
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1jYrNAEvUG9IR9S-woEpp3p1iY_FW6HkD"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 (2 seçenekten v1a; web stüdyo + gerçek foto ile yan yana)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4642282584 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21803.48",
+          "Micro Gold Plated": "27552.30"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642282584",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642282584",
+        "draft_created_at": "2026-12-17T06:38:09+03:00"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SPARTA_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (2 seçenekten v1a; web stüdyo + gerçek foto ile yan yana)"
+      }
+    },
+    {
+      "id": "ZJ-068",
+      "slug": "iskelet-pencesi-yuzugu",
+      "name_tr": "İskelet Pençesi Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/iskelet-pencesi-yuzugu",
+      "sheet_rows": [
+        140,
+        141
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "İskelet Pençesi Yüzüğü-925",
+        "Mikro Altın Kaplama": "İskelet Pençesi Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "19mm",
+        "height_cm": null,
+        "weight_g": "14 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 219.17,
+        "micro_gold_plated": 278.52
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1cunsWbzK9Ws2hdClJgm7AXYumCetyqkk"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 (web + gerçek foto ile yan yana)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4642283420 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "22479.39",
+          "Micro Gold Plated": "28566.68"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642283420",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642283420",
+        "draft_created_at": "2026-12-17T06:39:56+03:00"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/PENCE_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web + gerçek foto ile yan yana)"
+      }
+    },
+    {
+      "id": "ZJ-069",
+      "slug": "kurukafa-muhur-yuzuk",
+      "name_tr": "Kurukafa Mühür Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kurukafa-muhur-yuzuk",
+      "sheet_rows": [
+        142,
+        143
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kurukafa Mühür Yüzük-925",
+        "Mikro Altın Kaplama": "Kurukafa Mühür Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.66
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1B1JB1hmFn8U9WZqjDV8G9df_l80A4b1Q"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 (web + gerçek foto ile yan yana)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4642284352 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20112.17",
+          "Micro Gold Plated": "24170.70"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642284352",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642284352",
+        "draft_created_at": "2026-12-17T06:41:39+03:00"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KMUHUR_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web + gerçek foto ile yan yana)"
+      }
+    },
+    {
+      "id": "ZJ-070",
+      "slug": "iskelet-bagi",
+      "name_tr": "İskelet Bağı Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/iskelet-bagi",
+      "sheet_rows": [
+        144,
+        145
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "İskelet Bağı Yüzüğü-925",
+        "Mikro Altın Kaplama": "İskelet Bağı Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9mm",
+        "height_cm": null,
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.79,
+        "micro_gold_plated": 229.06
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1m7-DCQzUlIzc7VNSrZS7wq3UWHQmf4Ft"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 (web + gerçek foto ile yan yana)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4642285162 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19773.70",
+          "Micro Gold Plated": "23493.77"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642285162",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642285162",
+        "draft_created_at": "2026-12-17T06:43:18+03:00"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BAGI_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web + gerçek foto ile yan yana)"
+      }
+    },
+    {
+      "id": "ZJ-071",
+      "slug": "kraliyet-kulleri-yuzuk",
+      "name_tr": "Kraliyet Külleri Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kraliyet-kulleri-yuzuk",
+      "sheet_rows": [
+        146,
+        147
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kraliyet Külleri Yüzük-925",
+        "Mikro Altın Kaplama": "Kraliyet Külleri Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8.5mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.66
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1gl5lwNb35x78Orn2EIqpeiiOnZ7CyIzH"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 (web + gerçek foto ile yan yana)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4642285958 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20112.17",
+          "Micro Gold Plated": "24170.70"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642285958",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642285958",
+        "draft_created_at": "2026-12-17T06:45:00+03:00"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KRALIYET_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web + gerçek foto ile yan yana)"
+      }
+    },
+    {
+      "id": "ZJ-072",
+      "slug": "armory-chain-bileklik",
+      "name_tr": "Armory Chain Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/armory-chain-bileklik",
+      "sheet_rows": [
+        148,
+        149
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Armory Chain Bileklik-925",
+        "Mikro Altın Kaplama": "Armory Chain Bileklik-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9mm",
+        "height_cm": null,
+        "weight_g": "45 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 469.75,
+        "micro_gold_plated": 608.22
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "10zKpGWnUjJxwihvlSgHQ-t-Z9pj-rKUB"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 2/3 (v1 RED: stüdyo render'a sadık, gerçek fotodaki çubuk bağlantı/kanca kilit farklı)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4642297471 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "48180.38",
+          "Micro Gold Plated": "62382.69"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)",
+        "draft_id": "4642297471",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642297471",
+        "draft_created_at": "2026-12-17T06:46:37+03:00"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ARMORY_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "attempts": 2,
+        "decision": "KABUL 2/3 (v1 RED: stüdyo render'a sadık, gerçek fotodaki çubuk bağlantı/kanca kilit farklı)"
+      }
+    },
+    {
+      "id": "ZJ-073",
+      "slug": "memento-mori-kolyesi",
+      "name_tr": "Memento Mori Kolyesi",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/memento-mori-kolyesi",
+      "sheet_rows": [
+        150,
+        151
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Memento Mori Kolyesi-925",
+        "Mikro Altın Kaplama": "Memento Mori Kolyesi-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "27mm",
+        "height_cm": "27mm",
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.66
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1egQx01-UAIlV8dMvIPtdtABcUDQC7QRf"
+      },
+      "data_issues": [
+        "Satır 150: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
+        "Satır 151: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)"
+      ],
+      "status": "READY_FOR_DRAFT",
+      "stage": "READY_FOR_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 ('Memento Mori' yazısı zoom ile birebir)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kolye: API yeni kolye taslağı yazamıyor (Q-53) — yerel paket tam; Samet panel kopyası ID'si verince etsy_draft.py --into"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20112.17",
+          "Micro Gold Plated": "24170.70"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MEMENTO_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 ('Memento Mori' yazısı zoom ile birebir)"
+      }
+    },
+    {
+      "id": "ZJ-074",
+      "slug": "kipcak-kolye",
+      "name_tr": "Kıpçak Kolye",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/kipcak-925-ayar-gumus-kolye",
+      "sheet_rows": [
+        152,
+        153
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kıpçak Kolye-925",
+        "Mikro Altın Kaplama": "Kıpçak Kolye-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "17mm",
+        "height_cm": "33mm",
+        "weight_g": "8 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 189.5,
+        "micro_gold_plated": 222.47
+      },
+      "drive": {
+        "location": "Ürün Görselleri",
+        "folder_id": "1eQMm2Rcd2jPNIw-iz6bJROJKnioWaNnZ"
+      },
+      "data_issues": [
+        "Satır 152: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
+        "Satır 153: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
+      ],
+      "status": "READY_FOR_DRAFT",
+      "stage": "READY_FOR_DRAFT",
+      "owner": "ZIP-06",
+      "history": [
+        {
+          "at": "2026-12-17T06:40:00+03:00",
+          "by": "ZIP-00",
+          "status": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 17.12 tek gün istisnası (Sheet 138–153)"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 17.12: kaynak, V4 görsel (01 AI KABUL 1/3 (web + gerçek foto ile yan yana)), video, metin (validator GEÇTİ), price_match GEÇTİ, dry-run HATA yok"
+        },
+        {
+          "at": "2026-12-17T06:48:00+03:00",
+          "by": "ZIP-06",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kolye: API yeni kolye taslağı yazamıyor (Q-53) — yerel paket tam; Samet panel kopyası ID'si verince etsy_draft.py --into"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19436.26",
+          "Micro Gold Plated": "22817.86"
+        },
+        "fx": "51.283 USD/TRY (ECB reference (frankfurter.dev), 2026-12-16; alındı 2026-12-17T06:13:10+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KIPCAK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL 1/3 (web + gerçek foto ile yan yana)"
       }
     }
   ]

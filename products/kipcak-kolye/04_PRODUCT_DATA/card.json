@@ -1,0 +1,20 @@
+{
+  "name_en": "KIPCHAK WARRIOR NECKLACE",
+  "measures": {
+    "width": {
+      "value": 17.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 33.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 8.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}
