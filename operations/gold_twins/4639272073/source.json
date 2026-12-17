@@ -1,0 +1,4203 @@
+{
+  "silver_id": 4639272073,
+  "fetched_at": "2026-12-17T14:08:00+03:00",
+  "listing": {
+    "title": "Claw Ring, 925 Sterling Silver Gothic Talon Ring, Oxidized Mens Ring, Gift for Him",
+    "description": "The Power of the Claws Ring wraps three sculpted claws with sharp polished talons around the finger, in oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nOne of nature&#39;s most primal forms of defence: the claw. Representing strength, struggle and the instinct to survive, this design sets itself apart from classic men&#39;s rings with its sharp lines, strong form and dark details. The claws gripping the body of the ring seem to emerge from within the metal, giving the piece a sculptural character. Not for show — for those who carry their strength quietly.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 17 mm\n• Weight: approx. 12 g\n• Design details: three claws with scaled knuckles and swirling textured relief wrapping around the finger, each ending in a long, smooth, pointed talon; smooth polished inner band\n• Surface: oxidized antique finish\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that highlights the relief details.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nRING SIZE GUIDE\nChoose your size from the ring size menu (US sizes, in quarter steps). If you know your Turkish (TR) size, approximate US equivalents are: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.\n\nRETURNS & CANCELLATIONS\nEach Zip Jewelry ring is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns for a change of mind or an incorrectly selected ring size, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we produce a size different from the size ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nWe encourage all customers to confirm their ring size before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "claw ring",
+      "talon ring",
+      "claw jewelry",
+      "gothic ring",
+      "mens silver ring",
+      "animal ring",
+      "oxidized ring",
+      "sterling silver ring",
+      "statement ring",
+      "wrap ring",
+      "dark jewelry",
+      "antique style ring",
+      "gift for him"
+    ],
+    "taxonomy_id": 2152,
+    "shop_section_id": 61723552,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Pençelerin Gücü Yüzük"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 36456703833,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528794,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703831,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648805,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093328,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528792,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703829,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648803,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703827,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648801,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093326,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528790,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093324,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528788,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703825,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648799,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093322,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528786,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703823,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648797,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093320,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648795,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703821,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648793,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093318,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528784,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703819,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648791,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093316,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648789,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703817,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648787,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093314,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528782,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703815,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648785,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703813,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528780,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703811,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528778,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703809,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648783,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093312,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648781,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703807,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528776,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093310,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648779,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093308,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648777,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703805,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528774,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703803,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528772,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703801,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648775,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703799,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528770,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703797,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648773,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703795,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528768,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703793,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648771,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093306,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528766,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093304,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648769,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703791,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648767,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093302,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648765,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093300,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528764,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703789,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528762,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703785,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648763,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093296,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648761,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703783,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528760,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703781,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648759,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703779,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648757,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093294,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528758,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093292,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528756,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093290,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648755,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703777,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528754,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703775,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648753,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703773,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528752,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703771,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648751,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703769,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528750,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093288,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528748,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703767,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648749,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093286,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528746,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703765,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648747,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703763,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528744,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093284,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648745,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093282,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648743,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093280,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648741,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703761,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528742,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703759,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648739,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093278,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528740,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093276,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528738,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703757,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648737,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093274,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528736,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703755,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648735,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703753,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528734,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093272,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648733,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703751,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528732,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703749,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648731,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093270,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528730,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703747,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648729,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093268,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528728,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703745,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528726,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093266,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648727,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703741,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648725,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093264,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528724,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093262,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648723,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703739,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528722,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093260,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648721,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703737,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648719,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703735,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528720,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093258,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648715,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093256,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528716,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703733,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648711,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093254,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648709,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703731,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528710,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093252,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36610648707,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36456703729,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528708,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2109524,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36834093250,
+        "sku": "Pençelerin Gücü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36764528706,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2582267,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      513
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 99837394348,
+      "property_name": "Adjustable",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1067
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 105721677642,
+      "property_name": "Band color",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1215
+      ],
+      "values": [
+        "Silver"
+      ]
+    },
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901867152,
+      "property_name": "Raw",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1167
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108,
+        5105
+      ],
+      "values": [
+        "Gold plated",
+        "Solid gold"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_11.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_12.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_13.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\img_14.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4639272073\\video_0.mp4"
+  ]
+}
