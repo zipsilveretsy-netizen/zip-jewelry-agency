@@ -150,3 +150,4 @@
 - 2026-12-17 — Kolye kopyaları 4642295564 (Memento Mori) ve 4642306159 (Kıpçak) API ile dolduruldu (fiyat/SKU panelden, 409); Sheet 138–149 sarıya boyandı (6 aktif ilan).
 - 2026-12-17 — ZIP-TASK-14: 7 altın ikiz taslak (Wind and Flowers, Explorer's Seal, Dragon Red Stone, Fleur de Lis Bracelet, Ancient Roman, Memento Mori Bracelet, Scorpion), geri okuma TAMAM; Claw Ring kapak indirilemediği için ertelendi.
 - 2026-12-18 — ZIP-TASK-14: 5 altın ikiz taslak (Claw, Egyptian Hieroglyph, Roman Legion Skull, Ace of Spades, Root of Life), geri okuma TAMAM; Stormflower/Laurel/Last Supper kapakları Chrome indirme engeli yüzünden bekliyor.
+- 2026-12-18 — Sipariş O-4280971576 (Son Akşam, Micro Gold): Drive 'ÜRETİLEN ÜRÜNLER/Son Akşam Gold' üretim fotoğrafları (9) bulundu; Samet onayıyla müşteriye 5 foto + FedEx takip bilgisi Etsy sohbetinden gönderildi (Claude in Chrome).
