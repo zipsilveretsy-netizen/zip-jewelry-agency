@@ -24,3 +24,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-16 (ZIP-TASK-01): sheet_mark_candidates.py'ye registry draft_id → Sheet A sütunu URL eşleştirmesi ekle; ayrıca Active ilanların envanter fiyatını Sheet Y×2×kur ile karşılaştıran `price_audit` modu (salt okuma).
 
 - IB-018 · ZIP-05/ZIP-06 (2026-12-17): Kolye kopyasında readback `prices=false` ise registry status `PANEL_PRICE_PENDING` olsun; panel girişinden sonra zorunlu readback (fiyat+SKU) olmadan ETSY_DRAFT/QC'ye geçmesin. Ayrıca ZIP-TASK-01 raporu 'QC bekleniyor — yayınlama' uyarısı versin ki QC yayından önce bitsin (Samet kararı).
+- IB-019 · ZIP-06 (2026-12-18): sheet_mark_candidates.py'ye önek/kapsama eşleştirmesi (SKU Sheet adının başı ise) ve registry draft_id → API state kontrolü ekle; IB/2026-12-16 önerisiyle birleştir.
