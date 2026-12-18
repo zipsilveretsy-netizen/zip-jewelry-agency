@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-17T14:21:33+03:00",
+  "scanned_at": "2026-12-18T14:02:20+03:00",
   "listings": 118,
   "paired": [
     {
@@ -439,8 +439,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4643295779
     },
     {
       "key": "life is beautiful coin necklace",
@@ -487,8 +487,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4643287894
     },
     {
       "key": "roman legion skull ring",
@@ -499,8 +499,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4643289148
     },
     {
       "key": "ace of spades ring",
@@ -511,8 +511,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4643300849
     },
     {
       "key": "root of life ring",
@@ -523,8 +523,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4643302715
     },
     {
       "key": "stormflower ring",
@@ -733,9 +733,9 @@
     {
       "key": "memento mori necklace",
       "silver_id": 4642295564,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Memento Mori Necklace, 925 Sterling Silver Half Face Half Skull Pendant, Hourglass Medallion",
-      "sku": "Samurai Moon",
+      "sku": "Memento Mori",
       "variations": 3,
       "method": "panel_copy",
       "duplicates": [],
@@ -757,9 +757,9 @@
     {
       "key": "kipchak warrior necklace",
       "silver_id": 4642306159,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Kipchak Warrior Necklace, 925 Sterling Silver Helmet Mask Pendant, Turkic Steppe Warrior Gift",
-      "sku": "Samurai Moon",
+      "sku": "Kıpçak",
       "variations": 3,
       "method": "panel_copy",
       "duplicates": [],
