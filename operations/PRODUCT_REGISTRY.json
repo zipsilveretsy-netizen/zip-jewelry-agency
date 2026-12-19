@@ -6340,7 +6340,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20164.72",
+          "Micro Gold Plated": "24232.83"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-076",
@@ -6389,7 +6397,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20504.07",
+          "Micro Gold Plated": "24911.54"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-077",
@@ -6438,7 +6454,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "22538.13",
+          "Micro Gold Plated": "26606.24"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-078",
@@ -6487,7 +6511,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21181.75",
+          "Micro Gold Plated": "25928.56"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-079",
@@ -6536,7 +6568,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "34743.50",
+          "Micro Gold Plated": "44914.81"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-080",
@@ -6634,7 +6674,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19486.01",
+          "Micro Gold Plated": "22877.48"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-082",
@@ -6683,7 +6731,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19486.01",
+          "Micro Gold Plated": "22877.48"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-083",
@@ -6732,7 +6788,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19147.69",
+          "Micro Gold Plated": "22198.78"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-084",
@@ -6784,7 +6848,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19486.01",
+          "Micro Gold Plated": "22877.48"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-085",
@@ -6836,7 +6908,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20164.72",
+          "Micro Gold Plated": "24232.83"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-086",
@@ -6888,7 +6968,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "22877.48",
+          "Micro Gold Plated": "29319.00"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-087",
@@ -6940,7 +7028,15 @@
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19147.69",
+          "Micro Gold Plated": "22538.13"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "name_en": "BULLET SKULL NECKLACE",
+  "measures": {
+    "width": {
+      "value": 8.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 25.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 8.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-079",
+  "slug": "poseidon-yuzuk",
+  "name_tr": "Poseidon Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/poseidon-yuzuk",
+  "sheet_rows": [
+    164,
+    165
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Poseidon Yüzük-925",
+    "Mikro Altın Kaplama": "Poseidon Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "27mm",
+    "height_cm": null,
+    "weight_g": "27 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 337.86,
+    "micro_gold_plated": 436.77
+  },
+  "data_issues": []
+}

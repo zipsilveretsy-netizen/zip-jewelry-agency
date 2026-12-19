@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-083",
+  "slug": "soprano-925-ayar-gumus-yuzuk",
+  "name_tr": "Soprano Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/soprano-925-ayar-gumus-yuzuk",
+  "sheet_rows": [
+    180,
+    181
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Soprano Yüzüğü-925",
+    "Mikro Altın Kaplama": "Soprano Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9mm",
+    "height_cm": null,
+    "weight_g": "7 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 186.2,
+    "micro_gold_plated": 215.87
+  },
+  "data_issues": []
+}

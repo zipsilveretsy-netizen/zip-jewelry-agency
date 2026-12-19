@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-078",
+  "slug": "leonidas-yuzugu",
+  "name_tr": "Leonidas Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/leonidas-yuzugu",
+  "sheet_rows": [
+    162,
+    163
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Leonidas Yüzüğü-925",
+    "Mikro Altın Kaplama": "Leonidas Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9mm",
+    "height_cm": null,
+    "weight_g": "12 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.98,
+    "micro_gold_plated": 252.14
+  },
+  "data_issues": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-075",
+  "slug": "musanin-bakisi-yuzugu",
+  "name_tr": "Musa’nın Bakışı Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/musanin-bakisi-yuzugu",
+  "sheet_rows": [
+    158,
+    159
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Musa’nın Bakışı Yüzüğü-925",
+    "Mikro Altın Kaplama": "Musa’nın Bakışı Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "8mm",
+    "height_cm": null,
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 235.65
+  },
+  "data_issues": []
+}

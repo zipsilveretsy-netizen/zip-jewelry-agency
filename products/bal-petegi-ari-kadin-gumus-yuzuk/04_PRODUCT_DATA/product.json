@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-082",
+  "slug": "bal-petegi-ari-kadin-gumus-yuzuk",
+  "name_tr": "Bal Peteği Arı Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/bal-petegi-ari-kadin-gumus-yuzuk",
+  "sheet_rows": [
+    178,
+    179
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Bal Peteği Arı Yüzük-925",
+    "Mikro Altın Kaplama": "Bal Peteği Arı Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "13mm",
+    "height_cm": null,
+    "weight_g": "8 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 189.49,
+    "micro_gold_plated": 222.47
+  },
+  "data_issues": []
+}

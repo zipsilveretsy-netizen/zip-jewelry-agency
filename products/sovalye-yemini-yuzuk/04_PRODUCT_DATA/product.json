@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-080",
+  "slug": "sovalye-yemini-yuzuk",
+  "name_tr": "Şövalye Yemini Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/sovalye-yemini-yuzuk",
+  "sheet_rows": [
+    166,
+    167
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Şövalye Yemini Yüzük-925",
+    "Mikro Altın Kaplama": "Şövalye Yemini Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "16mm",
+    "height_cm": null,
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 235.65
+  },
+  "data_issues": []
+}

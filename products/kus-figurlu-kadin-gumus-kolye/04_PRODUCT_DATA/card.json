@@ -1,0 +1,20 @@
+{
+  "name_en": "FREE BIRD NECKLACE",
+  "measures": {
+    "width": {
+      "value": 21.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 33.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 15.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

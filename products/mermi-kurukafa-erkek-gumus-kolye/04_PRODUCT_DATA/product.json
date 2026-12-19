@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-084",
+  "slug": "mermi-kurukafa-erkek-gumus-kolye",
+  "name_tr": "Mermi Kurukafa Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/mermi-kurukafa-erkek-gumus-kolye",
+  "sheet_rows": [
+    170,
+    171
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Mermi Kurukafa Kolye-925",
+    "Mikro Altın Kaplama": "Mermi Kurukafa Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "8mm",
+    "height_cm": "25mm",
+    "weight_g": "8 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 189.49,
+    "micro_gold_plated": 222.47
+  },
+  "data_issues": [
+    "Satır 170: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
+    "Satır 171: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
+  ]
+}

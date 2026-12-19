@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-087",
+  "slug": "ortacag-kilic-erkek-gumus-kolye-ucu",
+  "name_tr": "Ortaçağ Kılıç Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/ortacag-kilic-erkek-gumus-kolye-ucu",
+  "sheet_rows": [
+    176,
+    177
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ortaçağ Kılıç Kolye-925",
+    "Mikro Altın Kaplama": "Ortaçağ Kılıç Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "16mm",
+    "height_cm": "50mm",
+    "weight_g": "7 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 186.2,
+    "micro_gold_plated": 219.17
+  },
+  "data_issues": [
+    "Satır 176: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)",
+    "Satır 177: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)"
+  ]
+}
