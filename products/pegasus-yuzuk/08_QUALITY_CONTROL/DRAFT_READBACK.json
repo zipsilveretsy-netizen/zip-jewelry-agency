@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644344918,
+  "read_at": "2026-12-19T23:37:50+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Pegasus Signet Ring, 925 Sterling Silver Roman Legion III Augusta Ring, Winged Horse Ring",
+  "tags": [
+    "pegasus ring",
+    "winged horse ring",
+    "pegasus signet",
+    "roman legion ring",
+    "legio iii augusta",
+    "roman signet ring",
+    "mythology ring",
+    "ancient rome ring",
+    "oval signet ring",
+    "mens signet ring",
+    "two tone ring",
+    "mens silver ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      22538.13
+    ],
+    "Micro Gold Plated": [
+      26606.24
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
