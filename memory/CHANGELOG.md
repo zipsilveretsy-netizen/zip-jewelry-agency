@@ -152,3 +152,4 @@
 - 2026-12-18 — ZIP-TASK-14: 5 altın ikiz taslak (Claw, Egyptian Hieroglyph, Roman Legion Skull, Ace of Spades, Root of Life), geri okuma TAMAM; Stormflower/Laurel/Last Supper kapakları Chrome indirme engeli yüzünden bekliyor.
 - 2026-12-18 — Sipariş O-4280971576 (Son Akşam, Micro Gold): Drive 'ÜRETİLEN ÜRÜNLER/Son Akşam Gold' üretim fotoğrafları (9) bulundu; Samet onayıyla müşteriye 5 foto + FedEx takip bilgisi Etsy sohbetinden gönderildi (Claude in Chrome).
 - 2026-12-19 — ZIP-TASK-14: 8 altın ikiz taslak (Stormflower, Laurel Wreath Skull, Last Supper Signet, Wings of Rebellion, Guild Bracelet, Mystic Garden, Skull and Roses Signet, Viking Skull), kapaklar 1/3 KABUL, geri okuma TAMAM; kalan 8 API + 10 kolye.
+- 2026-12-19 — Etsy Stats + Ads salt okuma kontrolü (Samet isteği): reports/daily/2026-12-19/ETSY_STATS_MANUAL.md.
