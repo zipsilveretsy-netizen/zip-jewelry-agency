@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "ek uretim 2026-12-19: 12 yeni urun draft",
+  "since": "2026-12-19T20:08:50+00:00",
+  "expires": "2026-12-19T22:08:50+00:00"
 }
