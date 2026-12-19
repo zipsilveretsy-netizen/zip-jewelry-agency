@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644350431,
+  "read_at": "2026-12-19T23:35:56+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Moses Gaze Ring, 925 Sterling Silver Michelangelo Moses Band, Renaissance Art Ring for Men",
+  "tags": [
+    "moses ring",
+    "michelangelo ring",
+    "renaissance ring",
+    "biblical ring",
+    "art history ring",
+    "sculpture ring",
+    "christian ring",
+    "mens band ring",
+    "religious ring",
+    "mens silver ring",
+    "oxidized ring",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61333630,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20164.72
+    ],
+    "Micro Gold Plated": [
+      24232.83
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
