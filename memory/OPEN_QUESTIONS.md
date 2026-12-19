@@ -98,3 +98,6 @@ Maça Ası (100–101), Hayatın Kökü (102–103): Y iki satırda boş. Hayat 
 
 ## Q-58 — 2026-12-15 — Mistik Bahçe genişliği — KAPANDI 2026-12-15: Samet "Evet, 10 mm"; taslak 4640975496 açıklama + detay kartı güncellendi.
 Sheet satır 124–125 genişlik "10m" (birim şüpheli). Site yalnız ağırlık veriyor (~10 gr). Taslak 4640975496'da genişlik yazılmadı. Samet "10 mm" derse açıklama + 09 kartı güncellenir. Durum: KAPANDI (2026-12-15; 2026-12-17 API geri okuma: ilan 4640975496 active, açıklamada "approx. 10 mm" var).
+
+## Q-59 — 2026-12-19 — Etsy Ads kampanya başlangıç tarihi
+A-046 (30. gün değerlendirmesi) için gerekli. Ads paneli yalnız "This month" gösterdi; Aralık 1'den itibaren harcama var, Kasım bilinmiyor. Durum: AÇIK.

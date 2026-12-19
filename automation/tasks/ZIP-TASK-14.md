@@ -11,7 +11,7 @@ Araç: `automation/scripts/gold_twin.py` · Kuyruk: `operations/gold_twins/GOLD_
 Zamanlı görev `zip-task-14-gold-twins` (Samet onayı 2026-12-15, Auto mod): her gün 14:00, koşu başına **en çok 8 ürün** (ChatGPT görsel sınırı + Etsy hızı). Yeni gelen gümüş ilanlar tarama ile kendiliğinden kuyruğa girer, yani her yeni ürünün altın ikizi de bu görevle açılır.
 
 ## Adımlar (ürün başına)
-0. Koşu başında: `git pull`, `python gold_twin.py scan` (salt okuma, ilerleme korunur). Sıra: **en eski üründen güncele** (kuyruk gümüş ilan id'sine göre artan sıralı; `scan` bunu yapar), `method=api` ve `status=PENDING`.
+0. Koşu başında: `git pull`, `python gold_twin.py scan` (salt okuma, ilerleme korunur). Sıra: **en eski üründen güncele** (kuyruk gümüş ilan id'sine göre artan sıralı; `scan` bunu yapar), `method=api` ve `status=PENDING`. **Öncelik (D-048, 2026-12-19):** kuyruktaki dini/Hristiyan temalı ürünler (aziz, İsa, Son Akşam, haç, melek, Meryem, dua vb.) önce alınır, sonra diğerleri; her grup kendi içinde eskiden yeniye.
 1. `python gold_twin.py fetch <silver_id>`: gümüş ilanı, görselleri ve videoyu indirir.
 2. **gold.json** yaz (`operations/gold_twins/<silver_id>/gold.json`), İngilizce:
    - title: `Gold Plated <gümüş başlığın ilk bölümü>, 925 Sterling Silver …` (≤140 karakter, gümüş başlıktaki anahtar kelimeleri koru).

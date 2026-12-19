@@ -317,3 +317,15 @@ Samet: "ürün hem normal 925 ayar olarak açılmalı hem de micro altın kaplam
 
 ## D-047 — 2026-12-16 — Etsy API'ye sipariş okuma izni (transactions_r)
 Samet onayı ("evet", "izin verdim"). Etsy bağlantısına `transactions_r` eklendi: sipariş, adres, ölçü ve tutar **salt okunur**. Amaç: kargo formu bilgisini ve kâr tablosu satırını otomatik hazırlamak. Sipariş üzerinde yazma (gönderildi işaretleme, iade, mesaj) yok; bunlar Samet'te kalır. Alıcı adresi ve kişisel veri depoya yazılmaz, yalnız sohbette Samet'e verilir.
+
+## D-048 — 2026-12-19 — Gidişat planı: satan alana öncelik, yorum, fiyat analizi, reklam ve Sevgililer Günü
+Samet ("hepsine onay veriyorum", 2026-12-19), Etsy Stats/Ads okumasına dayalı 6 maddelik plana onay (`reports/daily/2026-12-19/ETSY_STATS_MANUAL.md`).
+- Önceki kural: ZIP-TASK-01 Sheet'te sıradaki boyanmamış ürünü alır; ZIP-TASK-14 altın ikizleri en eski üründen güncele açar (D-046).
+- Yeni kural:
+  1. **Öncelik (ZIP-TASK-01 ve ZIP-TASK-14):** uygun adaylar arasında önce dini/Hristiyan temalı ürünler (aziz, İsa, Son Akşam, haç, melek, Meryem, dua vb.; Sheet adı veya site açıklamasıyla belli olan), sonra diğerleri; her grup kendi içinde eski sırasıyla. Gerekçe: 2/2 satış Gold Plated dini yüzük, en çok görüntülenen 6 ilanın 5'i dini tema. Kurallar (uydurma yok, tam görsel set, mükerrer kontrolü) aynen.
+  2. **Yorum:** teslimden sonra memnuniyet mesajı TASLAĞI (ZIP-TASK-09, yorum için teşvik/baskı yok); gönderim mesaj başına Samet onayıyla.
+  3. **Fiyat algısı:** ZIP-07 rakip fiyat aralığı ve "kalıcı indirim ↔ düşük liste fiyatı" karşılaştırması hazırlar. Y×2 formülü (D-003) DEĞİŞMEDİ; değişiklik ayrı Samet kararı ister.
+  4. **Etsy Ads:** kampanya 30 gün dolana kadar değiştirilmez; 30. günde ilan bazlı değerlendirme + daraltma önerisi (karar Samet).
+  5. **Sevgililer Günü:** 2027-01-15'e kadar erkek hediyesi yönlü SEO önerileri (yedek + onay kuyruğu; canlı değişiklik Samet onayıyla).
+  6. Günlük ürün girişi aynen sürer.
+- Uygulama durumu: UYGULANDI (görev dosyaları + onay kuyruğu A-044…A-047).

@@ -12,6 +12,7 @@ Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hed
 ## Akış
 1. Sheet "Ürünler": sarı olmayan, örnek olmayan, 2 varyant satırlı sıradaki ürünler (`.claude/skills/zip-new-product-check`).
 2. Mükerrer kontrolü: `operations/PRODUCT_REGISTRY.json` + `etsy_draft.py` kendi içinde API ile Active+Draft başlık/SKU kontrolü yapar. Varsa atla.
+2b. **Öncelik (D-048, 2026-12-19):** uygun adaylar arasında önce dini/Hristiyan temalı ürünler (aziz, İsa, Son Akşam, haç, melek, Meryem, dua vb. — Sheet adı veya site açıklamasıyla belli olan), sonra diğerleri; her grup kendi içinde Sheet sırasıyla. Raporda hangi ürünün öncelikle alındığını yaz.
 3. İlk 4 uygun ürün (en az 3 hedeflenir) → `operations/TASK_QUEUE.json`'a ürün başına görev + kilit.
 4. Her ürün: kaynak topla (`zip-collect-sources`) → görsel (`zip-visual-production`, V4, Design Lock, ≥1 gerçek foto, gerçek video; **görsel kalite kapısı** aşağıda) → metin (`zip-listing-content`) → fiyat (`fx_rate.py` + `price_match.py`, D-003 + D-019, H sütunu eşleşmesi, TL) → mekanik kontrol (`listing_validator.py`).
 5. Eksik veri / fiyat uyuşmazlığı / yetersiz görsel → ürün `WAITING_SOURCE` olur, sıradakine geçilmez telafi için sahte ürün YOK.
