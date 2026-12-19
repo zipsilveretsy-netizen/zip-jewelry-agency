@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "istatistik salt okuma (Samet tek seferlik istek, D-028)",
+  "since": "2026-12-19T12:52:09+00:00",
+  "expires": "2026-12-19T14:52:09+00:00"
 }
