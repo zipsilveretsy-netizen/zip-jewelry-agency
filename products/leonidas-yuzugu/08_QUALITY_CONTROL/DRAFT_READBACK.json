@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644345728,
+  "read_at": "2026-12-19T23:39:17+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Leonidas Ring, 925 Sterling Silver Spartan Warrior Band, Lambda Shield Ring for Men",
+  "tags": [
+    "leonidas ring",
+    "spartan ring",
+    "sparta ring",
+    "spartan warrior",
+    "lambda shield ring",
+    "300 spartans ring",
+    "warrior band ring",
+    "greek warrior ring",
+    "historical ring",
+    "mens band ring",
+    "mens silver ring",
+    "oxidized ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21181.75
+    ],
+    "Micro Gold Plated": [
+      25928.56
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
