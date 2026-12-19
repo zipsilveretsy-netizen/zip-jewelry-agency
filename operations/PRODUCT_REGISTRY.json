@@ -6132,7 +6132,7 @@
         "Satır 150: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)",
         "Satır 151: height_cm sütunu cm tanımlı ama değer '27mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
+      "status": "SHEET_MARKED",
       "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
@@ -6161,6 +6161,11 @@
         {
           "at": "2026-12-18T06:35:00+03:00",
           "event": "ZIP-TASK-01 Adım 0: API state=active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6174,15 +6179,13 @@
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642295564",
         "draft_created_at": "2026-12-17T07:05:55+03:00",
-        "price_manual": {
-          "925 Sterling Silver": 20112.17,
-          "Micro Gold Plated": 24170.7
-        },
         "sku_manual": "Memento Mori Kolyesi",
         "note": "Kopya Samurai Moon'dan; API 409 (3 varyasyon) → fiyat/SKU Samet panelden girer (şu an Samurai Moon değerleri)",
         "listing_id": "4642295564",
         "listing_url": "https://www.etsy.com/listing/4642295564",
-        "published_verified_at": "2026-12-18T06:35:00+03:00"
+        "published_verified_at": "2026-12-18T06:35:00+03:00",
+        "sku_live": "Memento Mori",
+        "price_live_try": "20112 / 24170"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6232,7 +6235,7 @@
         "Satır 152: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 153: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
+      "status": "SHEET_MARKED",
       "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "history": [
@@ -6261,6 +6264,11 @@
         {
           "at": "2026-12-18T06:35:00+03:00",
           "event": "ZIP-TASK-01 Adım 0: API state=active doğrulandı; Sheet satırları sarıya boyandı (D-020)"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6274,15 +6282,13 @@
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4642306159",
         "draft_created_at": "2026-12-17T07:07:39+03:00",
-        "price_manual": {
-          "925 Sterling Silver": 19436.26,
-          "Micro Gold Plated": 22817.86
-        },
         "sku_manual": "Kıpçak Kolye",
         "note": "Kopya Samurai Moon'dan; API 409 (3 varyasyon) → fiyat/SKU Samet panelden girer (şu an Samurai Moon değerleri)",
         "listing_id": "4642306159",
         "listing_url": "https://www.etsy.com/listing/4642306159",
-        "published_verified_at": "2026-12-18T06:35:00+03:00"
+        "published_verified_at": "2026-12-18T06:35:00+03:00",
+        "sku_live": "Kıpçak",
+        "price_live_try": "19436 / 22817"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6329,8 +6335,8 @@
         "folder_id": "1DOFMSCEXl9BO1aSELRGVf3FFKgTNkIHK"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": "D-048 dini tema",
       "history": [
@@ -6351,6 +6357,11 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644350431 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6360,14 +6371,15 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644350431",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644350431",
         "draft_created_at": "2026-12-19T23:35:02+03:00",
         "section": "Religious Rings",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4644350431"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6413,8 +6425,8 @@
         "folder_id": "1EEPR9oyrgghfdomkImO4a6FMOtW4jylR"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -6435,6 +6447,11 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644344320 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6444,14 +6461,15 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644344320",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644344320",
         "draft_created_at": "2026-12-19T23:36:06+03:00",
         "section": "Historical Rings",
         "readback_all_ok": true,
         "images": 18,
-        "video": true
+        "video": true,
+        "listing_id": "4644344320"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6581,8 +6599,8 @@
         "folder_id": "1NFiOoZ1q30BWDqnqvLQQb1Z87zaRewxg"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -6603,6 +6621,11 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644345728 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6612,14 +6635,15 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644345728",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644345728",
         "draft_created_at": "2026-12-19T23:38:29+03:00",
         "section": "Historical Rings",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4644345728"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6822,8 +6846,8 @@
         "folder_id": "1fxVSch0YUVJBVIM7Yu9tbRkdQJGO0pQL"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -6844,6 +6868,11 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644346858 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6853,14 +6882,15 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644346858",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644346858",
         "draft_created_at": "2026-12-19T23:40:24+03:00",
         "section": "Statement Rings",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4644346858"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6906,8 +6936,8 @@
         "folder_id": "1epp1o35Ocq7CbywphyMPKOy9e6c2pJ_c"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -6928,6 +6958,11 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644353939 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -6937,14 +6972,15 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644353939",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644353939",
         "draft_created_at": "2026-12-19T23:41:21+03:00",
         "section": "Animal Rings",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4644353939"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7077,8 +7113,8 @@
         "Satır 170: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
         "Satır 171: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
       ],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7104,6 +7140,11 @@
           "at": "2026-12-20",
           "by": "ZIP-06",
           "event": "Kopya 4644429672 API ile dolduruldu; fiyat/SKU Samet elle"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -7114,12 +7155,14 @@
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "section": "Symbolic Necklaces",
         "draft_id": "4644429672",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644429672",
         "draft_created_at": "2026-12-20T02:04:45+03:00",
-        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
-        "sku_manual": "Mermi Kurukafa Kolye"
+        "sku_manual": "Mermi Kurukafa Kolye",
+        "listing_id": "4644429672",
+        "sku_live": "Mermi Kurukafa",
+        "price_live_try": "19486 / 22877"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7168,8 +7211,8 @@
         "Satır 172: height_cm sütunu cm tanımlı ama değer '23mm' (mm yazılmış)",
         "Satır 173: height_cm sütunu cm tanımlı ama değer '23mm' (mm yazılmış)"
       ],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7195,6 +7238,11 @@
           "at": "2026-12-20",
           "by": "ZIP-06",
           "event": "Kopya 4644436299 API ile dolduruldu; fiyat/SKU Samet elle"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -7205,12 +7253,14 @@
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "section": "Mythology Necklaces",
         "draft_id": "4644436299",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644436299",
         "draft_created_at": "2026-12-20T02:05:54+03:00",
-        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
-        "sku_manual": "Poseidon Madalyon Kolye"
+        "sku_manual": "Poseidon Madalyon Kolye",
+        "listing_id": "4644436299",
+        "sku_live": "Poseidon Madalyon",
+        "price_live_try": "20164 / 24322 (beklenen 24232,83 — rakam yer değiştirmiş, Samet'e bildirildi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7259,8 +7309,8 @@
         "Satır 174: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 175: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7286,6 +7336,11 @@
           "at": "2026-12-20",
           "by": "ZIP-06",
           "event": "Kopya 4644436217 API ile dolduruldu; fiyat/SKU Samet elle"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -7296,12 +7351,14 @@
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "section": "Symbolic Necklaces",
         "draft_id": "4644436217",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644436217",
         "draft_created_at": "2026-12-20T02:07:02+03:00",
-        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
-        "sku_manual": "Özgür Kuş Kolye"
+        "sku_manual": "Özgür Kuş Kolye",
+        "listing_id": "4644436217",
+        "sku_live": "Özgür Kuş",
+        "price_live_try": "22877 / 29319"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7350,8 +7407,8 @@
         "Satır 176: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)",
         "Satır 177: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)"
       ],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7377,6 +7434,11 @@
           "at": "2026-12-20",
           "by": "ZIP-06",
           "event": "Kopya 4644429394 API ile dolduruldu; fiyat/SKU Samet elle"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "API: active doğrulandı; Sheet satırları sarıya boyandı"
         }
       ],
       "etsy": {
@@ -7387,12 +7449,14 @@
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "section": "Symbolic Necklaces",
         "draft_id": "4644429394",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644429394",
         "draft_created_at": "2026-12-20T02:08:06+03:00",
-        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
-        "sku_manual": "Ortaçağ Kılıç Kolye"
+        "sku_manual": "Ortaçağ Kılıç Kolye",
+        "listing_id": "4644429394",
+        "sku_live": "Ortaçağ Kılıç",
+        "price_live_try": "19147 / 22538"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
