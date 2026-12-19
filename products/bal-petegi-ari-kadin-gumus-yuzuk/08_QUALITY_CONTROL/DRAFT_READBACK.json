@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644353939,
+  "read_at": "2026-12-19T23:42:07+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Honeycomb Bee Ring, 925 Sterling Silver Openwork Hexagon Band, Bee Lover Ring for Women",
+  "tags": [
+    "bee ring",
+    "honeycomb ring",
+    "honey bee ring",
+    "hexagon ring",
+    "geometric ring",
+    "bee jewelry",
+    "nature ring",
+    "openwork ring",
+    "insect ring",
+    "womens silver ring",
+    "bee lover gift",
+    "beekeeper gift",
+    "gift for her"
+  ],
+  "shop_section_id": 61755321,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19486.01
+    ],
+    "Micro Gold Plated": [
+      22877.48
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
