@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644344320,
+  "read_at": "2026-12-19T23:36:56+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "School of Athens Ring, 925 Sterling Silver Plato Aristotle Band, Philosophy Ring for Men",
+  "tags": [
+    "school of athens",
+    "philosophy ring",
+    "plato ring",
+    "aristotle ring",
+    "raphael ring",
+    "renaissance ring",
+    "greek ring",
+    "ancient greece ring",
+    "mens band ring",
+    "mens silver ring",
+    "statement ring",
+    "art history gift",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 18,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20504.07
+    ],
+    "Micro Gold Plated": [
+      24911.54
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
