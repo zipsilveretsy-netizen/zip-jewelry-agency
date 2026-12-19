@@ -6329,9 +6329,9 @@
         "folder_id": "1DOFMSCEXl9BO1aSELRGVf3FFKgTNkIHK"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": "D-048 dini tema",
       "history": [
         {
@@ -6339,6 +6339,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:19+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:19+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644350431 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6351,9 +6363,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644350431",
-        "draft_created_at": "2026-12-19T23:35:02+03:00"
+        "draft_created_at": "2026-12-19T23:35:02+03:00",
+        "section": "Religious Rings",
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MUSA_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-076",
@@ -6391,9 +6413,9 @@
         "folder_id": "1EEPR9oyrgghfdomkImO4a6FMOtW4jylR"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6401,6 +6423,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:19+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:19+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644344320 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6413,9 +6447,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644344320",
-        "draft_created_at": "2026-12-19T23:36:06+03:00"
+        "draft_created_at": "2026-12-19T23:36:06+03:00",
+        "section": "Historical Rings",
+        "readback_all_ok": true,
+        "images": 18,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ATINA_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-077",
@@ -6453,9 +6497,9 @@
         "folder_id": "1qKdgPvP4njFFj4yRdDHrWyjNHRpm6Pmx"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6463,6 +6507,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:20+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:20+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644344918 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6475,9 +6531,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644344918",
-        "draft_created_at": "2026-12-19T23:37:05+03:00"
+        "draft_created_at": "2026-12-19T23:37:05+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 15,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/PEGASUS_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-078",
@@ -6515,9 +6581,9 @@
         "folder_id": "1NFiOoZ1q30BWDqnqvLQQb1Z87zaRewxg"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6525,6 +6591,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:21+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:21+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644345728 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6537,9 +6615,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644345728",
-        "draft_created_at": "2026-12-19T23:38:29+03:00"
+        "draft_created_at": "2026-12-19T23:38:29+03:00",
+        "section": "Historical Rings",
+        "readback_all_ok": true,
+        "images": 15,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/LEONIDAS_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-079",
@@ -6577,9 +6665,9 @@
         "folder_id": "1fP8Ea_VxmZVwCrBacHEWfRaZxCmJ4BaO"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6587,6 +6675,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:22+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:22+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644346264 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6599,9 +6699,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644346264",
-        "draft_created_at": "2026-12-19T23:39:26+03:00"
+        "draft_created_at": "2026-12-19T23:39:26+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 16,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/POSEIDON_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-080",
@@ -6639,8 +6749,8 @@
         "folder_id": "1ckNpfMTpYZtLLXq7QrZS7E0hG7g1Ozee"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
+      "status": "WAITING_SOURCE",
+      "stage": "WAITING_SOURCE",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -6649,6 +6759,12 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:36+03:00",
+          "by": "ZIP-02",
+          "status": "WAITING_SOURCE",
+          "note": "Drive klasörü (1ckNpfMT…) boş — gerçek foto/video yok (2 kez kontrol, 2026-12-19). Site metni ve 2 web görseli indirildi."
         }
       ]
     },
@@ -6688,9 +6804,9 @@
         "folder_id": "1fxVSch0YUVJBVIM7Yu9tbRkdQJGO0pQL"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6698,6 +6814,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:23+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:23+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644346858 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6710,9 +6838,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644346858",
-        "draft_created_at": "2026-12-19T23:40:24+03:00"
+        "draft_created_at": "2026-12-19T23:40:24+03:00",
+        "section": "Statement Rings",
+        "readback_all_ok": true,
+        "images": 15,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/YAPRAK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-082",
@@ -6750,9 +6888,9 @@
         "folder_id": "1epp1o35Ocq7CbywphyMPKOy9e6c2pJ_c"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6760,6 +6898,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:23+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:23+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644353939 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6772,9 +6922,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644353939",
-        "draft_created_at": "2026-12-19T23:41:21+03:00"
+        "draft_created_at": "2026-12-19T23:41:21+03:00",
+        "section": "Animal Rings",
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BAL_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-083",
@@ -6812,9 +6972,9 @@
         "folder_id": "1dvlnsTIPonPzdA9t7kaelmERxxN6BD4A"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
+      "status": "ETSY_DRAFT",
       "stage": "ETSY_DRAFT",
-      "owner": "ZIP-02",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6822,6 +6982,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:24+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:24+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4644354421 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
         }
       ],
       "etsy": {
@@ -6834,9 +7006,19 @@
         "state": "draft",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644354421",
-        "draft_created_at": "2026-12-19T23:42:15+03:00"
+        "draft_created_at": "2026-12-19T23:42:15+03:00",
+        "section": "Statement Rings",
+        "readback_all_ok": true,
+        "images": 13,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SOPRANO_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-084",
@@ -6877,9 +7059,9 @@
         "Satır 170: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
         "Satır 171: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
       ],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "READY_FOR_DRAFT",
+      "stage": "READY_FOR_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6887,6 +7069,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:25+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:25+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
         }
       ],
       "etsy": {
@@ -6894,9 +7088,16 @@
           "925 Sterling Silver": "19486.01",
           "Micro Gold Plated": "22877.48"
         },
-        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
+        "section": "Symbolic Necklaces"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MERMI_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-085",
@@ -6937,9 +7138,9 @@
         "Satır 172: height_cm sütunu cm tanımlı ama değer '23mm' (mm yazılmış)",
         "Satır 173: height_cm sütunu cm tanımlı ama değer '23mm' (mm yazılmış)"
       ],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "READY_FOR_DRAFT",
+      "stage": "READY_FOR_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -6947,6 +7148,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:26+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:26+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
         }
       ],
       "etsy": {
@@ -6954,9 +7167,16 @@
           "925 Sterling Silver": "20164.72",
           "Micro Gold Plated": "24232.83"
         },
-        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
+        "section": "Mythology Necklaces"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/POSMAD_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-086",
@@ -6997,9 +7217,9 @@
         "Satır 174: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 175: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "READY_FOR_DRAFT",
+      "stage": "READY_FOR_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -7007,6 +7227,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:26+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:26+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
         }
       ],
       "etsy": {
@@ -7014,9 +7246,16 @@
           "925 Sterling Silver": "22877.48",
           "Micro Gold Plated": "29319.00"
         },
-        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
+        "section": "Symbolic Necklaces"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KUS_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-087",
@@ -7057,9 +7296,9 @@
         "Satır 176: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)",
         "Satır 177: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)"
       ],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "READY_FOR_DRAFT",
+      "stage": "READY_FOR_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -7067,6 +7306,18 @@
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "Samet 2026-12-19 \"yeni ürünler gelmiş onlara başla girmeye\" — ek üretim 2026-12-19"
+        },
+        {
+          "at": "2026-12-19T23:43:27+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Ek üretim 2026-12-19: kaynak, V4 görsel (01 AI KABUL), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-19T23:43:27+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
         }
       ],
       "etsy": {
@@ -7074,9 +7325,16 @@
           "925 Sterling Silver": "19147.69",
           "Micro Gold Plated": "22538.13"
         },
-        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
+        "section": "Symbolic Necklaces"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KILIC_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     }
   ]
 }
