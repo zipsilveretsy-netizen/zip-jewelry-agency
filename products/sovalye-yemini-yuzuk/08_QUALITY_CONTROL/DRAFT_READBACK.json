@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644442437,
+  "read_at": "2026-12-20T02:15:12+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Knight&#39;s Oath Ring, 925 Sterling Silver Cross Pattee Skull Signet Ring, Gothic Biker Ring",
+  "tags": [
+    "knight ring",
+    "cross pattee ring",
+    "maltese cross ring",
+    "templar ring",
+    "skull cross ring",
+    "knights templar",
+    "skull signet ring",
+    "gothic cross ring",
+    "biker ring",
+    "mens cross ring",
+    "mens silver ring",
+    "oxidized ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 11,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20164.72
+    ],
+    "Micro Gold Plated": [
+      24232.83
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
