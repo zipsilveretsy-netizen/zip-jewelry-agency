@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644346858,
+  "read_at": "2026-12-19T23:41:12+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Song of Leaves Ring, 925 Sterling Silver Red Stone Leaf Band, Nature Inspired Ring",
+  "tags": [
+    "leaf ring",
+    "red stone ring",
+    "nature ring",
+    "botanical ring",
+    "leaf band ring",
+    "vine ring",
+    "woodland ring",
+    "organic ring",
+    "oxidized ring",
+    "silver leaf ring",
+    "unisex ring",
+    "statement ring",
+    "nature lover gift"
+  ],
+  "shop_section_id": 61388624,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19486.01
+    ],
+    "Micro Gold Plated": [
+      22877.48
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
