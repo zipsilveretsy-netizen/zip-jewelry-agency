@@ -154,3 +154,4 @@
 - 2026-12-19 — ZIP-TASK-14: 8 altın ikiz taslak (Stormflower, Laurel Wreath Skull, Last Supper Signet, Wings of Rebellion, Guild Bracelet, Mystic Garden, Skull and Roses Signet, Viking Skull), kapaklar 1/3 KABUL, geri okuma TAMAM; kalan 8 API + 10 kolye.
 - 2026-12-19 — Etsy Stats + Ads salt okuma kontrolü (Samet isteği): reports/daily/2026-12-19/ETSY_STATS_MANUAL.md.
 - 2026-12-19 — Ek üretim: 8 yüzük Etsy Draft (geri okuma 8/8), 4 kolye yerel paket (kopya ID bekliyor), Şövalye Yemini WAITING_SOURCE; Sheet 156–157 (Sezar) boyandı. Rapor: reports/daily/2026-12-19/ZIP-TASK-01-extra.md
+- 2026-12-20 — Etsy Ads salt okuma (Samet): başlangıç 2026-11-22, toplam 172 tık / 44,78 $ / 0 sipariş, bütçe 3 $/gün dolmuyor; Q-59 kapandı; rapor reports/daily/2026-12-20/ETSY_ADS_CHECK.md. Pegasus/Poseidon taslak açıklaması iki renkli olarak güncellendi (Samet teyidi).
