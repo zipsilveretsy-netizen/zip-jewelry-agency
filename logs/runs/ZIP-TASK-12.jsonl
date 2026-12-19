@@ -12,3 +12,5 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-18-gece","end":"2026-12-18T02:19:08+03:00","status":"DONE","processed":15,"kept":13,"replaced":0,"skipped":2,"remaining_unrecorded":53,"note":"Etsy yazma yok; Vitruvian ikizi Q-54 nedeniyle skipped"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-19-gece","start":"2026-12-19T02:10:58+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-19-gece","end":"2026-12-19T02:20:22+03:00","status":"DONE","processed":15,"kept":15,"replaced":0,"skipped":0,"remaining_unrecorded":43,"note":"Etsy yazma yok; 15 kapak D-040 AI, rakip üstü"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-20-gece","start":"2026-12-20T02:10:30+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-20-gece","end":"2026-12-20T02:15:37+03:00","status":"DONE","processed":15,"kept":15,"replaced":0,"skipped":0,"remaining_unrecorded":36,"note":"Etsy yazma yok; kilit ZIP-00'da, yazma gerekmedi"}
