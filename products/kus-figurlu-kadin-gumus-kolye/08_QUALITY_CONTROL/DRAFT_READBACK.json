@@ -1,0 +1,63 @@
+{
+  "listing_id": 4644436217,
+  "read_at": "2026-12-20T02:07:57+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Free Bird Necklace, 925 Sterling Silver Bird Pendant, Feather Wing Necklace for Women",
+  "tags": [
+    "bird necklace",
+    "bird pendant",
+    "free bird necklace",
+    "feather necklace",
+    "wing necklace",
+    "freedom necklace",
+    "hope necklace",
+    "nature necklace",
+    "womens necklace",
+    "sterling pendant",
+    "meaningful gift",
+    "new beginnings",
+    "gift for her"
+  ],
+  "shop_section_id": 61559495,
+  "images": 13,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19436.0
+    ],
+    "Micro Gold Plated": [
+      22817.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

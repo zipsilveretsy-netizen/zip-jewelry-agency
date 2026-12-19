@@ -1,0 +1,63 @@
+{
+  "listing_id": 4644436299,
+  "read_at": "2026-12-20T02:06:49+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Poseidon Coin Necklace, 925 Sterling Silver Greek God Medallion Pendant, Trident Mythology Necklace",
+  "tags": [
+    "poseidon necklace",
+    "poseidon pendant",
+    "coin necklace",
+    "medallion necklace",
+    "greek coin pendant",
+    "trident necklace",
+    "sea god necklace",
+    "greek mythology",
+    "ancient coin style",
+    "mythology necklace",
+    "sterling pendant",
+    "ocean lover gift",
+    "gift for him"
+  ],
+  "shop_section_id": 61559229,
+  "images": 13,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19436.0
+    ],
+    "Micro Gold Plated": [
+      22817.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

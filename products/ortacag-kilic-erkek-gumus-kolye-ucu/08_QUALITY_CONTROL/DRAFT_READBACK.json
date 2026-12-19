@@ -1,0 +1,63 @@
+{
+  "listing_id": 4644429394,
+  "read_at": "2026-12-20T02:09:12+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Medieval Sword Necklace, 925 Sterling Silver Sword Pendant, Knight Warrior Necklace for Men",
+  "tags": [
+    "sword necklace",
+    "sword pendant",
+    "medieval necklace",
+    "knight necklace",
+    "warrior necklace",
+    "dagger pendant",
+    "dark fantasy",
+    "mens sword pendant",
+    "gothic necklace",
+    "mens necklace",
+    "oxidized pendant",
+    "sterling pendant",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 15,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19436.0
+    ],
+    "Micro Gold Plated": [
+      22817.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

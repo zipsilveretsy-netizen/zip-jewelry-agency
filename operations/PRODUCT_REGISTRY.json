@@ -7059,8 +7059,8 @@
         "Satır 170: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)",
         "Satır 171: height_cm sütunu cm tanımlı ama değer '25mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7081,6 +7081,11 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "Kopya 4644429672 API ile dolduruldu; fiyat/SKU Samet elle"
         }
       ],
       "etsy": {
@@ -7089,7 +7094,14 @@
           "Micro Gold Plated": "22877.48"
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
-        "section": "Symbolic Necklaces"
+        "section": "Symbolic Necklaces",
+        "draft_id": "4644429672",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644429672",
+        "draft_created_at": "2026-12-20T02:04:45+03:00",
+        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
+        "sku_manual": "Mermi Kurukafa Kolye"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7138,8 +7150,8 @@
         "Satır 172: height_cm sütunu cm tanımlı ama değer '23mm' (mm yazılmış)",
         "Satır 173: height_cm sütunu cm tanımlı ama değer '23mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7160,6 +7172,11 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "Kopya 4644436299 API ile dolduruldu; fiyat/SKU Samet elle"
         }
       ],
       "etsy": {
@@ -7168,7 +7185,14 @@
           "Micro Gold Plated": "24232.83"
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
-        "section": "Mythology Necklaces"
+        "section": "Mythology Necklaces",
+        "draft_id": "4644436299",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644436299",
+        "draft_created_at": "2026-12-20T02:05:54+03:00",
+        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
+        "sku_manual": "Poseidon Madalyon Kolye"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7217,8 +7241,8 @@
         "Satır 174: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 175: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7239,6 +7263,11 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "Kopya 4644436217 API ile dolduruldu; fiyat/SKU Samet elle"
         }
       ],
       "etsy": {
@@ -7247,7 +7276,14 @@
           "Micro Gold Plated": "29319.00"
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
-        "section": "Symbolic Necklaces"
+        "section": "Symbolic Necklaces",
+        "draft_id": "4644436217",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644436217",
+        "draft_created_at": "2026-12-20T02:07:02+03:00",
+        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
+        "sku_manual": "Özgür Kuş Kolye"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7296,8 +7332,8 @@
         "Satır 176: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)",
         "Satır 177: height_cm sütunu cm tanımlı ama değer '50mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "READY_FOR_DRAFT",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7318,6 +7354,11 @@
           "by": "ZIP-00",
           "status": "READY_FOR_DRAFT",
           "note": "Kolye: yerel paket TAM; API kolye taslağı/fiyatı yazamıyor (Q-53) → Samet'ten panel kopya ID'si bekleniyor (etsy_draft.py --into <ID>)"
+        },
+        {
+          "at": "2026-12-20",
+          "by": "ZIP-06",
+          "event": "Kopya 4644429394 API ile dolduruldu; fiyat/SKU Samet elle"
         }
       ],
       "etsy": {
@@ -7326,7 +7367,14 @@
           "Micro Gold Plated": "22538.13"
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
-        "section": "Symbolic Necklaces"
+        "section": "Symbolic Necklaces",
+        "draft_id": "4644429394",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644429394",
+        "draft_created_at": "2026-12-20T02:08:06+03:00",
+        "price_manual": "BEKLİYOR — Samet panelden (API 409, 3 varyasyon)",
+        "sku_manual": "Ortaçağ Kılıç Kolye"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
