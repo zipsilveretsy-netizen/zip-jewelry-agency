@@ -62,3 +62,8 @@ Senden bekleyen:
   - Kıpçak: 925 = 19.436,26 TL · Micro Gold = 22.817,86 TL · SKU "Kıpçak Kolye"
 - Boyama: 6 taslak (Spartalı, İskelet Pençesi, Kurukafa Mühür, İskelet Bağı, Kraliyet Külleri, Armory) API'de **active** → Sheet satır **138–149** sarıya boyandı (yalnız arka plan, A–Z). Yeniden indirildi: to_mark boş ✅.
 - Kilit: alındı (a553f9e) → bırakıldı. Publish yok.
+
+## Ek 2026-12-20 — Armory ağırlık sorusu kapandı
+- Drive klasörü (10zKpGW…): yalnız IMG_3813–3818 (4 foto + 1 video, 16.12); tartı/ölçü bilgisi yok.
+- Sheet (2026-12-20 indirme) satır 148–149: **45 gram**. Maliyet tutarlı: Kara Lale 16 g → 73 $, Lonca 25 g → 101 $, Memento Mori 35 g → 131 $, Armory 45 g → 141 $ (18 g olsaydı ~75–80 $ beklenirdi).
+- Canlı ilan 4642297471 zaten "Weight: approx. 45 g" → değişiklik gerekmedi. Site metni (18 gr) muhtemelen hatalı; site firmanın işi.
