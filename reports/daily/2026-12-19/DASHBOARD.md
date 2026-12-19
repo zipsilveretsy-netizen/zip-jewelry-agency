@@ -4,3 +4,6 @@
 
 ## ZIP-TASK-12 gece kapak taraması (02:10–02:30, 19.12)
 15 aktif ilan tarandı → 15 kept (puan 8–9, hepsi D-040 AI tematik kapak), Etsy'ye yazma yok. Kalan kayıtsız 43, pending_upload yok, skipped 2 (Vitruvian, Q-54). Rapor: `ZIP-TASK-12-gece.md`.
+
+## ZIP-TASK-01 üretim (06:13–06:20, 19.12)
+0 taslak — Sheet'te yeni aday yok (son satır 153, tümü sarı; 3. gün). Ön koşullar tamam (API 200, kur 51,417). Boyanacak/taslakta bekleyen ürün yok. Rapor: `ZIP-TASK-01.md`

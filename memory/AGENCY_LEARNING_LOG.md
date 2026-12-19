@@ -47,3 +47,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-18 ZIP-TASK-01: sheet_mark_candidates.py, Samet'in panelde kısa SKU girdiği ürünleri (ör. 'Memento Mori' ↔ 'Memento Mori Kolyesi') kaçırıyor; registry listing_id → API state + Sheet A URL eşleştirmesi güvenilir yedek.
 - 2026-12-19 ZIP-API-ANALYTICS: 6 favorinin tamamı mitoloji/savaşçı temalı; altın ikizler (ör. Gold Dragon Red Stone) gümüş ikiz favori alırken 0 görüntülenmede.
 - 2026-12-19 ZIP-TASK-12: ZIP-TASK-01 sonrası açılan 15 ilanın tamamı kept (D-040 kapakları rakip ortalamasının üstünde); tek ilanda gümüş+altın varyantlı ürünlerde (ör. Life is Beautiful) altın kapak ihlal sayılmaz — renk kuralı yalnız ayrı ikiz ilanlar için.
+- 2026-12-19 ZIP-TASK-01: Sheet 3 gündür yeni ürün içermiyor (son satır 153); üretim hattı firma sahibinin yeni ürün girişine bağlı — darboğaz kaynak tarafında.
