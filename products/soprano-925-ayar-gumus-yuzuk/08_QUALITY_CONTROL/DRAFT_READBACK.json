@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644354421,
+  "read_at": "2026-12-19T23:43:01+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone Ring, Vintage Style",
+  "tags": [
+    "pinky ring",
+    "two stone ring",
+    "toi et moi ring",
+    "pear stone ring",
+    "red stone ring",
+    "vintage mens ring",
+    "italian style ring",
+    "bezel set ring",
+    "mens pinky ring",
+    "statement ring",
+    "dome ring",
+    "mens silver ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19147.69
+    ],
+    "Micro Gold Plated": [
+      22198.78
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
