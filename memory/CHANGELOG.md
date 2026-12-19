@@ -156,3 +156,4 @@
 - 2026-12-19 — Ek üretim: 8 yüzük Etsy Draft (geri okuma 8/8), 4 kolye yerel paket (kopya ID bekliyor), Şövalye Yemini WAITING_SOURCE; Sheet 156–157 (Sezar) boyandı. Rapor: reports/daily/2026-12-19/ZIP-TASK-01-extra.md
 - 2026-12-20 — Etsy Ads salt okuma (Samet): başlangıç 2026-11-22, toplam 172 tık / 44,78 $ / 0 sipariş, bütçe 3 $/gün dolmuyor; Q-59 kapandı; rapor reports/daily/2026-12-20/ETSY_ADS_CHECK.md. Pegasus/Poseidon taslak açıklaması iki renkli olarak güncellendi (Samet teyidi).
 - 2026-12-20 — 4 kolye kopyası API ile dolduruldu (Samet ID'leri): Mermi Kurukafa 4644429672, Poseidon Madalyon 4644436299, Özgür Kuş 4644436217, Ortaçağ Kılıç 4644429394; fiyat/SKU 409 → Samet elle.
+- 2026-12-20 — Şövalye Yemini draft 4644442437; set (buy together) önerileri A-053, %5; rapor reports/daily/2026-12-20/ZIP-TASK-01-extra.md.
