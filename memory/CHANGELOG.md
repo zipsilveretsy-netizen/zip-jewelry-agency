@@ -159,3 +159,4 @@
 - 2026-12-20 — Şövalye Yemini draft 4644442437; set (buy together) önerileri A-053, %5; rapor reports/daily/2026-12-20/ZIP-TASK-01-extra.md.
 - 2026-12-20 — Armory Chain ağırlığı: Drive'da ölçü yok; Sheet 45 g + maliyet tutarlılığı → ilan (45 g) doğru, değişiklik yok. Site 18 gr hatalı olabilir.
 - 2026-12-20 — 6 kolye aktif (Samet fiyat/SKU girdi; API okuması: hepsi Y×2 ile eşleşiyor, kuruş yok; Poseidon Madalyon gold 24.322 ≠ 24.232,83 → Samet'e bildirildi). Sheet boyandı: 154–155, 158–159, 162–163, 168–179 (5 yüzük + 4 kolye); doğrulandı. Not: sheet_mark_candidates SKU ile eşleştiriyor, kısa SKU'lu kolyeleri kaçırdı → elle eşlendi.
+- 2026-12-20 — Samet 'buy together' setlerini kurdu (A-053 UYGULANDI). Etsy kuralı: bir ilan yalnız bir sette; kullanılan 22 ilan BUNDLE_OFFERS.md'de listelendi.

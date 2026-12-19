@@ -28,3 +28,10 @@ Notlar:
 - Aynı ürünün gümüş + altın ikizi aynı sete konmadı (anlamsız).
 - Taslak (Poseidon Madalyon vb.) ilanlar yayınlanınca: Poseidon Ring + Poseidon Coin Necklace iyi bir mitoloji seti olur.
 - Etsy "ilk 3 ilan" sınırı ve "tüm varyasyonlar indirimli" kuralı ekrandan alındı (Samet ekran görüntüsü).
+
+## Durum — 2026-12-20 (Samet)
+- Samet setleri oluşturdu (%5). Hangi setlerin birebir kurulduğu Etsy API'den okunamıyor; 10 setin hepsinin kurulduğu varsayıldı.
+- **Etsy kuralı:** bir ilan yalnız BİR "buy together" setinde olabilir; bir sete eklenen ilan başka sete eklenemez.
+- Sonraki set önerisi bu 22 ilanı DIŞARIDA bırakmalı:
+  4630628997, 4631541242, 4612280896, 4620815387, 4612030863, 4637866390, 4620811152, 4630639250, 4631532927, 4628906603, 4640063098, 4638824864, 4640975647, 4628896387, 4620840873, 4626238148, 4638328062, 4642282584, 4640069541, 4640978178, 4642295564, 4639269328
+- Sonraki tur adayları: Poseidon Ring + Poseidon Coin Necklace (4644436299, yüzük yayınlanınca), Gold Medusa + Athena Coin Necklace, Viking/Valkyrie, Roman, dini yüzük altın ikizleri + yeni kolyeler.
