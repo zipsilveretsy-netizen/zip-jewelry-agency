@@ -1,0 +1,78 @@
+{
+  "listing_id": 4644346264,
+  "read_at": "2026-12-19T23:40:15+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident Mythology Ring for Men",
+  "tags": [
+    "poseidon ring",
+    "sea god ring",
+    "trident ring",
+    "greek god ring",
+    "neptune ring",
+    "mythology ring",
+    "greek mythology",
+    "head ring",
+    "mens statement ring",
+    "chunky silver ring",
+    "mens silver ring",
+    "sailor gift",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 16,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      34743.5
+    ],
+    "Micro Gold Plated": [
+      44914.81
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

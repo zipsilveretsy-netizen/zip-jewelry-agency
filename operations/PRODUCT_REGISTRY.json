@@ -6578,7 +6578,7 @@
       },
       "data_issues": [],
       "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -6594,7 +6594,12 @@
           "925 Sterling Silver": "34743.50",
           "Micro Gold Plated": "44914.81"
         },
-        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
+        "draft_id": "4644346264",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644346264",
+        "draft_created_at": "2026-12-19T23:39:26+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
