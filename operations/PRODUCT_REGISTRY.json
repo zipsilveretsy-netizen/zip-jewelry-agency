@@ -6766,7 +6766,15 @@
           "status": "WAITING_SOURCE",
           "note": "Drive klasörü (1ckNpfMT…) boş — gerçek foto/video yok (2 kez kontrol, 2026-12-19). Site metni ve 2 web görseli indirildi."
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20164.72",
+          "Micro Gold Plated": "24232.83"
+        },
+        "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
     {
       "id": "ZJ-081",

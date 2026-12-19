@@ -1,5 +1,5 @@
 # Web sitesi metni (birebir) — Şövalye Yemini Yüzük
-Kaynak: https://zipjewelrydesign.com/sovalye-yemini-yuzuk · Alındı: 2026-12-19
+Kaynak: https://zipjewelrydesign.com/sovalye-yemini-yuzuk · Alındı: 2026-12-20
 
 ## name (JSON-LD)
 Şövalye Yemini Yüzük
