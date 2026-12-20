@@ -163,3 +163,4 @@
 - 2026-12-20 — Etsy Plus vitrin (Samet isteği): Carousel 4 banner (marka/Faith/Mitoloji/Gotik, bölüm bağlantılı), Mixed grid 5 bölüm özel kapakla, renk teması koyu antik kahve; ChatGPT ile üretildi; eski banner yedeklendi. brand/storefront/STOREFRONT_PLAN.md
 - 2026-12-20 — Mağaza ikonu: logo A (gümüş mühür madalyon 'ZIP / JEWELRY', zemin #5B3A29) yüklendi, Samet seçimi; eski ikon yedeklendi.
 - 2026-12-20 — ZIP-TASK-14: 8 altın ikiz taslak (Moses, Knight's Oath, Ace of Spades Banner, Baroque Scroll, Spartan Skull, Skeleton Claw, Double Skull, Skull Band); kapaklar 7×1/3, Spartan 2/3 KABUL; geri okuma 8/8 TAMAM; kalan 9 API + 14 kolye.
+- 2026-12-20 — Genel gidişat: Stats+Ads salt okuma (3 sayfa), rapor reports/daily/2026-12-20/ETSY_STATS_MANUAL.md; kilit bırakıldı.
