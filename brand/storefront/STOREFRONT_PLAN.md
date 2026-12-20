@@ -22,3 +22,16 @@
 
 ## Kurallar
 Design Lock: ürün geometrisi/gravürü/taşı/metal rengi referansla aynı; eklenmiş yazı/damga yok. Metin iddiası: yalnız doğrulanmış (925 sterling silver, handcrafted, Istanbul). Gerçek altın ifadesi yok.
+
+## UYGULANDI — 2026-12-20 (Samet isteği, D-028 tek seferlik; Claude in Chrome)
+- **Banner → Carousel (en fazla 4 slayt):** 1 ZIP JEWELRY (bağlantısız) · 2 THE FAITH COLLECTION → Religious Rings, buton "Shop Faith Rings" · 3 MYTHOLOGY → Mythology Rings, "Shop Mythology Rings" · 4 GOTHIC & MEMENTO MORI → Gothic Rings, "Shop Gothic Rings". ANCIENT HISTORY banner hazır ama 4 slayt sınırı yüzünden kullanılmadı (final/banner_5_hist.jpg).
+- Eski banner yedeği: backup/ETSY_BANNER_OLD_backup.jpg (içinde mağazada olmayan güneş/grifon yüzükler vardı).
+- **Featured → Mixed grid, 5 bölüm, özel kapak:** Religious Rings · Gothic Rings · Mythology Rings · Historical Rings · Symbolic Necklaces. Önceki 4 öne çıkan ilan (Saint Benedict, Gold Veiled Vestal, Baroque Cross, Gold Saint Michael) kuyruktan çıkarıldı.
+- **Renk teması:** koyu antik kahve (banner'dan türetilen palet).
+- Doğrulama: herkese açık mağaza sayfası açıldı; carousel dönüyor, 5 kutucuk doğru section_id'ye gidiyor.
+- Görseller: ChatGPT web (Zip Silver), referans = ilanların 1. görselleri; yazı harf harf kontrol edildi; ürünler referansla yan yana kontrol edildi (Viking yüzük zoom ile birebir).
+- Kayıt sırasında Etsy JS hatası (onLeaveEditMode) — sayfa yenilenince kaydın tamam olduğu görüldü.
+
+## Öneriler (uygulanmadı)
+- Mağaza ikonu yalnız düz "ZIP JEWELRY" yazısı; profesyonel logo ikonu önerilir (marka kararı Samet'te).
+- Banner'lar ~2 ayda bir mevsime göre yenilenebilir (Sevgililer Günü slaytı Ocak ortası).
