@@ -35,3 +35,10 @@ Design Lock: ürün geometrisi/gravürü/taşı/metal rengi referansla aynı; ek
 ## Öneriler (uygulanmadı)
 - Mağaza ikonu yalnız düz "ZIP JEWELRY" yazısı; profesyonel logo ikonu önerilir (marka kararı Samet'te).
 - Banner'lar ~2 ayda bir mevsime göre yenilenebilir (Sevgililer Günü slaytı Ocak ortası).
+
+## Logo seçenekleri — 2026-12-20 (Samet: "logo hazırla"; HENÜZ YÜKLENMEDİ)
+ChatGPT web, banner_1 tipografi referansı; zemin #5B3A29 (vitrin renk teması ile uyumlu). Dosyalar: brand/storefront/logo/ (karşılaştırma: LOGO_OPTIONS.jpg, 1000 px JPG'ler).
+- A — mühür madalyon "ZIP / JEWELRY" (küçük boyutta en okunur; mühür yüzük kimliğiyle uyumlu) ← öneri
+- B — "ZJ" monogram + "ZIP JEWELRY" (küçükte alt yazı kayboluyor)
+- C — "ZIP" yazı + sekiz köşeli yıldız + "JEWELRY"
+Etsy mağaza ikonu: en az 500×500, kare. Samet seçince Shop Home editor → logo yükleme.
