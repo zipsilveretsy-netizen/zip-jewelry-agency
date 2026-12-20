@@ -26,3 +26,7 @@ private/
 reports/visual/*.jpg
 logs/runs/ETSY_API_LOG.jsonl
 __pycache__/
+
+# Mağaza vitrini medyası (Etsy Plus)
+brand/storefront/**/*.jpg
+brand/storefront/**/*.png
