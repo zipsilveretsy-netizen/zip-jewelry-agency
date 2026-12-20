@@ -49,3 +49,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-19 ZIP-TASK-12: ZIP-TASK-01 sonrası açılan 15 ilanın tamamı kept (D-040 kapakları rakip ortalamasının üstünde); tek ilanda gümüş+altın varyantlı ürünlerde (ör. Life is Beautiful) altın kapak ihlal sayılmaz — renk kuralı yalnız ayrı ikiz ilanlar için.
 - 2026-12-19 ZIP-TASK-01: Sheet 3 gündür yeni ürün içermiyor (son satır 153); üretim hattı firma sahibinin yeni ürün girişine bağlı — darboğaz kaynak tarafında.
 - 2026-12-20 · ZIP-API-ANALYTICS: Etsy tag'leri 20 karakterde kesilince ('necklac', 'pendan') arama eşleşmesi kaybolur — tag üretiminde ≤20 kontrolü kesmek yerine yeniden yazmalı.
+- 2026-12-20 ZIP-TASK-01: Sheet'teki tüm boyanmamış ürünler ek koşularda taslağa alınmış; 06:00 koşusu yeni ürün girişi olmadan iş üretmiyor — darboğaz Samet'in taslakları yayınlaması ve firma sahibinin yeni ürün girişi.

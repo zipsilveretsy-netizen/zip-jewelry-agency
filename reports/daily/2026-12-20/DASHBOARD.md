@@ -3,3 +3,6 @@
 
 ## ZIP-TASK-12 gece (02:25, 20.12)
 15 kapak tarandı → 15 kept (puan 8–9), Etsy yazma yok. Kalan kayıtsız 36, pending_upload yok, skipped 2 (Q-54). Kilit ZIP-00da olduğu için alınmadı (yazma gerekmedi). Not: Gothic Knight 4640775608 20/20 görsel. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 üretim (06:25, 20.12)
+Ön koşullar ✅ (API 200, kur 51,417, kilit boş). Yeni aday yok: boyanmamış 4 ürün (Pegasus, Poseidon, Şövalye Yemini, Soprano) zaten taslakta — yayın Samet'te. Boyanan yok. Draft 0. Rapor: ZIP-TASK-01.md
