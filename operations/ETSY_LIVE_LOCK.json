@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "Etsy Plus vitrin düzenleme (Samet isteği, D-028 tek seferlik)",
+  "since": "2026-12-20T02:00:13+00:00",
+  "expires": "2026-12-20T04:00:13+00:00"
 }
