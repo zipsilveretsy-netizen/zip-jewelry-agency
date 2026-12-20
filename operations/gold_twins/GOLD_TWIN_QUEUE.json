@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-19T14:27:26+03:00",
-  "listings": 131,
+  "scanned_at": "2026-12-20T14:01:46+03:00",
+  "listings": 144,
   "paired": [
     {
       "key": "ace of spades ring",
@@ -616,8 +616,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4644697657
     },
     {
       "key": "baroque scroll ring",
@@ -628,8 +628,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4644698415
     },
     {
       "key": "spartan skull ring",
@@ -640,8 +640,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4644699677
     },
     {
       "key": "skeleton claw skull ring",
@@ -652,8 +652,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4644689998
     },
     {
       "key": "double skull signet ring",
@@ -664,8 +664,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4644691272
     },
     {
       "key": "skull band ring",
@@ -676,8 +676,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4644700819
     },
     {
       "key": "fleur de lis skull ring",
@@ -726,6 +726,162 @@
       "duplicates": [],
       "status": "PENDING",
       "gold_id": null
+    },
+    {
+      "key": "school of athens ring",
+      "silver_id": 4644344320,
+      "silver_state": "active",
+      "title": "School of Athens Ring, 925 Sterling Silver Plato Aristotle Band, Philosophy Ring for Men",
+      "sku": "Atina Okulu Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "pegasus signet ring",
+      "silver_id": 4644344918,
+      "silver_state": "active",
+      "title": "Pegasus Signet Ring, 925 Sterling Silver Roman Legion III Augusta Ring, Winged Horse Ring",
+      "sku": "Pegasus Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "leonidas ring",
+      "silver_id": 4644345728,
+      "silver_state": "active",
+      "title": "Leonidas Ring, 925 Sterling Silver Spartan Warrior Band, Lambda Shield Ring for Men",
+      "sku": "Leonidas Yüzüğü",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "poseidon ring",
+      "silver_id": 4644346264,
+      "silver_state": "active",
+      "title": "Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident Mythology Ring for Men",
+      "sku": "Poseidon Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "song of leaves ring",
+      "silver_id": 4644346858,
+      "silver_state": "active",
+      "title": "Song of Leaves Ring, 925 Sterling Silver Red Stone Leaf Band, Nature Inspired Ring",
+      "sku": "Yaprakların Şarkısı Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "moses gaze ring",
+      "silver_id": 4644350431,
+      "silver_state": "active",
+      "title": "Moses Gaze Ring, 925 Sterling Silver Michelangelo Moses Band, Renaissance Art Ring for Men",
+      "sku": "Musa’nın Bakışı Yüzüğü",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "DRAFT",
+      "gold_id": 4644687490
+    },
+    {
+      "key": "honeycomb bee ring",
+      "silver_id": 4644353939,
+      "silver_state": "active",
+      "title": "Honeycomb Bee Ring, 925 Sterling Silver Openwork Hexagon Band, Bee Lover Ring for Women",
+      "sku": "Bal Peteği Arı Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "two stone pinky ring",
+      "silver_id": 4644354421,
+      "silver_state": "draft",
+      "title": "Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone Ring, Vintage Style",
+      "sku": "Soprano Yüzüğü",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "medieval sword necklace",
+      "silver_id": 4644429394,
+      "silver_state": "active",
+      "title": "Medieval Sword Necklace, 925 Sterling Silver Sword Pendant, Knight Warrior Necklace for Men",
+      "sku": "Ortaçağ Kılıç",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "bullet skull necklace",
+      "silver_id": 4644429672,
+      "silver_state": "active",
+      "title": "Bullet Skull Necklace, 925 Sterling Silver Skull Bullet Pendant, Biker Rock Necklace for Men",
+      "sku": "Mermi Kurukafa",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "free bird necklace",
+      "silver_id": 4644436217,
+      "silver_state": "active",
+      "title": "Free Bird Necklace, 925 Sterling Silver Bird Pendant, Feather Wing Necklace for Women",
+      "sku": "Özgür Kuş",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "poseidon coin necklace",
+      "silver_id": 4644436299,
+      "silver_state": "active",
+      "title": "Poseidon Coin Necklace, 925 Sterling Silver Greek God Medallion Pendant, Trident Mythology Necklace",
+      "sku": "Poseidon Madalyon",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "knight s oath ring",
+      "silver_id": 4644442437,
+      "silver_state": "active",
+      "title": "Knight's Oath Ring, 925 Sterling Silver Cross Pattee Skull Signet Ring, Gothic Biker Ring",
+      "sku": "Şövalye Yemini Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "DRAFT",
+      "gold_id": 4644696869
     }
   ]
 }
