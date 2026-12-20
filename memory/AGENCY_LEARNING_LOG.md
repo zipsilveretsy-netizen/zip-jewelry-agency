@@ -51,3 +51,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-20 · ZIP-API-ANALYTICS: Etsy tag'leri 20 karakterde kesilince ('necklac', 'pendan') arama eşleşmesi kaybolur — tag üretiminde ≤20 kontrolü kesmek yerine yeniden yazmalı.
 - 2026-12-20 ZIP-TASK-01: Sheet'teki tüm boyanmamış ürünler ek koşularda taslağa alınmış; 06:00 koşusu yeni ürün girişi olmadan iş üretmiyor — darboğaz Samet'in taslakları yayınlaması ve firma sahibinin yeni ürün girişi.
 - 2026-12-21 (ZIP-API-ANALYTICS): İlan sayısı +21 artarken görüntülenme +61; son 7 günün 90 ilanı yalnız 38 görüntülenme aldı — yeni ilan keşfi yavaş, dini tema trafiği taşıyor.
+- 2026-12-21 ZIP-TASK-12: 4. gecede de D-040 kapakların hepsi ≥8 — TASK-01'de AI kapak zorunlu olduğundan gece taraması fiilen yalnız doğrulama; aktif ilan artışı (131→152) kuyruğu uzatıyor.
