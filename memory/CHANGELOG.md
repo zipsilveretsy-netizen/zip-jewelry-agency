@@ -161,3 +161,4 @@
 - 2026-12-20 — 6 kolye aktif (Samet fiyat/SKU girdi; API okuması: hepsi Y×2 ile eşleşiyor, kuruş yok; Poseidon Madalyon gold 24.322 ≠ 24.232,83 → Samet'e bildirildi). Sheet boyandı: 154–155, 158–159, 162–163, 168–179 (5 yüzük + 4 kolye); doğrulandı. Not: sheet_mark_candidates SKU ile eşleştiriyor, kısa SKU'lu kolyeleri kaçırdı → elle eşlendi.
 - 2026-12-20 — Samet 'buy together' setlerini kurdu (A-053 UYGULANDI). Etsy kuralı: bir ilan yalnız bir sette; kullanılan 22 ilan BUNDLE_OFFERS.md'de listelendi.
 - 2026-12-20 — Etsy Plus vitrin (Samet isteği): Carousel 4 banner (marka/Faith/Mitoloji/Gotik, bölüm bağlantılı), Mixed grid 5 bölüm özel kapakla, renk teması koyu antik kahve; ChatGPT ile üretildi; eski banner yedeklendi. brand/storefront/STOREFRONT_PLAN.md
+- 2026-12-20 — Mağaza ikonu: logo A (gümüş mühür madalyon 'ZIP / JEWELRY', zemin #5B3A29) yüklendi, Samet seçimi; eski ikon yedeklendi.
