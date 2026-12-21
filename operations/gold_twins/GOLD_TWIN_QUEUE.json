@@ -1,7 +1,16 @@
 {
-  "scanned_at": "2026-12-20T14:01:46+03:00",
-  "listings": 144,
+  "scanned_at": "2026-12-21T14:01:55+03:00",
+  "listings": 152,
   "paired": [
+    {
+      "key": "ace of spades banner ring",
+      "silver": [
+        4640986175
+      ],
+      "gold": [
+        4644697657
+      ]
+    },
     {
       "key": "ace of spades ring",
       "silver": [
@@ -27,6 +36,15 @@
       ],
       "gold": [
         4631532927
+      ]
+    },
+    {
+      "key": "baroque scroll ring",
+      "silver": [
+        4640988879
+      ],
+      "gold": [
+        4644698415
       ]
     },
     {
@@ -81,6 +99,15 @@
       ],
       "gold": [
         4640777562
+      ]
+    },
+    {
+      "key": "double skull signet ring",
+      "silver": [
+        4642284352
+      ],
+      "gold": [
+        4644691272
       ]
     },
     {
@@ -220,6 +247,15 @@
       ]
     },
     {
+      "key": "knight s oath ring",
+      "silver": [
+        4644442437
+      ],
+      "gold": [
+        4644696869
+      ]
+    },
+    {
       "key": "last supper ring",
       "silver": [
         4612278322
@@ -271,6 +307,15 @@
       ],
       "gold": [
         4642485102
+      ]
+    },
+    {
+      "key": "moses gaze ring",
+      "silver": [
+        4644350431
+      ],
+      "gold": [
+        4644687490
       ]
     },
     {
@@ -391,12 +436,39 @@
       ]
     },
     {
+      "key": "skeleton claw skull ring",
+      "silver": [
+        4642283420
+      ],
+      "gold": [
+        4644689998
+      ]
+    },
+    {
       "key": "skull and roses signet ring",
       "silver": [
         4640978178
       ],
       "gold": [
         4644033406
+      ]
+    },
+    {
+      "key": "skull band ring",
+      "silver": [
+        4642285162
+      ],
+      "gold": [
+        4644700819
+      ]
+    },
+    {
+      "key": "spartan skull ring",
+      "silver": [
+        4642282584
+      ],
+      "gold": [
+        4644699677
       ]
     },
     {
@@ -608,78 +680,6 @@
       "gold_id": null
     },
     {
-      "key": "ace of spades banner ring",
-      "silver_id": 4640986175,
-      "silver_state": "active",
-      "title": "Ace of Spades Banner Ring, 925 Sterling Silver Spade Signet, Poker Biker Ring for Men",
-      "sku": "Maça Ası Mühür Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644697657
-    },
-    {
-      "key": "baroque scroll ring",
-      "silver_id": 4640988879,
-      "silver_state": "active",
-      "title": "Baroque Scroll Ring, 925 Sterling Silver Wide Openwork Band, Vintage Filigree Ring for Men",
-      "sku": "Barok Desenli Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644698415
-    },
-    {
-      "key": "spartan skull ring",
-      "silver_id": 4642282584,
-      "silver_state": "active",
-      "title": "Spartan Skull Ring, 925 Sterling Silver Spartan Helmet Shield Band, Greek Warrior Ring for Men",
-      "sku": "Spartalı’nın Mirası Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644699677
-    },
-    {
-      "key": "skeleton claw skull ring",
-      "silver_id": 4642283420,
-      "silver_state": "active",
-      "title": "Skeleton Claw Skull Ring, 925 Sterling Silver Skull Signet, Gothic Bone Hand Ring for Men",
-      "sku": "İskelet Pençesi Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644689998
-    },
-    {
-      "key": "double skull signet ring",
-      "silver_id": 4642284352,
-      "silver_state": "active",
-      "title": "Double Skull Signet Ring, 925 Sterling Silver Rectangular Skull Bar Ring, Gothic Ring for Men",
-      "sku": "Kurukafa Mühür Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644691272
-    },
-    {
-      "key": "skull band ring",
-      "silver_id": 4642285162,
-      "silver_state": "active",
-      "title": "Skull Band Ring, 925 Sterling Silver Gothic Skull Eternity Band, Wraparound Skull Ring for Men",
-      "sku": "İskelet Bağı Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644700819
-    },
-    {
       "key": "fleur de lis skull ring",
       "silver_id": 4642285958,
       "silver_state": "active",
@@ -688,8 +688,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4645383885
     },
     {
       "key": "memento mori necklace",
@@ -712,8 +712,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4645376480
     },
     {
       "key": "kipchak warrior necklace",
@@ -736,8 +736,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4645385387
     },
     {
       "key": "pegasus signet ring",
@@ -748,8 +748,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4645378122
     },
     {
       "key": "leonidas ring",
@@ -788,18 +788,6 @@
       "gold_id": null
     },
     {
-      "key": "moses gaze ring",
-      "silver_id": 4644350431,
-      "silver_state": "active",
-      "title": "Moses Gaze Ring, 925 Sterling Silver Michelangelo Moses Band, Renaissance Art Ring for Men",
-      "sku": "Musa’nın Bakışı Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644687490
-    },
-    {
       "key": "honeycomb bee ring",
       "silver_id": 4644353939,
       "silver_state": "active",
@@ -814,7 +802,7 @@
     {
       "key": "two stone pinky ring",
       "silver_id": 4644354421,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone Ring, Vintage Style",
       "sku": "Soprano Yüzüğü",
       "variations": 2,
@@ -870,18 +858,6 @@
       "duplicates": [],
       "status": "PENDING",
       "gold_id": null
-    },
-    {
-      "key": "knight s oath ring",
-      "silver_id": 4644442437,
-      "silver_state": "active",
-      "title": "Knight's Oath Ring, 925 Sterling Silver Cross Pattee Skull Signet Ring, Gothic Biker Ring",
-      "sku": "Şövalye Yemini Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4644696869
     }
   ]
 }
