@@ -53,3 +53,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-21 (ZIP-API-ANALYTICS): İlan sayısı +21 artarken görüntülenme +61; son 7 günün 90 ilanı yalnız 38 görüntülenme aldı — yeni ilan keşfi yavaş, dini tema trafiği taşıyor.
 - 2026-12-21 ZIP-TASK-12: 4. gecede de D-040 kapakların hepsi ≥8 — TASK-01'de AI kapak zorunlu olduğundan gece taraması fiilen yalnız doğrulama; aktif ilan artışı (131→152) kuyruğu uzatıyor.
 - 2026-12-21 ZIP-TASK-01: Samet 4 taslağı yayınladı → Sheet tamamen sarı; üretim hattı firma sahibinin yeni Sheet girişine bağlı (3. gün üst üste aday yok).
+- 2026-12-21 (ZIP-TASK-13): ilan sayısı 64→152 olurken günlük görüntülenme ~50'de sabit; 88 yeni ilan 33 görüntülenme. Ölçek tek başına trafik getirmiyor; keşif (Pinterest, SEO, vitrin) önce.
