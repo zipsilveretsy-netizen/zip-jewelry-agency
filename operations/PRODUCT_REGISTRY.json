@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T06:48:00+03:00",
+  "updated": "2026-12-21T06:25:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -6489,7 +6489,7 @@
         160,
         161
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Pegasus Yüzük-925",
         "Mikro Altın Kaplama": "Pegasus Yüzük-gold"
@@ -6515,8 +6515,8 @@
         "folder_id": "1qKdgPvP4njFFj4yRdDHrWyjNHRpm6Pmx"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -6537,6 +6537,18 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644344918 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API: state=active (Samet elle yayinladi)"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020 sari A-Z satir [160, 161]; yeniden indirip dogrulandi"
         }
       ],
       "etsy": {
@@ -6546,14 +6558,17 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644344918",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644344918",
         "draft_created_at": "2026-12-19T23:37:05+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 15,
-        "video": true
+        "video": true,
+        "listing_id": "4644344918",
+        "listing_url": "https://www.etsy.com/listing/4644344918",
+        "published_verified_at": "2026-12-21T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6663,7 +6678,7 @@
         164,
         165
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Poseidon Yüzük-925",
         "Mikro Altın Kaplama": "Poseidon Yüzük-gold"
@@ -6689,8 +6704,8 @@
         "folder_id": "1fP8Ea_VxmZVwCrBacHEWfRaZxCmJ4BaO"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -6711,6 +6726,18 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644346264 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API: state=active (Samet elle yayinladi)"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020 sari A-Z satir [164, 165]; yeniden indirip dogrulandi"
         }
       ],
       "etsy": {
@@ -6720,14 +6747,17 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644346264",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644346264",
         "draft_created_at": "2026-12-19T23:39:26+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 16,
-        "video": true
+        "video": true,
+        "listing_id": "4644346264",
+        "listing_url": "https://www.etsy.com/listing/4644346264",
+        "published_verified_at": "2026-12-21T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -6747,7 +6777,7 @@
         166,
         167
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Şövalye Yemini Yüzük-925",
         "Mikro Altın Kaplama": "Şövalye Yemini Yüzük-gold"
@@ -6773,8 +6803,8 @@
         "folder_id": "1ckNpfMTpYZtLLXq7QrZS7E0hG7g1Ozee"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -6794,6 +6824,18 @@
           "at": "2026-12-20",
           "by": "ZIP-06",
           "event": "Drive kaynağı geldi (Samet); draft 4644442437, geri okuma TAMAM"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API: state=active (Samet elle yayinladi)"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020 sari A-Z satir [166, 167]; yeniden indirip dogrulandi"
         }
       ],
       "etsy": {
@@ -6803,10 +6845,14 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644442437",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644442437",
-        "draft_created_at": "2026-12-20T02:14:34+03:00"
+        "draft_created_at": "2026-12-20T02:14:34+03:00",
+        "listing_id": "4644442437",
+        "listing_url": "https://www.etsy.com/listing/4644442437",
+        "published_verified_at": "2026-12-21T06:25:00+03:00",
+        "related_active_listing": "4644696869 (Gold Plated Knight's Oath Ring; ayni SKU, Samet yayini)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     },
@@ -7000,7 +7046,7 @@
         180,
         181
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Soprano Yüzüğü-925",
         "Mikro Altın Kaplama": "Soprano Yüzüğü-gold"
@@ -7026,8 +7072,8 @@
         "folder_id": "1dvlnsTIPonPzdA9t7kaelmERxxN6BD4A"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7048,6 +7094,18 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4644354421 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "PUBLISHED_VERIFIED",
+          "note": "API: state=active (Samet elle yayinladi)"
+        },
+        {
+          "at": "2026-12-21T06:25:00+03:00",
+          "by": "ZIP-06",
+          "status": "SHEET_MARKED",
+          "note": "D-020 sari A-Z satir [180, 181]; yeniden indirip dogrulandi"
         }
       ],
       "etsy": {
@@ -7057,14 +7115,17 @@
         },
         "fx": "51.417 USD/TRY (ECB reference (frankfurter.dev), 2026-12-18; alındı 2026-12-19T23:04:18+03:00)",
         "draft_id": "4644354421",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4644354421",
         "draft_created_at": "2026-12-19T23:42:15+03:00",
         "section": "Statement Rings",
         "readback_all_ok": true,
         "images": 13,
-        "video": true
+        "video": true,
+        "listing_id": "4644354421",
+        "listing_url": "https://www.etsy.com/listing/4644354421",
+        "published_verified_at": "2026-12-21T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {

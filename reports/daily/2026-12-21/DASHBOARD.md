@@ -4,3 +4,6 @@
 
 ## ZIP-TASK-12 gece (02:40, 21.12)
 15 kapak tarandı → 15 kept (puan 8–9), Etsy yazma yok. Kalan kayıtsız 42, pending_upload yok, skipped 2 (Q-54). Kilit alındı/bırakıldı. Not: Tree of Life altın 4641653979 20/20 görsel. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 üretim (06:13)
+Yeni draft 0 (Sheet'te boyanmamış ürün yok). Samet'in yayınladığı 4 ürün API ile Active doğrulandı ve sarıya boyandı: Pegasus, Poseidon, Şövalye Yemini, Soprano. Rapor: ZIP-TASK-01.md

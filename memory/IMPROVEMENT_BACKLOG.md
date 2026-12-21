@@ -27,3 +27,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - IB-019 · ZIP-06 (2026-12-18): sheet_mark_candidates.py'ye önek/kapsama eşleştirmesi (SKU Sheet adının başı ise) ve registry draft_id → API state kontrolü ekle; IB/2026-12-16 önerisiyle birleştir.
 - 2026-12-19 (ZIP-TASK-01): sheet_scan.py argümansız/--help çağrısında IndexError; argparse ile kullanım mesajı eklenebilir (kozmetik).
 - 2026-12-20 · ZIP-04 tag üreticisi/QC: 20 karakteri aşan tag'i kesmek yerine reddet ve kısa eşanlamlı öner (7 canlı ilanda kesik tag bulundu).
+- 2026-12-21 (ZIP-TASK-01): `etsy_api.py get` çıktısı ~4000 karakterde kesiliyor ve Git Bash'te MSYS_NO_PATHCONV olmadan 404 veriyor → `--json`/tam çıktı seçeneği ve yol uyarısı eklensin.
