@@ -57,3 +57,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-22 ZIP-API-ANALYTICS: Altın ikizler günün trafiğinin %45'ini aldı (+37/82, dün +15/61); ikiz yayınlamak trafiği artırıyor ama favori dönüşümü hâlâ zayıf (net +1). Valkyrie ikizinde favori geri alma ilk kez görüldü.
 - 2026-12-22 ZIP-TASK-12 gece: 15/15 D-040 AI kapak rakip üstü (8–9); ince zincir bilekliklerde ürün alanı düşük kalıyor ama rakipler daha zayıf.
 - 2026-12-22 (ZIP-TASK-01): 3. gün üst üste Sheet boş; üretim hattı firma sahibinin yeni ürün girişine bağlı (1000+ hedefi için darboğaz kaynak girişi).
+- 2026-12-23 ZIP-API-ANALYTICS: trafik +81/gün sürerken favori 3 gündür net ≤+1; görüntülenme artışı tek başına dönüşüm göstergesi değil — mitoloji ilanları (%3,86) dini temadan (Saint Michael 174/0) daha iyi dönüşüyor.
