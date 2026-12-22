@@ -167,3 +167,4 @@
 - 2026-12-21 — ZIP-TASK-14: 4 altın ikiz taslak (Fleur de Lis Skull, Armory Chain, School of Athens, Pegasus); kapaklar 4×1/3 KABUL; geri okuma 4/4 TAMAM; Chrome chatgpt.com indirme engeli 4. görselden sonra → Leonidas/Poseidon/Song of Leaves/Honeycomb PENDING (metin+set hazır); kalan 5 API + 14 kolye.
 - 2026-12-22 — Reklam/Pinterest/gidişat analizi (salt okuma): bütçe 5 $/gün tespit; ZIP-TASK-11 15–21.12 her gece izin beklemede kesilmiş, 126 aktif ilan pinsiz. Rapor reports/daily/2026-12-22/ETSY_ADS_PINTEREST_ANALYSIS.md; kilit bırakıldı.
 - 2026-12-22 — Poseidon Madalyon Micro Gold 24.322 TL: Samet "kalsın". Sepet/arama incelemesi: teknik arıza bulunmadı (CART_SEARCH_CHECK.md). Pinterest elle çalıştırıldı (30 pin).
+- 2026-12-22 — D-049..D-052: ilk 2 siparişe memnuniyet+yorum isteği (zip-review-request 19:00, metin onayı bekliyor), iade/değişim yok (kalıcı), Pinterest kritik + başlangıç bildirimi, ZIP-TASK-15 günlük SEO (10 ilan, API, seo_refresh.py, 11:00).

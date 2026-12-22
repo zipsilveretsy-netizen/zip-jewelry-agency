@@ -329,3 +329,15 @@ Samet ("hepsine onay veriyorum", 2026-12-19), Etsy Stats/Ads okumasına dayalı 
   5. **Sevgililer Günü:** 2027-01-15'e kadar erkek hediyesi yönlü SEO önerileri (yedek + onay kuyruğu; canlı değişiklik Samet onayıyla).
   6. Günlük ürün girişi aynen sürer.
 - Uygulama durumu: UYGULANDI (görev dosyaları + onay kuyruğu A-044…A-047).
+
+## D-049 — 2026-12-22 — İlk 2 siparişe yorum isteği
+Samet: "2 sipariş var bu hafta teslim olur ve onları yoruma çektik mi tamamdır". O-4280971576 ve O-4278877064 teslim edildikten ≥24 saat sonra, Samet'in onayladığı İngilizce metinle (private/customer/CUSTOMER_MESSAGE_DRAFTS.md "REVIEW_REQUEST_V1") tek bir nazik yorum isteği gönderilir. Teşvik/indirim/hediye karşılığı yorum yok (Etsy politikası). Görev: zip-review-request (Claude in Chrome, kilit + hız kuralları). Metin onaylanmadan gönderim yok (A-044).
+
+## D-050 — 2026-12-22 — İade/değişim kabul edilmez (kalıcı)
+Samet: "her ürün özel ve kişiye özel üretilir, böyle olursa maliyetlerden dükkanı kapatırız". Mağaza iade/değişim politikası "kabul edilmez" olarak kalır; ajans bunu dönüşüm önerisi olarak tekrar getirmez. Güven açığı yorum, ölçü rehberi ve net üretim bilgisiyle kapatılır.
+
+## D-051 — 2026-12-22 — Pinterest günlük yayın kritik
+Samet: "Pinterest'teki yayınlama her gün yapılmalı ve dikkat edilmeli; izin verilir, izin isteği gönderebilirsin". ZIP-TASK-11 her gece koşar; koşu başında Samet'e bildirim gönderir (izin istemi gelirse onaylasın). Koşu kesilirse ertesi gün ilk iş elle tamamlanır; 15–21.12 boşluğu tekrarlanmaz.
+
+## D-052 — 2026-12-22 — Günlük SEO yenileme, günde 10 ilan (ZIP-TASK-15)
+Samet: "tüm zamanları düşünmek gerekiyor, zararı olmayacaksa yapılabilir; görev olarak ekleyip her gün 10 adet ürün güncellenmeli, bot olarak algılanmamalı". Kapsam: aktif ilanlarda yalnız başlık ve 13 etiket; yıl boyu geçerli ("gift for him", "mens ring", "anniversary gift" vb.) + sezonluk anahtar kelime ürün uyuyorsa. Yalnız resmi API (`automation/scripts/seo_refresh.py`), günde en çok 10 ilan, ilanlar arası 60–120 sn, her değişiklik öncesi yedek + geri okuma + rollback. Zarar vermemek için: ≥14 gün yaşlı, satış almamış, en çok görüntülenen 15 dışındaki ilanlar, en az görüntülenenden başlayarak; ilan 30 gün içinde ikinci kez değiştirilmez. Açıklama/fiyat/varyant/görsel değişmez. _COMMON yasağına bu görev için istisna.
