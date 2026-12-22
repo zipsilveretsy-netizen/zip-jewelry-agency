@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-21T14:01:55+03:00",
-  "listings": 152,
+  "scanned_at": "2026-12-22T14:01:59+03:00",
+  "listings": 156,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -27,6 +27,15 @@
       ],
       "gold": [
         4642484156
+      ]
+    },
+    {
+      "key": "armory chain bracelet",
+      "silver": [
+        4642297471
+      ],
+      "gold": [
+        4645376480
       ]
     },
     {
@@ -184,6 +193,15 @@
       ]
     },
     {
+      "key": "fleur de lis skull ring",
+      "silver": [
+        4642285958
+      ],
+      "gold": [
+        4645383885
+      ]
+    },
+    {
       "key": "flora goddess ring",
       "silver": [
         4632179785
@@ -328,6 +346,15 @@
       ]
     },
     {
+      "key": "pegasus signet ring",
+      "silver": [
+        4644344918
+      ],
+      "gold": [
+        4645378122
+      ]
+    },
+    {
       "key": "ragnarok viking ring",
       "silver": [
         4620146869
@@ -424,6 +451,15 @@
       ],
       "gold": [
         4630628997
+      ]
+    },
+    {
+      "key": "school of athens ring",
+      "silver": [
+        4644344320
+      ],
+      "gold": [
+        4645385387
       ]
     },
     {
@@ -680,18 +716,6 @@
       "gold_id": null
     },
     {
-      "key": "fleur de lis skull ring",
-      "silver_id": 4642285958,
-      "silver_state": "active",
-      "title": "Fleur de Lis Skull Ring, 925 Sterling Silver Gothic Skull Band, Royal Lily Mens Ring",
-      "sku": "Kraliyet Külleri Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4645383885
-    },
-    {
       "key": "memento mori necklace",
       "silver_id": 4642295564,
       "silver_state": "active",
@@ -704,18 +728,6 @@
       "gold_id": null
     },
     {
-      "key": "armory chain bracelet",
-      "silver_id": 4642297471,
-      "silver_state": "active",
-      "title": "Armory Chain Bracelet, 925 Sterling Silver Lightning Link Bracelet, Heavy Edgy Chain for Men",
-      "sku": "Armory Chain Bileklik",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4645376480
-    },
-    {
       "key": "kipchak warrior necklace",
       "silver_id": 4642306159,
       "silver_state": "active",
@@ -726,30 +738,6 @@
       "duplicates": [],
       "status": "PENDING",
       "gold_id": null
-    },
-    {
-      "key": "school of athens ring",
-      "silver_id": 4644344320,
-      "silver_state": "active",
-      "title": "School of Athens Ring, 925 Sterling Silver Plato Aristotle Band, Philosophy Ring for Men",
-      "sku": "Atina Okulu Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4645385387
-    },
-    {
-      "key": "pegasus signet ring",
-      "silver_id": 4644344918,
-      "silver_state": "active",
-      "title": "Pegasus Signet Ring, 925 Sterling Silver Roman Legion III Augusta Ring, Winged Horse Ring",
-      "sku": "Pegasus Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4645378122
     },
     {
       "key": "leonidas ring",

@@ -172,3 +172,4 @@
 - 2026-12-22 — Sepet testi (Samet): checkout çalışıyor, arıza yok. KIRMIZI: otomatik teklifler %50 (A-055).
 - 2026-12-22 — A-055 düzeltme: Etsy kupon + indirim üst üste binmiyor (kupon liste fiyatından); %50 kod satışı ≈ Y yapar, KIRMIZI kaldırıldı.
 - 2026-12-22 — A-055 kapandı: Samet otomatik teklifleri %50'de bıraktı.
+- 2026-12-22 — ZIP-TASK-14: 0 altın taslak; ChatGPT'ye referans yükleme izni yok (zip-media okunamıyor), 5 API ürünü PENDING (metin+görsel hazır). 3 kolyeye gold.json hazırlandı.

@@ -1,0 +1,1300 @@
+{
+  "silver_id": 4640069413,
+  "fetched_at": "2026-12-22T14:06:05+03:00",
+  "listing": {
+    "title": "Armored Skull Necklace, 925 Sterling Silver Gothic Skull Pendant, Lattice Armor Pendant for Men",
+    "description": "The Armored Skull Necklace is an elongated, pointed pendant covered in a diamond lattice with a small skull in every cell, hung from a U-shaped bail set with a row of small red stones, in oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nDarkness and mystery in physical form, this necklace is an expression of style and strength. Every skull motif is carefully worked, and the lattice reminiscent of armor gives the piece its powerful look. Made for everyday wear and special outfits alike — an ideal choice for anyone looking for a bold, distinctive style and an elegant touch for a dark aesthetic.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 12 mm\n• Height: 39 mm\n• Weight: approx. 9 g\n• Stones: small red stones on the bail (stone type not specified — message us for details)\n• Design details: elongated pointed armor-shaped pendant with a diamond lattice and a small skull in each cell; U-shaped bail with a row of small red stones\n• Surface: oxidized antique finish\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that brings out the skulls and lattice.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nCHAIN LENGTH & STYLE\nAvailable chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) · 55 cm (21.7 in) · 60 cm (23.6 in). Pendant position varies with neck size and body shape.\nChoose your chain: DOC Cable Chain (classic rounded links) or Wheat Chain (a refined woven, foxtail-style chain).\n\nRETURNS & CANCELLATIONS\n\nEach Zip Jewelry piece is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns due to a change of mind or an incorrectly selected chain length, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we provide a chain configuration different from the one ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nPlease confirm your preferred finish, chain style, and length before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "skull necklace",
+      "armored skull",
+      "skull pendant",
+      "gothic necklace",
+      "gothic pendant",
+      "mens skull necklace",
+      "mens necklace",
+      "biker necklace",
+      "dark jewelry",
+      "sterling pendant",
+      "oxidized pendant",
+      "statement pendant",
+      "gift for him"
+    ],
+    "taxonomy_id": 1229,
+    "shop_section_id": 61559495,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Kuru Kafa Zırhlı Kolye"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 36480017127,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033949,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341530,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033947,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017125,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033945,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017123,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705136,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341528,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705134,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341526,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705132,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341524,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033943,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017121,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705130,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017119,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705128,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017117,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705126,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341522,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705124,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017115,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033941,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017113,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033939,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017111,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705122,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341520,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705120,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341518,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033937,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341516,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033935,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36857341514,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36787705118,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017109,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033933,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1974500,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36480017107,
+        "sku": "Kuru Kafa Zırhlı Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36634033931,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2379600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      516
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108
+      ],
+      "values": [
+        "Gold plated"
+      ]
+    },
+    {
+      "property_id": 47626759834,
+      "property_name": "Height",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        108395014959
+      ],
+      "values": [
+        "39"
+      ]
+    },
+    {
+      "property_id": 47626759898,
+      "property_name": "Width",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        52912876906
+      ],
+      "values": [
+        "12"
+      ]
+    },
+    {
+      "property_id": 105721677568,
+      "property_name": "Gem color",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        9
+      ],
+      "values": [
+        "Red"
+      ]
+    },
+    {
+      "property_id": 570246213532,
+      "property_name": "Cut type",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        354
+      ],
+      "values": [
+        "Pear"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\img_11.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4640069413\\video_0.mp4"
+  ]
+}
