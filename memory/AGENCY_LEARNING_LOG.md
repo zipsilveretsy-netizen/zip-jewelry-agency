@@ -56,3 +56,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-21 (ZIP-TASK-13): ilan sayısı 64→152 olurken günlük görüntülenme ~50'de sabit; 88 yeni ilan 33 görüntülenme. Ölçek tek başına trafik getirmiyor; keşif (Pinterest, SEO, vitrin) önce.
 - 2026-12-22 ZIP-API-ANALYTICS: Altın ikizler günün trafiğinin %45'ini aldı (+37/82, dün +15/61); ikiz yayınlamak trafiği artırıyor ama favori dönüşümü hâlâ zayıf (net +1). Valkyrie ikizinde favori geri alma ilk kez görüldü.
 - 2026-12-22 ZIP-TASK-12 gece: 15/15 D-040 AI kapak rakip üstü (8–9); ince zincir bilekliklerde ürün alanı düşük kalıyor ama rakipler daha zayıf.
+- 2026-12-22 (ZIP-TASK-01): 3. gün üst üste Sheet boş; üretim hattı firma sahibinin yeni ürün girişine bağlı (1000+ hedefi için darboğaz kaynak girişi).

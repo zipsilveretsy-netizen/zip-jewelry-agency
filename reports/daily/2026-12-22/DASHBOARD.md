@@ -3,3 +3,6 @@
 
 ## ZIP-TASK-12 gece (02:19, 22.12)
 15 kapak tarandı → 15 kept (puan 8–9), Etsy yazma yok. Kalan kayıtsız 31, pending_upload yok, skipped 2 (Q-54). Kilit alındı/bırakıldı. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 üretim (06:13)
+Yeni draft 0 — Sheet'te boyanmamış ürün yok (son satır 181), boyama adayı 0, taslakta bekleyen 0. API 200, kur 51.438. Rapor: ZIP-TASK-01.md
