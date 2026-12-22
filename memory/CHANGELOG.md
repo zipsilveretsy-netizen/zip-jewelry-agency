@@ -165,3 +165,4 @@
 - 2026-12-20 — ZIP-TASK-14: 8 altın ikiz taslak (Moses, Knight's Oath, Ace of Spades Banner, Baroque Scroll, Spartan Skull, Skeleton Claw, Double Skull, Skull Band); kapaklar 7×1/3, Spartan 2/3 KABUL; geri okuma 8/8 TAMAM; kalan 9 API + 14 kolye.
 - 2026-12-20 — Genel gidişat: Stats+Ads salt okuma (3 sayfa), rapor reports/daily/2026-12-20/ETSY_STATS_MANUAL.md; kilit bırakıldı.
 - 2026-12-21 — ZIP-TASK-14: 4 altın ikiz taslak (Fleur de Lis Skull, Armory Chain, School of Athens, Pegasus); kapaklar 4×1/3 KABUL; geri okuma 4/4 TAMAM; Chrome chatgpt.com indirme engeli 4. görselden sonra → Leonidas/Poseidon/Song of Leaves/Honeycomb PENDING (metin+set hazır); kalan 5 API + 14 kolye.
+- 2026-12-22 — Reklam/Pinterest/gidişat analizi (salt okuma): bütçe 5 $/gün tespit; ZIP-TASK-11 15–21.12 her gece izin beklemede kesilmiş, 126 aktif ilan pinsiz. Rapor reports/daily/2026-12-22/ETSY_ADS_PINTEREST_ANALYSIS.md; kilit bırakıldı.
