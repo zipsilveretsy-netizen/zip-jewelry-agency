@@ -170,3 +170,4 @@
 - 2026-12-22 — D-049..D-052: ilk 2 siparişe memnuniyet+yorum isteği (zip-review-request 19:00, metin onayı bekliyor), iade/değişim yok (kalıcı), Pinterest kritik + başlangıç bildirimi, ZIP-TASK-15 günlük SEO (10 ilan, API, seo_refresh.py, 11:00).
 - 2026-12-22 — REVIEW_REQUEST_V1 metni Samet tarafından onaylandı (A-044); gönderim zip-review-request ile teslimden ≥24 saat sonra.
 - 2026-12-22 — Sepet testi (Samet): checkout çalışıyor, arıza yok. KIRMIZI: otomatik teklifler %50 (A-055).
+- 2026-12-22 — A-055 düzeltme: Etsy kupon + indirim üst üste binmiyor (kupon liste fiyatından); %50 kod satışı ≈ Y yapar, KIRMIZI kaldırıldı.

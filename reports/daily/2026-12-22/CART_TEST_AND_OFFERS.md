@@ -1,4 +1,4 @@
-KIRMIZI: Otomatik teklifler %50 — %46 mağaza indirimiyle üst üste binerse satış fiyatı Sheet Y'nin ~%54'üne düşer.
+DÜZELTME (2026-12-22, Samet + kaynak kontrolü): Etsy mağaza kuponu ile mağaza indirimi aynı üründe üst üste binmez; kupon üstü çizili (liste) fiyattan hesaplanır, alıcıya hangisi daha avantajlıysa o uygulanır. %50 kod → 486,91 $ × 0,5 ≈ 243 $ ≈ Y×1,0. KIRMIZI kaldırıldı; risk düşük (satış tam Y tabanında, marj payı yok).
 
 # Sepet testi + indirim kontrolü — 2026-12-22
 ## Sepet testi (Samet, başka hesap, ekran görüntüsü)
@@ -24,3 +24,7 @@ KIRMIZI: Otomatik teklifler %50 — %46 mağaza indirimiyle üst üste binerse s
 
 ## Öneri (karar Samet, canlı ayar)
 Otomatik teklifleri %10'a indir (ABAN/FAV/SHOP; THANK %10–15) veya %46 kalıcı indirim sürdükçe kapat. %10 ile: 258 $ × 0,9 ≈ 232 $ ≈ Y×0,95 — yine Y'nin biraz altında; tam koruma için %5 veya kapalı.
+
+## Düzeltme — üst üste binme yok
+Kaynaklar (resmî değil, forum/topluluk): Etsy bir siparişte mağaza kuponu ve mağaza indirimini birlikte uygulamaz; daha iyi olan geçerli olur, kupon liste fiyatından hesaplanır. Etsy'nin kendi yardım sayfaları bunu açıkça yazmıyor.
+Sonuç: %50 kod kullanılırsa satış ≈ Y (indirimli fiyattan ~15 $ düşük). Zarar yok ama tabanın üstünde pay da yok; %46'ya göre alıcıya yalnız ~4 puan ek avantaj → teşvik etkisi zayıf.
