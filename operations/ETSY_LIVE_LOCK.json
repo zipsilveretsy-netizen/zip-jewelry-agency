@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "Sepet testi sonrası indirim kontrolü (salt okuma)",
-  "since": "2026-12-22T00:37:08+00:00",
-  "expires": "2026-12-22T02:37:08+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
