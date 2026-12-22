@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "Sepet terk incelemesi + arama görünürlüğü salt okuma (Samet isteği)",
-  "since": "2026-12-22T00:23:52+00:00",
-  "expires": "2026-12-22T02:23:52+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
