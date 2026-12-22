@@ -2,3 +2,5 @@
 {"task":"ZIP-TASK-11","run_id":"2026-12-12-2300","start":"2026-12-12T23:15:00+03:00","end":"2026-12-12T23:19:11+03:00","status":"DONE","uploaded":30,"verified_added":0}
 {"task":"ZIP-TASK-11","run_id":"2026-12-14-1528","start":"2026-12-14T15:28:00+03:00","status":"RUNNING","note":"zamanli kosu, kullanici kesintisi sonrasi devam onayi"}
 {"task":"ZIP-TASK-11","run_id":"2026-12-14-1528","start":"2026-12-14T15:28:00+03:00","end":"2026-12-14T15:40:20+03:00","status":"DONE","uploaded":30,"verified_added":30}
+{"task":"ZIP-TASK-11","run_id":"2026-12-22-manual","start":"2026-12-22T03:22:19+03:00","status":"RUNNING","note":"Samet isteği, elle başlatıldı (15–21.12 koşuları izin beklemede kesildi)"}
+{"task":"ZIP-TASK-11","run_id":"2026-12-22-manual","end":"2026-12-22T03:23:15+03:00","status":"DONE","uploaded":30,"verified_added":30}
