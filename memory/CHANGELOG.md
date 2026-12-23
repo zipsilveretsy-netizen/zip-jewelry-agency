@@ -176,3 +176,4 @@
 - 2026-12-23 — Antik Desen Bileklik (4646736118) aktif doğrulandı, Sheet 186–187 sarı (D-020); kare detay Samet: "görseldeki gibi", metin değişmedi. Benedictus/Mızrak/Yılan Derisi hâlâ taslak.
 - 2026-12-23 — Benedictus, Mızrak, Yılan Derisi aktif doğrulandı; Sheet 182–185, 208–209 sarı, yeniden indirilerek doğrulandı.
 - 2026-12-23 — ZIP-TASK-14: 3 altın taslak (Benedictus 4646951511, Leonidas 4646953095, Poseidon 4646954533; geri okuma TAMAM). Referans yükleme products/ klasöründen çalıştı; 5 kapak üretildi ama Chrome indirme engeli nedeniyle indirilemedi (cover_pending.json), PENDING.
+- 2026-12-23 19:00 — ZIP-TASK-01 ek p6: Sheet 188–207'deki 10 ürün Etsy Draft (4647045966…4647053508), geri okuma 10/10 TAMAM; kilit bırakıldı. İki sipariş için kargo bilgilendirme mesajı taslağı (private) hazırlandı, onay bekliyor.

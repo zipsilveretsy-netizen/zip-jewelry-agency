@@ -1,0 +1,78 @@
+{
+  "listing_id": 4647059583,
+  "read_at": "2026-12-23T17:29:31+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Majestic Signet Ring, 925 Sterling Silver Engraved Scroll Shoulder Signet Ring for Men",
+  "tags": [
+    "signet ring",
+    "mens signet ring",
+    "engravable signet",
+    "blank signet ring",
+    "scroll ring",
+    "engraved ring",
+    "silver signet ring",
+    "vintage signet ring",
+    "classic mens ring",
+    "pinky signet ring",
+    "statement ring",
+    "oxidized ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21200.29
+    ],
+    "Micro Gold Plated": [
+      26289.88
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
