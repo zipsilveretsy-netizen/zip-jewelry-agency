@@ -1,0 +1,78 @@
+{
+  "listing_id": 4647056251,
+  "read_at": "2026-12-23T17:24:00+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Stratium Ring, 925 Sterling Silver Oxidized Floral Branch and Mountain Band Ring",
+  "tags": [
+    "floral band ring",
+    "flower ring",
+    "mountain ring",
+    "nature ring",
+    "botanical ring",
+    "engraved band ring",
+    "oxidized ring",
+    "silver band ring",
+    "unisex ring",
+    "womens silver ring",
+    "mens silver ring",
+    "minimalist ring",
+    "gift for her"
+  ],
+  "shop_section_id": 61542697,
+  "images": 11,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20182.37
+    ],
+    "Micro Gold Plated": [
+      24254.04
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

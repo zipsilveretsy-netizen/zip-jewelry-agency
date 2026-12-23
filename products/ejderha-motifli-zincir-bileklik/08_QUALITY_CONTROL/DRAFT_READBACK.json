@@ -1,0 +1,58 @@
+{
+  "listing_id": 4647045966,
+  "read_at": "2026-12-23T17:20:32+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Dragon Chain Bracelet, 925 Sterling Silver Oxidized Dragon Head Rolo Link Bracelet for Men",
+  "tags": [
+    "dragon bracelet",
+    "dragon chain",
+    "mens bracelet",
+    "rolo chain bracelet",
+    "silver link bracelet",
+    "sterling bracelet",
+    "oxidized bracelet",
+    "gothic bracelet",
+    "dragon head jewelry",
+    "heavy chain bracelet",
+    "statement bracelet",
+    "fantasy jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61973228,
+  "images": 14,
+  "videos": 1,
+  "variants": 14,
+  "prices": {
+    "925 Sterling Silver": [
+      46651.33
+    ],
+    "Micro Gold Plated": [
+      59207.03
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -1,0 +1,78 @@
+{
+  "listing_id": 4647047654,
+  "read_at": "2026-12-23T17:23:11+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Skull Snake and Rose Ring, 925 Sterling Silver Oxidized Gothic Band Ring, Memento Mori Ring",
+  "tags": [
+    "skull rose ring",
+    "snake ring",
+    "skull band ring",
+    "gothic band ring",
+    "memento mori ring",
+    "rose band ring",
+    "skull ring",
+    "gothic ring",
+    "oxidized ring",
+    "mens silver ring",
+    "dark jewelry",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61723552,
+  "images": 11,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20182.37
+    ],
+    "Micro Gold Plated": [
+      24254.04
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

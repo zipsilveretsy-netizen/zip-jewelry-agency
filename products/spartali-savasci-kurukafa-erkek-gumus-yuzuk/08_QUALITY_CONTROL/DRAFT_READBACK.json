@@ -1,0 +1,78 @@
+{
+  "listing_id": 4647046504,
+  "read_at": "2026-12-23T17:21:28+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Spartan Warrior Skull Ring, 925 Sterling Silver Corinthian Helmet Skull Band Ring for Men",
+  "tags": [
+    "spartan ring",
+    "spartan skull ring",
+    "warrior ring",
+    "skull ring",
+    "corinthian helmet",
+    "greek warrior ring",
+    "mens skull ring",
+    "mens silver ring",
+    "gothic ring",
+    "oxidized ring",
+    "wide band ring",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21878.55
+    ],
+    "Micro Gold Plated": [
+      27647.44
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

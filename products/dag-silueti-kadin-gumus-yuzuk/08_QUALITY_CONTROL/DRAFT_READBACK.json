@@ -1,0 +1,78 @@
+{
+  "listing_id": 4647055213,
+  "read_at": "2026-12-23T17:22:25+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Mountain Ring, 925 Sterling Silver Oxidized Mountain Range Silhouette Ring, Nature Ring",
+  "tags": [
+    "mountain ring",
+    "mountain range ring",
+    "nature ring",
+    "hiker gift",
+    "adventure ring",
+    "silver mountain ring",
+    "oxidized ring",
+    "womens silver ring",
+    "minimalist ring",
+    "outdoor jewelry",
+    "wanderlust ring",
+    "textured ring",
+    "gift for her"
+  ],
+  "shop_section_id": 61542697,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19164.45
+    ],
+    "Micro Gold Plated": [
+      22218.2
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
