@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-092",
+  "slug": "ejderha-motifli-zincir-bileklik",
+  "name_tr": "Ejderha Motifli Zincir Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/ejderha-motifli-zincir-bileklik",
+  "sheet_rows": [
+    188,
+    189
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ejderha Motifli Zincir Bileklik-925",
+    "Mikro Altın Kaplama": "Ejderha Motifli Zincir Bileklik-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "7.5mm",
+    "height_cm": null,
+    "weight_g": "40 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 453.26,
+    "micro_gold_plated": 575.25
+  },
+  "data_issues": []
+}

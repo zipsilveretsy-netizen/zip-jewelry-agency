@@ -7860,6 +7860,586 @@
       },
       "etsy_listing_id": 4646742899,
       "sheet_marked": "2026-12-23 rows 208-209"
+    },
+    {
+      "id": "ZJ-092",
+      "slug": "ejderha-motifli-zincir-bileklik",
+      "name_tr": "Ejderha Motifli Zincir Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/ejderha-motifli-zincir-bileklik",
+      "sheet_rows": [
+        188,
+        189
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Ejderha Motifli Zincir Bileklik-925",
+        "Mikro Altın Kaplama": "Ejderha Motifli Zincir Bileklik-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "7.5mm",
+        "height_cm": null,
+        "weight_g": "40 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 453.26,
+        "micro_gold_plated": 575.25
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1t107r71nL07bswtzZ1FL65E4HGQdKLwG"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "46651.33",
+          "Micro Gold Plated": "59207.03"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Gothic Bracelets"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-093",
+      "slug": "spartali-savasci-kurukafa-erkek-gumus-yuzuk",
+      "name_tr": "Spartalı Savaşçı Kurukafa Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/spartali-savasci-kurukafa-erkek-gumus-yuzuk",
+      "sheet_rows": [
+        190,
+        191
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Spartalı Savaşçı Kurukafa Yüzük-925",
+        "Mikro Altın Kaplama": "Spartalı Savaşçı Kurukafa Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "11.5mm",
+        "height_cm": null,
+        "weight_g": "14 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 212.57,
+        "micro_gold_plated": 268.62
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1o9u5MQ9LLgekcI5JeaQ7m9FosQyVdUAJ"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21878.55",
+          "Micro Gold Plated": "27647.44"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Historical Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-094",
+      "slug": "dag-silueti-kadin-gumus-yuzuk",
+      "name_tr": "Dağ Silueti Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/dag-silueti-kadin-gumus-yuzuk",
+      "sheet_rows": [
+        192,
+        193
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Dağ Silueti Yüzük-925",
+        "Mikro Altın Kaplama": "Dağ Silueti Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "11mm",
+        "height_cm": null,
+        "weight_g": "7 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 186.2,
+        "micro_gold_plated": 215.87
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1Lvu5aD_O60_9E5dcvcu4S1YW9VQmk5I6"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19164.45",
+          "Micro Gold Plated": "22218.20"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Symbolic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-095",
+      "slug": "kafatasi-yilan-ve-gul-yuzuk",
+      "name_tr": "Kafatası Yılan ve Gül Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kafatasi-yilan-ve-gul-yuzuk",
+      "sheet_rows": [
+        194,
+        195
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kafatası Yılan ve Gül Yüzük-925",
+        "Mikro Altın Kaplama": "Kafatası Yılan ve Gül Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.65
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1l7M1Ai3ij22KafY8-sQAqSHF4ELTmKkq"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20182.37",
+          "Micro Gold Plated": "24254.04"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Gothic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-096",
+      "slug": "stratium-yuzuk",
+      "name_tr": "Stratium Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/stratium-yuzuk",
+      "sheet_rows": [
+        196,
+        197
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Stratium Yüzük-925",
+        "Mikro Altın Kaplama": "Stratium Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.65
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1z0OmB5Vm0kclKQPAAbP6Q96FQesZu87X"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20182.37",
+          "Micro Gold Plated": "24254.04"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Symbolic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-097",
+      "slug": "gorkemli-muhur-yuzuk",
+      "name_tr": "Görkemli Mühür Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/gorkemli-muhur-yuzuk",
+      "sheet_rows": [
+        198,
+        199
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Görkemli Mühür Yüzük-925",
+        "Mikro Altın Kaplama": "Görkemli Mühür Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 255.43
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1RkwYVQ4YuFg2shzrYRKRqErtr5zLAnHF"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21200.29",
+          "Micro Gold Plated": "26289.88"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Statement Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-098",
+      "slug": "koi-baligi-japon-kadin-gumus-yuzuk",
+      "name_tr": "Koi Balığı Japon Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/koi-baligi-japon-kadin-gumus-yuzuk",
+      "sheet_rows": [
+        200,
+        201
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Koi Balığı Japon Yüzük-925",
+        "Mikro Altın Kaplama": "Koi Balığı Japon Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "9.5mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.65
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1QLjPKBcjSh2F2clK4tABG3COMIE_a3ed"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20182.37",
+          "Micro Gold Plated": "24254.04"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Animal Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-099",
+      "slug": "gotik-kraliyet",
+      "name_tr": "Gotik Kraliyet Yüzüğü",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/gotik-kraliyet",
+      "sheet_rows": [
+        202,
+        203
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Gotik Kraliyet Yüzüğü-925",
+        "Mikro Altın Kaplama": "Gotik Kraliyet Yüzüğü-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "19mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 255.43
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1yL6-ItR5eX7GGytiayu3i2_kPOy_bjyZ"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21200.29",
+          "Micro Gold Plated": "26289.88"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Gothic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-100",
+      "slug": "mason-yuzuk",
+      "name_tr": "Mason Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/mason-yuzuk",
+      "sheet_rows": [
+        204,
+        205
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Mason Yüzük-925",
+        "Mikro Altın Kaplama": "Mason Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "19mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 255.43
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "18ztfZF3lVqjWdoeUPqiuGF22IvG7nsxx"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21200.29",
+          "Micro Gold Plated": "26289.88"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Symbolic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-101",
+      "slug": "kuru-kafa-tektas-yuzuk-925-ayar-oksitli-gumus",
+      "name_tr": "Kuru Kafa Tektaş Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kuru-kafa-tektas-yuzuk-925-ayar-oksitli-gumus",
+      "sheet_rows": [
+        206,
+        207
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kuru Kafa Tektaş Yüzük-925",
+        "Mikro Altın Kaplama": "Kuru Kafa Tektaş Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "11mm",
+        "height_cm": null,
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.79,
+        "micro_gold_plated": 229.06
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1K2df2FIyvVBrY8PZzdCM4DrRu2Dt8OrT"
+      },
+      "data_issues": [],
+      "status": "NEW_PRODUCT",
+      "stage": "VISUAL_PRODUCTION",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:55:00+03:00",
+          "stage": "SOURCE_COLLECTION",
+          "by": "ZIP-00",
+          "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19842.72",
+          "Micro Gold Plated": "23575.77"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), None; alındı 2026-12-23T16:53:33+03:00)",
+        "section": "Gothic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     }
   ]
 }

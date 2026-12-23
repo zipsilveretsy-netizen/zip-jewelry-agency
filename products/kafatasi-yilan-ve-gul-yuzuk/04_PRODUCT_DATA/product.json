@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-095",
+  "slug": "kafatasi-yilan-ve-gul-yuzuk",
+  "name_tr": "Kafatası Yılan ve Gül Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kafatasi-yilan-ve-gul-yuzuk",
+  "sheet_rows": [
+    194,
+    195
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kafatası Yılan ve Gül Yüzük-925",
+    "Mikro Altın Kaplama": "Kafatası Yılan ve Gül Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9mm",
+    "height_cm": null,
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 235.65
+  },
+  "data_issues": []
+}

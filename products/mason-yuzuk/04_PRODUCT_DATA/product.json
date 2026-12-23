@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-100",
+  "slug": "mason-yuzuk",
+  "name_tr": "Mason Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/mason-yuzuk",
+  "sheet_rows": [
+    204,
+    205
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Mason Yüzük-925",
+    "Mikro Altın Kaplama": "Mason Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "19mm",
+    "height_cm": null,
+    "weight_g": "12 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.98,
+    "micro_gold_plated": 255.43
+  },
+  "data_issues": []
+}

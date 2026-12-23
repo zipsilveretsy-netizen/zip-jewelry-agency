@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-098",
+  "slug": "koi-baligi-japon-kadin-gumus-yuzuk",
+  "name_tr": "Koi Balığı Japon Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/koi-baligi-japon-kadin-gumus-yuzuk",
+  "sheet_rows": [
+    200,
+    201
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Koi Balığı Japon Yüzük-925",
+    "Mikro Altın Kaplama": "Koi Balığı Japon Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "9.5mm",
+    "height_cm": null,
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 235.65
+  },
+  "data_issues": []
+}

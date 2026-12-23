@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-101",
+  "slug": "kuru-kafa-tektas-yuzuk-925-ayar-oksitli-gumus",
+  "name_tr": "Kuru Kafa Tektaş Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kuru-kafa-tektas-yuzuk-925-ayar-oksitli-gumus",
+  "sheet_rows": [
+    206,
+    207
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kuru Kafa Tektaş Yüzük-925",
+    "Mikro Altın Kaplama": "Kuru Kafa Tektaş Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "11mm",
+    "height_cm": null,
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.79,
+    "micro_gold_plated": 229.06
+  },
+  "data_issues": []
+}

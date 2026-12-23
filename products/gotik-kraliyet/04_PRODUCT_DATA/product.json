@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-099",
+  "slug": "gotik-kraliyet",
+  "name_tr": "Gotik Kraliyet Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/gotik-kraliyet",
+  "sheet_rows": [
+    202,
+    203
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Gotik Kraliyet Yüzüğü-925",
+    "Mikro Altın Kaplama": "Gotik Kraliyet Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "19mm",
+    "height_cm": null,
+    "weight_g": "12 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.98,
+    "micro_gold_plated": 255.43
+  },
+  "data_issues": []
+}

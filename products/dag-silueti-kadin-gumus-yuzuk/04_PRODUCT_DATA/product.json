@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-094",
+  "slug": "dag-silueti-kadin-gumus-yuzuk",
+  "name_tr": "Dağ Silueti Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/dag-silueti-kadin-gumus-yuzuk",
+  "sheet_rows": [
+    192,
+    193
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Dağ Silueti Yüzük-925",
+    "Mikro Altın Kaplama": "Dağ Silueti Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "11mm",
+    "height_cm": null,
+    "weight_g": "7 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 186.2,
+    "micro_gold_plated": 215.87
+  },
+  "data_issues": []
+}
