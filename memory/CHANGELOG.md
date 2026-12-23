@@ -180,3 +180,4 @@
 - 2026-12-23 19:15 — Kargo bilgilendirme mesajı 2 siparişe gönderildi (O-4280971576, O-4278877064; Samet onaylı, Chrome/Etsy sipariş sohbeti, D-028 istisnası). Bugün teslim tahmini + FedEx kaynaklı gecikme (teslim alma 21.12) bilgisi. Kilit bırakıldı.
 - 2026-12-23 — ZIP-00: John'a (O-4278877064) teşekkür + yorum ricası gönderildi (Samet onaylı; yorum mesajı kuponsuz, Etsy teşvik kuralı). Promo kod ZIPFRIENDS50 oluşturuldu: %50, tüm mağaza, süresiz, sınırsız (Samet talebi). Kupon John'a yarın ayrı, koşulsuz mesajla gidecek.
 - 2026-12-23 — ZIP-00: John 5 yıldız yorum bıraktı (mağazanın ilk yorumu). ZIPFRIENDS50 kupon mesajı John'a ayrı mesajla gönderildi (Samet onaylı).
+- 2026-12-23 — ZIP-00: John'un 5★ yorumuna herkese açık cevap yayınlandı (Samet onaylı).
