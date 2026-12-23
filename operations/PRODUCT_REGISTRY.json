@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21T06:25:00+03:00",
+  "updated": "2026-12-23T06:30:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -7527,6 +7527,262 @@
         "attempts": 1,
         "decision": "KABUL"
       }
+    },
+    {
+      "id": "ZJ-088",
+      "slug": "mizrak-yuzuk",
+      "name_tr": "Mızrak Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/mizrak-yuzuk",
+      "sheet_rows": [
+        182,
+        183
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Mızrak Yüzük-925",
+        "Mikro Altın Kaplama": "Mızrak Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "8.5mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.09,
+        "micro_gold_plated": 235.65
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1E2Tvmo-U2YsUh_T3ZGWGp6D8Yea59qlm"
+      },
+      "data_issues": [],
+      "status": "VISUAL_HERO_PENDING",
+      "stage": "VISUAL_HERO_PENDING",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T06:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-23 Sheet sırası"
+        },
+        {
+          "at": "2026-12-23T07:00:00+03:00",
+          "by": "ZIP-00",
+          "status": "VISUAL_HERO_PENDING",
+          "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20182.37",
+          "Micro Gold Plated": "24254.04"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
+        "section": "Symbolic Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-089",
+      "slug": "yilan-derisi-gumus-yuzuk",
+      "name_tr": "Yılan Derisi Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/yilan-derisi-gumus-yuzuk",
+      "sheet_rows": [
+        184,
+        185
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Yılan Derisi Yüzük-925",
+        "Mikro Altın Kaplama": "Yılan Derisi Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "7.5mm",
+        "height_cm": null,
+        "weight_g": "9 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 192.79,
+        "micro_gold_plated": 229.06
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1WIZcYeInl9YQIlHnRFtCNWix8Gv92-Uz"
+      },
+      "data_issues": [],
+      "status": "VISUAL_HERO_PENDING",
+      "stage": "VISUAL_HERO_PENDING",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T06:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-23 Sheet sırası"
+        },
+        {
+          "at": "2026-12-23T07:00:00+03:00",
+          "by": "ZIP-00",
+          "status": "VISUAL_HERO_PENDING",
+          "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "19842.72",
+          "Micro Gold Plated": "23575.77"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
+        "section": "Animal Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-090",
+      "slug": "antik-desen-bileklik",
+      "name_tr": "Antik Desen Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/antik-desen-bileklik",
+      "sheet_rows": [
+        186,
+        187
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Antik Desen Bileklik-925",
+        "Mikro Altın Kaplama": "Antik Desen Bileklik-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "12mm",
+        "height_cm": null,
+        "weight_g": "40 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 453.26,
+        "micro_gold_plated": 575.25
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1ZWrmvWED9deBIfRB1HYPvknnQdTC5KDY"
+      },
+      "data_issues": [],
+      "status": "VISUAL_HERO_PENDING",
+      "stage": "VISUAL_HERO_PENDING",
+      "owner": "ZIP-02",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-23T06:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-23 Sheet sırası"
+        },
+        {
+          "at": "2026-12-23T07:00:00+03:00",
+          "by": "ZIP-00",
+          "status": "VISUAL_HERO_PENDING",
+          "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "46651.33",
+          "Micro Gold Plated": "59207.03"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
+        "section": "Gothic Bracelets"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+    },
+    {
+      "id": "ZJ-091",
+      "slug": "benedictus-kesis-yuzuk",
+      "name_tr": "Benedictus Keşiş Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/benedictus-kesis-yuzuk",
+      "sheet_rows": [
+        208,
+        209
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Benedictus Keşiş Yüzük-925",
+        "Mikro Altın Kaplama": "Benedictus Keşiş Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 255.43
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1WtQxda_-90uFixPmFcrfwCrhsGHPbt0A"
+      },
+      "data_issues": [],
+      "status": "VISUAL_HERO_PENDING",
+      "stage": "VISUAL_HERO_PENDING",
+      "owner": "ZIP-02",
+      "priority": "D-048 dini öncelik",
+      "history": [
+        {
+          "at": "2026-12-23T06:30:00+03:00",
+          "by": "ZIP-00",
+          "status": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-23 D-048 dini öncelik"
+        },
+        {
+          "at": "2026-12-23T07:00:00+03:00",
+          "by": "ZIP-00",
+          "status": "VISUAL_HERO_PENDING",
+          "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21200.29",
+          "Micro Gold Plated": "26289.88"
+        },
+        "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
+        "section": "Religious Rings"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
     }
   ]
 }

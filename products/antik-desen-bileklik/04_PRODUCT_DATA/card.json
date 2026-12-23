@@ -1,0 +1,15 @@
+{
+  "name_en": "ANCIENT PATTERN BRACELET",
+  "measures": {
+    "width": {
+      "value": 12.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 40.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

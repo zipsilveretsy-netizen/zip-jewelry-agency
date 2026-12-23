@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-089",
+  "slug": "yilan-derisi-gumus-yuzuk",
+  "name_tr": "Yılan Derisi Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/yilan-derisi-gumus-yuzuk",
+  "sheet_rows": [
+    184,
+    185
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Yılan Derisi Yüzük-925",
+    "Mikro Altın Kaplama": "Yılan Derisi Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "7.5mm",
+    "height_cm": null,
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.79,
+    "micro_gold_plated": 229.06
+  },
+  "data_issues": []
+}

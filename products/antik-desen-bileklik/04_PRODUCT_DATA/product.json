@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-090",
+  "slug": "antik-desen-bileklik",
+  "name_tr": "Antik Desen Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/antik-desen-bileklik",
+  "sheet_rows": [
+    186,
+    187
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Antik Desen Bileklik-925",
+    "Mikro Altın Kaplama": "Antik Desen Bileklik-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "12mm",
+    "height_cm": null,
+    "weight_g": "40 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 453.26,
+    "micro_gold_plated": 575.25
+  },
+  "data_issues": []
+}

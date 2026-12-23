@@ -1,0 +1,15 @@
+{
+  "name_en": "SNAKE SKIN RING",
+  "measures": {
+    "width": {
+      "value": 7.5,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 9.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}
