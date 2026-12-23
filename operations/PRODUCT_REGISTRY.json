@@ -7726,7 +7726,7 @@
         "folder_id": "1ZWrmvWED9deBIfRB1HYPvknnQdTC5KDY"
       },
       "data_issues": [],
-      "status": "VISUAL_HERO_PENDING",
+      "status": "SHEET_MARKED",
       "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
@@ -7769,7 +7769,10 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": 4646736118,
+      "sheet_marked": "2026-12-23 rows 186-187",
+      "note_gold_accent": "Samet 2026-12-23: kare detay \"görseldeki gibi\" — metin olduğu gibi kalır (as pictured)."
     },
     {
       "id": "ZJ-091",
