@@ -7564,7 +7564,7 @@
         "folder_id": "1E2Tvmo-U2YsUh_T3ZGWGp6D8Yea59qlm"
       },
       "data_issues": [],
-      "status": "VISUAL_HERO_PENDING",
+      "status": "SHEET_MARKED",
       "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
@@ -7607,7 +7607,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": 4646734760,
+      "sheet_marked": "2026-12-23 rows 182-183"
     },
     {
       "id": "ZJ-089",
@@ -7645,7 +7647,7 @@
         "folder_id": "1WIZcYeInl9YQIlHnRFtCNWix8Gv92-Uz"
       },
       "data_issues": [],
-      "status": "VISUAL_HERO_PENDING",
+      "status": "SHEET_MARKED",
       "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": null,
@@ -7688,7 +7690,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": 4646744397,
+      "sheet_marked": "2026-12-23 rows 184-185"
     },
     {
       "id": "ZJ-090",
@@ -7810,7 +7814,7 @@
         "folder_id": "1WtQxda_-90uFixPmFcrfwCrhsGHPbt0A"
       },
       "data_issues": [],
-      "status": "VISUAL_HERO_PENDING",
+      "status": "SHEET_MARKED",
       "stage": "ETSY_DRAFT",
       "owner": "ZIP-06",
       "priority": "D-048 dini öncelik",
@@ -7853,7 +7857,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": 4646742899,
+      "sheet_marked": "2026-12-23 rows 208-209"
     }
   ]
 }

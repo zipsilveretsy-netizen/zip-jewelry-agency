@@ -174,3 +174,4 @@
 - 2026-12-22 — A-055 kapandı: Samet otomatik teklifleri %50'de bıraktı.
 - 2026-12-22 — ZIP-TASK-14: 0 altın taslak; ChatGPT'ye referans yükleme izni yok (zip-media okunamıyor), 5 API ürünü PENDING (metin+görsel hazır). 3 kolyeye gold.json hazırlandı.
 - 2026-12-23 — Antik Desen Bileklik (4646736118) aktif doğrulandı, Sheet 186–187 sarı (D-020); kare detay Samet: "görseldeki gibi", metin değişmedi. Benedictus/Mızrak/Yılan Derisi hâlâ taslak.
+- 2026-12-23 — Benedictus, Mızrak, Yılan Derisi aktif doğrulandı; Sheet 182–185, 208–209 sarı, yeniden indirilerek doğrulandı.
