@@ -181,3 +181,4 @@
 - 2026-12-23 — ZIP-00: John'a (O-4278877064) teşekkür + yorum ricası gönderildi (Samet onaylı; yorum mesajı kuponsuz, Etsy teşvik kuralı). Promo kod ZIPFRIENDS50 oluşturuldu: %50, tüm mağaza, süresiz, sınırsız (Samet talebi). Kupon John'a yarın ayrı, koşulsuz mesajla gidecek.
 - 2026-12-23 — ZIP-00: John 5 yıldız yorum bıraktı (mağazanın ilk yorumu). ZIPFRIENDS50 kupon mesajı John'a ayrı mesajla gönderildi (Samet onaylı).
 - 2026-12-23 — ZIP-00: John'un 5★ yorumuna herkese açık cevap yayınlandı (Samet onaylı).
+- 2026-12-23 — ZIP-00: John'a duygusal teşekkür mesajı gönderildi (Samet onaylı).
