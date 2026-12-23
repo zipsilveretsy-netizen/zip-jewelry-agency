@@ -1,0 +1,78 @@
+{
+  "listing_id": 4646734760,
+  "read_at": "2026-12-23T06:29:02+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Spear Ring, 925 Sterling Silver Oxidized Textured Band, Warrior Spear Motif Ring for Men",
+  "tags": [
+    "spear ring",
+    "warrior ring",
+    "spearhead ring",
+    "arrow ring",
+    "textured band ring",
+    "oxidized ring",
+    "mens band ring",
+    "mens silver ring",
+    "viking style ring",
+    "black silver ring",
+    "minimalist ring",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61542697,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20182.37
+    ],
+    "Micro Gold Plated": [
+      24254.04
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

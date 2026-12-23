@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T06:30:00+03:00",
+  "updated": "2026-12-23T06:31:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -7565,21 +7565,27 @@
       },
       "data_issues": [],
       "status": "VISUAL_HERO_PENDING",
-      "stage": "VISUAL_HERO_PENDING",
-      "owner": "ZIP-02",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
-          "at": "2026-12-23T06:30:00+03:00",
+          "at": "2026-12-23T06:16:00+03:00",
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "ZIP-TASK-01 2026-12-23 Sheet sırası"
         },
         {
-          "at": "2026-12-23T07:00:00+03:00",
+          "at": "2026-12-23T06:22:00+03:00",
           "by": "ZIP-00",
           "status": "VISUAL_HERO_PENDING",
           "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-23T06:31:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4646734760 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
         }
       ],
       "etsy": {
@@ -7588,9 +7594,20 @@
           "Micro Gold Plated": "24254.04"
         },
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
-        "section": "Symbolic Rings"
+        "section": "Symbolic Rings",
+        "draft_id": "4646734760",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646734760",
+        "draft_created_at": "2026-12-23T06:28:15+03:00"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MIZRAK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-089",
@@ -7629,21 +7646,27 @@
       },
       "data_issues": [],
       "status": "VISUAL_HERO_PENDING",
-      "stage": "VISUAL_HERO_PENDING",
-      "owner": "ZIP-02",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
-          "at": "2026-12-23T06:30:00+03:00",
+          "at": "2026-12-23T06:16:00+03:00",
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "ZIP-TASK-01 2026-12-23 Sheet sırası"
         },
         {
-          "at": "2026-12-23T07:00:00+03:00",
+          "at": "2026-12-23T06:22:00+03:00",
           "by": "ZIP-00",
           "status": "VISUAL_HERO_PENDING",
           "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-23T06:31:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4646744397 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
         }
       ],
       "etsy": {
@@ -7652,9 +7675,20 @@
           "Micro Gold Plated": "23575.77"
         },
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
-        "section": "Animal Rings"
+        "section": "Animal Rings",
+        "draft_id": "4646744397",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646744397",
+        "draft_created_at": "2026-12-23T06:29:56+03:00"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/YILAN_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-090",
@@ -7693,21 +7727,27 @@
       },
       "data_issues": [],
       "status": "VISUAL_HERO_PENDING",
-      "stage": "VISUAL_HERO_PENDING",
-      "owner": "ZIP-02",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
-          "at": "2026-12-23T06:30:00+03:00",
+          "at": "2026-12-23T06:16:00+03:00",
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "ZIP-TASK-01 2026-12-23 Sheet sırası"
         },
         {
-          "at": "2026-12-23T07:00:00+03:00",
+          "at": "2026-12-23T06:22:00+03:00",
           "by": "ZIP-00",
           "status": "VISUAL_HERO_PENDING",
           "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-23T06:31:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4646736118 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
         }
       ],
       "etsy": {
@@ -7716,9 +7756,20 @@
           "Micro Gold Plated": "59207.03"
         },
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
-        "section": "Gothic Bracelets"
+        "section": "Gothic Bracelets",
+        "draft_id": "4646736118",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646736118",
+        "draft_created_at": "2026-12-23T06:31:00+03:00"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ANTIK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     },
     {
       "id": "ZJ-091",
@@ -7757,21 +7808,27 @@
       },
       "data_issues": [],
       "status": "VISUAL_HERO_PENDING",
-      "stage": "VISUAL_HERO_PENDING",
-      "owner": "ZIP-02",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": "D-048 dini öncelik",
       "history": [
         {
-          "at": "2026-12-23T06:30:00+03:00",
+          "at": "2026-12-23T06:16:00+03:00",
           "by": "ZIP-00",
           "status": "SOURCE_COLLECTION",
           "note": "ZIP-TASK-01 2026-12-23 D-048 dini öncelik"
         },
         {
-          "at": "2026-12-23T07:00:00+03:00",
+          "at": "2026-12-23T06:22:00+03:00",
           "by": "ZIP-00",
           "status": "VISUAL_HERO_PENDING",
           "note": "Kaynak, V4 görsel set (01 AI bekliyor), video, metin (validator GEÇTİ), price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-23T06:31:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4646742899 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
         }
       ],
       "etsy": {
@@ -7780,9 +7837,20 @@
           "Micro Gold Plated": "26289.88"
         },
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
-        "section": "Religious Rings"
+        "section": "Religious Rings",
+        "draft_id": "4646742899",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646742899",
+        "draft_created_at": "2026-12-23T06:26:55+03:00"
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BENEDICTUS_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "attempts": 1,
+        "decision": "KABUL"
+      }
     }
   ]
 }

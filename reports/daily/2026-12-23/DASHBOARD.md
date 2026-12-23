@@ -3,3 +3,6 @@
 
 ## ZIP-TASK-12 gece (02:21, 23.12)
 15 kapak tarandı → 15 kept (puan 8–9), Etsy yazma yok. Kalan kayıtsız 16, pending_upload yok, skipped 2 (Q-54). Not: Pinky gümüş ilanında altın kapak (altın ikizi yayınlanınca gümüş kapak). Kilit alındı/bırakıldı. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:13–06:33)
+Sheet'te 14 yeni ürün (satır 182–209). 4 API taslak açıldı, hepsi geri okuma all_ok: Benedictus 4646742899 (D-048 öncelik), Mızrak 4646734760, Yılan Derisi 4646744397, Antik Desen Bileklik 4646736118. 4/4 ChatGPT kapak ilk denemede KABUL. 10 ürün sırada. Push reddedildi (otomatik mod) — commit'ler yerelde. Rapor: ZIP-TASK-01.md

@@ -20,12 +20,13 @@
     [
       "01",
       "HERO",
-      "WEBSITE_IMAGE",
+      "AI_MOCKUP",
       "01_hero.jpg",
       [
-        2048,
-        2048
-      ]
+        2000,
+        2000
+      ],
+      "ANTIK_01_HERO_AI_v1.png"
     ],
     [
       "02",

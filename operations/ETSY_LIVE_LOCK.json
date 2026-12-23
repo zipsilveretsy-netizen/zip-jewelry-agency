@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-TASK-01",
-  "reason": "2026-12-23 üretim: 4 API taslak (Benedictus, Mızrak, Yılan Derisi, Antik Desen)",
-  "since": "2026-12-23T07:30:00+03:00",
-  "expires": "2026-12-23T10:30:00+03:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }

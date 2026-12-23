@@ -1,0 +1,78 @@
+{
+  "listing_id": 4646742899,
+  "read_at": "2026-12-23T06:27:41+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Benedictus Winged Monk Ring, 925 Sterling Silver Baroque Engraved Wide Band, Mens Statement Ring",
+  "tags": [
+    "monk ring",
+    "winged ring",
+    "benedictus ring",
+    "baroque ring",
+    "engraved band ring",
+    "wide band ring",
+    "angel wing ring",
+    "mens silver ring",
+    "statement ring",
+    "oxidized ring",
+    "religious ring",
+    "spiritual ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61333630,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21200.29
+    ],
+    "Micro Gold Plated": [
+      26289.88
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -1,0 +1,58 @@
+{
+  "listing_id": 4646736118,
+  "read_at": "2026-12-23T06:31:42+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Ancient Pattern Bracelet, 925 Sterling Silver Engraved ID Plate Curb Chain Bracelet for Men",
+  "tags": [
+    "ancient bracelet",
+    "engraved bracelet",
+    "id plate bracelet",
+    "curb chain bracelet",
+    "mens bracelet",
+    "silver link bracelet",
+    "sterling bracelet",
+    "heavy chain bracelet",
+    "ornate bracelet",
+    "oxidized bracelet",
+    "statement bracelet",
+    "vintage bracelet",
+    "gift for him"
+  ],
+  "shop_section_id": 61973228,
+  "images": 15,
+  "videos": 1,
+  "variants": 14,
+  "prices": {
+    "925 Sterling Silver": [
+      46651.33
+    ],
+    "Micro Gold Plated": [
+      59207.03
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

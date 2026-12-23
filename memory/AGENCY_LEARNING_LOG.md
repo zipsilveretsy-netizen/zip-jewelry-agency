@@ -59,3 +59,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-22 (ZIP-TASK-01): 3. gün üst üste Sheet boş; üretim hattı firma sahibinin yeni ürün girişine bağlı (1000+ hedefi için darboğaz kaynak girişi).
 - 2026-12-23 ZIP-API-ANALYTICS: trafik +81/gün sürerken favori 3 gündür net ≤+1; görüntülenme artışı tek başına dönüşüm göstergesi değil — mitoloji ilanları (%3,86) dini temadan (Saint Michael 174/0) daha iyi dönüşüyor.
 - 2026-12-23 ZIP-TASK-12 gece: 15/15 AI kapak rakip üstü (8–9); tek finish fotolu iki-finish ilanlarda (Pinky) kapak rengi altın ikizi yayınlanınca yeniden ele alınmalı.
+- 2026-12-23 (ZIP-TASK-01): Ürün medyası depo içinde (products/<slug>/…, git dışı) olunca Chrome file_upload ChatGPT'ye sorunsuz yüklüyor; dünkü engel yalnız depo dışı ~/zip-media içindi. 3 referans (2 web + 1 gerçek) + detay listeli sadakat bloğu → 4/4 kapak ilk denemede KABUL; tek üretim ~1,5 dk.
