@@ -4,3 +4,5 @@
 {"task":"ZIP-TASK-11","run_id":"2026-12-14-1528","start":"2026-12-14T15:28:00+03:00","end":"2026-12-14T15:40:20+03:00","status":"DONE","uploaded":30,"verified_added":30}
 {"task":"ZIP-TASK-11","run_id":"2026-12-22-manual","start":"2026-12-22T03:22:19+03:00","status":"RUNNING","note":"Samet isteği, elle başlatıldı (15–21.12 koşuları izin beklemede kesildi)"}
 {"task":"ZIP-TASK-11","run_id":"2026-12-22-manual","end":"2026-12-22T03:23:15+03:00","status":"DONE","uploaded":30,"verified_added":30}
+{"task":"ZIP-TASK-11","run_id":"2026-12-24-manual","start":"2026-12-24T02:47:04+0300","status":"RUNNING","note":"Samet sordu; 22-23.12 zamanlı koşular izin beklemede kesildi, elle çalıştırıldı"}
+{"task":"ZIP-TASK-11","run_id":"2026-12-24-manual","end":"2026-12-24T02:48:20+0300","status":"DONE","uploaded":30,"verified_added":30}
