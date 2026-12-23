@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "Ek üretim 23.12 p6: 10 ürün Draft (Samet: ürünleri gir direkt)",
+  "since": "2026-12-23T13:53:27+00:00",
+  "expires": "2026-12-23T15:53:27+00:00"
 }
