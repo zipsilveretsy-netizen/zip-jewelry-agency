@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-23 — ZIP-TASK-02 (parti 2026-12-23-0600, D-028 yerel QC, taslak)
+Kontrol 4 · başarılı 4 · revizyon 0 · kritik 0 · ort. 95,25. Benedictus 95 · Mızrak 95 · Yılan Derisi 95 · Antik Desen Bileklik 96. Fiyat = Y×2×51,462 4/4, varyant 90/90/90/14, readback all_ok 4/4, AI kapak sadakati 4/4. Küçük: kaynakta olmayan etiketler (angel wing, viking style, arrow, dragon scale), bileklikte '+1 cm' açıklamada yok, registry status VISUAL_HERO_PENDING. Onay A-056…A-059 (yayına hazır), A-060 (isteğe bağlı). Rapor: reports/daily/2026-12-23/ZIP-TASK-02.md
+
 ## 2026-12-17 — ZIP-TASK-02 (parti 2026-12-17-0600, D-028 yerel QC; 6 ilan QC'den önce yayında)
 Kontrol 8 · başarılı 5 · revizyon 3 · kritik 2 · ort. 90,0. Spartalı 95 · İskelet Pençesi 97 · Kurukafa Mühür 97 · İskelet Bağı 93 · Kraliyet Külleri 96 GEÇTİ; Armory 89 REVISION (ağırlık 45↔18 g, 02 render); Memento Mori 76 · Kıpçak 77 KRİTİK (kolye kopyası fiyat/SKU Samurai'den, 4. kez). AI kapak sadakati 8/8. Onay A-041…A-043 · T-0011. Rapor: reports/daily/2026-12-17/ZIP-TASK-02.md
 

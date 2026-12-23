@@ -28,3 +28,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-19 (ZIP-TASK-01): sheet_scan.py argümansız/--help çağrısında IndexError; argparse ile kullanım mesajı eklenebilir (kozmetik).
 - 2026-12-20 · ZIP-04 tag üreticisi/QC: 20 karakteri aşan tag'i kesmek yerine reddet ve kısa eşanlamlı öner (7 canlı ilanda kesik tag bulundu).
 - 2026-12-21 (ZIP-TASK-01): `etsy_api.py get` çıktısı ~4000 karakterde kesiliyor ve Git Bash'te MSYS_NO_PATHCONV olmadan 404 veriyor → `--json`/tam çıktı seçeneği ve yol uyarısı eklensin.
+- IB-020 · ZIP-03/ZIP-06/ZIP-00 (2026-12-23): ZIP-TASK-01 taslak sonrası registry `status`'u stage ile eşitle (4/4 VISUAL_HERO_PENDING kaldı); UPLOAD_ORDER.json `order`/`manifest` tek sıra; listing_validator kategoriyi product.json'dan otomatik okusun (--ring unutulunca yanlış KALDI); kaynakta olmayan çağrışım etiketi (viking/angel/dragon) için uyarı.

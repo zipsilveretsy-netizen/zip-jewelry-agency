@@ -6,3 +6,6 @@
 
 ## ZIP-TASK-01 (06:13–06:33)
 Sheet'te 14 yeni ürün (satır 182–209). 4 API taslak açıldı, hepsi geri okuma all_ok: Benedictus 4646742899 (D-048 öncelik), Mızrak 4646734760, Yılan Derisi 4646744397, Antik Desen Bileklik 4646736118. 4/4 ChatGPT kapak ilk denemede KABUL. 10 ürün sırada. Push reddedildi (otomatik mod) — commit'ler yerelde. Rapor: ZIP-TASK-01.md
+
+## ZIP-TASK-02 QC (07:02–07:12)
+Parti 2026-12-23-0600, D-028 yerel QC: 4/4 READY_FOR_APPROVAL, kritik 0, ort. 95,25 — Benedictus 95 · Mızrak 95 · Yılan Derisi 95 · Antik Desen 96. Fiyat/varyant/readback/kapak sadakati 4/4. Yayına hazır A-056…A-059 (Samet elle); isteğe bağlı etiket/+1 cm A-060. Rapor: ZIP-TASK-02.md
