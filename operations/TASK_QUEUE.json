@@ -311,6 +311,39 @@
           "Armory ağırlık teyidi → gerekirse açıklama + 09 kartı"
         ]
       }
+    },
+    {
+      "task_id": "T-0012",
+      "product_slug": "gotik-kraliyet",
+      "stage": "REVISION (QC 2026-12-23 p6)",
+      "department": "ZIP-04 / ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-070",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: A-070 onayı (taslağa yazma ETSY_LIVE_LOCK ile)"
+      ],
+      "result": {
+        "qc": "2026-12-23",
+        "scores": {
+          "gotik-kraliyet": 90
+        },
+        "critical": [
+          "D-025: başlıkta taş adı 'Dark Blue Cubic Zirconia'"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-23/ZIP-TASK-02-extra-p6.md",
+          "products/gotik-kraliyet/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "ZIP-04: başlık '…, Dark Blue Stone Statement Ring'; 'victorian ring' etiketi",
+          "ZIP-06: taslağa yaz + yeni readback",
+          "ZIP-05: başlık yeniden QC"
+        ]
+      }
     }
   ]
 }

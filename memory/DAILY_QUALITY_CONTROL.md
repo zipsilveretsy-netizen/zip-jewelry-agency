@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-23 — ZIP-TASK-02 (parti extra-2026-12-23-p6, D-028 yerel QC, taslak)
+Kontrol 10 · başarılı 9 · revizyon 1 · Etsy-kritik 0 · ort. 94,6. Ejderha Bileklik 96 · Spartalı Savaşçı 98 · Dağ 96 · Kafatası Yılan Gül 93 · Stratium 92 · Görkemli Mühür 93 · Koi 97 · Mason 95 · Kuru Kafa Tektaş 96 GEÇTİ; Gotik Kraliyet 90 REVISION (D-025: başlıkta 'Cubic Zirconia'). Fiyat = Y×2×51,462 10/10, readback all_ok 10/10, AI kapak sadakati 10/10. Stratium 02_studio'da Gemini filigranı. Onay A-061…A-069 (yayına hazır), A-070 · T-0012. Rapor: reports/daily/2026-12-23/ZIP-TASK-02-extra-p6.md
+
 ## 2026-12-23 — ZIP-TASK-02 (parti 2026-12-23-0600, D-028 yerel QC, taslak)
 Kontrol 4 · başarılı 4 · revizyon 0 · kritik 0 · ort. 95,25. Benedictus 95 · Mızrak 95 · Yılan Derisi 95 · Antik Desen Bileklik 96. Fiyat = Y×2×51,462 4/4, varyant 90/90/90/14, readback all_ok 4/4, AI kapak sadakati 4/4. Küçük: kaynakta olmayan etiketler (angel wing, viking style, arrow, dragon scale), bileklikte '+1 cm' açıklamada yok, registry status VISUAL_HERO_PENDING. Onay A-056…A-059 (yayına hazır), A-060 (isteğe bağlı). Rapor: reports/daily/2026-12-23/ZIP-TASK-02.md
 

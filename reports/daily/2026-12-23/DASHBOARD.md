@@ -9,3 +9,6 @@ Sheet'te 14 yeni ürün (satır 182–209). 4 API taslak açıldı, hepsi geri o
 
 ## ZIP-TASK-02 QC (07:02–07:12)
 Parti 2026-12-23-0600, D-028 yerel QC: 4/4 READY_FOR_APPROVAL, kritik 0, ort. 95,25 — Benedictus 95 · Mızrak 95 · Yılan Derisi 95 · Antik Desen 96. Fiyat/varyant/readback/kapak sadakati 4/4. Yayına hazır A-056…A-059 (Samet elle); isteğe bağlı etiket/+1 cm A-060. Rapor: ZIP-TASK-02.md
+
+## ZIP-TASK-02 QC ek p6 (19:32–19:50)
+Parti extra-2026-12-23-p6, D-028 yerel QC: 10 ürün, 9 READY_FOR_APPROVAL, 1 REVISION (Gotik Kraliyet 90 — D-025 başlıkta taş adı), Etsy-kritik 0, ort. 94,6. Stratium 02_studio'da Gemini filigranı → yayından önce değişmeli. Yayına hazır A-061…A-069 (Samet elle); düzeltmeler A-070, T-0012. Rapor: ZIP-TASK-02-extra-p6.md
