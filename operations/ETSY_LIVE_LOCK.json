@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "Kargo bilgilendirme mesajı 2 sipariş (Samet onaylı)",
+  "since": "2026-12-23T14:39:10+00:00",
+  "expires": "2026-12-23T16:39:10+00:00"
 }
