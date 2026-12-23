@@ -63,3 +63,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-23 ZIP-TASK-02: listing_validator yüzüklerde `--ring` bayrağı olmadan RING SIZE GUIDE'ı 'fazla' sayıyor (yanlış KALDI); QC betikleri Python312 tam yoluyla çalıştırılmalı (`python` Store stub'ı).
 - 2026-12-23 ZIP-TASK-02 p6: TASK-01 ek koşu kaydı `production_end` alanı yazmayınca QC tetiği teknik olarak kaçırılabilir; ek koşular da `production_end` yazmalı (bu koşuda `end` kullanıldı). Site YZ görselleri üçüncü taraf filigranı taşıyabilir.
 - 2026-12-24 ZIP-API-ANALYTICS: QC bulgusu (A-070 ZORUNLU) yayından önce uygulanmadan ilan canlıya çıktı (Gothic Royal Ring, CZ başlıkta); yayına-hazır bildiriminde zorunlu düzeltmeler "yayın öncesi blokaj" olarak ayrıca vurgulanmalı.
+- 2026-12-24 ZIP-TASK-12: altın ikiz aramalarında ('gold … ring') rakiplerin çoğu 10–18K katı altın; kapak karşılaştırması geçerli ama fiyat segmenti farklı — rakip özetinde ayrıca belirtilmeli.

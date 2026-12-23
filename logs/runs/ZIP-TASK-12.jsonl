@@ -20,3 +20,5 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-22-gece","end":"2026-12-22T02:19:28+03:00","status":"DONE","processed":15,"kept":15,"replaced":0,"skipped":0,"remaining_unrecorded":31,"note":"Etsy yazma yok; kilit alındı/bırakıldı; 182 GET"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-23-gece","start":"2026-12-23T02:10:49+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-23-gece","end":"2026-12-23T02:21:03+03:00","status":"DONE","processed":15,"kept":15,"replaced":0,"skipped":0,"remaining_unrecorded":16,"note":"Etsy yazma yok; kilit alındı/bırakıldı; 172 GET"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-24-gece","start":"2026-12-24T02:11:09+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-24-gece","end":"2026-12-24T02:28:29+03:00","status":"DONE","processed":15,"kept":15,"replaced":0,"skipped":0,"remaining_unrecorded":12,"note":"Etsy yazma yok; kilit alındı/bırakıldı; 169 GET"}
