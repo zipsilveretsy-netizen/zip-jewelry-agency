@@ -182,3 +182,4 @@
 - 2026-12-23 — ZIP-00: John 5 yıldız yorum bıraktı (mağazanın ilk yorumu). ZIPFRIENDS50 kupon mesajı John'a ayrı mesajla gönderildi (Samet onaylı).
 - 2026-12-23 — ZIP-00: John'un 5★ yorumuna herkese açık cevap yayınlandı (Samet onaylı).
 - 2026-12-23 — ZIP-00: John'a duygusal teşekkür mesajı gönderildi (Samet onaylı).
+- 2026-12-24 — ZIP-00: Jon siparişi teslim edildi (Etsy: Delivered); onaylı teşekkür + yorum ricası mesajı gönderildi (kuponsuz). Gece 01:03 kontrolü iptal edildi.
