@@ -175,3 +175,4 @@
 - 2026-12-22 — ZIP-TASK-14: 0 altın taslak; ChatGPT'ye referans yükleme izni yok (zip-media okunamıyor), 5 API ürünü PENDING (metin+görsel hazır). 3 kolyeye gold.json hazırlandı.
 - 2026-12-23 — Antik Desen Bileklik (4646736118) aktif doğrulandı, Sheet 186–187 sarı (D-020); kare detay Samet: "görseldeki gibi", metin değişmedi. Benedictus/Mızrak/Yılan Derisi hâlâ taslak.
 - 2026-12-23 — Benedictus, Mızrak, Yılan Derisi aktif doğrulandı; Sheet 182–185, 208–209 sarı, yeniden indirilerek doğrulandı.
+- 2026-12-23 — ZIP-TASK-14: 3 altın taslak (Benedictus 4646951511, Leonidas 4646953095, Poseidon 4646954533; geri okuma TAMAM). Referans yükleme products/ klasöründen çalıştı; 5 kapak üretildi ama Chrome indirme engeli nedeniyle indirilemedi (cover_pending.json), PENDING.

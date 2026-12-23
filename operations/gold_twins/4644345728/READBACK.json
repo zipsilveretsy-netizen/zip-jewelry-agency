@@ -1,0 +1,18 @@
+{
+  "listing_id": 4646953095,
+  "read_at": "2026-12-23T14:12:25+03:00",
+  "state": "draft",
+  "images": 16,
+  "videos": 1,
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "inventory_same_as_silver": true
+  },
+  "all_ok": true,
+  "cover_gold": true
+}

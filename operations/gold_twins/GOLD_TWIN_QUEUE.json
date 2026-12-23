@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-22T14:01:59+03:00",
-  "listings": 156,
+  "scanned_at": "2026-12-23T14:02:20+03:00",
+  "listings": 160,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -748,8 +748,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4646953095
     },
     {
       "key": "poseidon ring",
@@ -760,8 +760,8 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "DRAFT",
+      "gold_id": 4646954533
     },
     {
       "key": "song of leaves ring",
@@ -843,6 +843,54 @@
       "sku": "Poseidon Madalyon",
       "variations": 3,
       "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "spear ring",
+      "silver_id": 4646734760,
+      "silver_state": "active",
+      "title": "Spear Ring, 925 Sterling Silver Oxidized Textured Band, Warrior Spear Motif Ring for Men",
+      "sku": "Mızrak Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "ancient pattern bracelet",
+      "silver_id": 4646736118,
+      "silver_state": "active",
+      "title": "Ancient Pattern Bracelet, 925 Sterling Silver Engraved ID Plate Curb Chain Bracelet for Men",
+      "sku": "Antik Desen Bileklik",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "benedictus winged monk ring",
+      "silver_id": 4646742899,
+      "silver_state": "active",
+      "title": "Benedictus Winged Monk Ring, 925 Sterling Silver Baroque Engraved Wide Band, Mens Statement Ring",
+      "sku": "Benedictus Keşiş Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "DRAFT",
+      "gold_id": 4646951511
+    },
+    {
+      "key": "snake skin ring",
+      "silver_id": 4646744397,
+      "silver_state": "active",
+      "title": "Snake Skin Ring, 925 Sterling Silver Reptile Scale Band, Oxidized Textured Unisex Ring",
+      "sku": "Yılan Derisi Yüzük",
+      "variations": 2,
+      "method": "api",
       "duplicates": [],
       "status": "PENDING",
       "gold_id": null
