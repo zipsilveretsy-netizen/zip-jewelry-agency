@@ -1,0 +1,4202 @@
+{
+  "silver_id": 4646744397,
+  "fetched_at": "2026-12-24T14:14:57+03:00",
+  "listing": {
+    "title": "Snake Skin Ring, 925 Sterling Silver Reptile Scale Band, Oxidized Textured Unisex Ring",
+    "description": "The Snake Skin Ring wraps the band in rows of raised, pointed reptile scales that run all the way around, in oxidized and polished 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nIn nature, change is one of the strongest forms of survival. The snake leaves its old skin behind and carries on with its life — a natural cycle that has been seen for centuries as a symbol of rebirth, change and transformation. The Snake Skin Ring is inspired by this striking texture of nature. Its surface, recalling snake scales, with organic patterns and oxidized silver details, gives a simple ring form a strong character. For those who look for strength not in showy figures, but in the flawless details of nature. Change begins with what you leave behind.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 7.5 mm\n• Weight: approx. 9 g\n• Design details: rows of raised, pointed reptile scales covering the full band\n• Surface: oxidized and polished silver\n• Weight may vary slightly depending on the ring size selected\n• Pictured in 925 Sterling Silver\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized and polished silver that brings out every scale.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nRING SIZE GUIDE\nChoose your size from the ring size menu (US sizes, in quarter steps). If you know your Turkish (TR) size, approximate US equivalents are: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.\n\nRETURNS & CANCELLATIONS\nEach Zip Jewelry ring is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns for a change of mind or an incorrectly selected ring size, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we produce a size different from the size ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nWe encourage all customers to confirm their ring size before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "snake skin ring",
+      "snake ring",
+      "reptile scale ring",
+      "scale ring",
+      "dragon scale ring",
+      "textured band ring",
+      "oxidized ring",
+      "unisex silver ring",
+      "mens silver ring",
+      "womens silver ring",
+      "stacking band ring",
+      "rebirth ring",
+      "gift for him"
+    ],
+    "taxonomy_id": 2152,
+    "shop_section_id": 61755321,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Yılan Derisi Yüzük"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 37047924606,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936612,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277809,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648671,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924604,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648669,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277807,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936610,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277805,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648667,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924602,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936608,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277803,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648665,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277801,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936602,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277799,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648661,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924600,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936596,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924598,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936594,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924596,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648657,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277797,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648651,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924594,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936588,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924592,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648649,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277795,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936584,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924590,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936580,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924588,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936578,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924586,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936576,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924584,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648641,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277793,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936572,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277791,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648639,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924582,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936570,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277789,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936568,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924580,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936566,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277787,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648637,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277785,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936564,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924578,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936562,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277781,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648635,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277779,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648633,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924576,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936560,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277777,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936558,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924574,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648631,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277775,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936556,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277773,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648629,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924572,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648627,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277771,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936554,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924570,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936552,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277769,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648625,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277767,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936550,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277765,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648623,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924568,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648621,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277763,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648619,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277761,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936548,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924566,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648617,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924564,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936546,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277759,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936544,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277757,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936542,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277755,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648615,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924562,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648613,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277753,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936540,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277751,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936538,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924560,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648611,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277749,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936536,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277747,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648609,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277745,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936534,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924558,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936532,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277743,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936530,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924556,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648607,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924554,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648605,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277741,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936528,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924552,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648603,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277739,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648601,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277737,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936526,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924550,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648599,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924548,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936524,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277735,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648597,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277733,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936522,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277731,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648595,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277729,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936520,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924542,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936518,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277725,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648593,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924538,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936516,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924536,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648591,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277719,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936514,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924532,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648589,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277715,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936512,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924526,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648587,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277709,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936510,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277707,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936508,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924522,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648585,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277703,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936506,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277699,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936504,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277695,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936502,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924516,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936500,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924514,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648583,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277693,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648581,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37047924512,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936498,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277691,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36978936496,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1984272,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36673277689,
+        "sku": "Yılan Derisi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36826648579,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2357577,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      513
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 99837394348,
+      "property_name": "Adjustable",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1067
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 105721677642,
+      "property_name": "Band color",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1215
+      ],
+      "values": [
+        "Silver"
+      ]
+    },
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901867152,
+      "property_name": "Raw",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1167
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108
+      ],
+      "values": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_11.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_12.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_13.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_14.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\img_15.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4646744397\\video_0.mp4"
+  ]
+}

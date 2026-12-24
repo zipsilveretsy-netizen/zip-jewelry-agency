@@ -185,3 +185,4 @@
 - 2026-12-24 — ZIP-00: Jon siparişi teslim edildi (Etsy: Delivered); onaylı teşekkür + yorum ricası mesajı gönderildi (kuponsuz). Gece 01:03 kontrolü iptal edildi.
 - 2026-12-24 — ZIP-00: Yeni sipariş O-4292613036 (Saint George Ring 925): Samet onaylı teşekkür mesajı gönderildi; Samet'in kâr tablosuna sipariş satırı girildi.
 - 2026-12-24 12:40 — O-4280971576: yorum/cevap yok; Samet onaylı kupon mesajı (ZIPFRIENDS50) ayrı gönderildi. Yorum gelirse onaylı herkese açık cevap yazılacak.
+- 2026-12-24 — ZIP-TASK-14: 8 altın ikiz taslak (Song of Leaves 4647701621, Honeycomb Bee 4647694106, Two Stone Pinky 4647694880, Spear 4647704111, Ancient Pattern 4647696410, Snake Skin 4647707107, Dragon Chain 4647699970, Spartan Skull 4647709529); kapaklar 8×1/3 KABUL; geri okuma 8/8 TAMAM. İndirme engeli sekme başına bir indirmeyle aşıldı (ayar değişikliği yok). Kalan 8 API + 14 kolye.

@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-23T14:02:20+03:00",
-  "listings": 160,
+  "scanned_at": "2026-12-24T14:28:09+03:00",
+  "listings": 181,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -18,6 +18,15 @@
       ],
       "gold": [
         4643300849
+      ]
+    },
+    {
+      "key": "ancient pattern bracelet",
+      "silver": [
+        4646736118
+      ],
+      "gold": [
+        4647696410
       ]
     },
     {
@@ -54,6 +63,15 @@
       ],
       "gold": [
         4644698415
+      ]
+    },
+    {
+      "key": "benedictus winged monk ring",
+      "silver": [
+        4646742899
+      ],
+      "gold": [
+        4646951511
       ]
     },
     {
@@ -126,6 +144,15 @@
       ],
       "gold": [
         4640362380
+      ]
+    },
+    {
+      "key": "dragon chain bracelet",
+      "silver": [
+        4647045966
+      ],
+      "gold": [
+        4647699970
       ]
     },
     {
@@ -247,6 +274,15 @@
       ]
     },
     {
+      "key": "honeycomb bee ring",
+      "silver": [
+        4644353939
+      ],
+      "gold": [
+        4647694106
+      ]
+    },
+    {
       "key": "japanese happiness kanji ring",
       "silver": [
         4620145290
@@ -301,6 +337,15 @@
       ]
     },
     {
+      "key": "leonidas ring",
+      "silver": [
+        4644345728
+      ],
+      "gold": [
+        4646953095
+      ]
+    },
+    {
       "key": "lion head signet ring",
       "silver": [
         4614277573
@@ -352,6 +397,15 @@
       ],
       "gold": [
         4645378122
+      ]
+    },
+    {
+      "key": "poseidon ring",
+      "silver": [
+        4644346264
+      ],
+      "gold": [
+        4646954533
       ]
     },
     {
@@ -499,12 +553,48 @@
       ]
     },
     {
+      "key": "snake skin ring",
+      "silver": [
+        4646744397
+      ],
+      "gold": [
+        4647707107
+      ]
+    },
+    {
+      "key": "song of leaves ring",
+      "silver": [
+        4644346858
+      ],
+      "gold": [
+        4647701621
+      ]
+    },
+    {
       "key": "spartan skull ring",
       "silver": [
         4642282584
       ],
       "gold": [
         4644699677
+      ]
+    },
+    {
+      "key": "spartan warrior skull ring",
+      "silver": [
+        4647046504
+      ],
+      "gold": [
+        4647709529
+      ]
+    },
+    {
+      "key": "spear ring",
+      "silver": [
+        4646734760
+      ],
+      "gold": [
+        4647704111
       ]
     },
     {
@@ -532,6 +622,15 @@
       ],
       "gold": [
         4640773636
+      ]
+    },
+    {
+      "key": "two stone pinky ring",
+      "silver": [
+        4644354421
+      ],
+      "gold": [
+        4647694880
       ]
     },
     {
@@ -740,66 +839,6 @@
       "gold_id": null
     },
     {
-      "key": "leonidas ring",
-      "silver_id": 4644345728,
-      "silver_state": "active",
-      "title": "Leonidas Ring, 925 Sterling Silver Spartan Warrior Band, Lambda Shield Ring for Men",
-      "sku": "Leonidas Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4646953095
-    },
-    {
-      "key": "poseidon ring",
-      "silver_id": 4644346264,
-      "silver_state": "active",
-      "title": "Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident Mythology Ring for Men",
-      "sku": "Poseidon Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4646954533
-    },
-    {
-      "key": "song of leaves ring",
-      "silver_id": 4644346858,
-      "silver_state": "active",
-      "title": "Song of Leaves Ring, 925 Sterling Silver Red Stone Leaf Band, Nature Inspired Ring",
-      "sku": "Yaprakların Şarkısı Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "honeycomb bee ring",
-      "silver_id": 4644353939,
-      "silver_state": "active",
-      "title": "Honeycomb Bee Ring, 925 Sterling Silver Openwork Hexagon Band, Bee Lover Ring for Women",
-      "sku": "Bal Peteği Arı Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "two stone pinky ring",
-      "silver_id": 4644354421,
-      "silver_state": "active",
-      "title": "Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone Ring, Vintage Style",
-      "sku": "Soprano Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
       "key": "medieval sword necklace",
       "silver_id": 4644429394,
       "silver_state": "active",
@@ -848,11 +887,11 @@
       "gold_id": null
     },
     {
-      "key": "spear ring",
-      "silver_id": 4646734760,
+      "key": "skull snake and rose ring",
+      "silver_id": 4647047654,
       "silver_state": "active",
-      "title": "Spear Ring, 925 Sterling Silver Oxidized Textured Band, Warrior Spear Motif Ring for Men",
-      "sku": "Mızrak Yüzük",
+      "title": "Skull Snake and Rose Ring, 925 Sterling Silver Oxidized Gothic Band Ring, Memento Mori Ring",
+      "sku": "Kafatası Yılan ve Gül Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
@@ -860,11 +899,11 @@
       "gold_id": null
     },
     {
-      "key": "ancient pattern bracelet",
-      "silver_id": 4646736118,
+      "key": "skull solitaire ring",
+      "silver_id": 4647053508,
       "silver_state": "active",
-      "title": "Ancient Pattern Bracelet, 925 Sterling Silver Engraved ID Plate Curb Chain Bracelet for Men",
-      "sku": "Antik Desen Bileklik",
+      "title": "Skull Solitaire Ring, 925 Sterling Silver Red Princess Cut Stone Gothic Engagement Ring",
+      "sku": "Kuru Kafa Tektaş Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
@@ -872,23 +911,71 @@
       "gold_id": null
     },
     {
-      "key": "benedictus winged monk ring",
-      "silver_id": 4646742899,
+      "key": "mountain ring",
+      "silver_id": 4647055213,
       "silver_state": "active",
-      "title": "Benedictus Winged Monk Ring, 925 Sterling Silver Baroque Engraved Wide Band, Mens Statement Ring",
-      "sku": "Benedictus Keşiş Yüzük",
+      "title": "Mountain Ring, 925 Sterling Silver Oxidized Mountain Range Silhouette Ring, Nature Ring",
+      "sku": "Dağ Silueti Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4646951511
+      "status": "PENDING",
+      "gold_id": null
     },
     {
-      "key": "snake skin ring",
-      "silver_id": 4646744397,
+      "key": "stratium ring",
+      "silver_id": 4647056251,
       "silver_state": "active",
-      "title": "Snake Skin Ring, 925 Sterling Silver Reptile Scale Band, Oxidized Textured Unisex Ring",
-      "sku": "Yılan Derisi Yüzük",
+      "title": "Stratium Ring, 925 Sterling Silver Oxidized Floral Branch and Mountain Band Ring",
+      "sku": "Stratium Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "majestic signet ring",
+      "silver_id": 4647059583,
+      "silver_state": "active",
+      "title": "Majestic Signet Ring, 925 Sterling Silver Engraved Scroll Shoulder Signet Ring for Men",
+      "sku": "Görkemli Mühür Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "koi fish ring",
+      "silver_id": 4647060127,
+      "silver_state": "active",
+      "title": "Koi Fish Ring, 925 Sterling Silver Oxidized Japanese Koi Wave Band Ring, Koi Jewelry",
+      "sku": "Koi Balığı Japon Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "gothic royal ring",
+      "silver_id": 4647060709,
+      "silver_state": "active",
+      "title": "Gothic Royal Ring, 925 Sterling Silver Baroque Scroll Ring, Dark Blue Cubic Zirconia",
+      "sku": "Gotik Kraliyet Yüzüğü",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "masonic ring",
+      "silver_id": 4647061185,
+      "silver_state": "active",
+      "title": "Masonic Ring, 925 Sterling Silver Square and Compass G Ring, Freemason Signet for Men",
+      "sku": "Mason Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
