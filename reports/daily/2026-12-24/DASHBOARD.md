@@ -4,3 +4,6 @@
 
 ## ZIP-TASK-12 gece (02:40, 24.12)
 15 kapak tarandı → 15 kept (puan 8–9), Etsy yazma yok. Kalan kayıtsız 12, pending_upload yok, skipped 2 (Q-54). Not: Gold School of Athens 19/20 görsel. Kilit alındı/bırakıldı. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:13–06:30)
+Yeni uygun aday yok → 0 taslak. Adım 0: 9 aktif ürün Sheet'te sarıya boyandı (18 satır, doğrulandı); 4 ürünün registry stage'i düzeltildi (13 → SHEET_MARKED). Taslakta bekleyen: Spartalı Savaşçı Kurukafa (4647046504). Sheet'e yeni ürün girilmesi gerekiyor. Rapor: ZIP-TASK-01.md

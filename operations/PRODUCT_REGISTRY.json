@@ -7538,7 +7538,7 @@
         182,
         183
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Mızrak Yüzük-925",
         "Mikro Altın Kaplama": "Mızrak Yüzük-gold"
@@ -7565,7 +7565,7 @@
       },
       "data_issues": [],
       "status": "SHEET_MARKED",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7586,6 +7586,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4646734760 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active doğrulandı; Sheet satırları önceden sarıydı, registry stage düzeltildi"
         }
       ],
       "etsy": {
@@ -7596,10 +7602,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4646734760",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646734760",
-        "draft_created_at": "2026-12-23T06:28:15+03:00"
+        "draft_created_at": "2026-12-23T06:28:15+03:00",
+        "listing_id": "4646734760",
+        "listing_url": "https://www.etsy.com/listing/4646734760",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7608,7 +7618,7 @@
         "attempts": 1,
         "decision": "KABUL"
       },
-      "etsy_listing_id": 4646734760,
+      "etsy_listing_id": "4646734760",
       "sheet_marked": "2026-12-23 rows 182-183"
     },
     {
@@ -7621,7 +7631,7 @@
         184,
         185
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Yılan Derisi Yüzük-925",
         "Mikro Altın Kaplama": "Yılan Derisi Yüzük-gold"
@@ -7648,7 +7658,7 @@
       },
       "data_issues": [],
       "status": "SHEET_MARKED",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7669,6 +7679,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4646744397 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active doğrulandı; Sheet satırları önceden sarıydı, registry stage düzeltildi"
         }
       ],
       "etsy": {
@@ -7679,10 +7695,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
         "section": "Animal Rings",
         "draft_id": "4646744397",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646744397",
-        "draft_created_at": "2026-12-23T06:29:56+03:00"
+        "draft_created_at": "2026-12-23T06:29:56+03:00",
+        "listing_id": "4646744397",
+        "listing_url": "https://www.etsy.com/listing/4646744397",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7691,7 +7711,7 @@
         "attempts": 1,
         "decision": "KABUL"
       },
-      "etsy_listing_id": 4646744397,
+      "etsy_listing_id": "4646744397",
       "sheet_marked": "2026-12-23 rows 184-185"
     },
     {
@@ -7704,7 +7724,7 @@
         186,
         187
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Antik Desen Bileklik-925",
         "Mikro Altın Kaplama": "Antik Desen Bileklik-gold"
@@ -7731,7 +7751,7 @@
       },
       "data_issues": [],
       "status": "SHEET_MARKED",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -7752,6 +7772,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4646736118 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active doğrulandı; Sheet satırları önceden sarıydı, registry stage düzeltildi"
         }
       ],
       "etsy": {
@@ -7762,10 +7788,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
         "section": "Gothic Bracelets",
         "draft_id": "4646736118",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646736118",
-        "draft_created_at": "2026-12-23T06:31:00+03:00"
+        "draft_created_at": "2026-12-23T06:31:00+03:00",
+        "listing_id": "4646736118",
+        "listing_url": "https://www.etsy.com/listing/4646736118",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7774,7 +7804,7 @@
         "attempts": 1,
         "decision": "KABUL"
       },
-      "etsy_listing_id": 4646736118,
+      "etsy_listing_id": "4646736118",
       "sheet_marked": "2026-12-23 rows 186-187",
       "note_gold_accent": "Samet 2026-12-23: kare detay \"görseldeki gibi\" — metin olduğu gibi kalır (as pictured)."
     },
@@ -7788,7 +7818,7 @@
         208,
         209
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Benedictus Keşiş Yüzük-925",
         "Mikro Altın Kaplama": "Benedictus Keşiş Yüzük-gold"
@@ -7815,7 +7845,7 @@
       },
       "data_issues": [],
       "status": "SHEET_MARKED",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": "D-048 dini öncelik",
       "history": [
@@ -7836,6 +7866,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4646742899 — geri okuma all_ok=True; 1. görsel ChatGPT AI kapak (D-040, TASK-12 Tetik A karşılandı), son ambalaj (D-041)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active doğrulandı; Sheet satırları önceden sarıydı, registry stage düzeltildi"
         }
       ],
       "etsy": {
@@ -7846,10 +7882,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T06:13:31+03:00)",
         "section": "Religious Rings",
         "draft_id": "4646742899",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4646742899",
-        "draft_created_at": "2026-12-23T06:26:55+03:00"
+        "draft_created_at": "2026-12-23T06:26:55+03:00",
+        "listing_id": "4646742899",
+        "listing_url": "https://www.etsy.com/listing/4646742899",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7858,7 +7898,7 @@
         "attempts": 1,
         "decision": "KABUL"
       },
-      "etsy_listing_id": 4646742899,
+      "etsy_listing_id": "4646742899",
       "sheet_marked": "2026-12-23 rows 208-209"
     },
     {
@@ -7871,7 +7911,7 @@
         188,
         189
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Ejderha Motifli Zincir Bileklik-925",
         "Mikro Altın Kaplama": "Ejderha Motifli Zincir Bileklik-gold"
@@ -7897,8 +7937,8 @@
         "folder_id": "1t107r71nL07bswtzZ1FL65E4HGQdKLwG"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -7907,6 +7947,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -7917,10 +7963,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Gothic Bracelets",
         "draft_id": "4647045966",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647045966",
-        "draft_created_at": "2026-12-23T17:19:48+03:00"
+        "draft_created_at": "2026-12-23T17:19:48+03:00",
+        "listing_id": "4647045966",
+        "listing_url": "https://www.etsy.com/listing/4647045966",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -7928,7 +7978,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647045966",
+      "sheet_marked": "2026-12-24 rows [188, 189]"
     },
     {
       "id": "ZJ-093",
@@ -8009,7 +8061,7 @@
         192,
         193
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Dağ Silueti Yüzük-925",
         "Mikro Altın Kaplama": "Dağ Silueti Yüzük-gold"
@@ -8035,8 +8087,8 @@
         "folder_id": "1Lvu5aD_O60_9E5dcvcu4S1YW9VQmk5I6"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8045,6 +8097,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8055,10 +8113,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4647055213",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647055213",
-        "draft_created_at": "2026-12-23T17:21:36+03:00"
+        "draft_created_at": "2026-12-23T17:21:36+03:00",
+        "listing_id": "4647055213",
+        "listing_url": "https://www.etsy.com/listing/4647055213",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8066,7 +8128,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647055213",
+      "sheet_marked": "2026-12-24 rows [192, 193]"
     },
     {
       "id": "ZJ-095",
@@ -8078,7 +8142,7 @@
         194,
         195
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Kafatası Yılan ve Gül Yüzük-925",
         "Mikro Altın Kaplama": "Kafatası Yılan ve Gül Yüzük-gold"
@@ -8104,8 +8168,8 @@
         "folder_id": "1l7M1Ai3ij22KafY8-sQAqSHF4ELTmKkq"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8114,6 +8178,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8124,10 +8194,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Gothic Rings",
         "draft_id": "4647047654",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647047654",
-        "draft_created_at": "2026-12-23T17:22:33+03:00"
+        "draft_created_at": "2026-12-23T17:22:33+03:00",
+        "listing_id": "4647047654",
+        "listing_url": "https://www.etsy.com/listing/4647047654",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8135,7 +8209,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647047654",
+      "sheet_marked": "2026-12-24 rows [194, 195]"
     },
     {
       "id": "ZJ-096",
@@ -8147,7 +8223,7 @@
         196,
         197
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Stratium Yüzük-925",
         "Mikro Altın Kaplama": "Stratium Yüzük-gold"
@@ -8173,8 +8249,8 @@
         "folder_id": "1z0OmB5Vm0kclKQPAAbP6Q96FQesZu87X"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8183,6 +8259,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8193,10 +8275,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4647056251",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647056251",
-        "draft_created_at": "2026-12-23T17:23:19+03:00"
+        "draft_created_at": "2026-12-23T17:23:19+03:00",
+        "listing_id": "4647056251",
+        "listing_url": "https://www.etsy.com/listing/4647056251",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8204,7 +8290,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647056251",
+      "sheet_marked": "2026-12-24 rows [196, 197]"
     },
     {
       "id": "ZJ-097",
@@ -8216,7 +8304,7 @@
         198,
         199
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Görkemli Mühür Yüzük-925",
         "Mikro Altın Kaplama": "Görkemli Mühür Yüzük-gold"
@@ -8242,8 +8330,8 @@
         "folder_id": "1RkwYVQ4YuFg2shzrYRKRqErtr5zLAnHF"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8252,6 +8340,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8262,10 +8356,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Statement Rings",
         "draft_id": "4647059583",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647059583",
-        "draft_created_at": "2026-12-23T17:28:41+03:00"
+        "draft_created_at": "2026-12-23T17:28:41+03:00",
+        "listing_id": "4647059583",
+        "listing_url": "https://www.etsy.com/listing/4647059583",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8273,7 +8371,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647059583",
+      "sheet_marked": "2026-12-24 rows [198, 199]"
     },
     {
       "id": "ZJ-098",
@@ -8285,7 +8385,7 @@
         200,
         201
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Koi Balığı Japon Yüzük-925",
         "Mikro Altın Kaplama": "Koi Balığı Japon Yüzük-gold"
@@ -8311,8 +8411,8 @@
         "folder_id": "1QLjPKBcjSh2F2clK4tABG3COMIE_a3ed"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8321,6 +8421,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8331,10 +8437,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Animal Rings",
         "draft_id": "4647060127",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647060127",
-        "draft_created_at": "2026-12-23T17:29:39+03:00"
+        "draft_created_at": "2026-12-23T17:29:39+03:00",
+        "listing_id": "4647060127",
+        "listing_url": "https://www.etsy.com/listing/4647060127",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8342,7 +8452,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647060127",
+      "sheet_marked": "2026-12-24 rows [200, 201]"
     },
     {
       "id": "ZJ-099",
@@ -8354,7 +8466,7 @@
         202,
         203
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Gotik Kraliyet Yüzüğü-925",
         "Mikro Altın Kaplama": "Gotik Kraliyet Yüzüğü-gold"
@@ -8380,8 +8492,8 @@
         "folder_id": "1yL6-ItR5eX7GGytiayu3i2_kPOy_bjyZ"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8390,6 +8502,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8400,10 +8518,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Gothic Rings",
         "draft_id": "4647060709",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647060709",
-        "draft_created_at": "2026-12-23T17:30:31+03:00"
+        "draft_created_at": "2026-12-23T17:30:31+03:00",
+        "listing_id": "4647060709",
+        "listing_url": "https://www.etsy.com/listing/4647060709",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8411,7 +8533,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647060709",
+      "sheet_marked": "2026-12-24 rows [202, 203]"
     },
     {
       "id": "ZJ-100",
@@ -8423,7 +8547,7 @@
         204,
         205
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Mason Yüzük-925",
         "Mikro Altın Kaplama": "Mason Yüzük-gold"
@@ -8449,8 +8573,8 @@
         "folder_id": "18ztfZF3lVqjWdoeUPqiuGF22IvG7nsxx"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8459,6 +8583,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8469,10 +8599,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4647061185",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647061185",
-        "draft_created_at": "2026-12-23T17:31:18+03:00"
+        "draft_created_at": "2026-12-23T17:31:18+03:00",
+        "listing_id": "4647061185",
+        "listing_url": "https://www.etsy.com/listing/4647061185",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8480,7 +8614,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647061185",
+      "sheet_marked": "2026-12-24 rows [204, 205]"
     },
     {
       "id": "ZJ-101",
@@ -8492,7 +8628,7 @@
         206,
         207
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Kuru Kafa Tektaş Yüzük-925",
         "Mikro Altın Kaplama": "Kuru Kafa Tektaş Yüzük-gold"
@@ -8518,8 +8654,8 @@
         "folder_id": "1K2df2FIyvVBrY8PZzdCM4DrRu2Dt8OrT"
       },
       "data_issues": [],
-      "status": "NEW_PRODUCT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-02",
       "priority": null,
       "history": [
@@ -8528,6 +8664,12 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p6 (Samet: ürünleri gir direkt)"
+        },
+        {
+          "at": "2026-12-24T06:25:00+03:00",
+          "by": "ZIP-TASK-01",
+          "status": "SHEET_MARKED",
+          "note": "API state=active (Samet elle yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -8538,10 +8680,14 @@
         "fx": "51.462 USD/TRY (ECB reference (frankfurter.dev), 2026-12-22; alındı 2026-12-23T16:53:33+03:00)",
         "section": "Gothic Rings",
         "draft_id": "4647053508",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4647053508",
-        "draft_created_at": "2026-12-23T17:32:12+03:00"
+        "draft_created_at": "2026-12-23T17:32:12+03:00",
+        "listing_id": "4647053508",
+        "listing_url": "https://www.etsy.com/listing/4647053508",
+        "active_verified_at": "2026-12-24T06:25:00+03:00",
+        "state_verified_at": "2026-12-24T06:25:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -8549,7 +8695,9 @@
         "type": "AI_MOCKUP",
         "attempts": 1,
         "decision": "KABUL"
-      }
+      },
+      "etsy_listing_id": "4647053508",
+      "sheet_marked": "2026-12-24 rows [206, 207]"
     }
   ]
 }
