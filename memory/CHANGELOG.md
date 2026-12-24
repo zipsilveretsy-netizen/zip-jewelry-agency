@@ -184,3 +184,4 @@
 - 2026-12-23 — ZIP-00: John'a duygusal teşekkür mesajı gönderildi (Samet onaylı).
 - 2026-12-24 — ZIP-00: Jon siparişi teslim edildi (Etsy: Delivered); onaylı teşekkür + yorum ricası mesajı gönderildi (kuponsuz). Gece 01:03 kontrolü iptal edildi.
 - 2026-12-24 — ZIP-00: Yeni sipariş O-4292613036 (Saint George Ring 925): Samet onaylı teşekkür mesajı gönderildi; Samet'in kâr tablosuna sipariş satırı girildi.
+- 2026-12-24 12:40 — O-4280971576: yorum/cevap yok; Samet onaylı kupon mesajı (ZIPFRIENDS50) ayrı gönderildi. Yorum gelirse onaylı herkese açık cevap yazılacak.
