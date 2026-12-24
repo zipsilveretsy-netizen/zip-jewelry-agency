@@ -341,3 +341,11 @@ Samet: "Pinterest'teki yayınlama her gün yapılmalı ve dikkat edilmeli; izin 
 
 ## D-052 — 2026-12-22 — Günlük SEO yenileme, günde 10 ilan (ZIP-TASK-15)
 Samet: "tüm zamanları düşünmek gerekiyor, zararı olmayacaksa yapılabilir; görev olarak ekleyip her gün 10 adet ürün güncellenmeli, bot olarak algılanmamalı". Kapsam: aktif ilanlarda yalnız başlık ve 13 etiket; yıl boyu geçerli ("gift for him", "mens ring", "anniversary gift" vb.) + sezonluk anahtar kelime ürün uyuyorsa. Yalnız resmi API (`automation/scripts/seo_refresh.py`), günde en çok 10 ilan, ilanlar arası 60–120 sn, her değişiklik öncesi yedek + geri okuma + rollback. Zarar vermemek için: ≥14 gün yaşlı, satış almamış, en çok görüntülenen 15 dışındaki ilanlar, en az görüntülenenden başlayarak; ilan 30 gün içinde ikinci kez değiştirilmez. Açıklama/fiyat/varyant/görsel değişmez. _COMMON yasağına bu görev için istisna.
+
+## D-053 — 2026-12-25 — Çok dilli mağaza: 10 dil çevirisi (kalıcı)
+Samet 2026-12-25: mağazada 10 ek dil açıldı (nl, fr, de, it, ja, pl, pt, ru, es, sv; varsayılan en-US). Karar:
+- Mağaza genel metinleri (başlık, duyuru, hakkında, politikalar) her dile çevrilir (Chrome, Samet'in açık isteğiyle, ETSY_LIVE_LOCK).
+- Mevcut her ilana 10 dilde başlık + açıklama + 13 etiket çevirisi eklenir (resmi API `listings/{id}/translations/{lang}`; İngilizce metin DEĞİŞMEZ).
+- Her yeni ürün girişinde dil çevirileri, taslak oluşturulduktan hemen sonra ve "yayına hazır" bildiriminden ÖNCE eklenir (API çeviriyi yalnız var olan ilana yazabiliyor; "draft eklemeden önce" talimatı böyle uygulanır). Çeviri metni ürün klasöründe `listing/translations.json` olarak tutulur.
+- Çeviriler ajans tarafından üretilir (ücretli API yok). Materyal kuralları her dilde geçerli: mikro altın kaplama asla gerçek altın gibi sunulmaz; ölçü/teslim uydurulmaz; teslim garanti olarak yazılmaz.
+- Hız: API'de istekler arası ≥2 sn, günlük çeviri kotası görev dosyasında.

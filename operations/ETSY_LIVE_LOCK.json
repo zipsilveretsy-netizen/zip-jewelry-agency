@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "Mağaza dil çevirileri (Samet isteği)",
+  "since": "2026-12-24T21:32:06+00:00",
+  "expires": "2026-12-24T23:32:06+00:00"
 }
