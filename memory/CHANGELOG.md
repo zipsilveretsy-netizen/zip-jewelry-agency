@@ -190,3 +190,4 @@
 - 2026-12-24 — A-056: Samet reklam planını onayladı (5 $/gün 5 Ocak'a kadar; 5 Ocak'ta kurala göre karar).
 - 2026-12-25 — D-053: mağaza 10 dil (nl, fr, de, it, ja, pl, pt, ru, es, sv) genel metinleri (başlık, duyuru, 11 bölüm, 3 banner, 10 SSS, hakkında, kurucular) Chrome ile yazıldı, yeniden yüklemede 10×40/40 doğrulandı. listing_translate.py + çeviri belleği (12 ortak paragraf × 10 dil); pilot ilan Spartan Skull 4647046504 10/10 dil (API, geri okuma OK). ZIP-TASK-01 adım 7a + ZIP-TASK-16 (günde 10 ilan).
 - 2026-12-25 14:02 — ZIP-TASK-14: koşu atlandı, ETSY_LIVE_LOCK ZIP-00'da (Aleksandra mesajı, 16:00'ya kadar). Kuyruk değişmedi: 8 API + 14 kolye. reports/daily/2026-12-25/ZIP-TASK-14.md
+- 2026-12-25 — ZIP-00: Aleksandra siparişi (Kutsal Kalkan) üretim fotoğrafları + 'kargoya veriliyor' mesajı gönderildi (Samet talebi); takip no bekleniyor.
