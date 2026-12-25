@@ -5,3 +5,6 @@
 
 ## ZIP-TASK-12 gece (02:45, 25.12)
 15 kapak tarandı → 15 kept (puan 9), Etsy yazma yok. Kalan kayıtsız 11, pending_upload yok, skipped 2 (Q-54). Not: Mountain Ring gümüş ilanında 2 altın foto. Kilit alındı/bırakıldı. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:13–06:22)
+Yeni uygun aday yok → 0 taslak (Sheet son satır 209, hepsi sarı). Adım 0: Spartalı Savaşçı Kurukafa (4647046504) Active doğrulandı → Sheet 190–191 sarıya boyandı, doğrulandı, registry SHEET_MARKED. Taslakta bekleyen: yok. Rapor: ZIP-TASK-01.md

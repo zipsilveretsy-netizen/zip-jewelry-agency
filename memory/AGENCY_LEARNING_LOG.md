@@ -66,3 +66,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-24 ZIP-TASK-12: altın ikiz aramalarında ('gold … ring') rakiplerin çoğu 10–18K katı altın; kapak karşılaştırması geçerli ama fiyat segmenti farklı — rakip özetinde ayrıca belirtilmeli.
 - 2026-12-24 ZIP-TASK-01: Samet'in ek koşuda yayınladığı ürünlerde registry stage ETSY_DRAFT kalıyor; Adım 0, Sheet zaten sarı olsa bile registry stage'ini API state ile senkronlamalı.
 - 2026-12-25 ZIP-API-ANALYTICS: gothic/tarihî tema favori oranı (%4,58) mağaza ortalamasının üstünde; dini tema trafik çekiyor ama Saint Michael ailesi dönüşümü düşürüyor — ürün seçiminde tema bazlı oran izlenmeli.
+- 2026-12-25 ZIP-TASK-01: Sheet'te aday bitince koşu yalnız Adım 0 (yayın tespiti + boyama) olarak değer üretiyor; 2 gündür yeni ürün girişi yok.
