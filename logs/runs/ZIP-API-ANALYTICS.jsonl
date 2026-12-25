@@ -24,3 +24,5 @@
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-24-0041","start":"2026-12-24T00:41:00+03:00","end":"2026-12-24T00:46:20+03:00","status":"DONE","listings":167,"views":1169,"views_delta":114,"favorites":46,"approvals":["A-071"],"red":null}
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-25-0040","start":"2026-12-25T00:40:00+03:00","status":"RUNNING"}
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-25-0040","start":"2026-12-25T00:40:00+03:00","end":"2026-12-25T00:43:19+03:00","status":"DONE","listings":181,"views":1284,"views_delta":115,"favorites":49,"approvals":[],"red":null}
+{"task":"ZIP-API-ANALYTICS","run_id":"2026-12-26-0040","start":"2026-12-26T00:40:00+03:00","status":"RUNNING"}
+{"task":"ZIP-API-ANALYTICS","run_id":"2026-12-26-0040","start":"2026-12-26T00:40:00+03:00","end":"2026-12-26T00:42:40+03:00","status":"DONE","listings":181,"views":1390,"views_delta":106,"favorites":51,"approvals":[],"red":null}
