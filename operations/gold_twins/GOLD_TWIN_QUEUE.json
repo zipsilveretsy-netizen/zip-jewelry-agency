@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-25T14:01:42+03:00",
-  "listings": 181,
+  "scanned_at": "2026-12-25T14:28:44+03:00",
+  "listings": 189,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -247,6 +247,15 @@
       ]
     },
     {
+      "key": "gothic royal ring",
+      "silver": [
+        4647060709
+      ],
+      "gold": [
+        4648301084
+      ]
+    },
+    {
       "key": "gothic shadow ring",
       "silver": [
         4628253592
@@ -310,6 +319,15 @@
       ]
     },
     {
+      "key": "koi fish ring",
+      "silver": [
+        4647060127
+      ],
+      "gold": [
+        4648300476
+      ]
+    },
+    {
       "key": "last supper ring",
       "silver": [
         4612278322
@@ -355,6 +373,24 @@
       ]
     },
     {
+      "key": "majestic signet ring",
+      "silver": [
+        4647059583
+      ],
+      "gold": [
+        4648308431
+      ]
+    },
+    {
+      "key": "masonic ring",
+      "silver": [
+        4647061185
+      ],
+      "gold": [
+        4648301712
+      ]
+    },
+    {
       "key": "medusa signet ring",
       "silver": [
         4628906603
@@ -379,6 +415,15 @@
       ],
       "gold": [
         4644687490
+      ]
+    },
+    {
+      "key": "mountain ring",
+      "silver": [
+        4647055213
+      ],
+      "gold": [
+        4648298598
       ]
     },
     {
@@ -553,6 +598,24 @@
       ]
     },
     {
+      "key": "skull snake and rose ring",
+      "silver": [
+        4647047654
+      ],
+      "gold": [
+        4648297506
+      ]
+    },
+    {
+      "key": "skull solitaire ring",
+      "silver": [
+        4647053508
+      ],
+      "gold": [
+        4648298010
+      ]
+    },
+    {
       "key": "snake skin ring",
       "silver": [
         4646744397
@@ -604,6 +667,15 @@
       ],
       "gold": [
         4644026412
+      ]
+    },
+    {
+      "key": "stratium ring",
+      "silver": [
+        4647056251
+      ],
+      "gold": [
+        4648299166
       ]
     },
     {
@@ -882,102 +954,6 @@
       "sku": "Poseidon Madalyon",
       "variations": 3,
       "method": "panel_copy",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "skull snake and rose ring",
-      "silver_id": 4647047654,
-      "silver_state": "active",
-      "title": "Skull Snake and Rose Ring, 925 Sterling Silver Oxidized Gothic Band Ring, Memento Mori Ring",
-      "sku": "Kafatası Yılan ve Gül Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "skull solitaire ring",
-      "silver_id": 4647053508,
-      "silver_state": "active",
-      "title": "Skull Solitaire Ring, 925 Sterling Silver Red Princess Cut Stone Gothic Engagement Ring",
-      "sku": "Kuru Kafa Tektaş Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "mountain ring",
-      "silver_id": 4647055213,
-      "silver_state": "active",
-      "title": "Mountain Ring, 925 Sterling Silver Oxidized Mountain Range Silhouette Ring, Nature Ring",
-      "sku": "Dağ Silueti Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "stratium ring",
-      "silver_id": 4647056251,
-      "silver_state": "active",
-      "title": "Stratium Ring, 925 Sterling Silver Oxidized Floral Branch and Mountain Band Ring",
-      "sku": "Stratium Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "majestic signet ring",
-      "silver_id": 4647059583,
-      "silver_state": "active",
-      "title": "Majestic Signet Ring, 925 Sterling Silver Engraved Scroll Shoulder Signet Ring for Men",
-      "sku": "Görkemli Mühür Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "koi fish ring",
-      "silver_id": 4647060127,
-      "silver_state": "active",
-      "title": "Koi Fish Ring, 925 Sterling Silver Oxidized Japanese Koi Wave Band Ring, Koi Jewelry",
-      "sku": "Koi Balığı Japon Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "gothic royal ring",
-      "silver_id": 4647060709,
-      "silver_state": "active",
-      "title": "Gothic Royal Ring, 925 Sterling Silver Baroque Scroll Ring, Dark Blue Cubic Zirconia",
-      "sku": "Gotik Kraliyet Yüzüğü",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
-    },
-    {
-      "key": "masonic ring",
-      "silver_id": 4647061185,
-      "silver_state": "active",
-      "title": "Masonic Ring, 925 Sterling Silver Square and Compass G Ring, Freemason Signet for Men",
-      "sku": "Mason Yüzük",
-      "variations": 2,
-      "method": "api",
       "duplicates": [],
       "status": "PENDING",
       "gold_id": null
