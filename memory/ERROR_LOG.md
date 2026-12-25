@@ -47,3 +47,9 @@ Durum: AÇIK
 - 2026-12-22 14:10 · ZIP-TASK-14: Chrome file_upload ~/zip-media'yı okuyamadı; scratchpad kopyasıyla yükleme otomatik mod denetimince reddedildi. Altın kapak üretilemedi, 5 ürün PENDING. Çözüm Samet'te (/add-dir zip-media).
 - 2026-12-23 06:20 · ZIP-TASK-01: `git push` (iki deneme) otomatik mod denetimince "Sensitive Information Leakage" ile reddedildi; commit'ler yerelde. ETSY_LIVE_LOCK uzak depoya push edilemedi (uzak kilit boştu, pull ile doğrulandı); yerel kilitle devam edildi. Çözüm Samet'te (push izni / elle push).
 - 2026-12-23 19:32 · ZIP-TASK-02 p6: TASK-01 ek p6 kaydında `production_end` yok (QC `end`=19:00 ile tetiklendi). Gotik Kraliyet taslak başlığı D-025'i ihlal ediyor (validator yakalamadı). Stratium 02_studio Gemini filigranlı. Ayrıca QC'de TASK_QUEUE'ya ilk yazımda kayıt yanlışlıkla `rules` listesine eklendi, aynı koşuda `tasks`'a taşındı.
+
+## 2026-12-26 — Yanlış Sheet satırıyla canlı ilan ölçüsü değiştirildi (geri alındı)
+- Olay: Gold Spartan Skull Ring (4644699677 = Spartalının Mirası, Sheet 138–139: 10 mm / 13 g) için Sheet'te "Spart" araması yanlış ürünü (Spartalı Savaşçı Kurukafa, 190–191: 11,5 mm / 14 g) getirdi; Samet'e "ilan 10/13, Sheet 11,5/14" diye yanlış uyumsuzluk soruldu, Samet 11,5/14 dedi ve ilan API ile güncellendi.
+- Fark edilme: yerel ürün klasörü (spartalinin-mirasi-yuzuk) kontrolünde, ~2 dk içinde. İlan açıklaması yedekten (backups/listing-edits/4644699677_2026-12-26_before.txt) birebir geri yüklendi, geri okuma TAMAM.
+- Etki: Maliyet aynı (37+17+1), kâr hesabı değişmedi. Müşteri mesajında ölçü yoktu.
+- Ders: Sheet eşlemesi ürün adıyla değil, ilan ↔ ürün klasörü ↔ sheet_rows (product.json) üzerinden yapılır.

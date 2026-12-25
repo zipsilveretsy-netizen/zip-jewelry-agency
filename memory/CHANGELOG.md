@@ -196,3 +196,4 @@
 - 2026-12-25 — Yeni sipariş (ABD, Gold Saint Michael 16 US, reklamdan gelen ilk satış): teşekkür mesajı gönderildi (Samet onayı); kâr tablosuna satır 5 eklendi (kargo varsayılan 29 $). Kilit bırakıldı.
 - 2026-12-25 — Yeni sipariş (ABD, 16 US): ölçü teyit mesajı gönderildi (Samet onayı); üretim müşteri cevabına bağlı. Kilit bırakıldı.
 - 2026-12-25 — Aleksandra siparişi Etsy'de tamamlandı: Australia Post takip no + müşteriye kargo notu (Samet talebi). Kilit bırakıldı.
+- 2026-12-26 — John'a Spartan Skull (Gold, 8 US) teklifi gönderildi: ZIPFRIENDS53, 262,26 $, 14K kaplama (Samet onayı). Kâr hesabı reports/daily/2026-12-26/SPARTAN_ZIPFRIENDS53_KAR.xlsx (~134 $). 4644699677 ölçü düzenlemesi yanlış satıra dayandığı için geri alındı (ERROR_LOG). Kilit bırakıldı.
