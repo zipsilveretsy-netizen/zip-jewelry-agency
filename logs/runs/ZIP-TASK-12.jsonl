@@ -25,3 +25,4 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-25-gece","start":"2026-12-25T02:10:20+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-25-gece","end":"2026-12-25T02:25:26+03:00","status":"DONE","processed":15,"kept":15,"replaced":0,"skipped":0,"remaining_unrecorded":11,"note":"Etsy yazma yok; kilit alındı/bırakıldı; ~168 GET"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-26-gece","start":"2026-12-26T02:10:40+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-26-gece","end":"2026-12-26T02:21:20+03:00","status":"DONE","processed":11,"kept":11,"replaced":0,"skipped":0,"remaining_unrecorded":0,"note":"Tam tarama bitti (181/181); Etsy yazma yok; kilit alındı/bırakıldı; 146 GET"}
