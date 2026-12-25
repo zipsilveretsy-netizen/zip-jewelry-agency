@@ -193,3 +193,4 @@
 - 2026-12-25 — ZIP-00: Aleksandra siparişi (Kutsal Kalkan) üretim fotoğrafları + 'kargoya veriliyor' mesajı gönderildi (Samet talebi); takip no bekleniyor.
 - 2026-12-25 14:28 — ZIP-TASK-14 (düzeltme: 14:02 satırındaki 'atlandı' notu geçersiz; ZIP-00 kilidi bırakınca koşu yapıldı): 8 altın ikiz taslak (Skull Snake Rose 4648297506, Skull Solitaire 4648298010, Mountain 4648298598, Stratium 4648299166, Majestic 4648308431, Koi 4648300476, Gothic Royal 4648301084, Masonic 4648301712); kapak 7×1/3 + 1×2/3 KABUL; geri okuma 8/8 TAMAM. API kuyruğu bitti; 14 kolye panel kopyası bekliyor.
 - 2026-12-25 — ZIP-TASK-16 d1: 10 ilan 10 dile çevrildi (API, geri okuma OK); toplam 11/181, kalan 170. Crown of Thorns İngilizce metninde [X] mm yer tutucusu tespit edildi.
+- 2026-12-25 — Yeni sipariş (ABD, Gold Saint Michael 16 US, reklamdan gelen ilk satış): teşekkür mesajı gönderildi (Samet onayı); kâr tablosuna satır 5 eklendi (kargo varsayılan 29 $). Kilit bırakıldı.
