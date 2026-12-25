@@ -195,3 +195,4 @@
 - 2026-12-25 — ZIP-TASK-16 d1: 10 ilan 10 dile çevrildi (API, geri okuma OK); toplam 11/181, kalan 170. Crown of Thorns İngilizce metninde [X] mm yer tutucusu tespit edildi.
 - 2026-12-25 — Yeni sipariş (ABD, Gold Saint Michael 16 US, reklamdan gelen ilk satış): teşekkür mesajı gönderildi (Samet onayı); kâr tablosuna satır 5 eklendi (kargo varsayılan 29 $). Kilit bırakıldı.
 - 2026-12-25 — Yeni sipariş (ABD, 16 US): ölçü teyit mesajı gönderildi (Samet onayı); üretim müşteri cevabına bağlı. Kilit bırakıldı.
+- 2026-12-25 — Aleksandra siparişi Etsy'de tamamlandı: Australia Post takip no + müşteriye kargo notu (Samet talebi). Kilit bırakıldı.
