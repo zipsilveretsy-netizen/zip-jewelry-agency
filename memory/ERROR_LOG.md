@@ -55,3 +55,4 @@ Durum: AÇIK
 - Ders: Sheet eşlemesi ürün adıyla değil, ilan ↔ ürün klasörü ↔ sheet_rows (product.json) üzerinden yapılır.
 
 - 2026-12-26 (ZIP-TASK-02 p7): Tutsak Kolye (4648975166) ve Keskin Balta Kolye (4648975286) taslaklarında fiyat 19.147/22.538 TL şablondan kaldı (doğru: 20.918,20/25.682,28 ve 19.897,47/23.640,82). Kırık Taht (4649008715) AI kapağında 3 taş (gerçek 2); Keskin Balta kapağında 'СЛАВА БОГАМ И' → 'И' eksik. Yayın yapılmadı; A-079, T-0013…T-0015.
+- 2026-12-27 (ZIP-API-ANALYTICS): QC'de FAIL alan Broken Throne 4649008715, Captive 4648975166, Double Axe 4648975286 Etsy'de aktif. Broken Throne başlığında hâlâ 'Three Black Stones' (gerçek 2). Kolye fiyatları doğrulanamadı. Önleyici: yayına hazır bildirimi yalnız GEÇTİ ilanlar için; FAIL taslağı yayınlanmadan önce Samet'e açık uyarı. Durum: AÇIK (A-079).

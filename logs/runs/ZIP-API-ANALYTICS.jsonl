@@ -26,3 +26,5 @@
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-25-0040","start":"2026-12-25T00:40:00+03:00","end":"2026-12-25T00:43:19+03:00","status":"DONE","listings":181,"views":1284,"views_delta":115,"favorites":49,"approvals":[],"red":null}
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-26-0040","start":"2026-12-26T00:40:00+03:00","status":"RUNNING"}
 {"task":"ZIP-API-ANALYTICS","run_id":"2026-12-26-0040","start":"2026-12-26T00:40:00+03:00","end":"2026-12-26T00:42:40+03:00","status":"DONE","listings":181,"views":1390,"views_delta":106,"favorites":51,"approvals":[],"red":null}
+{"task":"ZIP-API-ANALYTICS","run_id":"2026-12-27-0041","start":"2026-12-27T00:41:00+03:00","status":"RUNNING"}
+{"task":"ZIP-API-ANALYTICS","run_id":"2026-12-27-0041","start":"2026-12-27T00:41:00+03:00","end":"2026-12-27T00:44:11+03:00","status":"DONE","listings":195,"views":1589,"views_delta":199,"favorites":66,"approvals":["A-080","A-081","A-082","A-083"],"red":"A-079 FAIL taslakları aktif; Broken Throne Three Black Stones"}
