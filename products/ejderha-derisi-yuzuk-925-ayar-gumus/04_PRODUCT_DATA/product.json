@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-110",
+  "slug": "ejderha-derisi-yuzuk-925-ayar-gumus",
+  "name_tr": "Ejderha Derisi Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/ejderha-derisi-yuzuk-925-ayar-gumus",
+  "sheet_rows": [
+    226,
+    227
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ejderha Derisi Yüzük -925",
+    "Mikro Altın Kaplama": "Ejderha Derisi Yüzük -gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "8.5mm",
+    "height_cm": null,
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.09,
+    "micro_gold_plated": 229.06
+  },
+  "data_issues": []
+}

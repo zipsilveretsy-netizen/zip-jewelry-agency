@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-108",
+  "slug": "viking-muhur-yuzugu",
+  "name_tr": "Viking Mühür Yüzüğü",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/viking-muhur-yuzugu",
+  "sheet_rows": [
+    222,
+    223
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Viking Mühür Yüzüğü-925",
+    "Mikro Altın Kaplama": "Viking Mühür Yüzüğü-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "11mm",
+    "height_cm": null,
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.79,
+    "micro_gold_plated": 229.06
+  },
+  "data_issues": []
+}

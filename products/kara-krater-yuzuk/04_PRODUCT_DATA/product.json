@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-106",
+  "slug": "kara-krater-yuzuk",
+  "name_tr": "Kara Krater Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kara-krater-yuzuk",
+  "sheet_rows": [
+    218,
+    219
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kara Krater Yüzük-925",
+    "Mikro Altın Kaplama": "Kara Krater Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "17mm",
+    "height_cm": null,
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 202.68,
+    "micro_gold_plated": 248.84
+  },
+  "data_issues": []
+}

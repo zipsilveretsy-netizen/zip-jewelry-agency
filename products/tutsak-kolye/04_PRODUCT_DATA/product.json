@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-104",
+  "slug": "tutsak-kolye",
+  "name_tr": "Tutsak Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/tutsak-kolye",
+  "sheet_rows": [
+    214,
+    215
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Tutsak Kolye-925",
+    "Mikro Altın Kaplama": "Tutsak Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "20mm",
+    "height_cm": "33mm",
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 202.68,
+    "micro_gold_plated": 248.84
+  },
+  "data_issues": [
+    "Satır 214: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
+    "Satır 215: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
+  ]
+}

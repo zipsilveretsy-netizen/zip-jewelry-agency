@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-103",
+  "slug": "keskin-balta-kolye-925-ayar-gumus",
+  "name_tr": "Keskin Balta Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/keskin-balta-kolye-925-ayar-gumus",
+  "sheet_rows": [
+    212,
+    213
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Keskin Balta Kolye-925",
+    "Mikro Altın Kaplama": "Keskin Balta Kolye-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "25mm",
+    "height_cm": "42mm",
+    "weight_g": "9 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 192.79,
+    "micro_gold_plated": 229.06
+  },
+  "data_issues": [
+    "Satır 212: height_cm sütunu cm tanımlı ama değer '42mm' (mm yazılmış)",
+    "Satır 213: height_cm sütunu cm tanımlı ama değer '42mm' (mm yazılmış)"
+  ]
+}
