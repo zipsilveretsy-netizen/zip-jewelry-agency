@@ -203,3 +203,4 @@
 - 2026-12-26 04:20 — ZIP-00: O-4293494767 ölçü (US 16) teyidi için nazik hatırlatma gönderildi (Samet talimatı); Message sent doğrulandı.
 - 2026-12-26 04:45 — ZIP-00: Tekrar sipariş O-4293913898 (Gold Plated Spartan Skull, Micro Gold Plated, 8 US, THANK50 %50). Müşteri az önce saf altın sorduğu için kaplama (925 gümüş + 14K mikro kaplama, saf altın değil) teyidi istendi; gönderim doğrulandı.
 - 2026-12-26 04:55 — ZIP-00: O-4293913898 kâr tablosuna girildi (satır 6): net 220,97 $ (11.269,72 TL/51), maliyet 55 (Sheet 138–139 gold), kargo 29 varsayılan, kâr 136,97 $ (%62,0).
+- 2026-12-26 ZIP-00: John (#4293913898) mikro altın kaplamayı teyit etti; üretim başladı, 30 Aralık express kargo + yılbaşı gecikme bilgisi mesajı gönderildi (Samet talimatı).
