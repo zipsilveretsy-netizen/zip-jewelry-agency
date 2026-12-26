@@ -9491,9 +9491,9 @@
         "folder_id": "1rkJKassSuUrlAT9l2PBx7KrFFKCU-Zkd"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -9501,6 +9501,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T21:04:25+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (PHOTO_MOTION), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T21:04:25+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649014522 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -9508,9 +9520,23 @@
           "925 Sterling Silver": "20238.06",
           "Micro Gold Plated": "23640.82"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4649014522",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649014522",
+        "draft_created_at": "2026-12-26T20:58:09+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/PULU_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 2. deneme (v1 RED: orta pul sırtı yoktu)"
+      }
     }
   ]
 }
