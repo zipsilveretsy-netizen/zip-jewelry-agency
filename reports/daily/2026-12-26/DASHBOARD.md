@@ -8,3 +8,6 @@
 
 ## ZIP-TASK-01 (06:00 üretim)
 - 0 taslak: Sheet'te boyanmamış ürün yok (son satır 209). Ön koşullar ✅. Boyama adayı 0.
+
+## ZIP-TASK-02 QC p7 (21:32–21:58)
+**KIRMIZI:** 10 taslak · 7 GEÇTİ (A-072…A-078: Kara Krater 95, Joker 92, Ejderha Pulu 93, Medusa 95, Venüs-Apollon 96, Viking 93, Ejderha Derisi 96) · 3 FAIL: Tutsak + Keskin Balta kolye fiyatı şablondan (5. kez), Balta kapağında 'И' eksik, Kırık Taht kapağında 3 taş (gerçek 2). A-079 · T-0013…T-0015. Ort. 86,7. Rapor: ZIP-TASK-02-extra-p7.md

@@ -53,3 +53,5 @@ Durum: AÇIK
 - Fark edilme: yerel ürün klasörü (spartalinin-mirasi-yuzuk) kontrolünde, ~2 dk içinde. İlan açıklaması yedekten (backups/listing-edits/4644699677_2026-12-26_before.txt) birebir geri yüklendi, geri okuma TAMAM.
 - Etki: Maliyet aynı (37+17+1), kâr hesabı değişmedi. Müşteri mesajında ölçü yoktu.
 - Ders: Sheet eşlemesi ürün adıyla değil, ilan ↔ ürün klasörü ↔ sheet_rows (product.json) üzerinden yapılır.
+
+- 2026-12-26 (ZIP-TASK-02 p7): Tutsak Kolye (4648975166) ve Keskin Balta Kolye (4648975286) taslaklarında fiyat 19.147/22.538 TL şablondan kaldı (doğru: 20.918,20/25.682,28 ve 19.897,47/23.640,82). Kırık Taht (4649008715) AI kapağında 3 taş (gerçek 2); Keskin Balta kapağında 'СЛАВА БОГАМ И' → 'И' eksik. Yayın yapılmadı; A-079, T-0013…T-0015.

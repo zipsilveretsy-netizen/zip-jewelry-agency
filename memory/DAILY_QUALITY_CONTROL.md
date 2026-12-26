@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-26 — ZIP-TASK-02 (parti extra-2026-12-26-p7, D-028 yerel QC, taslak) — KIRMIZI
+Kontrol 10 · başarılı 7 · FAIL 3 (kritik) · ort. 86,7. Kara Krater 95 · Joker 92 · Ejderha Pulu 93 · Medusa 95 · Venüs-Apollon 96 · Viking Mühür 93 · Ejderha Derisi 96 GEÇTİ; Kırık Taht 78 FAIL (kapakta 3 taş, gerçekte 2; metin 'Three'), Tutsak Kolye 69 FAIL (fiyat şablondan 19.147/22.538), Keskin Balta 60 FAIL (aynı fiyat kalıntısı + kapakta Kiril 'И' eksik). Kolye kopya fiyat hatası 5. kez. Onay A-072…A-078 (yayına hazır), A-079 · T-0013…T-0015. Rapor: reports/daily/2026-12-26/ZIP-TASK-02-extra-p7.md
+
 ## 2026-12-23 — ZIP-TASK-02 (parti extra-2026-12-23-p6, D-028 yerel QC, taslak)
 Kontrol 10 · başarılı 9 · revizyon 1 · Etsy-kritik 0 · ort. 94,6. Ejderha Bileklik 96 · Spartalı Savaşçı 98 · Dağ 96 · Kafatası Yılan Gül 93 · Stratium 92 · Görkemli Mühür 93 · Koi 97 · Mason 95 · Kuru Kafa Tektaş 96 GEÇTİ; Gotik Kraliyet 90 REVISION (D-025: başlıkta 'Cubic Zirconia'). Fiyat = Y×2×51,462 10/10, readback all_ok 10/10, AI kapak sadakati 10/10. Stratium 02_studio'da Gemini filigranı. Onay A-061…A-069 (yayına hazır), A-070 · T-0012. Rapor: reports/daily/2026-12-23/ZIP-TASK-02-extra-p6.md
 

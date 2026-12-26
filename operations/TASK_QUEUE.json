@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T07:38:06+03:00",
+  "updated": "2026-12-26T21:55:00+03:00",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -342,6 +342,100 @@
           "ZIP-04: başlık '…, Dark Blue Stone Statement Ring'; 'victorian ring' etiketi",
           "ZIP-06: taslağa yaz + yeni readback",
           "ZIP-05: başlık yeniden QC"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0013",
+      "product_slug": "tutsak-kolye",
+      "stage": "REVISION (QC 2026-12-26 p7)",
+      "department": "ZIP-03 / ZIP-04 / ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-079",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: A-079 onayı (taslağa yazma ETSY_LIVE_LOCK ile)"
+      ],
+      "result": {
+        "qc": "2026-12-26",
+        "critical": [
+          "Fiyat şablondan kaldı: readback 19.147/22.538 TL ≠ 20.918,20/25.682,28 TL (Sheet 214/215 Y 202,68/248,84 ×2×51,604); checks.prices=false"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-26/ZIP-TASK-02-extra-p7.md",
+          "products/tutsak-kolye/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "Samet/ZIP-06: 20 varyant fiyat + SKU panelden",
+          "ZIP-06: yeni readback (prices=true)",
+          "ZIP-05: K24/K25/K30 yeniden QC"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0014",
+      "product_slug": "keskin-balta-kolye-925-ayar-gumus",
+      "stage": "REVISION (QC 2026-12-26 p7)",
+      "department": "ZIP-03 / ZIP-04 / ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-079",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: A-079 onayı (taslağa yazma ETSY_LIVE_LOCK ile)"
+      ],
+      "result": {
+        "qc": "2026-12-26",
+        "critical": [
+          "Fiyat şablondan kaldı: readback 19.147/22.538 TL ≠ 19.897,47/23.640,82 TL (Sheet 212/213); checks.prices=false",
+          "Design Lock: kapakta gravür 'СЛАВА БОГАМ И' → 'И' eksik"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-26/ZIP-TASK-02-extra-p7.md",
+          "products/keskin-balta-kolye-925-ayar-gumus/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "ZIP-03: kapak yeniden (gravür birebir) veya gerçek/stüdyo 1. sıra",
+          "Samet/ZIP-06: 20 varyant fiyat + SKU",
+          "ZIP-06: yeni readback",
+          "ZIP-05: yeniden QC"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0015",
+      "product_slug": "kirik-taht-yuzuk",
+      "stage": "REVISION (QC 2026-12-26 p7)",
+      "department": "ZIP-03 / ZIP-04 / ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-079",
+      "status": "REVISION",
+      "blocked_by": [
+        "Samet: A-079 onayı (taslağa yazma ETSY_LIVE_LOCK ile)"
+      ],
+      "result": {
+        "qc": "2026-12-26",
+        "critical": [
+          "Design Lock: AI kapakta 3 taş + kapalı kanal; gerçek üründe 2 taş + açık yarık",
+          "Başlık/açıklama 'Three Black Stones' yanlış"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-26/ZIP-TASK-02-extra-p7.md",
+          "products/kirik-taht-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "ZIP-03: 2 taşlı kapak",
+          "ZIP-04: başlık '…Two Black Stones…' + açıklama",
+          "ZIP-06: taslağa yaz + readback",
+          "ZIP-05: yeniden QC"
         ]
       }
     }
