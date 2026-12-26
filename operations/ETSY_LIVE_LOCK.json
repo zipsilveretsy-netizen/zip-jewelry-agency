@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "John teşekkür mesajı (Samet onaylı)",
-  "since": "2026-12-26T16:34:28+00:00",
-  "expires": "2026-12-26T17:04:28+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
