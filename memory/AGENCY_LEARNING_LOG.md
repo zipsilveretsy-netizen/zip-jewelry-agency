@@ -69,3 +69,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-25 ZIP-TASK-01: Sheet'te aday bitince koşu yalnız Adım 0 (yayın tespiti + boyama) olarak değer üretiyor; 2 gündür yeni ürün girişi yok.
 - 2026-12-26 · ZIP-API-ANALYTICS: kolye/madalyon ilanlarının favori oranı (%0,88) yüzüklerin (%4,17) çok altında; ürün tipi kırılımı günlük raporda izlenmeye değer.
 - 2026-12-26 ZIP-TASK-12: 181 aktif ilanın kapak taraması tamamlandı (155 kept, 24 replaced, 2 skipped); gece koşusu artık yalnız yeni aktif ilanları işler.
+- 2026-12-26 ZIP-TASK-01: 3. gün aday yok; Etsy'deki taslaklar yalnız TASK-14 altın ikizleri — TASK-01 7b kapsamına girmez.

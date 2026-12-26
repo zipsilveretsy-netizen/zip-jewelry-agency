@@ -5,3 +5,6 @@
 
 ## ZIP-TASK-12 gece (02:40, 26.12)
 11 kapak tarandı → 11 kept (puan 9), Etsy yazma yok. **Tam tarama bitti: 181/181 kayıtlı**, kalan kayıtsız 0, pending_upload yok, skipped 2 (Q-54). Not: Honeycomb Bee altın ilanında 5 gümüş foto. Kilit alındı/bırakıldı. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:00 üretim)
+- 0 taslak: Sheet'te boyanmamış ürün yok (son satır 209). Ön koşullar ✅. Boyama adayı 0.
