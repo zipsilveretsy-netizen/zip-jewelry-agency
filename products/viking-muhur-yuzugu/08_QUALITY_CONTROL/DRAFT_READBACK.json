@@ -1,0 +1,78 @@
+{
+  "listing_id": 4649012073,
+  "read_at": "2026-12-26T20:40:46+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Viking Signet Ring, 925 Sterling Silver Valknut Signet Ring with Norse Knotwork Band for Men",
+  "tags": [
+    "viking ring",
+    "valknut ring",
+    "viking signet ring",
+    "norse ring",
+    "odin ring",
+    "norse mythology",
+    "celtic knot ring",
+    "knotwork ring",
+    "mens signet ring",
+    "mens silver ring",
+    "oxidized ring",
+    "warrior ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 9,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      19897.47
+    ],
+    "Micro Gold Plated": [
+      23640.82
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

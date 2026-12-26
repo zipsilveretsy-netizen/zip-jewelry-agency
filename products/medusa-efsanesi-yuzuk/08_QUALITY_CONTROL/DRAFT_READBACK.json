@@ -1,0 +1,78 @@
+{
+  "listing_id": 4648991030,
+  "read_at": "2026-12-26T20:17:14+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Medusa Ring, 925 Sterling Silver Sculpted Medusa Head Ring with Snake Hair, Greek Mythology Ring",
+  "tags": [
+    "medusa ring",
+    "medusa head ring",
+    "gorgon ring",
+    "snake hair ring",
+    "greek mythology",
+    "mythology ring",
+    "snake ring",
+    "statement ring",
+    "mens silver ring",
+    "oxidized ring",
+    "sculpted ring",
+    "gothic ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 16,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      24661.55
+    ],
+    "Micro Gold Plated": [
+      33167.95
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

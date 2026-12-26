@@ -1,0 +1,78 @@
+{
+  "listing_id": 4649008715,
+  "read_at": "2026-12-26T20:34:59+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Broken Throne Ring, 925 Sterling Silver Raw Textured Ring with Three Black Stones, Brutalist Ring",
+  "tags": [
+    "broken throne ring",
+    "brutalist ring",
+    "raw silver ring",
+    "textured ring",
+    "black stone ring",
+    "rustic ring",
+    "organic ring",
+    "mens silver ring",
+    "oxidized ring",
+    "unique mens ring",
+    "statement ring",
+    "dark jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 12,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20238.06
+    ],
+    "Micro Gold Plated": [
+      23640.82
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

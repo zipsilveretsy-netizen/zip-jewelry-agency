@@ -1,6 +1,7 @@
 {
   "slug": "kara-krater-yuzuk",
   "order": [
+    "01_hero.jpg",
     "02_studio.jpg",
     "03_real_unedited.jpg",
     "04_web.jpg",
@@ -14,6 +15,17 @@
     "20_order_care.jpg"
   ],
   "manifest": [
+    [
+      "01",
+      "HERO",
+      "AI_MOCKUP",
+      "01_hero.jpg",
+      [
+        2000,
+        2000
+      ],
+      "KRATER_01_HERO_AI_v1.png"
+    ],
     [
       "02",
       "STUDIO",
@@ -129,5 +141,6 @@
     ]
   ],
   "video_s": 12.0,
-  "video_type": "PHOTO_MOTION"
+  "video_type": "PHOTO_MOTION",
+  "note": "V4 seti (2026-12-26 ek üretim p7): 01 HERO = ChatGPT AI_MOCKUP (D-040, KABUL 1. deneme), 03 düzenlenmemiş gerçek foto, web görselleri sitedeki haliyle; bilgi kartları Pillow; son görsel ambalaj (D-041, etsy_draft.py ekler)."
 }

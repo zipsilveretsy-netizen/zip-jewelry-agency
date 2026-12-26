@@ -1,0 +1,78 @@
+{
+  "listing_id": 4648997710,
+  "read_at": "2026-12-26T20:29:09+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Black Crater Ring, 925 Sterling Silver Hammered Crater Texture Signet Ring with Two Black Stones",
+  "tags": [
+    "crater ring",
+    "hammered ring",
+    "textured signet",
+    "black stone ring",
+    "oval signet ring",
+    "rustic signet ring",
+    "organic ring",
+    "mens signet ring",
+    "mens silver ring",
+    "oxidized ring",
+    "brutalist ring",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 13,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20918.2
+    ],
+    "Micro Gold Plated": [
+      25682.28
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

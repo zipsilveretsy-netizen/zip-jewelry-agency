@@ -1,0 +1,78 @@
+{
+  "listing_id": 4649019041,
+  "read_at": "2026-12-26T20:53:00+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Dragon Skin Ring, 925 Sterling Silver Layered Dragon Scale Band Ring, Armor Texture Mens Ring",
+  "tags": [
+    "dragon scale ring",
+    "dragon skin ring",
+    "dragon ring",
+    "scale band ring",
+    "armor ring",
+    "reptile ring",
+    "textured band ring",
+    "mens band ring",
+    "mens silver ring",
+    "oxidized ring",
+    "fantasy ring",
+    "unisex ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20238.06
+    ],
+    "Micro Gold Plated": [
+      23640.82
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

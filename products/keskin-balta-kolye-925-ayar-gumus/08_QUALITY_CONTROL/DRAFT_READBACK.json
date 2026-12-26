@@ -1,0 +1,63 @@
+{
+  "listing_id": 4648975286,
+  "read_at": "2026-12-26T20:22:21+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Double Axe Necklace, 925 Sterling Silver Oxidized Labrys Axe Pendant with Knotwork Blades for Men",
+  "tags": [
+    "axe necklace",
+    "double axe pendant",
+    "labrys necklace",
+    "battle axe pendant",
+    "viking axe necklace",
+    "warrior necklace",
+    "mens necklace",
+    "mens silver pendant",
+    "oxidized pendant",
+    "silver axe pendant",
+    "statement necklace",
+    "symbolic necklace",
+    "gift for him"
+  ],
+  "shop_section_id": 61559495,
+  "images": 16,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19147.0
+    ],
+    "Micro Gold Plated": [
+      22538.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

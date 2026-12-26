@@ -8740,9 +8740,9 @@
         "folder_id": "1us4xlZNmy9jqjwYTC9cxa_IWuUCma3bU"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -8750,6 +8750,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4648991030 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -8757,9 +8769,23 @@
           "925 Sterling Silver": "24661.55",
           "Micro Gold Plated": "33167.95"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4648991030",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648991030",
+        "draft_created_at": "2026-12-26T20:16:28+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 16,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MEDUSA_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-103",
@@ -8800,9 +8826,9 @@
         "Satır 212: height_cm sütunu cm tanımlı ama değer '42mm' (mm yazılmış)",
         "Satır 213: height_cm sütunu cm tanımlı ama değer '42mm' (mm yazılmış)"
       ],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -8810,6 +8836,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Samet kopya 4648975286 dolduruldu (etsy_draft --into): metin/etiket/bölüm/16 görsel/video TAMAM; fiyat API 409 (Q-53) → Samet elle girer"
         }
       ],
       "etsy": {
@@ -8817,9 +8855,22 @@
           "925 Sterling Silver": "19897.47",
           "Micro Gold Plated": "23640.82"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4648975286",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648975286",
+        "draft_created_at": "2026-12-26T20:21:18+03:00",
+        "section": "Symbolic Necklaces",
+        "readback_all_ok": false,
+        "price_manual": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BALTA_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 2. deneme (v1 RED: Kiril yazı silinmişti)"
+      }
     },
     {
       "id": "ZJ-104",
@@ -8860,9 +8911,9 @@
         "Satır 214: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 215: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -8870,6 +8921,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "Samet kopya 4648975166 dolduruldu (etsy_draft --into): metin/etiket/bölüm/16 görsel/video TAMAM; fiyat API 409 (Q-53) → Samet elle girer"
         }
       ],
       "etsy": {
@@ -8877,9 +8940,22 @@
           "925 Sterling Silver": "20918.20",
           "Micro Gold Plated": "25682.28"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4648975166",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648975166",
+        "draft_created_at": "2026-12-26T20:26:00+03:00",
+        "section": "Symbolic Necklaces",
+        "readback_all_ok": false,
+        "price_manual": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/TUTSAK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-105",
@@ -8917,9 +8993,9 @@
         "folder_id": "1-d6WwM_AcbflIBge2I4_c5W1AfINlYec"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -8927,6 +9003,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (PHOTO_MOTION), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649002249 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -8934,9 +9022,23 @@
           "925 Sterling Silver": "20238.06",
           "Micro Gold Plated": "23640.82"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4649002249",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649002249",
+        "draft_created_at": "2026-12-26T20:22:23+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 16,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/VENUS_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-106",
@@ -8974,9 +9076,9 @@
         "folder_id": "1ej3scL9y6aQ2DYCOWaMG9JkN3X9G2Vqz"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -8984,6 +9086,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (PHOTO_MOTION), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4648997710 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -8991,9 +9105,23 @@
           "925 Sterling Silver": "20918.20",
           "Micro Gold Plated": "25682.28"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4648997710",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648997710",
+        "draft_created_at": "2026-12-26T20:28:24+03:00",
+        "section": "Statement Rings",
+        "readback_all_ok": true,
+        "images": 13,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KRATER_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-107",
@@ -9031,9 +9159,9 @@
         "folder_id": "12hWhNGBuwSuNOItgXlpR12jlzADGjo9u"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -9041,6 +9169,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649008715 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -9048,9 +9188,23 @@
           "925 Sterling Silver": "20238.06",
           "Micro Gold Plated": "23640.82"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4649008715",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649008715",
+        "draft_created_at": "2026-12-26T20:34:19+03:00",
+        "section": "Statement Rings",
+        "readback_all_ok": true,
+        "images": 12,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/TAHT_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-108",
@@ -9088,9 +9242,9 @@
         "folder_id": "1Vl5m3NwbQmj56VdZTZcou7RNtdf24b2R"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -9098,6 +9252,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (PHOTO_MOTION), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649012073 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -9105,9 +9271,23 @@
           "925 Sterling Silver": "19897.47",
           "Micro Gold Plated": "23640.82"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4649012073",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649012073",
+        "draft_created_at": "2026-12-26T20:40:09+03:00",
+        "section": "Historical Rings",
+        "readback_all_ok": true,
+        "images": 9,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/VIKING_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 2. deneme (v1 RED: yanlış ürün — kurukafalı yüzük çizmişti)"
+      }
     },
     {
       "id": "ZJ-109",
@@ -9145,9 +9325,9 @@
         "folder_id": "1GdNZSiMdYEydDYZGdkL9Yzzn6U1AebCx"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -9155,6 +9335,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (PHOTO_MOTION), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649015501 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -9162,9 +9354,23 @@
           "925 Sterling Silver": "21938.92",
           "Micro Gold Plated": "27723.73"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4649015501",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649015501",
+        "draft_created_at": "2026-12-26T20:45:55+03:00",
+        "section": "Statement Rings",
+        "readback_all_ok": true,
+        "images": 12,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/JOKER_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-110",
@@ -9202,9 +9408,9 @@
         "folder_id": "1HWRLwOCYQtdyXg1B3-g4hJOAUJj2Jc9S"
       },
       "data_issues": [],
-      "status": "SOURCE_COLLECTION",
-      "stage": "SOURCE_COLLECTION",
-      "owner": "ZIP-02",
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
       "priority": null,
       "history": [
         {
@@ -9212,6 +9418,18 @@
           "stage": "SOURCE_COLLECTION",
           "by": "ZIP-00",
           "note": "ek üretim p7 (Samet 2026-12-26: yeni ürünleri gir)"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "p7 kayıt: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-26T20:57:30+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649019041 — geri okuma all_ok=True; son görsel ambalaj; 10 dil çevirisi kuyrukta"
         }
       ],
       "etsy": {
@@ -9219,9 +9437,23 @@
           "925 Sterling Silver": "20238.06",
           "Micro Gold Plated": "23640.82"
         },
-        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)"
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
+        "draft_id": "4649019041",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649019041",
+        "draft_created_at": "2026-12-26T20:52:16+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true
       },
-      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama"
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/DERISI_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
     },
     {
       "id": "ZJ-111",

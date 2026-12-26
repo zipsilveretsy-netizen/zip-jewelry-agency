@@ -1,0 +1,78 @@
+{
+  "listing_id": 4649015501,
+  "read_at": "2026-12-26T20:46:40+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Joker Card Signet Ring, 925 Sterling Silver Jester Playing Card Ring with Skulls, Gambler Ring",
+  "tags": [
+    "joker ring",
+    "joker card ring",
+    "jester ring",
+    "playing card ring",
+    "gambler ring",
+    "poker ring",
+    "card signet ring",
+    "skull signet ring",
+    "mens signet ring",
+    "mens silver ring",
+    "oxidized ring",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388624,
+  "images": 12,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21938.92
+    ],
+    "Micro Gold Plated": [
+      27723.73
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

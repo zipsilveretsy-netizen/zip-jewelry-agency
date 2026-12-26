@@ -1,9 +1,9 @@
 {
   "slug": "tutsak-kolye",
   "order": [
+    "01_hero.jpg",
     "02_studio.jpg",
     "03_real_unedited.jpg",
-    "04_web.jpg",
     "09_details.jpg",
     "11_choose_chain.jpg",
     "12_chain_length.jpg",
@@ -13,6 +13,17 @@
     "20_order_care.jpg"
   ],
   "manifest": [
+    [
+      "01",
+      "HERO",
+      "AI_MOCKUP",
+      "01_hero.jpg",
+      [
+        2000,
+        2000
+      ],
+      "TUTSAK_01_HERO_AI_v1.png"
+    ],
     [
       "02",
       "STUDIO",
@@ -31,16 +42,6 @@
       [
         2000,
         2000
-      ]
-    ],
-    [
-      "04",
-      "EXTRA_WEB",
-      "WEBSITE_IMAGE",
-      "04_web.jpg",
-      [
-        1792,
-        2243
       ]
     ],
     [
@@ -118,5 +119,12 @@
       "info_card.py"
     ]
   ],
-  "video_s": 7.4
+  "video_s": 7.4,
+  "excluded": [
+    {
+      "file": "04_web.jpg",
+      "reason": "site görseli (AI) arkada 'ZIP 925' damgası gösteriyor; gerçek fotoğraflarda doğrulanamadı — Design Lock"
+    }
+  ],
+  "note": "V4 seti (2026-12-26 ek üretim p7): 01 HERO = ChatGPT AI_MOCKUP (D-040, KABUL 1. deneme), 03 düzenlenmemiş gerçek foto, web görselleri sitedeki haliyle; bilgi kartları Pillow; son görsel ambalaj (D-041, etsy_draft.py ekler)."
 }

@@ -1,0 +1,63 @@
+{
+  "listing_id": 4648975166,
+  "read_at": "2026-12-26T20:26:49+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Captive Necklace, 925 Sterling Silver Textured Oval Pendant with Barred Window, Raw Organic Pendant",
+  "tags": [
+    "captive necklace",
+    "oval pendant",
+    "textured pendant",
+    "raw silver pendant",
+    "organic pendant",
+    "rustic necklace",
+    "barred window",
+    "mens necklace",
+    "mens silver pendant",
+    "oxidized pendant",
+    "minimalist pendant",
+    "symbolic necklace",
+    "unisex necklace"
+  ],
+  "shop_section_id": 61559495,
+  "images": 11,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19147.0
+    ],
+    "Micro Gold Plated": [
+      22538.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}
