@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "John yeni sipariş kaplama teyidi",
+  "since": "2026-12-26T01:32:56+00:00",
+  "expires": "2026-12-26T03:32:56+00:00"
 }
