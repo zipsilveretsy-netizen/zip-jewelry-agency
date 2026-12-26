@@ -197,3 +197,5 @@
 - 2026-12-25 — Yeni sipariş (ABD, 16 US): ölçü teyit mesajı gönderildi (Samet onayı); üretim müşteri cevabına bağlı. Kilit bırakıldı.
 - 2026-12-25 — Aleksandra siparişi Etsy'de tamamlandı: Australia Post takip no + müşteriye kargo notu (Samet talebi). Kilit bırakıldı.
 - 2026-12-26 — John'a Spartan Skull (Gold, 8 US) teklifi gönderildi: ZIPFRIENDS53, 262,26 $, 14K kaplama (Samet onayı). Kâr hesabı reports/daily/2026-12-26/SPARTAN_ZIPFRIENDS53_KAR.xlsx (~134 $). 4644699677 ölçü düzenlemesi yanlış satıra dayandığı için geri alındı (ERROR_LOG). Kilit bırakıldı.
+
+- 2026-12-26 03:45 — ZIP-00: Samet talimatıyla 8 canlı ilanın İngilizce açıklamasındaki `[X]` yer tutucu satırları API ile kaldırıldı (4626252956, 4626238148, 4623348780, 4623317717, 4623297799, 4622831926 [4 satır], 4620146869, 4620145290); geri okuma OK. Saf altın sorusu gelen müşteriye ürün linki istendi, maliyet yarın bildirilecek. ZIP-TASK-16 kotası 10→15/gün (D-053 ek); bugün 5 yeni altın ikiz + 10 ilan çeviri sırasında.

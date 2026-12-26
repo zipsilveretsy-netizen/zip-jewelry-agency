@@ -1,3 +1,4 @@
 {"task":"ZIP-TASK-16","run_id":"2026-12-25-pilot","end":"2026-12-25T01:21:16+0300","status":"DONE","listings":1,"langs":10,"note":"mağaza genel metinleri 10 dil + pilot ilan 4647046504"}
 {"task":"ZIP-TASK-16","run_id":"2026-12-25-d1","start":"2026-12-25T13:53:13+0300","status":"RUNNING"}
 {"task":"ZIP-TASK-16","run_id":"2026-12-25-d1","end":"2026-12-25T15:20:55+0300","status":"DONE","listings":10,"langs":10,"remaining":170,"note":"10 ilan 10 dil, API read-back OK; TM V1 şablon paragrafları eklendi. Not: 4623317717 İngilizce metinde \"Approximate Thickness: [X] mm\" yer tutucu var, çeviride atlandı"}
+{"task":"ZIP-TASK-16","run_id":"2026-12-26-d2","start":"2026-12-26T02:55:03+0300","status":"RUNNING","note":"Samet 2026-12-26: yeni aktif 5 altın ikiz önce; günlük kota 15"}

@@ -349,3 +349,5 @@ Samet 2026-12-25: mağazada 10 ek dil açıldı (nl, fr, de, it, ja, pl, pt, ru,
 - Her yeni ürün girişinde dil çevirileri, taslak oluşturulduktan hemen sonra ve "yayına hazır" bildiriminden ÖNCE eklenir (API çeviriyi yalnız var olan ilana yazabiliyor; "draft eklemeden önce" talimatı böyle uygulanır). Çeviri metni ürün klasöründe `listing/translations.json` olarak tutulur.
 - Çeviriler ajans tarafından üretilir (ücretli API yok). Materyal kuralları her dilde geçerli: mikro altın kaplama asla gerçek altın gibi sunulmaz; ölçü/teslim uydurulmaz; teslim garanti olarak yazılmaz.
 - Hız: API'de istekler arası ≥2 sn, günlük çeviri kotası görev dosyasında.
+- 2026-12-26 ek (Samet): günlük kota 10 → 15 ilan; yeni aktif edilen ilanlar sıranın önüne alınır.
+
