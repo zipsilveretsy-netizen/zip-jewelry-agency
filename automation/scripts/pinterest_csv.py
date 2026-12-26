@@ -25,8 +25,11 @@ new_ids = {x["id"] for x in d if x["id"] not in skip}
 d = sorted(d, key=lambda x: x["id"] not in new_ids)  # yeni ürünlerin videosu geri doldurmadan önce
 t0 = datetime.datetime.strptime(start, "%Y-%m-%dT%H:%M")
 rows, i = [], 0
+BIDX = {b: n for n, (b, _) in enumerate(BOARDS)}
+# D-054: video pinlerde tema önceliği (Etsy ilgisi: dini > mitoloji > tarihi/gotik > hayvan), yeni ürünler önce
+vd = sorted(d, key=lambda x: (x["id"] not in new_ids, BIDX[board(x["title"])]))
 for kind in ("image", "video"):
-    for x in d:
+    for x in (d if kind == "image" else vd):
         if i >= mx: break
         if x["id"] in skip and kind == "image": continue
         if kind == "video" and not x.get("video"): continue

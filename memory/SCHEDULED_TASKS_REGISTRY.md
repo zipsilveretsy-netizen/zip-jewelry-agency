@@ -28,4 +28,4 @@ Samet: "2 saat sonra ürün girişi için check et, ürün linki geldiyse drive 
 
 | zip-task-13-weekly | ZIP-TASK-13 Haftalık gidişat ve yönlendirme | Pazartesi 09:00 (cron 0 9 * * 1) | AÇIK, Auto | D-045, salt okuma |
 | zip-task-14-gold-twins | ZIP-TASK-14 altın ikiz | 0 14 * * * | Auto | 2026-12-15 Samet: "Evet, kur" |
-| zip-task-17-ads-weekly | ZIP-TASK-17 Haftalık Etsy Ads ilan kontrolü | Pazartesi 10:13 (cron 13 10 * * 1, ≈10:24) | AÇIK, varsayılan mod (Auto kaydedilmedi) | D-054; ilk koşu 2026-12-28; Claude in Chrome yalnız Ads paneli |
+| zip-task-17-ads-weekly | ZIP-TASK-17 Haftalık Etsy Ads ilan kontrolü | Pazartesi 10:13 (cron 13 10 * * 1, ≈10:24) | KAPALI 2026-12-26 — Samet her pazartesi elle isteyecek ("reklamlara bak") | D-054; Claude in Chrome yalnız Ads paneli |

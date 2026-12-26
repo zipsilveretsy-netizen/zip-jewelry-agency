@@ -209,3 +209,4 @@
 - 2026-12-26 ZIP-00 p7: Sheet 210–229 10 yeni ürün Etsy taslağı (8 yüzük API, 2 kolye Samet kopyası 4648975286/4648975166, fiyat elle); ChatGPT kapak 10/10 (3'ü 2. denemede); 10 dil çevirisi; Pinky/güven analizi reports/daily/2026-12-26/PINKY_AND_TRUST_ANALYSIS.md
 - 2026-12-26 ZIP-00: p7 10 taslağa 10 dil çevirisi (10/10); Soprano gümüş (4644354421) + altın ikiz (4647694880) açıklamasına taş türü 'cubic zirconia' (Samet onayı, yedek backups/listing-edits); Sheet 210–229 sarıya boyandı (Samet talimatı, taslak istisnası); ZIP-TASK-17 haftalık reklam görevi + D-054 tanımlandı (zamanlayıcı kurulamadı) → 2026-12-26 kuruldu (zip-task-17-ads-weekly).
 - 2026-12-26 ZIP-00: zip-task-17-ads-weekly zamanlı görevi kuruldu (Pazartesi 10:13, ilk koşu 2026-12-28; Samet: "reklam görevini kur"). Mod Auto kaydedilmedi.
+- 2026-12-26 ZIP-00: zip-task-17-ads-weekly kapatıldı; ZIP-TASK-17 her pazartesi Samet isteyince elle yürütülür.

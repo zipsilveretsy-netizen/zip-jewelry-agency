@@ -1,7 +1,7 @@
 # ZIP-TASK-17 — Haftalık Etsy Ads ilan kontrolü (D-054)
 
 Samet (2026-12-26): "bunu görevlendirme yaparak yapabilir misin, her hafta düzenli bakabilecek misin" + "Kurallara göre kendin uygula".
-Zaman: her pazartesi ~10:13 (oturum zamanlayıcısı). Departman: ZIP-11 (analiz) + ZIP-06 (uygulama).
+Zaman: her pazartesi, Samet "reklamlara bak" dediğinde elle (2026-12-26; zamanlayıcı zip-task-17-ads-weekly KAPALI). Departman: ZIP-11 (analiz) + ZIP-06 (uygulama).
 
 ## Akış
 1. `git pull`. ETSY_LIVE_LOCK başkasındaysa en çok 3×30 dk bekle; alınamazsa koşuyu atla ve not düş. Kilidi al (`task_lock.py etsy-lock --owner ZIP-00`), commit+push.
