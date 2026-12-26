@@ -351,3 +351,9 @@ Samet 2026-12-25: mağazada 10 ek dil açıldı (nl, fr, de, it, ja, pl, pt, ru,
 - Hız: API'de istekler arası ≥2 sn, günlük çeviri kotası görev dosyasında.
 - 2026-12-26 ek (Samet): günlük kota 10 → 15 ilan; yeni aktif edilen ilanlar sıranın önüne alınır.
 
+
+## D-054 — Haftalık Etsy Ads ilan kontrolü (2026-12-26, Samet)
+- Karar: Her pazartesi Ads paneli (son 30 gün) okunur; eşiklere göre ilanlar reklamdan çıkarılır / yeniden açılır (≥500 gösterim ve CTR <%1 → kapat; ≥40 tık ve 0 sipariş → kapat; kapatılana organik sipariş → aç; sezonu geçen → kapat). Ajan kurallara göre **kendisi uygular**, sonra raporlar (Samet: "Kurallara göre kendin uygula").
+- Kapsam dışı: bütçe, strateji, kupon, ilan metni/fiyat. Bütçe kararı ayrı (A-056).
+- Uygulama: `automation/tasks/ZIP-TASK-17.md`; oturum zamanlayıcısı (30 gün sınırı, uygulama açık olmalı).
+- Ek: 2026-12-26 Samet talimatıyla p7 taslak ürünlerinin (Sheet 210–229) satırları yayından önce sarıya boyandı (D-020'ye tek seferlik istisna).
