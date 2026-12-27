@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "D-055 ilk 10 yüzük",
+  "since": "2026-12-27T20:03:49+00:00",
+  "expires": "2026-12-27T22:03:49+00:00"
 }
