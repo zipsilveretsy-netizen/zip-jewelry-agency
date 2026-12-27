@@ -74,3 +74,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-27 · ZIP-API-ANALYTICS: QC FAIL taslağı (A-079) düzeltilmeden aktif olabiliyor → yeni aktif ilanları her gün A-079 tipi açık QC kayıtlarıyla karşılaştırmak yakalama sağladı (Broken Throne başlığı). Snapshot fiyat içermediği için fiyat düzeltmesi doğrulanamıyor.
 - 2026-12-27 ZIP-TASK-12: yeni D-040 kapaklı ilanlar (altın ikiz dahil) gece taramasında doğrudan kept çıkıyor; tarama artık yalnız doğrulama niteliğinde.
 - 2026-12-27 ZIP-TASK-01: Sheet'te yeni ürün yokken koşu yalnız Adım 0 ile değer üretiyor; registry'nin ETSY_DRAFT kalan aktif ilanları burada kapanıyor.
+- 2026-12-28 · ZIP-API-ANALYTICS: QC FAIL'li ilanın altın ikizi (D-055/gold_twins) ve alt text (D-056) iş dosyası kaynak ilanın hatalı metnini kopyalıyor → ikiz/alt text/çeviri üretimi, kaynakta açık QC FAIL (A-079 gibi) varken durmalı.
