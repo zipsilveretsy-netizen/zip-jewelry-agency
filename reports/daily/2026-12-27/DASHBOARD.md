@@ -5,3 +5,6 @@
 
 ## ZIP-TASK-12 (gece kapak taraması)
 14 yeni aktif ilan tarandı → 14 kept (puan 8–9), Etsy yazma yok. 195/195 kayıtlı; skipped 2 (Q-54).
+
+## ZIP-TASK-01 (06:13–06:25)
+PARTIAL · yeni aday yok (Sheet 229 satır, tümü sarı) · 0 taslak · 6 ilan active doğrulandı → SHEET_MARKED · 4 ilan hâlâ taslakta (Viking Mühür, Joker Mühür, Ejderha Derisi, Ejderha Pulu) — yayın Samet'te.

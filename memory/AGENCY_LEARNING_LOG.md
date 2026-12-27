@@ -73,3 +73,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-26 ZIP-TASK-02 p7: AI kapak ürünlerinde taş sayısı ve gravür harfleri en sık kaçan sadakat noktası; QC'de kapak gerçek fotoyla yakın kırpımla yan yana açılmalı.
 - 2026-12-27 · ZIP-API-ANALYTICS: QC FAIL taslağı (A-079) düzeltilmeden aktif olabiliyor → yeni aktif ilanları her gün A-079 tipi açık QC kayıtlarıyla karşılaştırmak yakalama sağladı (Broken Throne başlığı). Snapshot fiyat içermediği için fiyat düzeltmesi doğrulanamıyor.
 - 2026-12-27 ZIP-TASK-12: yeni D-040 kapaklı ilanlar (altın ikiz dahil) gece taramasında doğrudan kept çıkıyor; tarama artık yalnız doğrulama niteliğinde.
+- 2026-12-27 ZIP-TASK-01: Sheet'te yeni ürün yokken koşu yalnız Adım 0 ile değer üretiyor; registry'nin ETSY_DRAFT kalan aktif ilanları burada kapanıyor.

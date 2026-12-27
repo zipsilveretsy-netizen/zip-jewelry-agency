@@ -8741,7 +8741,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -8776,21 +8776,25 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4648991030",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648991030",
         "draft_created_at": "2026-12-26T20:16:28+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 16,
-        "video": true
+        "video": true,
+        "listing_id": "4648991030",
+        "url": "https://www.etsy.com/listing/4648991030",
+        "published_verified_at": "2026-12-27T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/MEDUSA_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
-      }
+      },
+      "sheet_marked_note": "Sheet 210-221 sari 2026-12-26 (Samet talimati, CHANGELOG)"
     },
     {
       "id": "ZJ-103",
@@ -8832,7 +8836,7 @@
         "Satır 213: height_cm sütunu cm tanımlı ama değer '42mm' (mm yazılmış)"
       ],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -8867,20 +8871,24 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4648975286",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648975286",
         "draft_created_at": "2026-12-26T20:21:18+03:00",
         "section": "Symbolic Necklaces",
         "readback_all_ok": false,
-        "price_manual": true
+        "price_manual": true,
+        "listing_id": "4648975286",
+        "url": "https://www.etsy.com/listing/4648975286",
+        "published_verified_at": "2026-12-27T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BALTA_01_HERO_AI_v2.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 2. deneme (v1 RED: Kiril yazı silinmişti)"
-      }
+      },
+      "sheet_marked_note": "Sheet 210-221 sari 2026-12-26 (Samet talimati, CHANGELOG)"
     },
     {
       "id": "ZJ-104",
@@ -8922,7 +8930,7 @@
         "Satır 215: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -8957,20 +8965,24 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4648975166",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648975166",
         "draft_created_at": "2026-12-26T20:26:00+03:00",
         "section": "Symbolic Necklaces",
         "readback_all_ok": false,
-        "price_manual": true
+        "price_manual": true,
+        "listing_id": "4648975166",
+        "url": "https://www.etsy.com/listing/4648975166",
+        "published_verified_at": "2026-12-27T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/TUTSAK_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
-      }
+      },
+      "sheet_marked_note": "Sheet 210-221 sari 2026-12-26 (Samet talimati, CHANGELOG)"
     },
     {
       "id": "ZJ-105",
@@ -9009,7 +9021,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9044,21 +9056,25 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4649002249",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649002249",
         "draft_created_at": "2026-12-26T20:22:23+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 16,
-        "video": true
+        "video": true,
+        "listing_id": "4649002249",
+        "url": "https://www.etsy.com/listing/4649002249",
+        "published_verified_at": "2026-12-27T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/VENUS_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
-      }
+      },
+      "sheet_marked_note": "Sheet 210-221 sari 2026-12-26 (Samet talimati, CHANGELOG)"
     },
     {
       "id": "ZJ-106",
@@ -9097,7 +9113,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9132,21 +9148,25 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4648997710",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4648997710",
         "draft_created_at": "2026-12-26T20:28:24+03:00",
         "section": "Statement Rings",
         "readback_all_ok": true,
         "images": 13,
-        "video": true
+        "video": true,
+        "listing_id": "4648997710",
+        "url": "https://www.etsy.com/listing/4648997710",
+        "published_verified_at": "2026-12-27T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KRATER_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
-      }
+      },
+      "sheet_marked_note": "Sheet 210-221 sari 2026-12-26 (Samet talimati, CHANGELOG)"
     },
     {
       "id": "ZJ-107",
@@ -9185,7 +9205,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9220,21 +9240,25 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4649008715",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649008715",
         "draft_created_at": "2026-12-26T20:34:19+03:00",
         "section": "Statement Rings",
         "readback_all_ok": true,
         "images": 12,
-        "video": true
+        "video": true,
+        "listing_id": "4649008715",
+        "url": "https://www.etsy.com/listing/4649008715",
+        "published_verified_at": "2026-12-27T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/TAHT_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
-      }
+      },
+      "sheet_marked_note": "Sheet 210-221 sari 2026-12-26 (Samet talimati, CHANGELOG)"
     },
     {
       "id": "ZJ-108",
