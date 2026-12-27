@@ -211,3 +211,4 @@
 - 2026-12-26 ZIP-00: zip-task-17-ads-weekly zamanlı görevi kuruldu (Pazartesi 10:13, ilk koşu 2026-12-28; Samet: "reklam görevini kur"). Mod Auto kaydedilmedi.
 - 2026-12-26 ZIP-00: zip-task-17-ads-weekly kapatıldı; ZIP-TASK-17 her pazartesi Samet isteyince elle yürütülür.
 - 2026-12-27 ZIP-14: altın ikiz koşusu — p7 yüzüklerinin 7 altın taslağı açıldı (4649436298, 4649445685, 4649438186, 4649447537, 4649439960, 4649440870, 4649441808; kapaklar 1/3 KABUL, geri okumalar TAMAM). Bullet Skull kolyesinin metni ve kapağı hazırlandı. API kuyruğu boşaldı. 16 kolye panel kopyası bekliyor.
+- 2026-12-27 ZIP-TASK-16: 15 ilan 10 dilde yayında (3 yeni aktif önce); toplam 51/199, kalan 148; 429/hata yok.
