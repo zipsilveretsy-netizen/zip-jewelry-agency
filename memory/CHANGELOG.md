@@ -212,3 +212,5 @@
 - 2026-12-26 ZIP-00: zip-task-17-ads-weekly kapatıldı; ZIP-TASK-17 her pazartesi Samet isteyince elle yürütülür.
 - 2026-12-27 ZIP-14: altın ikiz koşusu — p7 yüzüklerinin 7 altın taslağı açıldı (4649436298, 4649445685, 4649438186, 4649447537, 4649439960, 4649440870, 4649441808; kapaklar 1/3 KABUL, geri okumalar TAMAM). Bullet Skull kolyesinin metni ve kapağı hazırlandı. API kuyruğu boşaldı. 16 kolye panel kopyası bekliyor.
 - 2026-12-27 ZIP-TASK-16: 15 ilan 10 dilde yayında (3 yeni aktif önce); toplam 51/199, kalan 148; 429/hata yok.
+- 2026-12-27: D-055 som altın varyantı — `solid_gold.py` + ZIP-TASK-18 (her gün 11:00, 20 yüzük). Pilot 4632176651 (Gold Running Horses): 225 kombinasyon, 14K 198.410 / 18K 302.824 / 24K 500.668 TL, eski fiyatlar aynı, "SOLID GOLD OPTIONS" bloğu; TM'ye 10 dil eklendi. Kuyruk 83 yüzük. CLAUDE.md Kural 2/4 ve VARIATION_LOCK güncellendi.
+- 2026-12-27: 3 yeni altın ilan (Medusa, Kara Krater, Kırık Taht) 10 dile çevriliyor (Samet "dillere bak"). Ham görsel taraması: altın fotolu ürünlerin (Bal Peteği, Soprano, Pegasus) fotoğrafları ilanlarda mevcut; eksik yok.

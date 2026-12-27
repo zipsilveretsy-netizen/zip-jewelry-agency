@@ -20,3 +20,7 @@ Varyant silme · yeni materyal varyantı ekleme · isim değiştirme · sıra de
 6. Önce/sonra karşılaştır: fiyat dışında tek bir alan değiştiyse → DURDUR, geri alma için Samet'e bildir.
 7. Gümüş fiyatı < Altın kaplama fiyatı olmalı (sağlama kontrolü); değilse DURDUR.
 8. Kilidi bırak, sonucu KONTROL.md K24–K27'ye işle.
+
+
+## İstisna — D-055 (2026-12-27)
+Material & Finish seçeneğine yalnız `14K Solid Gold`, `18K Solid Gold`, `24K Solid Gold` değerleri eklenebilir (mevcut değerlerin sonuna). Mevcut değerler, ölçüler, sıra ve gümüş/kaplama fiyatları değişmez. Araç: `automation/scripts/solid_gold.py`.

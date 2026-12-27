@@ -357,3 +357,12 @@ Samet 2026-12-25: mağazada 10 ek dil açıldı (nl, fr, de, it, ja, pl, pt, ru,
 - Kapsam dışı: bütçe, strateji, kupon, ilan metni/fiyat. Bütçe kararı ayrı (A-056).
 - Uygulama: `automation/tasks/ZIP-TASK-17.md`; oturum zamanlayıcısı (30 gün sınırı, uygulama açık olmalı).
 - Ek: 2026-12-26 Samet talimatıyla p7 taslak ürünlerinin (Sheet 210–229) satırları yayından önce sarıya boyandı (D-020'ye tek seferlik istisna).
+
+## D-055 — 2026-12-27 — Som altın (14K / 18K / 24K) Etsy varyantı
+Samet: "14k Som Altın 18K Som Altın 24K Som Altın varyantlarını ekleyelim tüm ürünlere … hergün 20 ürün güncelle"; fiyat yöntemi "Ağırlık × gram altın" seçildi, "kur farkını 8000 TL olarak al"; üretim süresi "aynı" (1–3 iş günü); 24K yüzük "yapar problem olmaz"; plan "evet onaylıyorum".
+- Material & Finish seçeneğine 3 değer eklenir: `14K Solid Gold`, `18K Solid Gold`, `24K Solid Gold`. Mevcut değerler (925 Sterling Silver / Micro Gold Plated), ölçüler ve sıraları değişmez; gümüş ve kaplama fiyatlarına dokunulmaz.
+- Fiyat (TL) = gümüş ağırlık (Sheet) × yoğunluk (14K 1,26 · 18K 1,50 · 24K 1,86) × gram fiyatı (24K 8.000; 18K 6.000; 14K 4.680) × 1,30 (işçilik+kâr) ÷ 0,50 (kupon payı) ÷ 0,85 (Etsy kesintisi). Kuruşa yuvarlanmaz, tam TL. Gram altın (piyasa) 8.000 TL'yi geçerse Samet'e bildirilir, yeniden hesap.
+- Kapsam ve sıra: önce yüzükler (2 varyasyon, API yazabilir); her ürün bir kez — Gold Plated ilanı varsa ona, yoksa gümüş ilana. Kolye (3 varyasyon, zincir ağırlığı bilinmiyor) ve bileklik sonra, ayrı karar.
+- Hız: günde 20 ilan (ZIP-TASK-18), insan hızı, geri okuma.
+- Metin: açıklamada som altın satırı; "SOLID GOLD ON REQUEST" bloğu varyant bilgisini yansıtacak şekilde güncellenir; çeviriler (D-053) aynı satırla güncellenir. Mikro kaplama yine asla gerçek altın gibi sunulmaz; som altın yalnız Solid Gold seçeneği olarak anlatılır.
+- **GEÇERSİZ (kısmen):** D-034'ün "varyant eklenmez" hükmü ve CLAUDE.md Kural 2'nin "Etsy varyantına eklenmez" cümlesi — yerine bu karar. Varyant kilidinin (Kural 4) "yeni materyal varyantı ekleme yasağı" yalnız bu 3 değer için kaldırıldı.

@@ -17,9 +17,9 @@ DOĞRULUK › ÜRÜN SADAKATİ › MARKA TUTARLILIĞI › ETSY POLİTİKASI › 
 
 ## 4. Değişmez kurallar (özet — ihlal = işlemi durdur)
 1. **Uydurma yok.** Doğrulanmamış ölçü, hikâye, sertifika, materyal, teslim tarihi yazılmaz. Tire/boş hücre ölçü değildir.
-2. **Materyal:** Yalnızca `925 Sterling Silver` ve `Micro Gold Plated`. Mikro altın kaplama **asla** gerçek altın gibi sunulmaz. Gerçek altın yalnızca "on request" metni olarak geçer, Etsy varyantına eklenmez.
+2. **Materyal:** `925 Sterling Silver`, `Micro Gold Plated` ve (D-055) `14K/18K/24K Solid Gold`. Mikro altın kaplama **asla** gerçek altın gibi sunulmaz. Som altın yalnız `14K / 18K / 24K Solid Gold` varyantı olarak satılır; fiyat ağırlık × gram altın formülüyle (D-055).
 3. **Üretim** 1–3 iş günü, **express kargo** tahmini 3–5 iş günü — **garanti** olarak yazılmaz.
-4. **Varyant kilidi:** `policies/ETSY_VARIATION_LOCK.md`. Sadece fiyat alanı doldurulur; yapı değişmez.
+4. **Varyant kilidi:** `policies/ETSY_VARIATION_LOCK.md`. Sadece fiyat alanı doldurulur; yapı değişmez (tek istisna D-055: 3 Solid Gold değeri eklenir).
    **Fiyat (D-003):** Etsy fiyatı = Sheet Y × 2, yuvarlama yok, H (Varyant) sütununa göre eşleştirilir → `price_match.py`.
 5. **Design Lock:** Görseller gerçek ürünün geometrisini, gravürünü, sembolünü, taşını değiştiremez. Ürüne olmayan damga/yazı eklenmez. Aktif görsel standardı **V4** (`brand/visual/VISUAL_STANDARD_V4.md`); eksik açıda AI_MOCKUP yalnız bariyerlerle (D-012). Her ilanda ≥1 düzenlenmemiş gerçek foto (Etsy). Bkz. `policies/ETSY_POLICY.md`.
 6. **Yayını Samet/ekip elle yapar** (D-021): ajans Publish'e basmaz; taslak + kontrol + "yayına hazır" bildirimi yapar. **Canlı Etsy işlemi** (yayın, canlı ilan düzenleme, fiyat değişikliği, mesaj, reklam, kupon, iade, kargo…) Samet'in açık onayı olmadan yapılmaz → `approvals/APPROVAL_QUEUE.md`. Kalıcı istisna D-038 (D-043 güvenli yükleme yöntemiyle): AI kapak ekleyip 1. sıraya koymak (`automation/tasks/ZIP-TASK-12.md`; Samet "aktif ettim" deyince tüm aktif ilanlar taranır).
