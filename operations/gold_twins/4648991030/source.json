@@ -1,0 +1,4199 @@
+{
+  "silver_id": 4648991030,
+  "fetched_at": "2026-12-27T14:02:57+03:00",
+  "listing": {
+    "title": "Medusa Ring, 925 Sterling Silver Sculpted Medusa Head Ring with Snake Hair, Greek Mythology Ring",
+    "description": "The Medusa Legend Ring is a fully sculpted Medusa head rising from the band, her face in high relief and her hair a mass of coiling snakes, in oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nMedusa is one of the most striking figures of ancient mythology: beautiful and terrifying at once. On this ring her coiling serpent hair surrounds a calm, classical face, and each snake is a symbol of transformation and rebirth. The dark silver tones give the piece a timeless grandeur, made for those who want a ring that carries both mythological meaning and sculptural presence.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 35 mm\n• Weight: approx. 21 g\n• Design details: three-dimensional Medusa head with a classical face in high relief; coiling snakes forming the hair, with open-mouthed snake heads; snake details continuing onto the shoulders\n• Surface: oxidized antique finish with polished highlights\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that deepens the snakes and the facial relief.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nRING SIZE GUIDE\nChoose your size from the ring size menu (US sizes, in quarter steps). If you know your Turkish (TR) size, approximate US equivalents are: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.\n\nRETURNS & CANCELLATIONS\nEach Zip Jewelry ring is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns for a change of mind or an incorrectly selected ring size, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we produce a size different from the size ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nWe encourage all customers to confirm their ring size before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "medusa ring",
+      "medusa head ring",
+      "gorgon ring",
+      "snake hair ring",
+      "greek mythology",
+      "mythology ring",
+      "snake ring",
+      "statement ring",
+      "mens silver ring",
+      "oxidized ring",
+      "sculpted ring",
+      "gothic ring",
+      "gift for him"
+    ],
+    "taxonomy_id": 2152,
+    "shop_section_id": 61388194,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Medusa Efsanesi Yüzük"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 36756169661,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049951,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812202,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314820,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812198,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314814,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169653,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314812,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812194,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314808,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169649,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314804,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812188,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314800,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812186,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314798,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812184,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049943,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169641,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314796,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169639,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049939,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169637,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049935,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812178,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049933,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169633,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314790,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812172,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049929,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812170,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314786,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169625,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314782,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812166,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314780,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169623,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049925,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812160,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049921,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169619,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314776,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812156,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049917,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812154,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314774,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169615,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049913,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169611,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314770,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169609,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314766,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169607,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049907,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169605,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314764,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169601,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049901,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812146,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049899,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169599,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049895,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169595,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049893,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812140,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049891,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812138,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314758,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169591,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049885,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169587,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049883,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812132,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049881,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812130,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049877,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169583,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049875,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812126,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049873,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812122,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049871,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169577,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314748,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169575,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314746,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812118,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049867,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169569,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049863,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812114,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314742,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169565,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049857,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812112,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049853,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169561,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314734,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812108,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314732,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812106,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049843,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169555,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314730,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812102,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049833,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169553,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049827,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169549,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049825,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812096,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314712,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812092,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049817,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812090,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049813,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169545,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049807,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169541,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314702,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169539,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049801,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169537,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049799,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812084,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049795,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169533,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049791,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169529,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049787,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169527,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049783,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169523,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049781,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169521,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049775,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169519,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049771,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169515,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049769,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812076,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314682,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812074,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049767,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169511,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314680,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812070,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049763,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169507,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049759,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812068,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314674,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169505,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314670,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812066,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049753,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169503,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314666,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169501,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049749,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812064,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314662,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169499,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049747,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169497,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049743,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169495,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049739,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812060,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314660,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169493,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049737,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812058,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37062314658,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131812056,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049735,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169491,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049733,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2466155,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36756169489,
+        "sku": "Medusa Efsanesi Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36910049731,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 3316795,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      513
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 99837394348,
+      "property_name": "Adjustable",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1067
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 105721677642,
+      "property_name": "Band color",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1215
+      ],
+      "values": [
+        "Silver"
+      ]
+    },
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901867152,
+      "property_name": "Raw",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1167
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108
+      ],
+      "values": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_11.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\img_12.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648991030\\video_0.mp4"
+  ]
+}

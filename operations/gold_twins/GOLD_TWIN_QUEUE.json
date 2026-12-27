@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-26T14:01:51+03:00",
-  "listings": 189,
+  "scanned_at": "2026-12-27T14:28:58+03:00",
+  "listings": 206,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -75,12 +75,30 @@
       ]
     },
     {
+      "key": "black crater ring",
+      "silver": [
+        4648997710
+      ],
+      "gold": [
+        4649445685
+      ]
+    },
+    {
       "key": "broken stone ring",
       "silver": [
         4638565176
       ],
       "gold": [
         4641659635
+      ]
+    },
+    {
+      "key": "broken throne ring",
+      "silver": [
+        4649008715
+      ],
+      "gold": [
+        4649438186
       ]
     },
     {
@@ -172,6 +190,24 @@
       ],
       "gold": [
         4642482728
+      ]
+    },
+    {
+      "key": "dragon scale ring",
+      "silver": [
+        4649014522
+      ],
+      "gold": [
+        4649439960
+      ]
+    },
+    {
+      "key": "dragon skin ring",
+      "silver": [
+        4649019041
+      ],
+      "gold": [
+        4649441808
       ]
     },
     {
@@ -310,6 +346,15 @@
       ]
     },
     {
+      "key": "joker card signet ring",
+      "silver": [
+        4649015501
+      ],
+      "gold": [
+        4649440870
+      ]
+    },
+    {
       "key": "knight s oath ring",
       "silver": [
         4644442437
@@ -388,6 +433,15 @@
       ],
       "gold": [
         4648301712
+      ]
+    },
+    {
+      "key": "medusa ring",
+      "silver": [
+        4648991030
+      ],
+      "gold": [
+        4649436298
       ]
     },
     {
@@ -724,6 +778,15 @@
       ]
     },
     {
+      "key": "viking signet ring",
+      "silver": [
+        4649012073
+      ],
+      "gold": [
+        4649447537
+      ]
+    },
+    {
       "key": "viking skull ring",
       "silver": [
         4640980752
@@ -785,6 +848,13 @@
         4626252956
       ],
       "title": "Athena Coin Necklace, 24K Gold Plated Sterling Silver, Greek Goddess Nike Double Sided Pendant"
+    },
+    {
+      "key": "venus apollo ring",
+      "gold": [
+        4649002249
+      ],
+      "title": "Venus Apollo Ring, 925 Sterling Silver Band with Gold Plated God Portraits, Roman Mythology Ring"
     }
   ],
   "missing": [
@@ -952,6 +1022,30 @@
       "silver_state": "active",
       "title": "Poseidon Coin Necklace, 925 Sterling Silver Greek God Medallion Pendant, Trident Mythology Necklace",
       "sku": "Poseidon Madalyon",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "captive necklace",
+      "silver_id": 4648975166,
+      "silver_state": "active",
+      "title": "Captive Necklace, 925 Sterling Silver Textured Oval Pendant with Barred Window, Raw Organic Pendant",
+      "sku": "Tutsak Kolye",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "double axe necklace",
+      "silver_id": 4648975286,
+      "silver_state": "active",
+      "title": "Double Axe Necklace, 925 Sterling Silver Oxidized Labrys Axe Pendant with Knotwork Blades for Men",
+      "sku": "Keskin Balta Kolye",
       "variations": 3,
       "method": "panel_copy",
       "duplicates": [],

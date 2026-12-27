@@ -210,3 +210,4 @@
 - 2026-12-26 ZIP-00: p7 10 taslağa 10 dil çevirisi (10/10); Soprano gümüş (4644354421) + altın ikiz (4647694880) açıklamasına taş türü 'cubic zirconia' (Samet onayı, yedek backups/listing-edits); Sheet 210–229 sarıya boyandı (Samet talimatı, taslak istisnası); ZIP-TASK-17 haftalık reklam görevi + D-054 tanımlandı (zamanlayıcı kurulamadı) → 2026-12-26 kuruldu (zip-task-17-ads-weekly).
 - 2026-12-26 ZIP-00: zip-task-17-ads-weekly zamanlı görevi kuruldu (Pazartesi 10:13, ilk koşu 2026-12-28; Samet: "reklam görevini kur"). Mod Auto kaydedilmedi.
 - 2026-12-26 ZIP-00: zip-task-17-ads-weekly kapatıldı; ZIP-TASK-17 her pazartesi Samet isteyince elle yürütülür.
+- 2026-12-27 ZIP-14: altın ikiz koşusu — p7 yüzüklerinin 7 altın taslağı açıldı (4649436298, 4649445685, 4649438186, 4649447537, 4649439960, 4649440870, 4649441808; kapaklar 1/3 KABUL, geri okumalar TAMAM). Bullet Skull kolyesinin metni ve kapağı hazırlandı. API kuyruğu boşaldı. 16 kolye panel kopyası bekliyor.
