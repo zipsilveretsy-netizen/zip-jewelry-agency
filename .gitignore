@@ -30,3 +30,6 @@ __pycache__/
 # Mağaza vitrini medyası (Etsy Plus)
 brand/storefront/**/*.jpg
 brand/storefront/**/*.png
+
+# alt text kontakt sayfaları (medya)
+operations/alt_text/work/*.jpg

@@ -215,3 +215,4 @@
 - 2026-12-27: D-055 som altın varyantı — `solid_gold.py` + ZIP-TASK-18 (her gün 11:00, 20 yüzük). Pilot 4632176651 (Gold Running Horses): 225 kombinasyon, 14K 198.410 / 18K 302.824 / 24K 500.668 TL, eski fiyatlar aynı, "SOLID GOLD OPTIONS" bloğu; TM'ye 10 dil eklendi. Kuyruk 83 yüzük. CLAUDE.md Kural 2/4 ve VARIATION_LOCK güncellendi.
 - 2026-12-27: 3 yeni altın ilan (Medusa, Kara Krater, Kırık Taht) 10 dile çevriliyor (Samet "dillere bak"). Ham görsel taraması: altın fotolu ürünlerin (Bal Peteği, Soprano, Pegasus) fotoğrafları ilanlarda mevcut; eksik yok.
 - 2026-12-27: D-055 ilk 10 yüzük (satışlılar + en çok görüntülenen) som altın eklendi, hepsi geri okuma TAMAM; toplam 11/83. Çeviri yenilemesi TRANSLATE_PENDING (ZIP-TASK-18 günde 5).
+- 2026-12-27: D-056 görsel alt text — alt_text.py + ZIP-TASK-19 (17:30, günde 20 ilan); pilot 4649438186 13/13 TAMAM; kuyruk 202 ilan / 2.799 görsel. ZIP-TASK-18 saati 12:30.

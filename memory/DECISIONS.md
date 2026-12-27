@@ -366,3 +366,11 @@ Samet: "14k Som Altın 18K Som Altın 24K Som Altın varyantlarını ekleyelim t
 - Hız: günde 20 ilan (ZIP-TASK-18), insan hızı, geri okuma.
 - Metin: açıklamada som altın satırı; "SOLID GOLD ON REQUEST" bloğu varyant bilgisini yansıtacak şekilde güncellenir; çeviriler (D-053) aynı satırla güncellenir. Mikro kaplama yine asla gerçek altın gibi sunulmaz; som altın yalnız Solid Gold seçeneği olarak anlatılır.
 - **GEÇERSİZ (kısmen):** D-034'ün "varyant eklenmez" hükmü ve CLAUDE.md Kural 2'nin "Etsy varyantına eklenmez" cümlesi — yerine bu karar. Varyant kilidinin (Kural 4) "yeni materyal varyantı ekleme yasağı" yalnız bu 3 değer için kaldırıldı.
+
+## D-056 — 2026-12-27 — Görsel alt text, günde 20 ilan
+Samet: "ürün görsellerinde alt text yoksa onları da ekle her gün 20 ürün".
+- Aktif ilanlarda 2.816 görselden 2.815'inde alt text yoktu (203 ilan).
+- Yöntem: resmi API; mevcut görsel aynı listing_image_id + rank ile yeniden atanır, yalnız alt_text yazılır (yükleme/overwrite/silme yok). Araç: automation/scripts/alt_text.py; geri okuma sıra + metin.
+- Alt text görsele bakılarak İngilizce yazılır; görünen dışında bilgi eklenmez; mikro altın kaplama asla "solid gold" yazılmaz.
+- Görev: ZIP-TASK-19, her gün 17:30, 20 ilan (çok görüntülenen önce). Pilot 4649438186 (13 görsel) TAMAM.
+- ZIP-TASK-18 (som altın) saati 11:00 → 12:30 (11:00'de ZIP-TASK-15 koşuyor).
