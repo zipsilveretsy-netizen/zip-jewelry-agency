@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26T21:55:00+03:00",
+  "updated": "2026-12-28T07:55:00+03:00",
   "rules": [
     "Bir ürün aynı anda yalnızca bir kişiye/ajana kilitlenir (locked_by).",
     "Kilit alma/bırakma task_lock.py ile yapılır ve git push ile paylaşılır.",
@@ -436,6 +436,38 @@
           "ZIP-04: başlık '…Two Black Stones…' + açıklama",
           "ZIP-06: taslağa yaz + readback",
           "ZIP-05: yeniden QC"
+        ]
+      }
+    },
+    {
+      "task_id": "T-0016",
+      "product_slug": "herakles-yuzuk",
+      "stage": "REVISION (QC 2026-12-28)",
+      "department": "ZIP-02 / ZIP-04 / ZIP-06",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": null,
+      "status": "REVISION",
+      "blocked_by": [
+        "Q-60: firma sahibi cevabı (gümüş varyantta aksesuarlar altın kaplamalı mı?)"
+      ],
+      "result": {
+        "qc": "2026-12-28",
+        "score": 91,
+        "critical": [
+          "Materyal/varyant iddiası teyitsiz: ilan 925 varyantı 'micro gold plated accents, as pictured' + başlık 'with Gold Accents'; site 'aksesuarlar altın seçeneğinde kaplanır' diyor"
+        ],
+        "outputs": [
+          "reports/daily/2026-12-28/ZIP-TASK-02.md",
+          "products/herakles-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "Firma sahibi cevabı (Q-60)",
+          "Cevap 'gümüş de altın aksanlı' → metin değişmeden READY_FOR_APPROVAL (ZIP-05 not düşer)",
+          "Değilse ZIP-04: başlık + CHOOSE YOUR FINISH düzelt; ZIP-06 taslağa yaz + readback; ZIP-05 yeniden QC",
+          "İsteğe bağlı: 'greek god ring' etiketi → 'greek warrior ring'; açıklamaya 'gear wheel crossed by two hammers'"
         ]
       }
     }

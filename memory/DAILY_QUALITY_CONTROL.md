@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-28 — ZIP-TASK-02 (parti 2026-12-28-0600, D-028 yerel QC, taslak)
+Kontrol 4 · başarılı 3 · revizyon 1 · kritik 0 · ort. 93,75. Zeus 96 · Hermes 94 · Spartan 94 GEÇTİ; Herakles 91 REVISION (gümüş varyant 'gold accents' iddiası kaynakla teyitsiz — site 'aksesuarlar altın seçeneğinde kaplanır'). Fiyat = Y×2×kur 4/4, varyant 90, AI kapak sadakati 4/4 (Hermes'te Zeus sızıntısı yok, Spartan v2). Onay A-087…A-089 · T-0016 · Q-60. Rapor: reports/daily/2026-12-28/ZIP-TASK-02.md
+
 ## 2026-12-26 — ZIP-TASK-02 (parti extra-2026-12-26-p7, D-028 yerel QC, taslak) — KIRMIZI
 Kontrol 10 · başarılı 7 · FAIL 3 (kritik) · ort. 86,7. Kara Krater 95 · Joker 92 · Ejderha Pulu 93 · Medusa 95 · Venüs-Apollon 96 · Viking Mühür 93 · Ejderha Derisi 96 GEÇTİ; Kırık Taht 78 FAIL (kapakta 3 taş, gerçekte 2; metin 'Three'), Tutsak Kolye 69 FAIL (fiyat şablondan 19.147/22.538), Keskin Balta 60 FAIL (aynı fiyat kalıntısı + kapakta Kiril 'И' eksik). Kolye kopya fiyat hatası 5. kez. Onay A-072…A-078 (yayına hazır), A-079 · T-0013…T-0015. Rapor: reports/daily/2026-12-26/ZIP-TASK-02-extra-p7.md
 

@@ -11,3 +11,6 @@
 - Adım 0: Viking/Joker/Ejderha Derisi/Ejderha Pulu Active → SHEET_MARKED.
 - Bekleyen karar: A-085 Arcus kelepçe şablonu · A-086 4 kolye panel kopyası.
 - Ayrıntı: ZIP-TASK-01.md
+
+## ZIP-TASK-02 (QC, parti 2026-12-28-0600)
+4 taslak QC (D-028 yerel) · ort. 93,75 · kritik FAIL 0. Zeus 96, Hermes 94, Spartan 94 → YAYINA HAZIR (A-087…A-089, Samet elle yayınlar). Herakles 91 → REVISION: gümüş varyantın altın aksanlı olduğu kaynakla teyitsiz (Q-60, T-0016). Fiyat 4/4 = Y×2×kur, varyant 90, AI kapak sadakati 4/4. Ayrıntı: ZIP-TASK-02.md

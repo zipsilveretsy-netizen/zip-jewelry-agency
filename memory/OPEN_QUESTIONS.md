@@ -101,3 +101,6 @@ Sheet satır 124–125 genişlik "10m" (birim şüpheli). Site yalnız ağırlı
 
 ## Q-59 — 2026-12-19 — Etsy Ads kampanya başlangıç tarihi — KAPANDI 2026-12-20
 A-046 (30. gün değerlendirmesi) için gerekli. Ads paneli yalnız "This month" gösterdi; Aralık 1'den itibaren harcama var, Kasım bilinmiyor. Durum: KAPANDI 2026-12-20 — Ads paneli (This year) okundu: ilk gösterim 2026-11-22. 30. gün = 2026-12-21.
+
+## Q-60 — 2026-12-28 — Herakles (ve Zeus) iki tonlu varyant kapsamı (firma sahibine)
+Site Herakles metni: "Yüzük üzerindeki aksesuarlar altın seçeneğinde gümüş üzerine kaplama yapılmaktadır." Taslak 4649956384 ise 925 gümüş varyantını "micro gold plated accents, as pictured" + başlıkta "with Gold Accents" diye satıyor. Sorular: (1) Gümüş siparişte çark ve çekiçler altın kaplamalı mı geliyor? (2) Mikro Altın varyantı tüm yüzüğü mü kaplıyor, yalnız aksesuarları mı? Zeus için de aynı kapsam (defne tacı). Cevap gelene kadar Herakles REVISION (T-0016); Zeus yayına hazır (A-087). Durum: AÇIK.
