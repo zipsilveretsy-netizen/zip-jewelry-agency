@@ -17,3 +17,16 @@ Sonraki adım: Yarın sıradaki 20 ilan (`alt_text.py queue` → `next 20`).
 Senden bekleyen:
 1. Medusa ilanındaki yanlış (Wolf Pack) bakım kartı ve Eagle ilanındaki boş US beden kartı / Türkçe başlıklı kart düzeltilsin mi? (canlı görsel değişikliği = onay gerekir)
 2. Two Stone Pinky ilanına gümüş fotoğraf eklensin mi, yoksa ilan altın olarak mı kalacak?
+
+## Ek — Samet onaylı kart düzeltmesi (2026-12-28 akşam)
+Samet: "evet düzeltilsin" / Two Stone Pinky için "evet varsa eklensin". Yöntem: resmi API, overwrite YOK. Yeni kart aynı sıraya yüklendi, eski görsel silindi ve geri okumada sıra doğrulandı. Önceki görsel listeleri `backups/listing-edits/<id>_2026-12-28_cardfix_before.json` altında.
+- Medusa 4628906603: yanlış Wolf Pack bakım kartı (#12, id 8954242760) silindi. İlanda zaten Medusa'nın kendi bakım kartı var. 17 → 16 görsel, sıra TAMAM.
+- Eagle 4620119694: #13 boş-US beden kartı (8881682208) yerine TR/US dönüşümlü beden kartı (9164386447) kondu. #15 Türkçe başlıklı kart (8929455685) yerine "CARE & SUPPORT · MAJESTIC EAGLE RING" kartı (9164389371) kondu. Kartlar `info_card.py` ile üretildi, alt text'leri yüklemeyle birlikte yazıldı. Sıra TAMAM, 16 görsel.
+- Two Stone Pinky 4644354421: gümüş fotoğraf YOK. 7 web görseli ve Drive'daki 4 ham fotoğrafın hepsi altın renkli; ekleme yapılmadı. Açıklamada zaten "Pictured in Micro Gold Plated finish" yazıyor.
+- 429 / hata yok; kilit alındı ve bırakıldı.
+
+Yeni bulgu (dokunulmadı): Canlı ilanların beden kartlarında taslak ibaresi kalmış. Medusa #16 "SPIRIT OF MEDUSA · DRAFT / Workshop confirmation required"; Galloping Horses #16 "Workshop approval required before publication"; Wolf Pack #15 "DRAFT — workshop approval pending"; Crown of Thorns #14 ve Saint George #13 "DRAFT" notu. (Bugünkü 20 ilanda görülenler; diğer ilanlarda da olabilir.)
+
+Senden bekleyen (güncel):
+1. Beden kartlarında "DRAFT / workshop approval" ibaresi olan ilanlarda bu kartlar standart TR/US beden kartıyla değiştirilsin mi? (Önce tüm aktif ilanlarda tarama yapılır.)
+2. Two Stone Pinky için gümüş fotoğraf çekilecek mi? Çekilirse Drive'a konunca eklerim.
