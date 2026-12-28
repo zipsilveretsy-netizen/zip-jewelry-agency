@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-TASK-01 2026-12-28-0600 (API taslak)",
+  "reason": "4 yeni ürün Draft (etsy_draft.py, resmi API)",
+  "since": "2026-12-28T06:35:00+03:00",
+  "expires": "2026-12-28T09:00:00+03:00"
 }
