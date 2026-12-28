@@ -1,45 +1,45 @@
 {
- "built_at": "2026-12-27T23:47:51",
+ "built_at": "2026-12-28T17:40:09",
  "items": [
   {
    "listing_id": 4630639250,
    "title": "Gold Plated Last Supper Ring, 925 Sterling Silver Jesus Ring, Christian Religiou",
-   "views": 124,
+   "views": 139,
    "favs": 3,
    "missing": 15
   },
   {
+   "listing_id": 4644354421,
+   "title": "Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone Ring, Vintage",
+   "views": 78,
+   "favs": 6,
+   "missing": 13
+  },
+  {
    "listing_id": 4638824864,
    "title": "Dragon Ring with Red Stone, 925 Sterling Silver Gothic Dragon Ring, Fantasy Stat",
-   "views": 55,
+   "views": 62,
    "favs": 6,
    "missing": 12
   },
   {
    "listing_id": 4612030863,
    "title": "Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring, Religious Jewelry",
-   "views": 94,
+   "views": 97,
    "favs": 4,
    "missing": 15
   },
   {
-   "listing_id": 4644354421,
-   "title": "Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone Ring, Vintage",
-   "views": 54,
-   "favs": 5,
-   "missing": 13
-  },
-  {
    "listing_id": 4630628997,
    "title": "Gold Plated Saint Michael Ring, 925 Sterling Silver Archangel Michael Ring, Chri",
-   "views": 116,
+   "views": 120,
    "favs": 1,
    "missing": 12
   },
   {
    "listing_id": 4612278322,
    "title": "Last Supper Ring, 925 Sterling Silver Jesus Ring, Christian Jewelry, Religious S",
-   "views": 55,
+   "views": 56,
    "favs": 2,
    "missing": 14
   },
@@ -53,7 +53,7 @@
   {
    "listing_id": 4632176651,
    "title": "Gold Running Horses Ring, Gold Plated 925 Sterling Silver Equestrian Band, Wild ",
-   "views": 28,
+   "views": 31,
    "favs": 3,
    "missing": 18
   },
@@ -72,18 +72,18 @@
    "missing": 17
   },
   {
-   "listing_id": 4628896387,
-   "title": "Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Oxidized Wildlife Jewel",
-   "views": 21,
-   "favs": 2,
-   "missing": 16
-  },
-  {
    "listing_id": 4644699677,
    "title": "Gold Plated Spartan Skull Ring, 925 Sterling Silver Spartan Helmet Shield Band, ",
-   "views": 39,
+   "views": 45,
    "favs": 1,
    "missing": 15
+  },
+  {
+   "listing_id": 4628896387,
+   "title": "Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Oxidized Wildlife Jewel",
+   "views": 24,
+   "favs": 2,
+   "missing": 16
   },
   {
    "listing_id": 4644353939,
@@ -109,14 +109,14 @@
   {
    "listing_id": 4640988879,
    "title": "Baroque Scroll Ring, 925 Sterling Silver Wide Openwork Band, Vintage Filigree Ri",
-   "views": 12,
+   "views": 13,
    "favs": 2,
    "missing": 14
   },
   {
    "listing_id": 4642306159,
    "title": "Kipchak Warrior Necklace, 925 Sterling Silver Helmet Mask Pendant, Turkic Steppe",
-   "views": 8,
+   "views": 11,
    "favs": 2,
    "missing": 13
   },
@@ -137,7 +137,7 @@
   {
    "listing_id": 4644696869,
    "title": "Gold Plated Knight&#39;s Oath Ring, 925 Sterling Silver Cross Pattee Skull Signe",
-   "views": 6,
+   "views": 7,
    "favs": 2,
    "missing": 12
   },
@@ -165,7 +165,7 @@
   {
    "listing_id": 4639269328,
    "title": "Memento Mori Bracelet, 925 Sterling Silver Skull Bracelet, Gothic Link Bracelet ",
-   "views": 22,
+   "views": 23,
    "favs": 1,
    "missing": 13
   },
@@ -175,6 +175,13 @@
    "views": 42,
    "favs": 0,
    "missing": 15
+  },
+  {
+   "listing_id": 4638565176,
+   "title": "Broken Stone Ring, 925 Sterling Silver Wide Band, Cracked Rock Texture Brutalist",
+   "views": 21,
+   "favs": 1,
+   "missing": 12
   },
   {
    "listing_id": 4640350415,
@@ -198,16 +205,9 @@
    "missing": 14
   },
   {
-   "listing_id": 4638565176,
-   "title": "Broken Stone Ring, 925 Sterling Silver Wide Band, Cracked Rock Texture Brutalist",
-   "views": 16,
-   "favs": 1,
-   "missing": 12
-  },
-  {
    "listing_id": 4630638392,
    "title": "Gold Plated Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring, Two T",
-   "views": 35,
+   "views": 37,
    "favs": 0,
    "missing": 14
   },
@@ -219,18 +219,32 @@
    "missing": 18
   },
   {
+   "listing_id": 4638328062,
+   "title": "Vitruvian Man Necklace, 925 Sterling Silver Da Vinci Pendant, Renaissance Art Je",
+   "views": 12,
+   "favs": 1,
+   "missing": 7
+  },
+  {
+   "listing_id": 4614245049,
+   "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek Jewelry, Zeus",
+   "views": 12,
+   "favs": 1,
+   "missing": 14
+  },
+  {
+   "listing_id": 4638567262,
+   "title": "Japanese Lotus Ring, 925 Sterling Silver Floral Band, Oxidized Lotus Flower Ring",
+   "views": 10,
+   "favs": 1,
+   "missing": 12
+  },
+  {
    "listing_id": 4620840873,
    "title": "Wolf Moon Necklace, 925 Sterling Silver Crescent Moon Pendant, Floral Wolf Jewel",
    "views": 10,
    "favs": 1,
    "missing": 19
-  },
-  {
-   "listing_id": 4614245049,
-   "title": "Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek Jewelry, Zeus",
-   "views": 10,
-   "favs": 1,
-   "missing": 14
   },
   {
    "listing_id": 4612285646,
@@ -240,15 +254,15 @@
    "missing": 13
   },
   {
-   "listing_id": 4638567262,
-   "title": "Japanese Lotus Ring, 925 Sterling Silver Floral Band, Oxidized Lotus Flower Ring",
-   "views": 9,
-   "favs": 1,
-   "missing": 12
-  },
-  {
    "listing_id": 4644038643,
    "title": "Gold Plated Guild Bracelet, 925 Sterling Silver Gothic Link Bracelet, Engraved M",
+   "views": 8,
+   "favs": 1,
+   "missing": 14
+  },
+  {
+   "listing_id": 4642484156,
+   "title": "Gold Plated Ancient Roman Ring, 925 Sterling Silver Classical Figures Band, Roma",
    "views": 8,
    "favs": 1,
    "missing": 14
@@ -266,13 +280,6 @@
    "views": 6,
    "favs": 1,
    "missing": 15
-  },
-  {
-   "listing_id": 4642484156,
-   "title": "Gold Plated Ancient Roman Ring, 925 Sterling Silver Classical Figures Band, Roma",
-   "views": 6,
-   "favs": 1,
-   "missing": 14
   },
   {
    "listing_id": 4644429672,
@@ -310,6 +317,13 @@
    "missing": 13
   },
   {
+   "listing_id": 4644436217,
+   "title": "Free Bird Necklace, 925 Sterling Silver Bird Pendant, Feather Wing Necklace for ",
+   "views": 3,
+   "favs": 1,
+   "missing": 13
+  },
+  {
    "listing_id": 4626288576,
    "title": "Compass Rose Ring for Men, 925 Sterling Silver Nautical Signet, Baroque Traveler",
    "views": 3,
@@ -317,11 +331,18 @@
    "missing": 16
   },
   {
-   "listing_id": 4644436217,
-   "title": "Free Bird Necklace, 925 Sterling Silver Bird Pendant, Feather Wing Necklace for ",
-   "views": 2,
+   "listing_id": 4630630069,
+   "title": "Gold Plated Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring, Ancient Rome",
+   "views": 22,
+   "favs": 0,
+   "missing": 12
+  },
+  {
+   "listing_id": 4647060127,
+   "title": "Koi Fish Ring, 925 Sterling Silver Oxidized Japanese Koi Wave Band Ring, Koi Jew",
+   "views": 1,
    "favs": 1,
-   "missing": 13
+   "missing": 12
   },
   {
    "listing_id": 4644345728,
@@ -331,11 +352,11 @@
    "missing": 15
   },
   {
-   "listing_id": 4630630069,
-   "title": "Gold Plated Roman Eagle Ring, 925 Sterling Silver SPQR Signet Ring, Ancient Rome",
-   "views": 21,
-   "favs": 0,
-   "missing": 12
+   "listing_id": 4644033406,
+   "title": "Gold Plated Skull and Roses Signet Ring, 925 Sterling Silver Gothic Memento Mori",
+   "views": 1,
+   "favs": 1,
+   "missing": 15
   },
   {
    "listing_id": 4620103290,
@@ -343,20 +364,6 @@
    "views": 21,
    "favs": 0,
    "missing": 12
-  },
-  {
-   "listing_id": 4647060127,
-   "title": "Koi Fish Ring, 925 Sterling Silver Oxidized Japanese Koi Wave Band Ring, Koi Jew",
-   "views": 0,
-   "favs": 1,
-   "missing": 12
-  },
-  {
-   "listing_id": 4644033406,
-   "title": "Gold Plated Skull and Roses Signet Ring, 925 Sterling Silver Gothic Memento Mori",
-   "views": 0,
-   "favs": 1,
-   "missing": 15
   },
   {
    "listing_id": 4643302715,
@@ -375,14 +382,14 @@
   {
    "listing_id": 4637866390,
    "title": "Miraculous Medal Necklace, 925 Sterling Silver Virgin Mary Pendant, Catholic Jew",
-   "views": 19,
+   "views": 20,
    "favs": 0,
    "missing": 12
   },
   {
    "listing_id": 4626252956,
    "title": "Athena Coin Necklace, 24K Gold Plated Sterling Silver, Greek Goddess Nike Double",
-   "views": 19,
+   "views": 20,
    "favs": 0,
    "missing": 18
   },
@@ -392,6 +399,20 @@
    "views": 18,
    "favs": 0,
    "missing": 11
+  },
+  {
+   "listing_id": 4640360950,
+   "title": "Gold Plated Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek J",
+   "views": 17,
+   "favs": 0,
+   "missing": 14
+  },
+  {
+   "listing_id": 4643289148,
+   "title": "Gold Plated Roman Legion Skull Ring, 925 Sterling Silver SPQR Centurion Band, An",
+   "views": 16,
+   "favs": 0,
+   "missing": 12
   },
   {
    "listing_id": 4623297799,
@@ -408,13 +429,6 @@
    "missing": 10
   },
   {
-   "listing_id": 4643289148,
-   "title": "Gold Plated Roman Legion Skull Ring, 925 Sterling Silver SPQR Centurion Band, An",
-   "views": 14,
-   "favs": 0,
-   "missing": 12
-  },
-  {
    "listing_id": 4641646524,
    "title": "Gold Plated Japanese Lotus Ring, 925 Sterling Silver Floral Band, Lotus Flower J",
    "views": 13,
@@ -429,18 +443,11 @@
    "missing": 11
   },
   {
-   "listing_id": 4640360950,
-   "title": "Gold Plated Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek J",
+   "listing_id": 4632179785,
+   "title": "Flora Goddess Ring, 925 Sterling Silver Floral Signet Ring, Roman Mythology Jewe",
    "views": 12,
    "favs": 0,
-   "missing": 14
-  },
-  {
-   "listing_id": 4638328062,
-   "title": "Vitruvian Man Necklace, 925 Sterling Silver Da Vinci Pendant, Renaissance Art Je",
-   "views": 12,
-   "favs": 0,
-   "missing": 7
+   "missing": 11
   },
   {
    "listing_id": 4631531405,
@@ -450,18 +457,18 @@
    "missing": 13
   },
   {
-   "listing_id": 4632179785,
-   "title": "Flora Goddess Ring, 925 Sterling Silver Floral Signet Ring, Roman Mythology Jewe",
-   "views": 11,
-   "favs": 0,
-   "missing": 11
-  },
-  {
    "listing_id": 4620145290,
    "title": "Japanese Happiness Kanji Ring, 925 Sterling Silver Signet, Oxidized Symbolic Jew",
-   "views": 11,
+   "views": 12,
    "favs": 0,
    "missing": 16
+  },
+  {
+   "listing_id": 4640788585,
+   "title": "Gold Plated Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Ban",
+   "views": 11,
+   "favs": 0,
+   "missing": 17
   },
   {
    "listing_id": 4638826070,
@@ -471,15 +478,15 @@
    "missing": 8
   },
   {
-   "listing_id": 4640766360,
-   "title": "Gold Plated Saint George Ring, 925 Sterling Silver Dragon Slayer Signet, Christi",
-   "views": 9,
+   "listing_id": 4628281132,
+   "title": "Eve and Serpent Ring, 925 Sterling Silver Garden of Eden Signet, Gothic Biblical",
+   "views": 10,
    "favs": 0,
-   "missing": 17
+   "missing": 19
   },
   {
-   "listing_id": 4640788585,
-   "title": "Gold Plated Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Ban",
+   "listing_id": 4640766360,
+   "title": "Gold Plated Saint George Ring, 925 Sterling Silver Dragon Slayer Signet, Christi",
    "views": 9,
    "favs": 0,
    "missing": 17
@@ -490,6 +497,13 @@
    "views": 9,
    "favs": 0,
    "missing": 14
+  },
+  {
+   "listing_id": 4646954533,
+   "title": "Gold Plated Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident ",
+   "views": 8,
+   "favs": 0,
+   "missing": 17
   },
   {
    "listing_id": 4637860772,
@@ -513,6 +527,13 @@
    "missing": 12
   },
   {
+   "listing_id": 4644691272,
+   "title": "Gold Plated Double Skull Signet Ring, 925 Sterling Silver Rectangular Skull Bar ",
+   "views": 6,
+   "favs": 0,
+   "missing": 15
+  },
+  {
    "listing_id": 4642282584,
    "title": "Spartan Skull Ring, 925 Sterling Silver Spartan Helmet Shield Band, Greek Warrio",
    "views": 6,
@@ -534,18 +555,18 @@
    "missing": 18
   },
   {
-   "listing_id": 4646954533,
-   "title": "Gold Plated Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident ",
+   "listing_id": 4647061185,
+   "title": "Masonic Ring, 925 Sterling Silver Square and Compass G Ring, Freemason Signet fo",
    "views": 5,
    "favs": 0,
-   "missing": 17
+   "missing": 14
   },
   {
-   "listing_id": 4644691272,
-   "title": "Gold Plated Double Skull Signet Ring, 925 Sterling Silver Rectangular Skull Bar ",
+   "listing_id": 4644429394,
+   "title": "Medieval Sword Necklace, 925 Sterling Silver Sword Pendant, Knight Warrior Neckl",
    "views": 5,
    "favs": 0,
-   "missing": 15
+   "missing": 14
   },
   {
    "listing_id": 4642482728,
@@ -562,18 +583,18 @@
    "missing": 13
   },
   {
-   "listing_id": 4628281132,
-   "title": "Eve and Serpent Ring, 925 Sterling Silver Garden of Eden Signet, Gothic Biblical",
-   "views": 5,
-   "favs": 0,
-   "missing": 19
-  },
-  {
    "listing_id": 4620146869,
    "title": "Ragnarok Viking Ring, 925 Sterling Silver Norse Signet, Helm of Awe, Nordic Myth",
    "views": 5,
    "favs": 0,
    "missing": 15
+  },
+  {
+   "listing_id": 4647694880,
+   "title": "Gold Plated Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone R",
+   "views": 4,
+   "favs": 0,
+   "missing": 11
   },
   {
    "listing_id": 4644442437,
@@ -588,13 +609,6 @@
    "views": 4,
    "favs": 0,
    "missing": 13
-  },
-  {
-   "listing_id": 4644429394,
-   "title": "Medieval Sword Necklace, 925 Sterling Silver Sword Pendant, Knight Warrior Neckl",
-   "views": 4,
-   "favs": 0,
-   "missing": 14
   },
   {
    "listing_id": 4641643748,
@@ -616,6 +630,13 @@
    "views": 4,
    "favs": 0,
    "missing": 19
+  },
+  {
+   "listing_id": 4640362380,
+   "title": "Gold Plated Dragon and Koi Fish Ring, 925 Sterling Silver Japanese Inspired Band",
+   "views": 4,
+   "favs": 0,
+   "missing": 14
   },
   {
    "listing_id": 4640082275,
@@ -688,6 +709,13 @@
    "missing": 13
   },
   {
+   "listing_id": 4644033645,
+   "title": "Gold Plated Laurel Wreath Skull Ring, 925 Sterling Silver Memento Mori Skull, Go",
+   "views": 3,
+   "favs": 0,
+   "missing": 14
+  },
+  {
    "listing_id": 4643300849,
    "title": "Gold Plated Ace of Spades Ring, 925 Sterling Silver Engraved Spade Signet, Baroq",
    "views": 3,
@@ -702,11 +730,25 @@
    "missing": 14
   },
   {
+   "listing_id": 4641652693,
+   "title": "Gold Plated Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Wildlife Je",
+   "views": 3,
+   "favs": 0,
+   "missing": 17
+  },
+  {
    "listing_id": 4640775608,
    "title": "Gold Plated Gothic Knight Ring, 925 Sterling Silver Medieval Warrior Signet, Arm",
    "views": 3,
    "favs": 0,
    "missing": 20
+  },
+  {
+   "listing_id": 4640779432,
+   "title": "Gold Plated Roman Emperor Ring, 925 Sterling Silver Caesar Column Band, Ancient ",
+   "views": 3,
+   "favs": 0,
+   "missing": 18
   },
   {
    "listing_id": 4640975496,
@@ -758,6 +800,20 @@
    "missing": 14
   },
   {
+   "listing_id": 4649438186,
+   "title": "Gold Plated Broken Throne Ring, 925 Sterling Silver Raw Textured Ring with Three",
+   "views": 2,
+   "favs": 0,
+   "missing": 2
+  },
+  {
+   "listing_id": 4648991030,
+   "title": "Medusa Ring, 925 Sterling Silver Sculpted Medusa Head Ring with Snake Hair, Gree",
+   "views": 2,
+   "favs": 0,
+   "missing": 12
+  },
+  {
    "listing_id": 4648297506,
    "title": "Gold Plated Skull Snake and Rose Ring, 925 Sterling Silver Gothic Band Ring, Mem",
    "views": 2,
@@ -779,13 +835,6 @@
    "missing": 12
   },
   {
-   "listing_id": 4647061185,
-   "title": "Masonic Ring, 925 Sterling Silver Square and Compass G Ring, Freemason Signet fo",
-   "views": 2,
-   "favs": 0,
-   "missing": 14
-  },
-  {
    "listing_id": 4646742899,
    "title": "Benedictus Winged Monk Ring, 925 Sterling Silver Baroque Engraved Wide Band, Men",
    "views": 2,
@@ -800,15 +849,15 @@
    "missing": 14
   },
   {
-   "listing_id": 4644350431,
-   "title": "Moses Gaze Ring, 925 Sterling Silver Michelangelo Moses Band, Renaissance Art Ri",
+   "listing_id": 4645376480,
+   "title": "Gold Plated Armory Chain Bracelet, 925 Sterling Silver Lightning Link Bracelet, ",
    "views": 2,
    "favs": 0,
-   "missing": 14
+   "missing": 10
   },
   {
-   "listing_id": 4644033645,
-   "title": "Gold Plated Laurel Wreath Skull Ring, 925 Sterling Silver Memento Mori Skull, Go",
+   "listing_id": 4644350431,
+   "title": "Moses Gaze Ring, 925 Sterling Silver Michelangelo Moses Band, Renaissance Art Ri",
    "views": 2,
    "favs": 0,
    "missing": 14
@@ -819,6 +868,13 @@
    "views": 2,
    "favs": 0,
    "missing": 15
+  },
+  {
+   "listing_id": 4642481974,
+   "title": "Gold Plated Explorer&#39;s Seal Ring, 925 Sterling Silver Compass Signet, Baroqu",
+   "views": 2,
+   "favs": 0,
+   "missing": 14
   },
   {
    "listing_id": 4642285162,
@@ -842,20 +898,6 @@
    "missing": 18
   },
   {
-   "listing_id": 4641652693,
-   "title": "Gold Plated Wolf Pack Ring, 925 Sterling Silver Running Wolves Band, Wildlife Je",
-   "views": 2,
-   "favs": 0,
-   "missing": 17
-  },
-  {
-   "listing_id": 4640779432,
-   "title": "Gold Plated Roman Emperor Ring, 925 Sterling Silver Caesar Column Band, Ancient ",
-   "views": 2,
-   "favs": 0,
-   "missing": 18
-  },
-  {
    "listing_id": 4640980752,
    "title": "Viking Skull Ring, 925 Sterling Silver Norse Axe Celtic Knot Band, Warrior Ring ",
    "views": 2,
@@ -868,13 +910,6 @@
    "views": 2,
    "favs": 0,
    "missing": 13
-  },
-  {
-   "listing_id": 4640362380,
-   "title": "Gold Plated Dragon and Koi Fish Ring, 925 Sterling Silver Japanese Inspired Band",
-   "views": 2,
-   "favs": 0,
-   "missing": 14
   },
   {
    "listing_id": 4640088143,
@@ -898,18 +933,18 @@
    "missing": 11
   },
   {
-   "listing_id": 4648991030,
-   "title": "Medusa Ring, 925 Sterling Silver Sculpted Medusa Head Ring with Snake Hair, Gree",
+   "listing_id": 4649445685,
+   "title": "Gold Plated Black Crater Ring, 925 Sterling Silver Hammered Crater Texture Signe",
    "views": 1,
    "favs": 0,
-   "missing": 12
+   "missing": 14
   },
   {
-   "listing_id": 4647694880,
-   "title": "Gold Plated Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone R",
+   "listing_id": 4649012073,
+   "title": "Viking Signet Ring, 925 Sterling Silver Valknut Signet Ring with Norse Knotwork ",
    "views": 1,
    "favs": 0,
-   "missing": 11
+   "missing": 8
   },
   {
    "listing_id": 4647696410,
@@ -1031,13 +1066,6 @@
    "missing": 10
   },
   {
-   "listing_id": 4649445685,
-   "title": "Gold Plated Black Crater Ring, 925 Sterling Silver Hammered Crater Texture Signe",
-   "views": 0,
-   "favs": 0,
-   "missing": 14
-  },
-  {
    "listing_id": 4649436298,
    "title": "Gold Plated Medusa Ring, 925 Sterling Silver Sculpted Medusa Head Ring with Snak",
    "views": 0,
@@ -1057,13 +1085,6 @@
    "views": 0,
    "favs": 0,
    "missing": 10
-  },
-  {
-   "listing_id": 4649012073,
-   "title": "Viking Signet Ring, 925 Sterling Silver Valknut Signet Ring with Norse Knotwork ",
-   "views": 0,
-   "favs": 0,
-   "missing": 8
   },
   {
    "listing_id": 4649014522,
@@ -1262,13 +1283,6 @@
    "missing": 15
   },
   {
-   "listing_id": 4645376480,
-   "title": "Gold Plated Armory Chain Bracelet, 925 Sterling Silver Lightning Link Bracelet, ",
-   "views": 0,
-   "favs": 0,
-   "missing": 10
-  },
-  {
    "listing_id": 4645378122,
    "title": "Gold Plated Pegasus Signet Ring, 925 Sterling Silver Roman Legion III Augusta Ri",
    "views": 0,
@@ -1320,13 +1334,6 @@
   {
    "listing_id": 4642480510,
    "title": "Gold Plated Wind and Flowers Ring, 925 Sterling Silver Japanese Floral Band, Nat",
-   "views": 0,
-   "favs": 0,
-   "missing": 14
-  },
-  {
-   "listing_id": 4642481974,
-   "title": "Gold Plated Explorer&#39;s Seal Ring, 925 Sterling Silver Compass Signet, Baroqu",
    "views": 0,
    "favs": 0,
    "missing": 14

@@ -17,3 +17,6 @@
 
 ## ZIP-TASK-18 (som altın, 12:34–13:24)
 +20 yüzük 14K/18K/24K Solid Gold, geri okuma 20/20 TAMAM, atlanan 0, 429 0 → toplam 31/83, kalan 52. Gram altın ≈6.035 TL (<8.000). Dünkü 5 ilan çevirisi 10/10 dil. Ayrıntı: ZIP-TASK-18.md
+
+## ZIP-TASK-19 (alt text, 17:39–19:31)
+20/20 ilan, 293 görsel alt text; geri okuma 20/20 TAMAM, 429 yok. Kalan 182 ilan / 2506 görsel. Araç düzeltmesi: `&#39;` geri okuma (html.unescape). İçerik bulguları: Medusa #12 yanlış kart (Wolf Pack), Eagle #13 boş US beden kartı + #15 Türkçe başlık, Two Stone Pinky'de gümüş foto yok. Rapor: ZIP-TASK-19.md

@@ -11,7 +11,7 @@ Kurallar: alt text görselde GÖRÜNENİ anlatır (uydurma yok), ≤250 karakter
 Mikro altın kaplama asla "solid gold" / "gold ring" diye yazılmaz → "gold plated". Mockup kapak da ürünü anlatır.
 Bilgi kartında yazanı özetler (ör. "size guide card"). Görseller arası rastgele 8–15 sn bekleme.
 """
-import io, json, os, random, shutil, sys, time
+import html, io, json, os, random, shutil, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import etsy_api as E  # noqa: E402
 
@@ -116,7 +116,7 @@ def cmd_apply(lid, dry):
         print("dry OK", lid, len(ims)); return
     for i in ims:
         t = alts[str(i["rank"])].strip()
-        if (i.get("alt_text") or "").strip() == t:
+        if html.unescape(i.get("alt_text") or "").strip() == t:  # Etsy ' -> &#39; döndürür
             continue
         r = s.post(E.API + f"/shops/{SHOP}/listings/{lid}/images",
                    data={"listing_image_id": i["listing_image_id"], "rank": i["rank"], "alt_text": t}, timeout=60)
@@ -129,7 +129,7 @@ def cmd_apply(lid, dry):
     if [i["listing_image_id"] for i in after] != order:
         errs.append("KIRMIZI: görsel sırası/sayısı değişti")
     for i in after:
-        if (i.get("alt_text") or "").strip() != alts[str(i["rank"])].strip():
+        if html.unescape(i.get("alt_text") or "").strip() != alts[str(i["rank"])].strip():
             errs.append(f"#{i['rank']} geri okumada farklı")
     st = jload(STATUS, {"done": {}, "skip": {}})
     rec = {"at": time.strftime("%Y-%m-%dT%H:%M:%S"), "images": len(after), "errors": errs}

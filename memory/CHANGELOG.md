@@ -220,3 +220,4 @@
 - 2026-12-28 ZIP-TASK-18: D-055 som altın +20 yüzük (geri okuma 20/20 TAMAM, atlanan 0, 429 0) → toplam 31/83, kalan 52. Gram altın ≈6.035 TL < 8.000. Dünkü 5 ilan çevirisi 10/10 dil; TM +2 paragraf varyantı (10 dil). Kilit bırakıldı.
 - 2026-12-28 ZIP-TASK-14: altın taslak açılmadı (Etsy yalnız GET, kilit alınmadı). 4 iki tonlu yüzük (Heracles, Hermes, Spartan, Zeus) Q-60 cevabına kadar BLOCKED_Q60. 4 kolye (Free Bird, Poseidon Coin, Captive, Double Axe) için gold.json + altın kapak hazır (3×1/3, Double Axe 2/3 yazıt düzeltmesi); panel kopyası bekleyen 16 kolyenin hepsi hazır.
 - 2026-12-28 ZIP-TASK-16: 15 ilan 10 dilde yayında (yeni aktif Gold Dragon Skin önce); toplam 69/203, kalan 134; hata/429 yok.
+- 2026-12-28 ZIP-TASK-19: alt text 20 ilan / 293 görsel (geri okuma 20/20), kalan 182 ilan; alt_text.py geri okuma karşılaştırmasına html.unescape (Etsy ' → &#39;). Kilit alındı/uzatıldı/bırakıldı.
