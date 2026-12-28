@@ -1,0 +1,36 @@
+{
+ "tests": {
+  "A-090": {
+   "decision": "D-057",
+   "variable": "kapak: yakın ön görünüş (tek değişken); başlık/etiket/fiyat değişmez",
+   "status": "PENDING_UPLOAD",
+   "listings": {
+    "4620815387": {
+     "title": "Saint Michael Necklace, 925 Sterling Silver Archangel Shield Pendant, Christian Jewelry, Religious Gift for Men",
+     "old_cover_id": 8887280450,
+     "new_cover_file": "products/basmelek-mikail-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/SAINTMICHAEL_NECK_SILVER_01_CLOSE_AI_v1_2000.jpg",
+     "new_image_id": null,
+     "baseline": {
+      "date": "2026-12-29T02:12:00+03:00",
+      "views": 94,
+      "num_favorers": 0
+     }
+    },
+    "4631541242": {
+     "title": "Gold Plated Saint Michael Necklace, 925 Sterling Silver Archangel Shield Pendant, Catholic Jewelry, Christian Gift for Men",
+     "old_cover_id": 9053850236,
+     "new_cover_file": "products/basmelek-mikail-kolye/VISUAL_PRODUCTION/10_AI_MOCKUPS/SAINTMICHAEL_NECK_GOLD_01_CLOSE_AI_v2_2000.jpg",
+     "new_image_id": null,
+     "baseline": {
+      "date": "2026-12-29T02:12:00+03:00",
+      "views": 42,
+      "num_favorers": 0
+     }
+    }
+   },
+   "start": null,
+   "evaluate_on": null,
+   "note": "Başlangıç metrikleri kayıt altına alındı (API, 2026-12-29 02:12). Test, yükleme yapılıp geri okunduğu gün başlar; değerlendirme = başlangıç + 14 gün (plan 2027-01-12)."
+  }
+ }
+}
