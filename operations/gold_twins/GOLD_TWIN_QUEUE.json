@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-27T14:28:58+03:00",
-  "listings": 206,
+  "scanned_at": "2026-12-28T14:02:27+03:00",
+  "listings": 210,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -1050,6 +1050,54 @@
       "method": "panel_copy",
       "duplicates": [],
       "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "heracles ring",
+      "silver_id": 4649956384,
+      "silver_state": "draft",
+      "title": "Heracles Ring, 925 Sterling Silver Greek Hero Head Ring with Gold Accents, Mythology Ring",
+      "sku": "Herakles Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "BLOCKED_Q60",
+      "gold_id": null
+    },
+    {
+      "key": "hermes winged ring",
+      "silver_id": 4649958032,
+      "silver_state": "draft",
+      "title": "Hermes Winged Ring, 925 Sterling Silver Greek God Head Ring, Gold Wings Mythology Ring",
+      "sku": "Hermes Kanatlı Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "BLOCKED_Q60",
+      "gold_id": null
+    },
+    {
+      "key": "spartan warrior ring",
+      "silver_id": 4649958804,
+      "silver_state": "draft",
+      "title": "Spartan Warrior Ring, 925 Sterling Silver Gold Helmet Ring, Ancient Greek Spartan Ring for Men",
+      "sku": "Spartan Savaşçı Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "BLOCKED_Q60",
+      "gold_id": null
+    },
+    {
+      "key": "zeus ring",
+      "silver_id": 4649963367,
+      "silver_state": "draft",
+      "title": "Zeus Ring, 925 Sterling Silver Greek God Head Ring, Gold Laurel Wreath Mythology Ring",
+      "sku": "Zeus Tanrıların Kralı Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "BLOCKED_Q60",
       "gold_id": null
     }
   ]

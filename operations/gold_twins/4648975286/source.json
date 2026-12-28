@@ -1,0 +1,1307 @@
+{
+  "silver_id": 4648975286,
+  "fetched_at": "2026-12-28T14:05:41+03:00",
+  "listing": {
+    "title": "Double Axe Necklace, 925 Sterling Silver Oxidized Labrys Axe Pendant with Knotwork Blades for Men",
+    "description": "The Double Axe Necklace is a double-headed axe pendant with crescent blades engraved in interlaced knotwork, a Cyrillic-letter inscription along their edges and a twisted, wire-wrapped handle, in oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nInspired by the sharp, clean form of the axe, this pendant is a symbol of decision. It was made for those who do not lose themselves in hesitation: not to drag things out, but to finish them. A clear, characterful piece without excess, it pairs easily with everyday and masculine looks. Indecision drags on. Decision ends it.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 25 mm\n• Height: 42 mm\n• Weight: approx. 9 g\n• Design details: double-headed axe with crescent-shaped blades; interlaced knotwork engraved on both blades; a raised Cyrillic-letter inscription along the curved outer edges of the blades; twisted handle with wire-wrapped grip; ring bail at the top\n• Surface: oxidized antique finish with polished edges\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that brings out the knotwork on the blades.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nCHAIN LENGTH & STYLE\nAvailable chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) · 55 cm (21.7 in) · 60 cm (23.6 in). Pendant position varies with neck size and body shape.\nChoose your chain: DOC Cable Chain (classic rounded links) or Wheat Chain (a refined woven, foxtail-style chain).\n\nRETURNS & CANCELLATIONS\n\nEach Zip Jewelry piece is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns due to a change of mind or an incorrectly selected chain length, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we provide a chain configuration different from the one ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nPlease confirm your preferred finish, chain style, and length before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "axe necklace",
+      "double axe pendant",
+      "labrys necklace",
+      "battle axe pendant",
+      "viking axe necklace",
+      "warrior necklace",
+      "mens necklace",
+      "mens silver pendant",
+      "oxidized pendant",
+      "silver axe pendant",
+      "statement necklace",
+      "symbolic necklace",
+      "gift for him"
+    ],
+    "taxonomy_id": 1229,
+    "shop_section_id": 61559495,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Keskin Balta Kolye"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 36755626353,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763556,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626349,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763554,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626345,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490903,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626343,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763552,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245294,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490901,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626339,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763550,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245288,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763548,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626335,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763546,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626333,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490899,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626329,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763544,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245284,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490897,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245280,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763542,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245278,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490895,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626321,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763540,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626319,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490893,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626317,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763538,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245276,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490891,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245272,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490889,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36755626315,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36909490887,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 1989700,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37131245270,
+        "sku": "Keskin Balta Kolye",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37061763536,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2364000,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      516
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108,
+        5105
+      ],
+      "values": [
+        "Gold plated",
+        "Solid gold"
+      ]
+    },
+    {
+      "property_id": 47626759726,
+      "property_name": "Shape",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        352
+      ],
+      "values": [
+        "Other polygon"
+      ]
+    },
+    {
+      "property_id": 47626759834,
+      "property_name": "Height",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        92479975779
+      ],
+      "values": [
+        "42"
+      ]
+    },
+    {
+      "property_id": 47626759898,
+      "property_name": "Width",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        66779245647
+      ],
+      "values": [
+        "25"
+      ]
+    },
+    {
+      "property_id": 570246213532,
+      "property_name": "Cut type",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        4479
+      ],
+      "values": [
+        "Crescent"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_11.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_12.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_13.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_14.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_15.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\img_16.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4648975286\\video_0.mp4"
+  ]
+}
