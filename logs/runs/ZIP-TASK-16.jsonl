@@ -6,3 +6,5 @@
 {"task":"ZIP-TASK-16","run_id":"2026-12-26-p7-new","end":"2026-12-26T19:02:23+03:00","status":"DONE","listings":10,"langs":10,"note":"p7 yeni 10 taslak (D-053 7a, günlük kotadan ayrı)"}
 {"task":"ZIP-TASK-16","run_id":"2026-12-27","start":"2026-12-27T13:55:59+0300","status":"RUNNING","note":"15 ilan: 3 yeni aktif + next 12"}
 {"task":"ZIP-TASK-16","run_id":"2026-12-27","end":"2026-12-27T16:05:13+03:00","status":"DONE","listings":15,"note":"3 yeni aktif + 12 sıradaki; 15/15 10/10 dil; 429/hata 0; toplam 51/199, kalan 148"}
+{"task":"ZIP-TASK-16","run_id":"2026-12-28","start":"2026-12-28T13:53:26+0300","status":"RUNNING","note":"günlük 15"}
+{"task":"ZIP-TASK-16","run_id":"2026-12-28","end":"2026-12-28T16:08:26+03:00","status":"DONE","listings":15,"done_total":69,"active":203,"left":134,"errors":0,"note":"1 yeni aktif (Gold Dragon Skin) + 14 sıradan; Crown of Thorns gold som altın paragrafı İngilizcedeki gibi çevrildi"}
