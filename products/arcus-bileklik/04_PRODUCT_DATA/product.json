@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-112",
+  "slug": "arcus-bileklik",
+  "name_tr": "Arcus Bileklik",
+  "category": "bracelet",
+  "website_url": "https://zipjewelrydesign.com/arcus-bileklik-1",
+  "sheet_rows": [
+    230,
+    231
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Arcus Bileklik-925",
+    "Mikro Altın Kaplama": "Arcus Bileklik-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "12.5mm",
+    "height_cm": null,
+    "weight_g": "45 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 469.74,
+    "micro_gold_plated": 608.22
+  },
+  "data_issues": []
+}

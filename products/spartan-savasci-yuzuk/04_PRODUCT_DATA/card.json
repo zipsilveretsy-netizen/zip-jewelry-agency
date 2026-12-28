@@ -1,0 +1,16 @@
+{
+  "name_en": "SPARTAN WARRIOR RING",
+  "story_en": "A symbol of courage, honour and the warrior spirit, inspired by the legendary armour of ancient warriors. The gold-toned helmet represents strength and endurance, while the textured ground on the silver surface elegantly reflects the marks of battle. A timeless piece for those who want their accessories to carry a strong stance.",
+  "measures": {
+    "width": {
+      "value": 26.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 15.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

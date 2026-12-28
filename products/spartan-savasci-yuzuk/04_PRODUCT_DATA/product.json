@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-120",
+  "slug": "spartan-savasci-yuzuk",
+  "name_tr": "Spartan Savaşçı Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/spartan-savasci-yuzuk",
+  "sheet_rows": [
+    246,
+    247
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Spartan Savaşçı Yüzük-925",
+    "Mikro Altın Kaplama": "Spartan Savaşçı Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "26mm",
+    "height_cm": null,
+    "weight_g": "15 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 215.87,
+    "micro_gold_plated": 268.62
+  },
+  "data_issues": []
+}

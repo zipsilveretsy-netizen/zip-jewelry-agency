@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T06:31:00+03:00",
+  "updated": "2026-12-28T06:17:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -9297,7 +9297,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9323,6 +9323,12 @@
           "at": "2026-12-26T21:42:01+03:00",
           "by": "ZIP-00",
           "note": "Sheet satırları sarıya boyandı — Samet 2026-12-26 talimatı ('draft eklenen ürünleri boya'), taslak hâlinde boyama istisnası; yeniden indirilip doğrulandı"
+        },
+        {
+          "at": "2026-12-28T06:20:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active doğrulandı; Sheet satırları zaten sarı (2026-12-26)"
         }
       ],
       "etsy": {
@@ -9332,14 +9338,17 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4649012073",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649012073",
         "draft_created_at": "2026-12-26T20:40:09+03:00",
         "section": "Historical Rings",
         "readback_all_ok": true,
         "images": 9,
-        "video": true
+        "video": true,
+        "listing_id": "4649012073",
+        "url": "https://www.etsy.com/listing/4649012073",
+        "published_verified_at": "2026-12-28T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -9385,7 +9394,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9411,6 +9420,12 @@
           "at": "2026-12-26T21:42:01+03:00",
           "by": "ZIP-00",
           "note": "Sheet satırları sarıya boyandı — Samet 2026-12-26 talimatı ('draft eklenen ürünleri boya'), taslak hâlinde boyama istisnası; yeniden indirilip doğrulandı"
+        },
+        {
+          "at": "2026-12-28T06:20:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active doğrulandı; Sheet satırları zaten sarı (2026-12-26)"
         }
       ],
       "etsy": {
@@ -9420,14 +9435,17 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4649015501",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649015501",
         "draft_created_at": "2026-12-26T20:45:55+03:00",
         "section": "Statement Rings",
         "readback_all_ok": true,
         "images": 12,
-        "video": true
+        "video": true,
+        "listing_id": "4649015501",
+        "url": "https://www.etsy.com/listing/4649015501",
+        "published_verified_at": "2026-12-28T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -9473,7 +9491,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9499,6 +9517,12 @@
           "at": "2026-12-26T21:42:01+03:00",
           "by": "ZIP-00",
           "note": "Sheet satırları sarıya boyandı — Samet 2026-12-26 talimatı ('draft eklenen ürünleri boya'), taslak hâlinde boyama istisnası; yeniden indirilip doğrulandı"
+        },
+        {
+          "at": "2026-12-28T06:20:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active doğrulandı; Sheet satırları zaten sarı (2026-12-26)"
         }
       ],
       "etsy": {
@@ -9508,14 +9532,17 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4649019041",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649019041",
         "draft_created_at": "2026-12-26T20:52:16+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4649019041",
+        "url": "https://www.etsy.com/listing/4649019041",
+        "published_verified_at": "2026-12-28T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -9561,7 +9588,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9587,6 +9614,12 @@
           "at": "2026-12-26T21:42:01+03:00",
           "by": "ZIP-00",
           "note": "Sheet satırları sarıya boyandı — Samet 2026-12-26 talimatı ('draft eklenen ürünleri boya'), taslak hâlinde boyama istisnası; yeniden indirilip doğrulandı"
+        },
+        {
+          "at": "2026-12-28T06:20:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active doğrulandı; Sheet satırları zaten sarı (2026-12-26)"
         }
       ],
       "etsy": {
@@ -9596,20 +9629,631 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-26T19:44:00+03:00)",
         "draft_id": "4649014522",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649014522",
         "draft_created_at": "2026-12-26T20:58:09+03:00",
         "section": "Mythology Rings",
         "readback_all_ok": true,
         "images": 14,
-        "video": true
+        "video": true,
+        "listing_id": "4649014522",
+        "url": "https://www.etsy.com/listing/4649014522",
+        "published_verified_at": "2026-12-28T06:20:00+03:00 (API state=active; yayin tarihi tespit edilmedi)"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/PULU_01_HERO_AI_v2.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 2. deneme (v1 RED: orta pul sırtı yoktu)"
+      }
+    },
+    {
+      "id": "ZJ-112",
+      "slug": "arcus-bileklik",
+      "name_tr": "Arcus Bileklik",
+      "category": "bracelet",
+      "website_url": "https://zipjewelrydesign.com/arcus-bileklik-1",
+      "sheet_rows": [
+        230,
+        231
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Arcus Bileklik-925",
+        "Mikro Altın Kaplama": "Arcus Bileklik-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "12.5mm",
+        "height_cm": null,
+        "weight_g": "45 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 469.74,
+        "micro_gold_plated": 608.22
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1ZvAc-Vf9VfrSaOauy89qNOh5p9BXkHkp"
+      },
+      "data_issues": [
+        "Ürün açık uçlu kelepçe (cuff); D-039 bileklik API şablonu Chain & Link + 17–23 cm boy varyantı — kategori/varyant yapısı Samet kararı gerektirir"
+      ],
+      "status": "WAITING_SOURCE",
+      "stage": "WAITING_DECISION",
+      "owner": "ZIP-00",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-28T06:21:00+03:00",
+          "by": "ZIP-00",
+          "stage": "WAITING_DECISION",
+          "note": "Kaynak toplandı; cuff ↔ chain&link şablon uyuşmazlığı, taslak açılmadı (varyant kilidi)"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-113",
+      "slug": "poseidon-kolyesi",
+      "name_tr": "Poseidon Kolyesi",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/poseidon-kolyesi",
+      "sheet_rows": [
+        232,
+        233
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Poseidon Kolyesi-925",
+        "Mikro Altın Kaplama": "Poseidon Kolyesi-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": "28mm",
+        "weight_g": "12 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 205.98,
+        "micro_gold_plated": 255.43
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1NHoveL99XGuDop4FCsTGe4ly4iabo2Ad"
+      },
+      "data_issues": [
+        "Satır 232: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)",
+        "Satır 233: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": null,
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-114",
+      "slug": "hermes-kanatli-kolye",
+      "name_tr": "Hermes Kanatlı Kolye",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/hermes-kanatli-kolye",
+      "sheet_rows": [
+        234,
+        235
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Hermes Kanatlı Kolye-925",
+        "Mikro Altın Kaplama": "Hermes Kanatlı Kolye-925"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "28mm",
+        "height_cm": "38mm",
+        "weight_g": "18 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 222.46,
+        "micro_gold_plated": 278.51
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1or8xaHznA90YCuW0BhYIWCrofLCsEbhF"
+      },
+      "data_issues": [
+        "Satır 234: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)",
+        "Satır 235: SKU son eki (Hermes Kanatlı Kolye-925) ile varyant (Mikro Altın Kaplama) çelişiyor",
+        "Satır 235: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": null,
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-115",
+      "slug": "medusa-karanlik-guc-kolyesi",
+      "name_tr": "Medusa Karanlık Güç Kolyesi",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/medusa-karanlik-guc-kolyesi",
+      "sheet_rows": [
+        236,
+        237
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Medusa Karanlık Güç Kolyesi-925",
+        "Mikro Altın Kaplama": "Medusa Karanlık Güç Kolyesi-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": "33mm",
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 209.27,
+        "micro_gold_plated": 262.03
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1EQjh3zX6SzsEpEV_lVsS25cUQr5j-y7x"
+      },
+      "data_issues": [
+        "Satır 236: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
+        "Satır 237: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": null,
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-116",
+      "slug": "zeus-kolyesi",
+      "name_tr": "Zeus Kolyesi",
+      "category": "necklace",
+      "website_url": "https://zipjewelrydesign.com/zeus-kolyesi",
+      "sheet_rows": [
+        238,
+        239
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Zeus Kolyesi-925",
+        "Mikro Altın Kaplama": "Zeus Kolyesi-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "18mm",
+        "height_cm": "30mm",
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": true,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.08,
+        "micro_gold_plated": 235.65
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1SOS3J_9DCvziDAuJ1EwnWhQfHgWf-5sr"
+      },
+      "data_issues": [
+        "Satır 238: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)",
+        "Satır 239: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)"
+      ],
+      "status": "NEW_PRODUCT",
+      "stage": "NEW_PRODUCT",
+      "owner": null,
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        }
+      ]
+    },
+    {
+      "id": "ZJ-117",
+      "slug": "herakles-yuzuk",
+      "name_tr": "Herakles Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/herakles-yuzuk",
+      "sheet_rows": [
+        240,
+        241
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Herakles Yüzük-925",
+        "Mikro Altın Kaplama": "Herakles Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "31mm",
+        "height_cm": null,
+        "weight_g": "20 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 301.59,
+        "micro_gold_plated": 380.72
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1ObDrziFRqOXn_Psjn20Q3bx4BTW9nssP"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-28: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO, ffmpeg kırpma 11–12 sn), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649956384 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "31126.50",
+          "Micro Gold Plated": "39293.35"
+        },
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
+        "draft_id": "4649956384",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649956384",
+        "draft_created_at": "2026-12-28T06:29:23+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 14,
+        "video": true,
+        "translations_10": "yazılıyor/yazıldı — bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/HERAKLES_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
+    },
+    {
+      "id": "ZJ-118",
+      "slug": "zeus-tanrilarin-krali-yuzuk",
+      "name_tr": "Zeus Tanrıların Kralı Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/zeus-tanrilarin-krali-yuzuk",
+      "sheet_rows": [
+        242,
+        243
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Zeus Tanrıların Kralı Yüzük-925",
+        "Mikro Altın Kaplama": "Zeus Tanrıların Kralı Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "34mm",
+        "height_cm": null,
+        "weight_g": "24 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 288.4,
+        "micro_gold_plated": 354.34
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1WIT1iA2s08kRpIuHwItZW3K_D30dEo9n"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-28: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO, ffmpeg kırpma 11–12 sn), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649963367 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "29765.19",
+          "Micro Gold Plated": "36570.72"
+        },
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
+        "draft_id": "4649963367",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649963367",
+        "draft_created_at": "2026-12-28T06:30:52+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 13,
+        "video": true,
+        "translations_10": "yazılıyor/yazıldı — bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ZEUS_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
+    },
+    {
+      "id": "ZJ-119",
+      "slug": "hermes-kanatli-yuzuk",
+      "name_tr": "Hermes Kanatlı Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/hermes-kanatli-yuzuk",
+      "sheet_rows": [
+        244,
+        245
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Hermes Kanatlı Yüzük-925",
+        "Mikro Altın Kaplama": "Hermes Kanatlı Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "32mm",
+        "height_cm": null,
+        "weight_g": "21 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 304.89,
+        "micro_gold_plated": 387.31
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1ZJ1y1JRMqaeT71K4Jq2Wjj-X_RjaWoda"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-28: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO, ffmpeg kırpma 11–12 sn), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649958032 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "31467.09",
+          "Micro Gold Plated": "39973.49"
+        },
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
+        "draft_id": "4649958032",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649958032",
+        "draft_created_at": "2026-12-28T06:32:57+03:00",
+        "section": "Mythology Rings",
+        "readback_all_ok": true,
+        "images": 13,
+        "video": true,
+        "translations_10": "yazılıyor/yazıldı — bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/HERMES_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme (karışık ilk gönderim durduruldu, sayılmadı)"
+      }
+    },
+    {
+      "id": "ZJ-120",
+      "slug": "spartan-savasci-yuzuk",
+      "name_tr": "Spartan Savaşçı Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/spartan-savasci-yuzuk",
+      "sheet_rows": [
+        246,
+        247
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Spartan Savaşçı Yüzük-925",
+        "Mikro Altın Kaplama": "Spartan Savaşçı Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "26mm",
+        "height_cm": null,
+        "weight_g": "15 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 215.87,
+        "micro_gold_plated": 268.62
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "12g9nHl1JncEFCjXmIxoEG-Kkm2OgvRoc"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:17:00+03:00",
+          "by": "ZIP-00",
+          "stage": "NEW_PRODUCT",
+          "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — sıradaki gün"
+        },
+        {
+          "at": "2026-12-28T06:21:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "Arcus yerine bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-28: kaynak, V4 görsel (01 ChatGPT AI kapak), video (REAL_VIDEO, ffmpeg kırpma 11–12 sn), metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-28T06:42:55+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4649958804 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "22279.51",
+          "Micro Gold Plated": "27723.73"
+        },
+        "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
+        "draft_id": "4649958804",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649958804",
+        "draft_created_at": "2026-12-28T06:34:51+03:00",
+        "section": "Historical Rings",
+        "readback_all_ok": true,
+        "images": 13,
+        "video": true,
+        "translations_10": "yazılıyor/yazıldı — bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SPARTAN_01_HERO_AI_v2.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 2. deneme (v1 RED: yanlış ürün — kafatası/oklu bant)"
       }
     }
   ]

@@ -1,0 +1,78 @@
+{
+  "listing_id": 4649956384,
+  "read_at": "2026-12-28T06:30:14+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Heracles Ring, 925 Sterling Silver Greek Hero Head Ring with Gold Accents, Mythology Ring",
+  "tags": [
+    "heracles ring",
+    "hercules ring",
+    "greek hero ring",
+    "greek god ring",
+    "mythology ring",
+    "greek mythology",
+    "head ring",
+    "bearded man ring",
+    "two tone ring",
+    "mens statement ring",
+    "chunky silver ring",
+    "mens silver ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 14,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      31126.5
+    ],
+    "Micro Gold Plated": [
+      39293.35
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

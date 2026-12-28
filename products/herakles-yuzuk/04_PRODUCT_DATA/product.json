@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-117",
+  "slug": "herakles-yuzuk",
+  "name_tr": "Herakles Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/herakles-yuzuk",
+  "sheet_rows": [
+    240,
+    241
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Herakles Yüzük-925",
+    "Mikro Altın Kaplama": "Herakles Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "31mm",
+    "height_cm": null,
+    "weight_g": "20 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 301.59,
+    "micro_gold_plated": 380.72
+  },
+  "data_issues": []
+}

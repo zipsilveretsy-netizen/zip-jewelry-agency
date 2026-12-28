@@ -1,0 +1,16 @@
+{
+  "name_en": "HERACLES RING",
+  "story_en": "Not the mightiest of the gods, but the bravest of mortals. Bearing the face of Heracles, this ring is a symbol of struggle, strength and perseverance. In every detail lies the echo of a divine will inside a mortal body.",
+  "measures": {
+    "width": {
+      "value": 31.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "weight": {
+      "value": 20.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

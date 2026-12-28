@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-118",
+  "slug": "zeus-tanrilarin-krali-yuzuk",
+  "name_tr": "Zeus Tanrıların Kralı Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/zeus-tanrilarin-krali-yuzuk",
+  "sheet_rows": [
+    242,
+    243
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Zeus Tanrıların Kralı Yüzük-925",
+    "Mikro Altın Kaplama": "Zeus Tanrıların Kralı Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "34mm",
+    "height_cm": null,
+    "weight_g": "24 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 288.4,
+    "micro_gold_plated": 354.34
+  },
+  "data_issues": []
+}

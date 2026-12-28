@@ -216,3 +216,4 @@
 - 2026-12-27: 3 yeni altın ilan (Medusa, Kara Krater, Kırık Taht) 10 dile çevriliyor (Samet "dillere bak"). Ham görsel taraması: altın fotolu ürünlerin (Bal Peteği, Soprano, Pegasus) fotoğrafları ilanlarda mevcut; eksik yok.
 - 2026-12-27: D-055 ilk 10 yüzük (satışlılar + en çok görüntülenen) som altın eklendi, hepsi geri okuma TAMAM; toplam 11/83. Çeviri yenilemesi TRANSLATE_PENDING (ZIP-TASK-18 günde 5).
 - 2026-12-27: D-056 görsel alt text — alt_text.py + ZIP-TASK-19 (17:30, günde 20 ilan); pilot 4649438186 13/13 TAMAM; kuyruk 202 ilan / 2.799 görsel. ZIP-TASK-18 saati 12:30.
+- 2026-12-28 ZIP-TASK-01: 4 yeni yüzük API taslağı (Herakles 4649956384, Zeus Tanrıların Kralı 4649963367, Hermes Kanatlı 4649958032, Spartan Savaşçı 4649958804) — ChatGPT kapak, gerçek video, 10 dil; Adım 0'da 4 ilan SHEET_MARKED; 9 yeni Sheet ürünü registry'ye (ZJ-112–120); Arcus (A-085) ve 4 kolye (A-086) beklemede.
