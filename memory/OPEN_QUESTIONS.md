@@ -106,6 +106,8 @@ A-046 (30. gün değerlendirmesi) için gerekli. Ads paneli yalnız "This month"
 Site Herakles metni: "Yüzük üzerindeki aksesuarlar altın seçeneğinde gümüş üzerine kaplama yapılmaktadır." Taslak 4649956384 ise 925 gümüş varyantını "micro gold plated accents, as pictured" + başlıkta "with Gold Accents" diye satıyor. Sorular: (1) Gümüş siparişte çark ve çekiçler altın kaplamalı mı geliyor? (2) Mikro Altın varyantı tüm yüzüğü mü kaplıyor, yalnız aksesuarları mı? Zeus için de aynı kapsam (defne tacı). Cevap gelene kadar Herakles REVISION (T-0016); Zeus yayına hazır (A-087). Durum: AÇIK.
 - 2026-12-28 ZIP-TASK-14: Heracles, Hermes, Spartan ve Zeus altın ikizleri bu cevaba bağlandı (kuyrukta BLOCKED_Q60). Tamamen altın kapak, kapsam doğrulanmadan yapılmaz.
 
+- 2026-12-28 KAPANDI (D-057): Samet "görseldeki gibi kalsın"; gümüşte aksesuarlar altın kaplamalı, mikro altın ikizler tamamen altın. Kuyruk BLOCKED_Q60 → PENDING.
+
 ## Q-61 — 2026-12-28 — Canlı beden kartlarında "DRAFT / workshop approval" ibaresi (ZIP-TASK-19 bulgusu)
 Görülenler: Medusa 4628906603 #16, Galloping Horses 4632176651 #16, Wolf Pack 4628896387 #15, Crown of Thorns 4623317717 #14, Saint George 4620132780 #13; diğer aktif ilanlarda da olabilir. Öneri: tüm aktif ilanları tara, bu kartları standart TR/US kartıyla (`info_card.py ring_size`) değiştir. Samet 2026-12-28: "sonra yapılacak". Durum: ERTELENDİ.
 

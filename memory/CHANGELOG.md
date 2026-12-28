@@ -222,3 +222,4 @@
 - 2026-12-28 ZIP-TASK-16: 15 ilan 10 dilde yayında (yeni aktif Gold Dragon Skin önce); toplam 69/203, kalan 134; hata/429 yok.
 - 2026-12-28 ZIP-TASK-19: alt text 20 ilan / 293 görsel (geri okuma 20/20), kalan 182 ilan; alt_text.py geri okuma karşılaştırmasına html.unescape (Etsy ' → &#39;). Kilit alındı/uzatıldı/bırakıldı.
 - 2026-12-28 ZIP-TASK-19 ek (Samet onayı): Medusa 4628906603 yanlış Wolf Pack kartı silindi; Eagle 4620119694 #13 beden kartı + #15 bakım kartı (Türkçe başlık) yenilendi (info_card.py, overwrite yok, sıra geri okuma TAMAM); Two Stone Pinky'de gümüş foto bulunamadı (ekleme yok).
+- 2026-12-28 D-057: Q-60 kapandı; Arcus kelepçe S/M/L şablonu; A-084, A-086, A-090 onaylandı

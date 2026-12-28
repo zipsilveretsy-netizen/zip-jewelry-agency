@@ -1,6 +1,11 @@
 # ZIP-TASK-01 — Daily Product Production (her gün 06:00)
 Departmanlar: ZIP-00 → ZIP-02 → ZIP-03 → ZIP-04 → ZIP-07 → ZIP-06. Hedef: 3–4 Etsy **Draft** (D-029; Samet artırana kadar). Kalite > adet.
 
+> **TEK GÜN EKİ — 2026-12-29 (D-057, Samet onayı 2026-12-28):** Bu koşu normal 3–4 hedefine EK olarak:
+> (a) **4 kolye kopyası** Samet panelde açtı (taslak, şu an Double Axe içeriği): Poseidon Kolyesi (Sheet 232–233) → 4650435334, Hermes Kanatlı Kolye (234–235) → 4650441375, Medusa Karanlık Güç Kolyesi (236–237) → 4650441259, Zeus Kolyesi (238–239) → 4650441097. Her biri için tam paket (D-040 ChatGPT kapak, gerçek foto+video, D-041 ambalaj son, kalite kapısı) → `etsy_draft.py --into <id> <slug>` → geri okuma; eşleşme sırası API'den ilk okumada doğrulanır (dört kopya aynı başlıkta, sıra yukarıdaki gibi atanır ve registry'ye yazılır). Kolye yüksekliği Sheet cm sütununda mm (28/38/33/30 mm). Hermes Kanatlı Kolye satır 235 SKU hatası: SKU'yu varyanta göre yazma, raporda belirt. Fiyat/SKU: kolyelerde API envanter yazamaz (Q-53) → raporda panelde girilecek fiyat/SKU tablosu.
+> (b) **Arcus Bileklik (kelepçe)** — kategori `cuff` (Cuff Bracelets 1198), varyant S (19 cm / 7.5 in), M (20 cm / 7.9 in), L (21 cm / 8.3 in) × materyal; açıklamada ölçüler cm + inç; diğer tüm bilgiler (ağırlık, genişlik) Sheet'ten. Boy kartı S/M/L ile.
+> Kalite > adet: kapıdan geçmeyen atlanır ve raporlanır. Bu blok 2026-12-30'da geçersizdir.
+
 > **TEK GÜN İSTİSNASI — 2026-12-17 (Samet: "Yarın hepsini gir", 2026-12-17 00:40):** Bu günün koşusunda hedef 3–4 değil, **Sheet satır 138–153'teki 8 ürünün hepsi**: 5 yüzük (Spartalı'nın Mirası, İskelet Pençesi, Kurukafa Mühür, İskelet Bağı, Kraliyet Külleri) + Armory Chain bileklik (D-039, 17–23 cm) → Etsy Draft; Memento Mori Kolyesi ve Kıpçak Kolye → yerel paket (kolye API yazamaz; Samet panel kopyası ID'si gönderince `etsy_draft.py --into`). Kolye yüksekliği Sheet'te cm sütununda '27mm'/'33mm' → mm olarak kullan. Diğer tüm kurallar (D-022 kalite kapısı, D-040 ChatGPT kapak, D-041 ambalaj son, mükerrer kontrol, geri okuma, sarı boyama) aynen geçerli. Kalite > adet: bir ürün kapıdan geçmezse atla ve raporla. **2026-12-18'den itibaren hedef yine 3–4; bu blok o gün geçersizdir.**
 
 ## Ön koşul kontrolü (biri eksikse üretim yapma, BLOCKED raporla)

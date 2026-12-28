@@ -36,3 +36,6 @@ Referanslar: altın render (ilan kapağı), web detay render (a2), gerçek foto.
 
 ## Gecelik tarama (2026-12-12, Samet: "Evet, başlat")
 Zamanlı görev `zip-task-12-cover-audit` her gece 02:00 (~02:10): Tetik B'yi gecede en çok 15 aktif ilanla yürütür; ilerleme `operations/COVER_AUDIT.json`, rapor `reports/daily/<tarih>/ZIP-TASK-12-gece.md`. 52 ilan ≈ 4 gece; sonra yalnız yeni aktif ilanları işler.
+
+## ONAYLI TEK SEFERLİK — A-090 kapak testi (D-057, 2026-12-28; 2026-12-29 02:00 koşusunda yap)
+Saint Michael Necklace 4620815387 ve Gold Plated Saint Michael Necklace 4631541242: tek değişkenli kapak testi. Mevcut görsel listesini yedekle (`backups/cover-audit/`), gerçek ürünün yakın ön görünüşlü kapağını (altın ilanda altın kapak, D-040/D-012 bariyerleri) adım 6'daki güvenli yöntemle 1. sıraya koy; eski kapak 2. sırada kalır. Başlık/etiket/fiyat DEĞİŞMEZ. Başlangıç metriklerini (views, num_favorers) `operations/COVER_TESTS.json`'a yaz; değerlendirme 2027-01-12 (14 gün). Bu iki ilan gecenin 15 ilanlık bütçesine dahildir.

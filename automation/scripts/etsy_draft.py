@@ -34,6 +34,7 @@ TEMPLATES = {  # kategori -> şablon dosyaları (2026-12-12 API'den okundu)
     "ring": {"listing": "ring_listing.json", "inventory": "ring_inventory.json"},
     "necklace": {"listing": "necklace_listing.json", "inventory": "necklace_inventory.json"},
     "bracelet": {"listing": "bracelet_listing.json", "inventory": "bracelet_inventory.json"},  # D-039: 17–23 cm × materyal
+    "cuff": {"listing": "cuff_listing.json", "inventory": "cuff_inventory.json"},  # D-057: açık uçlu kelepçe S/M/L (19/20/21 cm) × materyal, Cuff Bracelets 1198
 }
 # Şablondan güvenle taşınabilen, ürüne özgü OLMAYAN attribute'lar
 SAFE_PROPS = {"Material multi", "Gold solidity", "Spinner", "Adjustable", "Raw", "Band color"}
@@ -116,7 +117,7 @@ def build(slug):
         errs.append(f"başlık {len(title)} > 140")
     if len(tags) != 13 or any(len(t) > 20 for t in tags):
         errs.append("13 tag / ≤20 karakter kuralı bozuk")
-    if lst.get("section") not in sections and not (cat == "bracelet" and not lst.get("section")):  # bileklik bölümü yok
+    if lst.get("section") not in sections and not (cat in ("bracelet", "cuff") and not lst.get("section")):  # bileklik bölümü yok
         errs.append(f"bölüm bulunamadı: {lst.get('section')}")
     imgs = [os.path.join(pdir, "07_FINAL_ETSY_IMAGES", f) for f in up["order"]]
     # D-041: her ilanın SON görseli ambalaj fotoğrafı (çanta + kutular + kart)

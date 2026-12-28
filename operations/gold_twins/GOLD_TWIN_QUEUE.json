@@ -1061,7 +1061,7 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "BLOCKED_Q60",
+      "status": "PENDING",
       "gold_id": null
     },
     {
@@ -1073,7 +1073,7 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "BLOCKED_Q60",
+      "status": "PENDING",
       "gold_id": null
     },
     {
@@ -1085,7 +1085,7 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "BLOCKED_Q60",
+      "status": "PENDING",
       "gold_id": null
     },
     {
@@ -1097,7 +1097,7 @@
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "BLOCKED_Q60",
+      "status": "PENDING",
       "gold_id": null
     }
   ]

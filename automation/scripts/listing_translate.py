@@ -8,7 +8,7 @@
 
 Kullanım:
   python listing_translate.py plan <id>          -> work/<id>.todo.json: başlık, etiketler, TM'de eksik paragraflar (dil başına)
-  python listing_translate.py push <id> [--dry]  -> açıklamayı TM + work'ten kurar, doğrular, 10 dili yazar, geri okur
+  python listing_translate.py push <id> [--dry] [--force: metin güncellendiyse 10 dili yeniden yaz]  -> açıklamayı TM + work'ten kurar, doğrular, 10 dili yazar, geri okur
   python listing_translate.py next [N]           -> sıradaki çevrilmemiş N ilan (öncelik: favori/görüntülenme)
 
 Kurallar: İngilizce metne dokunmaz. Etiket <=20 karakter, en çok 13, tekrar yok. Başlık <=140.
@@ -87,7 +87,7 @@ def build(lid, l, work):
     return out, errs
 
 
-def push(c, lid, dry=False):
+def push(c, lid, dry=False, force=False):
     work = jload(os.path.join(TDIR, "work", f"{lid}.json"), None)
     if not work:
         sys.exit(f"work/{lid}.json yok")
@@ -104,6 +104,8 @@ def push(c, lid, dry=False):
     if dry:
         print("dry OK", lid, {k: len(v["description"]) for k, v in out.items()}); return
     st = jload(STATUS, {"done": {}})
+    if force:  # metin güncellendi: tüm dilleri yeniden yaz (2026-12-28 düzeltme)
+        st["done"][str(lid)] = []
     done = st["done"].setdefault(str(lid), [])
     todo_langs = [x for x in LANGS if x not in done]
     for i, lang in enumerate(todo_langs):
@@ -145,4 +147,4 @@ if __name__ == "__main__":
     if cmd == "plan":
         plan(c, sys.argv[2])
     elif cmd == "push":
-        push(c, sys.argv[2], dry="--dry" in sys.argv)
+        push(c, sys.argv[2], dry="--dry" in sys.argv, force="--force" in sys.argv)

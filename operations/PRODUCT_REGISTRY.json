@@ -9652,7 +9652,7 @@
       "id": "ZJ-112",
       "slug": "arcus-bileklik",
       "name_tr": "Arcus Bileklik",
-      "category": "bracelet",
+      "category": "cuff",
       "website_url": "https://zipjewelrydesign.com/arcus-bileklik-1",
       "sheet_rows": [
         230,
@@ -9686,7 +9686,7 @@
       "data_issues": [
         "Ürün açık uçlu kelepçe (cuff); D-039 bileklik API şablonu Chain & Link + 17–23 cm boy varyantı — kategori/varyant yapısı Samet kararı gerektirir"
       ],
-      "status": "WAITING_SOURCE",
+      "status": "SOURCE_READY",
       "stage": "WAITING_DECISION",
       "owner": "ZIP-00",
       "priority": null,
@@ -9702,7 +9702,17 @@
           "by": "ZIP-00",
           "stage": "WAITING_DECISION",
           "note": "Kaynak toplandı; cuff ↔ chain&link şablon uyuşmazlığı, taslak açılmadı (varyant kilidi)"
+        },
+        {
+          "at": "2026-12-28T22:10",
+          "by": "ZIP-00",
+          "note": "D-057: açık uçlu kelepçe, Cuff Bracelets (1198), S 19 / M 20 / L 21 cm (inç ile); A-085 Samet kararı"
         }
+      ],
+      "sizes": [
+        "S (19 cm / 7.5 in)",
+        "M (20 cm / 7.9 in)",
+        "L (21 cm / 8.3 in)"
       ]
     },
     {

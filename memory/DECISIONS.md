@@ -374,3 +374,11 @@ Samet: "ürün görsellerinde alt text yoksa onları da ekle her gün 20 ürün"
 - Alt text görsele bakılarak İngilizce yazılır; görünen dışında bilgi eklenmez; mikro altın kaplama asla "solid gold" yazılmaz.
 - Görev: ZIP-TASK-19, her gün 17:30, 20 ilan (çok görüntülenen önce). Pilot 4649438186 (13 görsel) TAMAM.
 - ZIP-TASK-18 (som altın) saati 11:00 → 12:30 (11:00'de ZIP-TASK-15 koşuyor).
+
+## D-057 — 2026-12-28 — Samet'in toplu cevapları (Q-60, A-084, A-085, A-086, A-090)
+- **Q-60 (Herakles/Zeus iki tonlu):** Samet: "görselde ki gibi kalsın olması gereken onlar sonra micro altın kaplamaları da yaparsın". 925 gümüş varyantında aksesuarlar görseldeki gibi altın kaplamalı gelir; mevcut taslak/ilan metinleri doğru. Mikro Altın ikizleri (Heracles, Hermes, Spartan, Zeus) tamamen altın olarak açılabilir → ZIP-TASK-14 kuyruğunda BLOCKED_Q60 → PENDING. Q-60 KAPANDI.
+- **A-085 Arcus kelepçe:** ölçüler S (19 cm), M (20 cm), L (21 cm); ilanda inç ile birlikte: "S (19 cm / 7.5 in)", "M (20 cm / 7.9 in)", "L (21 cm / 8.3 in)". Kategori Cuff Bracelets (1198), varyant: boy × materyal (6 kombinasyon). Yeni API şablonu `cuff` (etsy_draft.py, operations/etsy_api/templates/cuff_*.json). Yalnız Arcus ve sonraki açık uçlu kelepçeler için; zincir bileklikler D-039 (17–23 cm) ile devam.
+- **A-086 kolye kopyaları:** 4650435334, 4650441375, 4650441259, 4650441097 (Samet panelde kopyaladı, taslak) → Poseidon, Hermes Kanatlı, Medusa, Zeus kolyeleri `etsy_draft.py --into` ile doldurulacak.
+- **A-084:** Gold Broken Throne (4649438186) başlık/açıklama "Three Black Stones" → "Two Black Stones" ONAYLANDI.
+- **A-090:** Saint Michael kolyeleri (4620815387, 4631541242) kapak testi ONAYLANDI (tek değişken, eski kapak yedek, 14 gün sonra karşılaştırma).
+- Zeus, Hermes, Spartan, Herakles yüzükleri Samet tarafından yayınlandı (API: active). John'a som altın teklifi Samet tarafından elle gönderildi.
