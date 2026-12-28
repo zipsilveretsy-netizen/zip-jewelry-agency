@@ -14,3 +14,6 @@
 
 ## ZIP-TASK-02 (QC, parti 2026-12-28-0600)
 4 taslak QC (D-028 yerel) · ort. 93,75 · kritik FAIL 0. Zeus 96, Hermes 94, Spartan 94 → YAYINA HAZIR (A-087…A-089, Samet elle yayınlar). Herakles 91 → REVISION: gümüş varyantın altın aksanlı olduğu kaynakla teyitsiz (Q-60, T-0016). Fiyat 4/4 = Y×2×kur, varyant 90, AI kapak sadakati 4/4. Ayrıntı: ZIP-TASK-02.md
+
+## ZIP-TASK-18 (som altın, 12:34–13:24)
++20 yüzük 14K/18K/24K Solid Gold, geri okuma 20/20 TAMAM, atlanan 0, 429 0 → toplam 31/83, kalan 52. Gram altın ≈6.035 TL (<8.000). Dünkü 5 ilan çevirisi 10/10 dil. Ayrıntı: ZIP-TASK-18.md
