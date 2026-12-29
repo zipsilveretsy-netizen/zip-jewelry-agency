@@ -11,3 +11,6 @@ DONE — 5 taslak (D-057): Arcus kelepçe 4650747607 (tam, fiyat dahil) + 4 koly
 
 ## ZIP-TASK-02 (QC, 08:01–08:22) — KIRMIZI
 5 kontrol · 1 geçti · 4 FAIL · ort. 72,6. Arcus 94 → YAYINA HAZIR (A-093, panelde SKU kontrolü). Poseidon 69 · Hermes Kanatlı 68 · Medusa 66 · Zeus 66: fiyat 19.897/23.640 TL ve SKU Keskin Balta'dan kalma → A-092 panel girişi + yeni readback + yeniden QC (T-0017). Q-63 firma sahibine. Rapor: ZIP-TASK-02.md
+
+## ZIP-TASK-18 (som altın, 12:32–13:16)
+KIRMIZI: 429 ile 19/20'de durdu. +19 yüzük, geri okuma 19/19, toplam 50/87, kalan 37. Gram altın ≈6.036 TL (<8.000). Çeviri push 0, bekleyen 31. Ayrıntı: ZIP-TASK-18.md

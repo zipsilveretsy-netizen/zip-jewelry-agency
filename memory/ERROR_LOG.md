@@ -63,3 +63,4 @@ Durum: AÇIK
 - 2026-12-29 ZIP-TASK-12: A-090 yüklemesi yapılamadı — Etsy POST (listing image) Claude Code auto-mode izin denetiminde reddedildi; Etsy'de değişiklik yok. Çözüm: izin kuralı veya Samet elle yükler.
 - 2026-12-29 ZIP-TASK-01: POSEIDON_01_HERO_AI_v1.png adı 2026-12-19'daki eski dosyayla çakıştı; ilk mv eski dosyayı taşıdı → fark edilip geri konuldu, doğru dosya POSEIDON_NECK_… adıyla alındı. Kayıp/yanlış yükleme yok.
 - 2026-12-29 ZIP-TASK-01: cuff_properties.json şablonu eksikti (D-057 cuff şablonu yarım) → bracelet_properties'ten türetildi, id'ler taksonomi 1198 ile doğrulandı.
+- 2026-12-29 ZIP-TASK-18: 20. ilanda (4647694106) Etsy API 429 (ilanlar arası 2 dk'ya rağmen, 19 yazma sonrası). Durduruldu, tekrar yok. Ayrıca koşu betiğinde 429 grep'i fiyat rakamlarına da eşleşebilir → yalnız 'KIRMIZI: 429' aranmalı.

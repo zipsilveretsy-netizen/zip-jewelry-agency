@@ -27,7 +27,10 @@
   4647694880,
   4641643748,
   4640773636,
-  4640362380
+  4640362380,
+  4649438186,
+  4649445685,
+  4648297506
  ],
- "note": "2026-12-28: \u00f6nceki push'lar STATUS 'done' y\u00fcz\u00fcnden atlanm\u0131\u015ft\u0131; push <id> --force ile yeniden yaz\u0131lacak"
+ "note": "2026-12-28: önceki push'lar STATUS 'done' yüzünden atlanmıştı; push <id> --force ile yeniden yazılacak; 2026-12-29: +3 (ZIP-TASK-18 bugünkü ilanlar; 429 nedeniyle bugün push yok)"
 }

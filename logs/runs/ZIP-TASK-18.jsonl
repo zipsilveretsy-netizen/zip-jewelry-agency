@@ -1,3 +1,4 @@
 {"task": "ZIP-TASK-18", "run_id": "2026-12-28", "start": "2026-12-28T12:35:00+03:00", "status": "RUNNING"}
 {"task": "ZIP-TASK-18", "run_id": "2026-12-28", "start": "2026-12-28T12:35:00+03:00", "end": "2026-12-28T13:24:54+03:00", "status": "DONE", "added": 20, "readback_ok": 20, "skipped": 0, "gold_gram_24k_check": "~6035 TL (25 Ara) < 8000", "translations_pushed": 5, "translate_pending": 0, "total_done": 31, "queue_left": 52, "errors_429": 0}
 {"task": "ZIP-TASK-18", "run_id": "2026-12-29", "start": "2026-12-29T12:32:25+03:00", "status": "RUNNING"}
+{"task": "ZIP-TASK-18", "run_id": "2026-12-29", "start": "2026-12-29T12:32:25+03:00", "end": "2026-12-29T13:17:09+03:00", "status": "PARTIAL", "added": 19, "readback_ok": 19, "skipped": 0, "gold_gram_24k_check": "~6036 TL (27 Ara) < 8000", "translations_pushed": 0, "translate_pending": 31, "total_done": 50, "queue_left": 37, "errors_429": 1, "stopped_at": 4647694106}
