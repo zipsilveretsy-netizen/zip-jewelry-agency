@@ -228,3 +228,4 @@
 - 2026-12-29 ZIP-TASK-18 (D-055): +19 yüzük som altın (geri okuma 19/19), toplam 50/87; 4647694106'da 429 → durduruldu, çeviri push yok; TRANSLATE_PENDING 31; kilit bırakıldı
 - 2026-12-29 ZIP-TASK-16: ATLANDI — Etsy API bugün 13:17'de 429 döndü (ZIP-TASK-18); 429 sonrası API çağrısı yapılmadı. Toplam 78 ilan çevrili; sıra yarın.
 - 2026-12-29 ZIP-TASK-14: ATLANDI — Etsy API bugün 13:17'de 429 döndü (ZIP-TASK-18); API çağrısı yok, kilit alınmadı. Kuyruk: 4 yüzük (PENDING, Q-60 kapandı) yarına, 16 kolye panel kopyası bekliyor.
+- 2026-12-29 ZIP-TASK-19: ATLANDI — Etsy API bugün 13:17'de 429 döndü (ZIP-TASK-18); API çağrısı yok, kilit alınmadı. Kalan 182 ilan / 2506 görsel; yarın devam.

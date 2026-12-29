@@ -14,3 +14,6 @@ DONE — 5 taslak (D-057): Arcus kelepçe 4650747607 (tam, fiyat dahil) + 4 koly
 
 ## ZIP-TASK-18 (som altın, 12:32–13:16)
 KIRMIZI: 429 ile 19/20'de durdu. +19 yüzük, geri okuma 19/19, toplam 50/87, kalan 37. Gram altın ≈6.036 TL (<8.000). Çeviri push 0, bekleyen 31. Ayrıntı: ZIP-TASK-18.md
+
+## ZIP-TASK-19 (alt text, 17:40) — ATLANDI
+429 (ZIP-TASK-18, 13:17) sonrası API çağrısı yapılmadı; 0 ilan. Kalan kuyruk 182 ilan / 2506 görsel (28 Ara). Yarın devam.
