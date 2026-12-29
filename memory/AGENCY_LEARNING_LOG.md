@@ -85,3 +85,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-29 ZIP-TASK-01: Site render'ları (freepik) gerçek gümüş üründe olmayan altın detay gösterebiliyor (Poseidon tacı). Kapak promptunda "NOT gold" + gerçek foto referansı şart; o render set içinden çıkarılmalı.
 - 2026-12-29 ZIP-TASK-01: ChatGPT indirmesinde İndirilenler'de aynı adlı eski dosya varsa Chrome "(1)" ekler — indirme adını ürüne özgü yap (…_NECK_…) ve taşımadan önce tarih/boyut kontrol et.
 - 2026-12-29 ZIP-TASK-02: 4 kolye kopyası yine fiyat/SKU kalıntısıyla FAIL (6. kez) — panel fiyatı bekleyen kopyalar için QC'yi panel+readback sonrasına bağlayan statü gerekli (IB-025). Arcus kelepçe ilk denemede 94 READY.
+- 2026-12-30 (ZIP-API-ANALYTICS): Favoriler gotik/tarihî gümüş yüzüklerde yoğunlaşıyor; altın sürümler görüntülenmenin ~%46'sını alıyor ama favori oranı düşük. Kolye dönüşümü yüzüğün ~yarısı.
