@@ -32,3 +32,4 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-28-gece","end":"2026-12-28T02:25:46+03:00","status":"DONE","processed":8,"kept":7,"replaced":1,"skipped":0,"remaining_unrecorded":0,"note":"Gold Broken Throne 4649438186 yeni kapak 9159646869 (2 deneme); D-043 güvenli yükleme, kayıp yok; ~95 GET + 2 POST; kilit bırakıldı"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-29-gece","start":"2026-12-29T02:10:23+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-29-gece","end":"2026-12-29T02:23:25+03:00","status":"PARTIAL","processed":9,"kept":7,"replaced":0,"pending_upload":2,"skipped":0,"remaining_unrecorded":0,"note":"A-090 iki kapak üretildi (gümüş 1, altın 2 deneme), Etsy POST izin denetimince engellendi, Etsy yazma yok; ~75 GET; kilit bırakıldı"}
+{"task":"ZIP-TASK-12","run_id":"2026-12-30-gece","start":"2026-12-30T02:10:30+03:00","status":"RUNNING"}
