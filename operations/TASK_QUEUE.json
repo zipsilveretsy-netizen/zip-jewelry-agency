@@ -470,6 +470,72 @@
           "İsteğe bağlı: 'greek god ring' etiketi → 'greek warrior ring'; açıklamaya 'gear wheel crossed by two hammers'"
         ]
       }
+    },
+    {
+      "task_id": "T-0017",
+      "product_slug": [
+        "poseidon-kolyesi",
+        "hermes-kanatli-kolye",
+        "medusa-karanlik-guc-kolyesi",
+        "zeus-kolyesi"
+      ],
+      "stage": "REVISION (QC 2026-12-29)",
+      "department": "Samet (panel) / ZIP-06 / ZIP-04 / ZIP-03 / ZIP-05",
+      "assigned_to": null,
+      "locked_by": null,
+      "locked_at": null,
+      "etsy_live": false,
+      "approval_id": "A-092",
+      "status": "REVISION",
+      "blocked_by": [
+        "A-092: panelde 20 varyant fiyat + SKU girişi (API 409, Q-53)",
+        "Q-63: Hermes Sheet 235 SKU, Medusa çene tonu"
+      ],
+      "result": {
+        "qc": "2026-12-29",
+        "scores": {
+          "poseidon-kolyesi": 69,
+          "hermes-kanatli-kolye": 68,
+          "medusa-karanlik-guc-kolyesi": 66,
+          "zeus-kolyesi": 66
+        },
+        "critical": [
+          "4/4 taslak fiyatı Keskin Balta kopyasından: 19.897,00 / 23.640,00 TL (readback prices=false)",
+          "SKU 'Keskin Balta Kolye' (canlı Double Axe ile aynı) — readback SKU vermiyor, düzeltme kanıtı yok"
+        ],
+        "expected_prices_try": {
+          "poseidon": [
+            21276.91,
+            26384.9
+          ],
+          "hermes": [
+            22979.23,
+            28768.97
+          ],
+          "medusa": [
+            21616.75,
+            27066.65
+          ],
+          "zeus": [
+            20254.28,
+            24341.7
+          ]
+        },
+        "outputs": [
+          "reports/daily/2026-12-29/ZIP-TASK-02.md",
+          "products/poseidon-kolyesi/08_QUALITY_CONTROL/KONTROL.md",
+          "products/hermes-kanatli-kolye/08_QUALITY_CONTROL/KONTROL.md",
+          "products/medusa-karanlik-guc-kolyesi/08_QUALITY_CONTROL/KONTROL.md",
+          "products/zeus-kolyesi/08_QUALITY_CONTROL/KONTROL.md"
+        ],
+        "missing": [
+          "Samet panel: fiyat + SKU (A-092)",
+          "ZIP-06: panelden sonra yeni readback (API GET)",
+          "ZIP-05: K24/K25/K28/K30 yeniden QC",
+          "İsteğe bağlı ZIP-04: Zeus 'engraved scroll-pattern bail' → yivli bail (EN+10 dil); kaynakta olmayan mens/for Men/gift for him/her etiketleri (IB-021)",
+          "İsteğe bağlı ZIP-03: Medusa 04_web (çene altı altın bant görünümü) setten çıkar"
+        ]
+      }
     }
   ]
 }

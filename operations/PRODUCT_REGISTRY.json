@@ -9686,8 +9686,8 @@
       "data_issues": [
         "Ürün açık uçlu kelepçe (cuff); D-039 bileklik API şablonu Chain & Link + 17–23 cm boy varyantı — kategori/varyant yapısı Samet kararı gerektirir"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "READY_FOR_APPROVAL",
+      "stage": "WAITING_APPROVAL",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9719,6 +9719,12 @@
           "by": "ZIP-06",
           "stage": "ETSY_DRAFT",
           "note": "ZIP-TASK-01 2026-12-29: API taslak 4650747607 — geri okuma all_ok; 10 dil OK; TASK-12 Tetik A 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-29T08:20:00+03:00",
+          "by": "ZIP-05",
+          "stage": "WAITING_APPROVAL",
+          "note": "ZIP-TASK-02 2026-12-29: QC 94 READY (A-093); SKU panelde kontrol"
         }
       ],
       "sizes": [
@@ -9780,8 +9786,8 @@
         "Satır 232: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)",
         "Satır 233: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "REVISION",
+      "stage": "QUALITY_CONTROL",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9802,6 +9808,12 @@
           "by": "ZIP-06",
           "stage": "ETSY_DRAFT",
           "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
+        },
+        {
+          "at": "2026-12-29T08:20:00+03:00",
+          "by": "ZIP-05",
+          "stage": "QUALITY_CONTROL",
+          "note": "ZIP-TASK-02 2026-12-29: QC 69 FAIL: fiyat/SKU Keskin Balta kalıntısı (A-092, T-0017)"
         }
       ],
       "etsy": {
@@ -9860,8 +9872,8 @@
         "Satır 235: SKU son eki (Hermes Kanatlı Kolye-925) ile varyant (Mikro Altın Kaplama) çelişiyor",
         "Satır 235: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "REVISION",
+      "stage": "QUALITY_CONTROL",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9882,6 +9894,12 @@
           "by": "ZIP-06",
           "stage": "ETSY_DRAFT",
           "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
+        },
+        {
+          "at": "2026-12-29T08:20:00+03:00",
+          "by": "ZIP-05",
+          "stage": "QUALITY_CONTROL",
+          "note": "ZIP-TASK-02 2026-12-29: QC 68 FAIL: fiyat/SKU kalıntısı; Sheet 235 SKU (Q-63)"
         }
       ],
       "etsy": {
@@ -9939,8 +9957,8 @@
         "Satır 236: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 237: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "REVISION",
+      "stage": "QUALITY_CONTROL",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9961,6 +9979,12 @@
           "by": "ZIP-06",
           "stage": "ETSY_DRAFT",
           "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
+        },
+        {
+          "at": "2026-12-29T08:20:00+03:00",
+          "by": "ZIP-05",
+          "stage": "QUALITY_CONTROL",
+          "note": "ZIP-TASK-02 2026-12-29: QC 66 FAIL: fiyat/SKU kalıntısı; çene altı ton teyitsiz (Q-63)"
         }
       ],
       "etsy": {
@@ -10018,8 +10042,8 @@
         "Satır 238: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)",
         "Satır 239: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)"
       ],
-      "status": "READY_FOR_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "REVISION",
+      "stage": "QUALITY_CONTROL",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -10040,6 +10064,12 @@
           "by": "ZIP-06",
           "stage": "ETSY_DRAFT",
           "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
+        },
+        {
+          "at": "2026-12-29T08:20:00+03:00",
+          "by": "ZIP-05",
+          "stage": "QUALITY_CONTROL",
+          "note": "ZIP-TASK-02 2026-12-29: QC 66 FAIL: fiyat/SKU kalıntısı; bail metni"
         }
       ],
       "etsy": {

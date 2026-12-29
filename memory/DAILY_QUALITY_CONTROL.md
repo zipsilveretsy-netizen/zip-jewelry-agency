@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-29 — ZIP-TASK-02 (parti 2026-12-29-0600, D-028 yerel QC, taslak) — KIRMIZI
+Kontrol 5 · başarılı 1 · revizyon 4 · kritik 4 · ort. 72,6. Arcus 94 GEÇTİ (A-093); Poseidon 69 · Hermes Kanatlı 68 · Medusa 66 · Zeus 66 KRİTİK (kolye kopyası fiyat 19.897/23.640 TL ve SKU Keskin Balta'dan, 6. kez; A-092 panel bekliyor). AI kapak ana motif sadakati 5/5; bail sapması 3 kolyede. Onay A-093 · T-0017 · Q-63. Rapor: reports/daily/2026-12-29/ZIP-TASK-02.md
+
 ## 2026-12-28 — ZIP-TASK-02 (parti 2026-12-28-0600, D-028 yerel QC, taslak)
 Kontrol 4 · başarılı 3 · revizyon 1 · kritik 0 · ort. 93,75. Zeus 96 · Hermes 94 · Spartan 94 GEÇTİ; Herakles 91 REVISION (gümüş varyant 'gold accents' iddiası kaynakla teyitsiz — site 'aksesuarlar altın seçeneğinde kaplanır'). Fiyat = Y×2×kur 4/4, varyant 90, AI kapak sadakati 4/4 (Hermes'te Zeus sızıntısı yok, Spartan v2). Onay A-087…A-089 · T-0016 · Q-60. Rapor: reports/daily/2026-12-28/ZIP-TASK-02.md
 

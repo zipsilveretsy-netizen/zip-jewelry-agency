@@ -113,3 +113,6 @@ Görülenler: Medusa 4628906603 #16, Galloping Horses 4632176651 #16, Wolf Pack 
 
 ## Q-62 — 2026-12-28 — Two Stone Pinky (Soprano, 4644354421) gümüş fotoğraf
 Web ve Drive kaynaklarının hepsi altın renkli; gümüş fotoğraf yok (açıklamada "Pictured in Micro Gold Plated finish"). Gümüş fotoğraf çekilip Drive'a konursa ilana eklenecek. Samet 2026-12-28: "sonra yapılacak". Durum: ERTELENDİ.
+
+## Q-63 — 2026-12-29 — D-057 kolyeler + Arcus kaynak teyitleri (firma sahibine; ZIP-TASK-02 QC)
+1) Sheet satır 235 (Hermes Kanatlı Kolye, Mikro Altın) SKU '-925' yazıyor — doğrusu '-gold' mu? 2) Medusa kolyede çene–boyun ek yerinde altın/pirinç tonlu aksan var mı, düz gümüş mü? 3) Ağırlık: site Medusa ~18 g / Zeus ~12 g, Sheet 13 g / 10 g — hangisi doğru (ilanlarda Sheet)? 4) Arcus bant genişliği: site ~11 mm yükseklik / ~3 mm kalınlık, Sheet 12,5 mm genişlik (ilanda Sheet). Yayını engelleyen yalnız (1) (Hermes gold SKU). Durum: AÇIK.
