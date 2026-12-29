@@ -224,3 +224,4 @@
 - 2026-12-28 ZIP-TASK-19 ek (Samet onayı): Medusa 4628906603 yanlış Wolf Pack kartı silindi; Eagle 4620119694 #13 beden kartı + #15 bakım kartı (Türkçe başlık) yenilendi (info_card.py, overwrite yok, sıra geri okuma TAMAM); Two Stone Pinky'de gümüş foto bulunamadı (ekleme yok).
 - 2026-12-28 D-057: Q-60 kapandı; Arcus kelepçe S/M/L şablonu; A-084, A-086, A-090 onaylandı
 - 2026-12-28 A-091: gümüş Broken Throne 4649008715 'Two Black Stones' (EN+10 dil+alt); altın ikiz 10 dil yeniden yazıldı; kilit bırakıldı
+- 2026-12-29 ZIP-TASK-01 (D-057): Arcus kelepçe API taslağı 4650747607 (S/M/L × materyal, Gothic Bracelets); 4 kolye kopyası dolduruldu (Poseidon 4650435334, Hermes 4650441375, Medusa 4650441259, Zeus 4650441097; fiyat/SKU panelde, A-092). info_card.py `cuff_size` kartı + SIZE_GUIDES cuff_sizes; operations/etsy_api/templates/cuff_properties.json; automation/scripts/visual/place_hero.py. Sheet 240–247 sarı (4 yüzük active).

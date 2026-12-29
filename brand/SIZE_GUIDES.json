@@ -188,5 +188,25 @@
       "Tilki Kuyruğu"
     ]
   },
-  "_bracelet_status": "Bileklik boyları HER ZAMAN 17–23 cm (Samet, 2026-12-13, D-044)"
+  "_bracelet_status": "Bileklik boyları HER ZAMAN 17–23 cm (Samet, 2026-12-13, D-044)",
+  "cuff_sizes": {
+    "_status": "Açık uçlu kelepçe (D-057, Samet 2026-12-28): S 19 / M 20 / L 21 cm; +1 cm uygulanmaz",
+    "table": [
+      [
+        "S",
+        "19",
+        "7.5"
+      ],
+      [
+        "M",
+        "20",
+        "7.9"
+      ],
+      [
+        "L",
+        "21",
+        "8.3"
+      ]
+    ]
+  }
 }

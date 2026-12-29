@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-116",
+  "slug": "zeus-kolyesi",
+  "name_tr": "Zeus Kolyesi",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/zeus-kolyesi",
+  "sheet_rows": [
+    238,
+    239
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Zeus Kolyesi-925",
+    "Mikro Altın Kaplama": "Zeus Kolyesi-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "18mm",
+    "height_cm": "30mm",
+    "weight_g": "10 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 196.08,
+    "micro_gold_plated": 235.65
+  },
+  "data_issues": [
+    "Satır 238: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)",
+    "Satır 239: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)"
+  ]
+}

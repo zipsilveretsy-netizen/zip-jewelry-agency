@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T06:17:00+03:00",
+  "updated": "2026-12-29T07:17:51+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -9686,8 +9686,8 @@
       "data_issues": [
         "Ürün açık uçlu kelepçe (cuff); D-039 bileklik API şablonu Chain & Link + 17–23 cm boy varyantı — kategori/varyant yapısı Samet kararı gerektirir"
       ],
-      "status": "SOURCE_READY",
-      "stage": "WAITING_DECISION",
+      "status": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9707,13 +9707,39 @@
           "at": "2026-12-28T22:10",
           "by": "ZIP-00",
           "note": "D-057: açık uçlu kelepçe, Cuff Bracelets (1198), S 19 / M 20 / L 21 cm (inç ile); A-085 Samet kararı"
+        },
+        {
+          "at": "2026-12-29T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29 (D-057): kaynak, V4 set, gerçek video, metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-29T07:17:51+03:00",
+          "by": "ZIP-06",
+          "stage": "ETSY_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29: API taslak 4650747607 — geri okuma all_ok; 10 dil OK; TASK-12 Tetik A 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
         }
       ],
       "sizes": [
         "S (19 cm / 7.5 in)",
         "M (20 cm / 7.9 in)",
         "L (21 cm / 8.3 in)"
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "48522.26",
+          "Micro Gold Plated": "62826.69"
+        },
+        "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
+        "draft_id": "4650747607",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650747607",
+        "draft_created_at": "2026-12-29T06:31:10+03:00",
+        "translations": "10/10 (2026-12-29)"
+      },
+      "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
     {
       "id": "ZJ-113",
@@ -9754,9 +9780,9 @@
         "Satır 232: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)",
         "Satır 233: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
       ],
-      "status": "NEW_PRODUCT",
-      "stage": "NEW_PRODUCT",
-      "owner": null,
+      "status": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-00",
       "priority": null,
       "history": [
         {
@@ -9764,8 +9790,35 @@
           "by": "ZIP-00",
           "stage": "NEW_PRODUCT",
           "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        },
+        {
+          "at": "2026-12-29T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29 (D-057): kaynak, V4 set, gerçek video, metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-29T07:17:51+03:00",
+          "by": "ZIP-06",
+          "stage": "ETSY_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21276.91",
+          "Micro Gold Plated": "26384.90"
+        },
+        "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
+        "draft_id": "4650435334",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650435334",
+        "draft_created_at": "2026-12-29T06:32:13+03:00",
+        "translations": "10/10 (2026-12-29)",
+        "price_status": "PANEL_PENDING (A-092)"
+      },
+      "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
     {
       "id": "ZJ-114",
@@ -9807,9 +9860,9 @@
         "Satır 235: SKU son eki (Hermes Kanatlı Kolye-925) ile varyant (Mikro Altın Kaplama) çelişiyor",
         "Satır 235: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)"
       ],
-      "status": "NEW_PRODUCT",
-      "stage": "NEW_PRODUCT",
-      "owner": null,
+      "status": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-00",
       "priority": null,
       "history": [
         {
@@ -9817,8 +9870,35 @@
           "by": "ZIP-00",
           "stage": "NEW_PRODUCT",
           "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        },
+        {
+          "at": "2026-12-29T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29 (D-057): kaynak, V4 set, gerçek video, metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-29T07:17:51+03:00",
+          "by": "ZIP-06",
+          "stage": "ETSY_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "22979.23",
+          "Micro Gold Plated": "28768.97"
+        },
+        "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
+        "draft_id": "4650441375",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650441375",
+        "draft_created_at": "2026-12-29T06:33:35+03:00",
+        "translations": "10/10 (2026-12-29)",
+        "price_status": "PANEL_PENDING (A-092)"
+      },
+      "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
     {
       "id": "ZJ-115",
@@ -9859,9 +9939,9 @@
         "Satır 236: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)",
         "Satır 237: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
-      "status": "NEW_PRODUCT",
-      "stage": "NEW_PRODUCT",
-      "owner": null,
+      "status": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-00",
       "priority": null,
       "history": [
         {
@@ -9869,8 +9949,35 @@
           "by": "ZIP-00",
           "stage": "NEW_PRODUCT",
           "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        },
+        {
+          "at": "2026-12-29T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29 (D-057): kaynak, V4 set, gerçek video, metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-29T07:17:51+03:00",
+          "by": "ZIP-06",
+          "stage": "ETSY_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21616.75",
+          "Micro Gold Plated": "27066.65"
+        },
+        "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
+        "draft_id": "4650441259",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650441259",
+        "draft_created_at": "2026-12-29T06:35:00+03:00",
+        "translations": "10/10 (2026-12-29)",
+        "price_status": "PANEL_PENDING (A-092)"
+      },
+      "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
     {
       "id": "ZJ-116",
@@ -9911,9 +10018,9 @@
         "Satır 238: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)",
         "Satır 239: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)"
       ],
-      "status": "NEW_PRODUCT",
-      "stage": "NEW_PRODUCT",
-      "owner": null,
+      "status": "READY_FOR_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-00",
       "priority": null,
       "history": [
         {
@@ -9921,8 +10028,35 @@
           "by": "ZIP-00",
           "stage": "NEW_PRODUCT",
           "note": "ZIP-TASK-01 2026-12-28: Sheet taramasında yeni — kolye: API 3 varyasyon yazamaz, Samet panel kopyası bekler"
+        },
+        {
+          "at": "2026-12-29T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29 (D-057): kaynak, V4 set, gerçek video, metin validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-29T07:17:51+03:00",
+          "by": "ZIP-06",
+          "stage": "ETSY_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-29: Panel kopyası API ile dolduruldu (D-057) — geri okuma: fiyat hariç tamam (Q-53, panelde A-092); 10 dil OK; TASK-12 Tetik A 9/10; Sheet'e dokunulmadı"
         }
-      ]
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20254.28",
+          "Micro Gold Plated": "24341.70"
+        },
+        "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
+        "draft_id": "4650441097",
+        "state": "draft",
+        "via": "copy+api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650441097",
+        "draft_created_at": "2026-12-29T06:36:30+03:00",
+        "translations": "10/10 (2026-12-29)",
+        "price_status": "PANEL_PENDING (A-092)"
+      },
+      "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
     {
       "id": "ZJ-117",
@@ -9934,7 +10068,7 @@
         240,
         241
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Herakles Yüzük-925",
         "Mikro Altın Kaplama": "Herakles Yüzük-gold"
@@ -9960,8 +10094,8 @@
         "folder_id": "1ObDrziFRqOXn_Psjn20Q3bx4BTW9nssP"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -9982,6 +10116,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4649956384 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-29T06:20:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden okunup doğrulandı"
         }
       ],
       "etsy": {
@@ -9991,7 +10131,7 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
         "draft_id": "4649956384",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649956384",
         "draft_created_at": "2026-12-28T06:29:23+03:00",
@@ -10018,7 +10158,7 @@
         242,
         243
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Zeus Tanrıların Kralı Yüzük-925",
         "Mikro Altın Kaplama": "Zeus Tanrıların Kralı Yüzük-gold"
@@ -10044,8 +10184,8 @@
         "folder_id": "1WIT1iA2s08kRpIuHwItZW3K_D30dEo9n"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10066,6 +10206,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4649963367 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-29T06:20:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden okunup doğrulandı"
         }
       ],
       "etsy": {
@@ -10075,7 +10221,7 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
         "draft_id": "4649963367",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649963367",
         "draft_created_at": "2026-12-28T06:30:52+03:00",
@@ -10102,7 +10248,7 @@
         244,
         245
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Hermes Kanatlı Yüzük-925",
         "Mikro Altın Kaplama": "Hermes Kanatlı Yüzük-gold"
@@ -10128,8 +10274,8 @@
         "folder_id": "1ZJ1y1JRMqaeT71K4Jq2Wjj-X_RjaWoda"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10150,6 +10296,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4649958032 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-29T06:20:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden okunup doğrulandı"
         }
       ],
       "etsy": {
@@ -10159,7 +10311,7 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
         "draft_id": "4649958032",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649958032",
         "draft_created_at": "2026-12-28T06:32:57+03:00",
@@ -10186,7 +10338,7 @@
         246,
         247
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Spartan Savaşçı Yüzük-925",
         "Mikro Altın Kaplama": "Spartan Savaşçı Yüzük-gold"
@@ -10212,8 +10364,8 @@
         "folder_id": "12g9nHl1JncEFCjXmIxoEG-Kkm2OgvRoc"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10240,6 +10392,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4649958804 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-29T06:20:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden okunup doğrulandı"
         }
       ],
       "etsy": {
@@ -10249,7 +10407,7 @@
         },
         "fx": "51.604 USD/TRY (ECB reference (frankfurter.dev), 2026-12-24; alındı 2026-12-28T06:13:35+03:00)",
         "draft_id": "4649958804",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4649958804",
         "draft_created_at": "2026-12-28T06:34:51+03:00",

@@ -1,0 +1,20 @@
+{
+  "name_en": "MEDUSA NECKLACE",
+  "measures": {
+    "width": {
+      "value": 20.0,
+      "unit": "mm",
+      "source": "Sheet"
+    },
+    "height": {
+      "value": 33.0,
+      "unit": "mm",
+      "source": "Sheet (cm sütununda mm yazılı)"
+    },
+    "weight": {
+      "value": 13.0,
+      "unit": "g",
+      "source": "Sheet"
+    }
+  }
+}

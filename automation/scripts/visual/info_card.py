@@ -3,7 +3,7 @@
 Marka stili (D-014): Samet'in onaylı kartlarından — brand/visual/INFO_CARD_SPEC.md, reference/*.png
 
   info_card.py <product.json> <kart> <çıktı.jpg> [--subtitle "ARCHANGEL MICHAEL PENDANT"]
-  kart: details | story | ring_size | chain_length | bracelet_size | choose_chain | order_care | production | care
+  kart: details | story | ring_size | chain_length | bracelet_size | cuff_size | choose_chain | order_care | production | care
 Veri: product.json (ölçüler, story_en) + brand/SIZE_GUIDES.json. Eksik ölçü gösterilmez."""
 import argparse, json, math, pathlib, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageCms
@@ -102,6 +102,16 @@ elif k == "bracelet_size":
     center(SIZES["bracelet_extra"]["text_en"], yy + 20, font(SERIF, 88), GOLD)
     center("AVAILABLE FOR EVERY LENGTH", yy + 130, font(SANS, 36), GREY)
     footer([("Not sure of your size? Message us on Etsy.", GOLD, 44)])
+elif k == "cuff_size":  # D-057: açık uçlu kelepçe S/M/L
+    y = header("CUFF SIZE GUIDE", "CHOOSE YOUR SIZE") + 90
+    for x0, h in ((420, "SIZE"), (860, "LENGTH"), (1340, "INCHES")): d.text((x0, y), h, font=font(SANS, 48), fill=GOLD)
+    yy = y + 120
+    for sz, cm, inch in SIZES["cuff_sizes"]["table"]:
+        d.text((440, yy), sz, font=font(SERIF, 72), fill=CREAM); d.text((860, yy), f"{cm} cm", font=font(SERIF, 64), fill=CREAM)
+        d.text((1340, yy + 8), f"{inch} in", font=font(SANS, 52), fill=GREY)
+        d.line((380, yy + 125, S - 380, yy + 125), fill=(45, 42, 45), width=2); yy += 160
+    center("OPEN-ENDED CUFF", yy + 60, font(SANS, 40), GOLD)
+    footer([("Measure your wrist and choose the closest size.", GREY, 36), ("Not sure of your size? Message us on Etsy.", GOLD, 44)])
 elif k == "choose_chain":
     ct = SIZES["chain_types"]; src = Image.open(ROOT / ct["source_image"].split(" ")[0]).convert("RGB")
     y = header("CHOOSE YOUR CHAIN", sub) + 70

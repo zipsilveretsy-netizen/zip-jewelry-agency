@@ -1,0 +1,63 @@
+{
+  "listing_id": 4650435334,
+  "read_at": "2026-12-29T06:33:11+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Poseidon Necklace, 925 Sterling Silver Greek Sea God Head Pendant with Crown, Mythology Necklace",
+  "tags": [
+    "poseidon necklace",
+    "poseidon pendant",
+    "greek god necklace",
+    "sea god pendant",
+    "mythology necklace",
+    "greek mythology",
+    "mens necklace",
+    "mens silver pendant",
+    "oxidized pendant",
+    "god head pendant",
+    "statement necklace",
+    "ocean necklace",
+    "gift for him"
+  ],
+  "shop_section_id": 61559229,
+  "images": 12,
+  "videos": 1,
+  "variants": 20,
+  "prices": {
+    "925 Sterling Silver": [
+      19897.0
+    ],
+    "Micro Gold Plated": [
+      23640.0
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": false
+  },
+  "all_ok": false
+}

@@ -5,3 +5,6 @@ Dünkü KIRMIZI kapandı: Broken Throne gümüş + altın ikiz başlıkları "Tw
 
 ## ZIP-TASK-12 (gece kapak)
 PARTIAL — 7 yeni ilan kept (9/10); A-090 Saint Michael kolyeleri için 2 AI kapak hazır ama Etsy yüklemesi izin denetimine takıldı (pending_upload). Kalan kayıtsız: 0. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:00 üretim)
+DONE — 5 taslak (D-057): Arcus kelepçe 4650747607 (tam, fiyat dahil) + 4 kolye kopyası Poseidon/Hermes/Medusa/Zeus (fiyat/SKU panelde, A-092). 5 ChatGPT kapak 1. denemede KABUL; 50 dil yazımı OK. Sheet 240–247 sarı (4 yüzük active). Bitiş 07:17. Rapor: ZIP-TASK-01.md

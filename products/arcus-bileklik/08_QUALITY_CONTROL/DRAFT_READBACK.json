@@ -1,0 +1,58 @@
+{
+  "listing_id": 4650747607,
+  "read_at": "2026-12-29T06:31:49+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Arcus Cuff Bracelet, 925 Sterling Silver Open Cuff with Gothic Cross Pattern, Mens Statement Cuff",
+  "tags": [
+    "cuff bracelet",
+    "silver cuff",
+    "open cuff bracelet",
+    "mens cuff bracelet",
+    "gothic bracelet",
+    "cross bracelet",
+    "statement cuff",
+    "oxidized bracelet",
+    "wide cuff",
+    "mens bracelet",
+    "silver bangle",
+    "gothic jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61973228,
+  "images": 14,
+  "videos": 1,
+  "variants": 6,
+  "prices": {
+    "925 Sterling Silver": [
+      48522.26
+    ],
+    "Micro Gold Plated": [
+      62826.69
+    ]
+  },
+  "properties": [
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

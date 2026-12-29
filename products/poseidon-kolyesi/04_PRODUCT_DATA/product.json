@@ -1,0 +1,35 @@
+{
+  "id": "ZJ-113",
+  "slug": "poseidon-kolyesi",
+  "name_tr": "Poseidon Kolyesi",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/poseidon-kolyesi",
+  "sheet_rows": [
+    232,
+    233
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Poseidon Kolyesi-925",
+    "Mikro Altın Kaplama": "Poseidon Kolyesi-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "18mm",
+    "height_cm": "28mm",
+    "weight_g": "12 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 205.98,
+    "micro_gold_plated": 255.43
+  },
+  "data_issues": [
+    "Satır 232: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)",
+    "Satır 233: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
+  ]
+}

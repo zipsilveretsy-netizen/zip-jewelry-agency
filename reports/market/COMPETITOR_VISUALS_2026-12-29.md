@@ -1,7 +1,7 @@
-# Rakip kapak taraması — 2026-12-29 (ZIP-TASK-12 gece, resmi API, ilk 10 rank-1 görsel)
-- **spartan helmet ring sterling silver** (368 sonuç): miğfer yüzükler gri/siyah stüdyo, taş/pas doku, 1 elde; tematik savaş sahnesi yok. Fiyat ~80–350 $.
-- **hermes ring sterling silver** (114): sonuçların çoğu Hermès marka vintage (alakasız); 1 caduceus signet. Doğrudan rakip yok.
-- **zeus head ring sterling silver** (21): beyaz/ahşap/koyu stüdyo, 1 iki tonlu (altın sakal); tapınak sahnesi yok.
-- **hercules head ring sterling silver** (13): çoğu aslan başlıklı Herakles, beyaz/taş; bizim çarklı tasarım farklı.
-- **saint michael shield pendant sterling silver** (259): rakiplerin çoğu pendant'ı **yakın, tam önden, kadrajı dolduran** biçimde gösteriyor (koyu taş, beyaz, eldeki zincir). A-090 hipotezini (yakın ön görünüş) destekliyor.
-- Gold twins (Viking/Dragon Scale/Joker): 2026-12-28 taramasıyla aynı tema — tekrar sorgulanmadı.
+# ZIP-TASK-01 06:00 · Tetik A (yeni taslaklar) — 2026-12-29 · resmi API, /listings/active sort_on=score, ilk 12 rank-1 görsel (kendi mağazamız hariç)
+- Poseidon (kw: "poseidon necklace sterling silver"): çoğunluk madalyon (Poseidon figürlü sikke) ve trident uçlar; koyu stüdyo, taş, beyaz zemin, model üzerinde. Taçlı 3B baş kolye yok → doğrudan aynı tasarım yok. Bizim kapak (fırtınalı deniz, ıslak kaya) → 9/10, dokunulmadı.
+- Hermes (kw: "hermes necklace sterling silver"): madalyonlar, caduceus uçlar, alakasız "H" moda kolyeleri. Kanatlı miğferli 3B baş kolye ilk 12'de yok (yüzükte vardı, 12-28). Bizim kapak (mermer tapınak, altın saat) → 9/10, dokunulmadı.
+- Medusa (kw: "medusa head necklace sterling silver"): 3B Medusa baş kolyeler mevcut (1 koyu stüdyo marka logolu, 1 beyaz sıva, 1 altın); madalyonlar. Tematik antik sahne yok. Bizim kapak (harabe, mum ışığı) → 9/10, dokunulmadı. Not: rakip 3B Medusa baş kolyeleri doğrudan rakip (ZIP-01 bilgisi).
+- Zeus (kw: "zeus necklace sterling silver"): çoğu madalyon; 1 rakip altın renkli 3B sakallı baş (bizim tasarıma benzer, beyaz zemin). Bizim kapak (dağ zirvesi, fırtına) → 9/10, dokunulmadı.
+- Arcus (kw: "cuff bracelet sterling silver cross"): ince haçlı kelepçeler, deri/örgü, model bileği; desenli geniş gotik kelepçe yok. Bizim kapak (gotik katedral, vitray, mum) → 9/10, dokunulmadı.
+Kazanan yaklaşım değişmedi: tematik sahne + sıcak yönlü ışık + ürün ≥%60 kadraj; rakiplerin çoğu düz stüdyo/madalyon.

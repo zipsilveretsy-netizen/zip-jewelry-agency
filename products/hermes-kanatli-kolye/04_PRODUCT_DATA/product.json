@@ -1,0 +1,36 @@
+{
+  "id": "ZJ-114",
+  "slug": "hermes-kanatli-kolye",
+  "name_tr": "Hermes Kanatlı Kolye",
+  "category": "necklace",
+  "website_url": "https://zipjewelrydesign.com/hermes-kanatli-kolye",
+  "sheet_rows": [
+    234,
+    235
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Hermes Kanatlı Kolye-925",
+    "Mikro Altın Kaplama": "Hermes Kanatlı Kolye-925"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "28mm",
+    "height_cm": "38mm",
+    "weight_g": "18 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": true,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 222.46,
+    "micro_gold_plated": 278.51
+  },
+  "data_issues": [
+    "Satır 234: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)",
+    "Satır 235: SKU son eki (Hermes Kanatlı Kolye-925) ile varyant (Mikro Altın Kaplama) çelişiyor",
+    "Satır 235: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)"
+  ]
+}
