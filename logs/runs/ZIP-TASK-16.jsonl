@@ -8,3 +8,4 @@
 {"task":"ZIP-TASK-16","run_id":"2026-12-27","end":"2026-12-27T16:05:13+03:00","status":"DONE","listings":15,"note":"3 yeni aktif + 12 sıradaki; 15/15 10/10 dil; 429/hata 0; toplam 51/199, kalan 148"}
 {"task":"ZIP-TASK-16","run_id":"2026-12-28","start":"2026-12-28T13:53:26+0300","status":"RUNNING","note":"günlük 15"}
 {"task":"ZIP-TASK-16","run_id":"2026-12-28","end":"2026-12-28T16:08:26+03:00","status":"DONE","listings":15,"done_total":69,"active":203,"left":134,"errors":0,"note":"1 yeni aktif (Gold Dragon Skin) + 14 sıradan; Crown of Thorns gold som altın paragrafı İngilizcedeki gibi çevrildi"}
+{"task":"ZIP-TASK-16","run_id":"2026-12-29","at":"2026-12-29T13:53:30+0300","status":"SKIPPED","listings":0,"done_total":78,"note":"ZIP-TASK-18 bugün 13:17'de Etsy API 429 aldı (kural 10: 429 sonrası tekrar deneme yok); bugün API çağrısı yapılmadı, sıra yarın"}

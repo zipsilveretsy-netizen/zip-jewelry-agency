@@ -226,3 +226,4 @@
 - 2026-12-28 A-091: gümüş Broken Throne 4649008715 'Two Black Stones' (EN+10 dil+alt); altın ikiz 10 dil yeniden yazıldı; kilit bırakıldı
 - 2026-12-29 ZIP-TASK-01 (D-057): Arcus kelepçe API taslağı 4650747607 (S/M/L × materyal, Gothic Bracelets); 4 kolye kopyası dolduruldu (Poseidon 4650435334, Hermes 4650441375, Medusa 4650441259, Zeus 4650441097; fiyat/SKU panelde, A-092). info_card.py `cuff_size` kartı + SIZE_GUIDES cuff_sizes; operations/etsy_api/templates/cuff_properties.json; automation/scripts/visual/place_hero.py. Sheet 240–247 sarı (4 yüzük active).
 - 2026-12-29 ZIP-TASK-18 (D-055): +19 yüzük som altın (geri okuma 19/19), toplam 50/87; 4647694106'da 429 → durduruldu, çeviri push yok; TRANSLATE_PENDING 31; kilit bırakıldı
+- 2026-12-29 ZIP-TASK-16: ATLANDI — Etsy API bugün 13:17'de 429 döndü (ZIP-TASK-18); 429 sonrası API çağrısı yapılmadı. Toplam 78 ilan çevrili; sıra yarın.
