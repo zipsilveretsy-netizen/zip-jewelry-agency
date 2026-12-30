@@ -1,13 +1,6 @@
 {
  "pending": [
-  4640766360,
-  4630638392,
-  4640777562,
-  4642484156,
-  4644698415,
-  4632193051,
   4630630069,
-  4644033406,
   4643302715,
   4640360950,
   4643289148,
@@ -33,5 +26,5 @@
   4649441808,
   4649436298
  ],
- "note": "2026-12-28: önceki push'lar STATUS 'done' yüzünden atlanmıştı; push <id> --force ile yeniden yazılacak; 2026-12-29: +3 (ZIP-TASK-18 bugünkü ilanlar; 429 nedeniyle bugün push yok); 2026-12-30: -5 (push --force 10/10), +6 (bugünkü ilanlar); 4640766360 7 paragraf çevrilmemiş, beklemede"
+ "note": "2026-12-28: önceki push'lar STATUS 'done' yüzünden atlanmıştı; push <id> --force ile yeniden yazılacak; 2026-12-29: +3 (ZIP-TASK-18 bugünkü ilanlar; 429 nedeniyle bugün push yok); 2026-12-30: -5 (push --force 10/10), +6 (bugünkü ilanlar); 4640766360 7 paragraf çevrilmemiş, beklemede; 2026-12-30 ZIP-TASK-16: -7 (--force push)"
 }
