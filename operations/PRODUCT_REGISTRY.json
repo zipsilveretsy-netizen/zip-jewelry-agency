@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T07:17:51+03:00",
+  "updated": "2026-12-30T06:25:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -9687,7 +9687,7 @@
         "Ürün açık uçlu kelepçe (cuff); D-039 bileklik API şablonu Chain & Link + 17–23 cm boy varyantı — kategori/varyant yapısı Samet kararı gerektirir"
       ],
       "status": "READY_FOR_APPROVAL",
-      "stage": "WAITING_APPROVAL",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9725,6 +9725,12 @@
           "by": "ZIP-05",
           "stage": "WAITING_APPROVAL",
           "note": "ZIP-TASK-02 2026-12-29: QC 94 READY (A-093); SKU panelde kontrol"
+        },
+        {
+          "at": "2026-12-30T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 2026-12-30 Adım 0: API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "sizes": [
@@ -9739,11 +9745,13 @@
         },
         "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
         "draft_id": "4650747607",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650747607",
         "draft_created_at": "2026-12-29T06:31:10+03:00",
-        "translations": "10/10 (2026-12-29)"
+        "translations": "10/10 (2026-12-29)",
+        "listing_id": "4650747607",
+        "listing_url": "https://www.etsy.com/listing/4650747607"
       },
       "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
@@ -9787,7 +9795,7 @@
         "Satır 233: height_cm sütunu cm tanımlı ama değer '28mm' (mm yazılmış)"
       ],
       "status": "REVISION",
-      "stage": "QUALITY_CONTROL",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9814,6 +9822,12 @@
           "by": "ZIP-05",
           "stage": "QUALITY_CONTROL",
           "note": "ZIP-TASK-02 2026-12-29: QC 69 FAIL: fiyat/SKU Keskin Balta kalıntısı (A-092, T-0017)"
+        },
+        {
+          "at": "2026-12-30T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 2026-12-30 Adım 0: API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -9823,12 +9837,14 @@
         },
         "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
         "draft_id": "4650435334",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650435334",
         "draft_created_at": "2026-12-29T06:32:13+03:00",
         "translations": "10/10 (2026-12-29)",
-        "price_status": "PANEL_PENDING (A-092)"
+        "price_status": "PANEL_PENDING (A-092)",
+        "listing_id": "4650435334",
+        "listing_url": "https://www.etsy.com/listing/4650435334"
       },
       "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
@@ -9873,7 +9889,7 @@
         "Satır 235: height_cm sütunu cm tanımlı ama değer '38mm' (mm yazılmış)"
       ],
       "status": "REVISION",
-      "stage": "QUALITY_CONTROL",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9900,6 +9916,12 @@
           "by": "ZIP-05",
           "stage": "QUALITY_CONTROL",
           "note": "ZIP-TASK-02 2026-12-29: QC 68 FAIL: fiyat/SKU kalıntısı; Sheet 235 SKU (Q-63)"
+        },
+        {
+          "at": "2026-12-30T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 2026-12-30 Adım 0: API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -9909,12 +9931,14 @@
         },
         "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
         "draft_id": "4650441375",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650441375",
         "draft_created_at": "2026-12-29T06:33:35+03:00",
         "translations": "10/10 (2026-12-29)",
-        "price_status": "PANEL_PENDING (A-092)"
+        "price_status": "PANEL_PENDING (A-092)",
+        "listing_id": "4650441375",
+        "listing_url": "https://www.etsy.com/listing/4650441375"
       },
       "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
@@ -9958,7 +9982,7 @@
         "Satır 237: height_cm sütunu cm tanımlı ama değer '33mm' (mm yazılmış)"
       ],
       "status": "REVISION",
-      "stage": "QUALITY_CONTROL",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -9985,6 +10009,12 @@
           "by": "ZIP-05",
           "stage": "QUALITY_CONTROL",
           "note": "ZIP-TASK-02 2026-12-29: QC 66 FAIL: fiyat/SKU kalıntısı; çene altı ton teyitsiz (Q-63)"
+        },
+        {
+          "at": "2026-12-30T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 2026-12-30 Adım 0: API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -9994,12 +10024,14 @@
         },
         "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
         "draft_id": "4650441259",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650441259",
         "draft_created_at": "2026-12-29T06:35:00+03:00",
         "translations": "10/10 (2026-12-29)",
-        "price_status": "PANEL_PENDING (A-092)"
+        "price_status": "PANEL_PENDING (A-092)",
+        "listing_id": "4650441259",
+        "listing_url": "https://www.etsy.com/listing/4650441259"
       },
       "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },
@@ -10043,7 +10075,7 @@
         "Satır 239: height_cm sütunu cm tanımlı ama değer '30mm' (mm yazılmış)"
       ],
       "status": "REVISION",
-      "stage": "QUALITY_CONTROL",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-00",
       "priority": null,
       "history": [
@@ -10070,6 +10102,12 @@
           "by": "ZIP-05",
           "stage": "QUALITY_CONTROL",
           "note": "ZIP-TASK-02 2026-12-29: QC 66 FAIL: fiyat/SKU kalıntısı; bail metni"
+        },
+        {
+          "at": "2026-12-30T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 2026-12-30 Adım 0: API state=active (Samet yayınladı); Sheet satırları sarıya boyandı (D-020), yeniden indirilip doğrulandı"
         }
       ],
       "etsy": {
@@ -10079,12 +10117,14 @@
         },
         "fx": "51.648 USD/TRY (ECB reference (frankfurter.dev), 2026-12-28; alındı 2026-12-29T06:12:52+03:00)",
         "draft_id": "4650441097",
-        "state": "draft",
+        "state": "active",
         "via": "copy+api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4650441097",
         "draft_created_at": "2026-12-29T06:36:30+03:00",
         "translations": "10/10 (2026-12-29)",
-        "price_status": "PANEL_PENDING (A-092)"
+        "price_status": "PANEL_PENDING (A-092)",
+        "listing_id": "4650441097",
+        "listing_url": "https://www.etsy.com/listing/4650441097"
       },
       "hero_image": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ (ChatGPT, KABUL 1. deneme, 2026-12-29)"
     },

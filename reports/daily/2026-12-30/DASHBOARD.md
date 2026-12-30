@@ -5,3 +5,6 @@
 
 ## ZIP-TASK-12 (gece kapak)
 DONE — 5 yeni ilan (Arcus Cuff + 4 tanrı kolyesi) kept (9/10). A-090: iki Saint Michael kolyesine yeni kapak 1. sıraya yüklendi (9172259101, 9124456658), görsel kaybı yok; test 30.12 başladı, değerlendirme 13.01. Kalan kayıtsız: 0. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:00 üretim)
+PARTIAL (aday yok) — Dünkü 5 taslak active (Arcus + Poseidon/Hermes/Medusa/Zeus kolye) → Sheet 230–239 sarı, doğrulandı; registry SHEET_MARKED. A-092 panel fiyat/SKU girilmiş ✅. Sheet son satır 247, boyanmamış ürün yok → yeni taslak 0. Rapor: ZIP-TASK-01.md
