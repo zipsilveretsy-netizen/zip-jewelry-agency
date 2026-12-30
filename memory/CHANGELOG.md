@@ -230,3 +230,4 @@
 - 2026-12-29 ZIP-TASK-14: ATLANDI — Etsy API bugün 13:17'de 429 döndü (ZIP-TASK-18); API çağrısı yok, kilit alınmadı. Kuyruk: 4 yüzük (PENDING, Q-60 kapandı) yarına, 16 kolye panel kopyası bekliyor.
 - 2026-12-29 ZIP-TASK-19: ATLANDI — Etsy API bugün 13:17'de 429 döndü (ZIP-TASK-18); API çağrısı yok, kilit alınmadı. Kalan 182 ilan / 2506 görsel; yarın devam.
 - 2026-12-30 ZIP-TASK-18: som altın +15 yüzük (geri okuma 15/15, 429 yok), toplam 65/87, kalan 22; 5 ilan çevirisi --force 10/10; TRANSLATE_PENDING 32. Gram altın ≈6.079 TL.
+- 2026-12-30 ZIP-TASK-14: Gold Plated Arcus 4651742294 taslak (geri okuma TAMAM, kapak 1/3); 4 yüzük (Heracles/Hermes/Spartan/Zeus) kapak hazır ama BLOCKED_SOLID_GOLD (Q-64: gümüşte som altın varyantı); 3 kolye (Poseidon/Zeus/Medusa) gold.json + kapak hazır; kilit alındı/bırakıldı, 429 yok.

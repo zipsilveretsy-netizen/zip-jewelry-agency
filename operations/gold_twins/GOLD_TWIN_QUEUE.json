@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-28T14:02:27+03:00",
-  "listings": 210,
+  "scanned_at": "2026-12-30T14:02:01+03:00",
+  "listings": 215,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -1055,50 +1055,114 @@
     {
       "key": "heracles ring",
       "silver_id": 4649956384,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Heracles Ring, 925 Sterling Silver Greek Hero Head Ring with Gold Accents, Mythology Ring",
       "sku": "Herakles Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "BLOCKED_SOLID_GOLD",
+      "gold_id": null,
+      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
     },
     {
       "key": "hermes winged ring",
       "silver_id": 4649958032,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Hermes Winged Ring, 925 Sterling Silver Greek God Head Ring, Gold Wings Mythology Ring",
       "sku": "Hermes Kanatlı Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "BLOCKED_SOLID_GOLD",
+      "gold_id": null,
+      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
     },
     {
       "key": "spartan warrior ring",
       "silver_id": 4649958804,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Spartan Warrior Ring, 925 Sterling Silver Gold Helmet Ring, Ancient Greek Spartan Ring for Men",
       "sku": "Spartan Savaşçı Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
-      "status": "PENDING",
-      "gold_id": null
+      "status": "BLOCKED_SOLID_GOLD",
+      "gold_id": null,
+      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
     },
     {
       "key": "zeus ring",
       "silver_id": 4649963367,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Zeus Ring, 925 Sterling Silver Greek God Head Ring, Gold Laurel Wreath Mythology Ring",
       "sku": "Zeus Tanrıların Kralı Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
+      "status": "BLOCKED_SOLID_GOLD",
+      "gold_id": null,
+      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
+    },
+    {
+      "key": "poseidon necklace",
+      "silver_id": 4650435334,
+      "silver_state": "active",
+      "title": "Poseidon Necklace, 925 Sterling Silver Greek Sea God Head Pendant with Crown, Mythology Necklace",
+      "sku": "Poseidon Kolyesi",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
       "status": "PENDING",
       "gold_id": null
+    },
+    {
+      "key": "zeus necklace",
+      "silver_id": 4650441097,
+      "silver_state": "active",
+      "title": "Zeus Necklace, 925 Sterling Silver Greek God Head Pendant, Bearded Mythology Necklace for Men",
+      "sku": "Zeus Kolyesi",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "medusa necklace",
+      "silver_id": 4650441259,
+      "silver_state": "active",
+      "title": "Medusa Necklace, 925 Sterling Silver Medusa Head Pendant with Snake Hair, Mythology Necklace",
+      "sku": "Medusa Karanlık Güç Kolyesi",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "hermes necklace",
+      "silver_id": 4650441375,
+      "silver_state": "active",
+      "title": "Hermes Necklace, 925 Sterling Silver Winged Helmet God Head Pendant, Greek Mythology Necklace",
+      "sku": "Hermes Kanatlı Kolye",
+      "variations": 3,
+      "method": "panel_copy",
+      "duplicates": [],
+      "status": "PENDING",
+      "gold_id": null
+    },
+    {
+      "key": "arcus cuff bracelet",
+      "silver_id": 4650747607,
+      "silver_state": "active",
+      "title": "Arcus Cuff Bracelet, 925 Sterling Silver Open Cuff with Gothic Cross Pattern, Mens Statement Cuff",
+      "sku": "Arcus Bileklik",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "DRAFT",
+      "gold_id": 4651742294
     }
   ]
 }

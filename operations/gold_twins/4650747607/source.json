@@ -1,0 +1,418 @@
+{
+  "silver_id": 4650747607,
+  "fetched_at": "2026-12-30T14:03:22+03:00",
+  "listing": {
+    "title": "Arcus Cuff Bracelet, 925 Sterling Silver Open Cuff with Gothic Cross Pattern, Mens Statement Cuff",
+    "description": "The Arcus Cuff Bracelet is a single-piece open-ended cuff with a band of repeating crosses and fleur-de-lis motifs between beaded borders and polished rims, in oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nWith its minimalist yet striking presence, this single-piece cuff brings strength and originality together in a simple form. Its thick, sturdy build expresses your style clearly.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 12.5 mm\n• Weight: approx. 45 g\n• Sizes: S (19 cm / 7.5 in) · M (20 cm / 7.9 in) · L (21 cm / 8.3 in)\n• Design details: open-ended cuff; continuous band of linked crosses set in circles, with fleur-de-lis motifs between them; beaded borders and polished raised rims on both edges; smooth polished inner surface\n• Surface: oxidized antique finish with polished highlights\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that brings out the crosses and fleur-de-lis.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nCUFF SIZE\nChoose your size from the menu: S (19 cm / 7.5 in) · M (20 cm / 7.9 in) · L (21 cm / 8.3 in). This is an open-ended cuff. Measure your wrist and choose the closest size; if you are unsure, message us before ordering.\n\nRETURNS & CANCELLATIONS\nEach Zip Jewelry piece is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns due to a change of mind or an incorrectly selected size, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we provide a size different from the one ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nPlease confirm your preferred finish and size before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "cuff bracelet",
+      "silver cuff",
+      "open cuff bracelet",
+      "mens cuff bracelet",
+      "gothic bracelet",
+      "cross bracelet",
+      "statement cuff",
+      "oxidized bracelet",
+      "wide cuff",
+      "mens bracelet",
+      "silver bangle",
+      "gothic jewelry",
+      "gift for him"
+    ],
+    "taxonomy_id": 1198,
+    "shop_section_id": 61973228,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Arcus Bileklik"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 36806836979,
+        "sku": "Arcus Bileklik",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37113194630,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 4852226,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 514,
+            "property_name": "Bracelet Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1546351784468
+            ],
+            "values": [
+              "S (19 cm / 7.5 in)"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37182903662,
+        "sku": "Arcus Bileklik",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36960929649,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 6282669,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 514,
+            "property_name": "Bracelet Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1546351784468
+            ],
+            "values": [
+              "S (19 cm / 7.5 in)"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37182903660,
+        "sku": "Arcus Bileklik",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36960929647,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 4852226,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 514,
+            "property_name": "Bracelet Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1451659857608
+            ],
+            "values": [
+              "M (20 cm / 7.9 in)"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36806836973,
+        "sku": "Arcus Bileklik",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37113194628,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 6282669,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 514,
+            "property_name": "Bracelet Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1451659857608
+            ],
+            "values": [
+              "M (20 cm / 7.9 in)"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37182903658,
+        "sku": "Arcus Bileklik",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36960929645,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 4852226,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 514,
+            "property_name": "Bracelet Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1546351784546
+            ],
+            "values": [
+              "L (21 cm / 8.3 in)"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37182903654,
+        "sku": "Arcus Bileklik",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37113194626,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 6282669,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 514,
+            "property_name": "Bracelet Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1546351784546
+            ],
+            "values": [
+              "L (21 cm / 8.3 in)"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      513
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108,
+        5105
+      ],
+      "values": [
+        "Gold plated",
+        "Solid gold"
+      ]
+    },
+    {
+      "property_id": 47626759838,
+      "property_name": "Length",
+      "scale_id": 7,
+      "scale_name": "Centimeters",
+      "value_ids": [
+        96612095868
+      ],
+      "values": [
+        "21"
+      ]
+    },
+    {
+      "property_id": 47626759898,
+      "property_name": "Width",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        90213765035
+      ],
+      "values": [
+        "12.5"
+      ]
+    },
+    {
+      "property_id": 99837394348,
+      "property_name": "Adjustable",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1067
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\img_09.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650747607\\video_0.mp4"
+  ]
+}

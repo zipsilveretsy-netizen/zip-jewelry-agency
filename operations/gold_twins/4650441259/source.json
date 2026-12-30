@@ -1,0 +1,1289 @@
+{
+  "silver_id": 4650441259,
+  "fetched_at": "2026-12-30T14:07:26+03:00",
+  "listing": {
+    "title": "Medusa Necklace, 925 Sterling Silver Medusa Head Pendant with Snake Hair, Mythology Necklace",
+    "description": "The Medusa Necklace is a sculpted Medusa head pendant crowned and framed by coiling snakes, in oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nThis piece carries the spirit of the legendary figure who enchants with her beauty yet turns to stone with her gaze. The snake-hair motifs represent protective and transformative energy. The dark silver tones create a sense of depth and nobility, and every curve hides an ancient story.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 20 mm\n• Height: 33 mm\n• Weight: approx. 13 g\n• Design details: three-dimensional head of Medusa with a calm face; hair of intertwined snakes with visible snake heads; snakes coiled around the neck and base; bail on top\n• Surface: oxidized antique finish with polished highlights\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that brings out the coiled snakes and the face.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nCHAIN LENGTH & STYLE\nAvailable chain lengths: 40 cm (15.7 in) · 45 cm (17.7 in) · 50 cm (19.7 in) · 55 cm (21.7 in) · 60 cm (23.6 in). Pendant position varies with neck size and body shape.\nChoose your chain: DOC Cable Chain (classic rounded links) or Wheat Chain (a refined woven, foxtail-style chain).\n\nRETURNS & CANCELLATIONS\n\nEach Zip Jewelry piece is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns due to a change of mind or an incorrectly selected chain length, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we provide a chain configuration different from the one ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nPlease confirm your preferred finish, chain style, and length before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "medusa necklace",
+      "medusa pendant",
+      "snake necklace",
+      "snake hair pendant",
+      "gorgon necklace",
+      "greek mythology",
+      "mythology necklace",
+      "protection pendant",
+      "oxidized pendant",
+      "silver medusa",
+      "statement necklace",
+      "dark jewelry",
+      "gift for her"
+    ],
+    "taxonomy_id": 1229,
+    "shop_section_id": 61559229,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Medusa Karanlık Güç Kolyesi"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 37174665984,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947448,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665982,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594551,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493373,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594549,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493371,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947446,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493369,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947444,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665980,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594547,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665978,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947440,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493367,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947438,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493365,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594545,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665976,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594543,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1533490338910
+            ],
+            "values": [
+              "DOC Cable Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665974,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947436,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493363,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947434,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              857271962382
+            ],
+            "values": [
+              "15.75 in / 40 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665972,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594541,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665968,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594539,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1532186730119
+            ],
+            "values": [
+              "17.72 in / 45 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665966,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947432,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493359,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594537,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1496504999509
+            ],
+            "values": [
+              "19.69 in / 50 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665962,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594535,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493355,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37104947430,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1508414454358
+            ],
+            "values": [
+              "21.65 in / 55 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37174665958,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594533,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2161600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1511349882131
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36798493351,
+        "sku": "Medusa Karanlık Güç Kolyesi",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 36952594531,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2706600,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 513,
+            "property_name": "Chain Style",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              379833280035
+            ],
+            "values": [
+              "Wheat Chain"
+            ]
+          },
+          {
+            "property_id": 514,
+            "property_name": "Chain Length",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1495339069904
+            ],
+            "values": [
+              "23.62 in / 60 cm"
+            ]
+          },
+          {
+            "property_id": 516,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1534735763841
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      516
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108,
+        5105
+      ],
+      "values": [
+        "Gold plated",
+        "Solid gold"
+      ]
+    },
+    {
+      "property_id": 47626759726,
+      "property_name": "Shape",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        355
+      ],
+      "values": [
+        "People"
+      ]
+    },
+    {
+      "property_id": 47626759834,
+      "property_name": "Height",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        89336582333
+      ],
+      "values": [
+        "33"
+      ]
+    },
+    {
+      "property_id": 47626759898,
+      "property_name": "Width",
+      "scale_id": 4,
+      "scale_name": "Millimeters",
+      "value_ids": [
+        56206011886
+      ],
+      "values": [
+        "20"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\img_10.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4650441259\\video_0.mp4"
+  ]
+}
