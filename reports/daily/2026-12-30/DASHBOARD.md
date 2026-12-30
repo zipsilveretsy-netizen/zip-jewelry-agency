@@ -11,3 +11,6 @@ PARTIAL (aday yok) — Dünkü 5 taslak active (Arcus + Poseidon/Hermes/Medusa/Z
 
 ## ZIP-TASK-18 (som altın, 12:32–13:48)
 +15 yüzük, geri okuma 15/15, toplam 65/87, kalan 22. 429 yok. Gram altın ≈6.079 TL (<8.000). Çeviri push 5/5 (10 dil), bekleyen 32. Ayrıntı: ZIP-TASK-18.md
+
+## ZIP-TASK-19 (alt text, 17:40–19:00)
+20/20 ilan, 273 görsel alt text; geri okuma 20/20 TAMAM, 429 yok. Kalan 176 ilan / 2365 görsel. Bulgular: Twin Serpent kartlarında "Barahir Ring" (IP riski), Medusa Signet #13 yanlış bakım kartı, Medusa/Ragnarok/Twin Serpent beden kartında "DRAFT" notu, Greek Gods "ABD gümrük vergisi yok" iddiası. Rapor: ZIP-TASK-19.md
