@@ -8,3 +8,6 @@ DONE — 5 yeni ilan (Arcus Cuff + 4 tanrı kolyesi) kept (9/10). A-090: iki Sai
 
 ## ZIP-TASK-01 (06:00 üretim)
 PARTIAL (aday yok) — Dünkü 5 taslak active (Arcus + Poseidon/Hermes/Medusa/Zeus kolye) → Sheet 230–239 sarı, doğrulandı; registry SHEET_MARKED. A-092 panel fiyat/SKU girilmiş ✅. Sheet son satır 247, boyanmamış ürün yok → yeni taslak 0. Rapor: ZIP-TASK-01.md
+
+## ZIP-TASK-18 (som altın, 12:32–13:48)
++15 yüzük, geri okuma 15/15, toplam 65/87, kalan 22. 429 yok. Gram altın ≈6.079 TL (<8.000). Çeviri push 5/5 (10 dil), bekleyen 32. Ayrıntı: ZIP-TASK-18.md

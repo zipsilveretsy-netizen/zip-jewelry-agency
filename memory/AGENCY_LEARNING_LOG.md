@@ -88,3 +88,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-30 (ZIP-API-ANALYTICS): Favoriler gotik/tarihî gümüş yüzüklerde yoğunlaşıyor; altın sürümler görüntülenmenin ~%46'sını alıyor ama favori oranı düşük. Kolye dönüşümü yüzüğün ~yarısı.
 - 2026-12-30 ZIP-TASK-12: Etsy rank=1 yüklemesinde yeni görsel eşit sırada eski kapağın arkasına düşüyor; eski kapağı rank=2'ye atamak (overwrite yok) tutarlı biçimde düzeltiyor (4 POST, hepsi 201).
 - 2026-12-30 ZIP-TASK-01: Sheet tamamen sarı (247 satır) → üretim hattı firma sahibinin yeni ürün girişine bağlı; Git Bash API çağrılarında MSYS_NO_PATHCONV=1 şart (yoksa sessiz 404).
+- 2026-12-30 ZIP-TASK-18: 15 ilanlık parti + 2 dk ara + ardından 5 çeviri push'u 429 almadan bitti (dün 20. ilanda 429) — günlük toplam API yükü sınırına yakın olabilir.
