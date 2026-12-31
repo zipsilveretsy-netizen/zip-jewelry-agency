@@ -36,3 +36,5 @@
 {"task":"ZIP-TASK-12","run_id":"2026-12-30-gece","end":"2026-12-30T02:19:09+03:00","status":"DONE","processed":7,"kept":5,"replaced":2,"pending_upload":0,"skipped":0,"remaining_unrecorded":0,"note":"5 yeni aktif ilan kept; A-090 iki kapak D-043 güvenli yöntemle yüklendi (9172259101, 9124456658), kayıp yok; ~85 GET + 4 POST; kilit bırakıldı"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-31-gece","start":"2026-12-31T02:10:40+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-12","run_id":"2026-12-31-gece","end":"2026-12-31T02:10:59+03:00","status":"DONE","processed":0,"kept":0,"replaced":0,"pending_upload":0,"skipped":0,"remaining_unrecorded":0,"note":"215 aktif ilanın hepsi kayıtlı; yapılacak ilan yok; 1 GET; Etsy yazma yok, kilit alınmadı"}
+{"task":"ZIP-TASK-12","run_id":"2027-01-01-gece","start":"2027-01-01T02:10:52+03:00","status":"RUNNING"}
+{"task":"ZIP-TASK-12","run_id":"2027-01-01-gece","end":"2027-01-01T02:14:40+03:00","status":"DONE","processed":4,"kept":4,"replaced":0,"pending_upload":0,"skipped":0,"remaining_unrecorded":0,"note":"4 yeni aktif ilan (ZIP-TASK-14 taslakları) kept; ~53 GET, 0 POST; kilit bırakıldı"}
