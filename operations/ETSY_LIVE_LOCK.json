@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-TASK-01 (zamanlı, 2026-12-31)",
+  "reason": "API draft oluşturma + 10 dil çeviri",
+  "since": "2026-12-31T06:30:00+03:00",
+  "expires": "2026-12-31T08:30:00+03:00"
 }
