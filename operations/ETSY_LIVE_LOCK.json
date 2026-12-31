@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-TASK-18",
+  "reason": "som altın",
+  "since": "2026-12-31T09:32:48+00:00",
+  "expires": "2026-12-31T11:32:48+00:00"
 }
