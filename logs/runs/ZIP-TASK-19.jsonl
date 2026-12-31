@@ -4,3 +4,4 @@
 {"task":"ZIP-TASK-19","run_id":"2026-12-29","at":"2026-12-29T17:40:11+03:00","status":"SKIPPED","listings":0,"images":0,"errors_429":0,"queue_left_listings":182,"note":"ZIP-TASK-18 13:17 429; kural 10, API çağrısı yok, kilit alınmadı"}
 {"task":"ZIP-TASK-19","run_id":"2026-12-30","start":"2026-12-30T17:40:08+03:00","status":"RUNNING"}
 {"task":"ZIP-TASK-19","run_id":"2026-12-30","start":"2026-12-30T17:40:00+03:00","end":"2026-12-30T19:00:02+03:00","status":"DONE","listings":20,"images":273,"readback_ok":20,"errors_429":0,"queue_left_listings":176,"queue_left_images":2365,"findings":["4622831926 cards say Barahir Ring","4640350415 #13 wrong care card, #17 DRAFT","4640769574 #14 / 4622831926 #18 DRAFT size card","4614245049 #10 US no import duties claim","gold photos in silver-only listings: 4620840873,4622831926,4612280896,4620811152,4632179785"]}
+{"task":"ZIP-TASK-19","run_id":"2026-12-31","start":"2026-12-31T17:41:00+03:00","status":"RUNNING"}
