@@ -10552,6 +10552,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4652315952 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-31T07:39:00+03:00",
+          "by": "ZIP-05",
+          "qc": "READY_FOR_APPROVAL",
+          "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 93/100, kritik hata yok; A-094 YAYINA HAZIR — Samet elle yayınlar; iç yüzey yazısı gerçek fotoda doğrulanamadı → Q-65, yayından önce teyit"
         }
       ],
       "etsy": {
@@ -10576,6 +10582,13 @@
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BASMELEKLER_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
+      },
+      "qc": {
+        "date": "2026-12-31",
+        "score": 93,
+        "result": "READY_FOR_APPROVAL",
+        "approval": "A-094",
+        "report": "products/basmelekler-koruyucu-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
       }
     },
     {
@@ -10636,6 +10649,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4652316416 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-31T07:39:00+03:00",
+          "by": "ZIP-05",
+          "qc": "READY_FOR_APPROVAL",
+          "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 98/100, kritik hata yok; A-095 YAYINA HAZIR — Samet elle yayınlar"
         }
       ],
       "etsy": {
@@ -10660,6 +10679,13 @@
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ASLANBURC_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
+      },
+      "qc": {
+        "date": "2026-12-31",
+        "score": 98,
+        "result": "READY_FOR_APPROVAL",
+        "approval": "A-095",
+        "report": "products/aslan-burcu-muhru-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
       }
     },
     {
@@ -10720,6 +10746,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4652322073 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-31T07:39:00+03:00",
+          "by": "ZIP-05",
+          "qc": "READY_FOR_APPROVAL",
+          "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 94/100, kritik hata yok; A-096 YAYINA HAZIR — Samet elle yayınlar"
         }
       ],
       "etsy": {
@@ -10744,6 +10776,13 @@
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/YAYBURC_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
+      },
+      "qc": {
+        "date": "2026-12-31",
+        "score": 94,
+        "result": "READY_FOR_APPROVAL",
+        "approval": "A-096",
+        "report": "products/yay-burcu-muhru-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
       }
     },
     {
@@ -10804,6 +10843,12 @@
           "by": "ZIP-06",
           "status": "ETSY_DRAFT",
           "note": "API taslak 4652322545 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        },
+        {
+          "at": "2026-12-31T07:39:00+03:00",
+          "by": "ZIP-05",
+          "qc": "READY_FOR_APPROVAL",
+          "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 94/100, kritik hata yok; A-097 YAYINA HAZIR — Samet elle yayınlar"
         }
       ],
       "etsy": {
@@ -10828,6 +10873,13 @@
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/OGLAKBURC_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 1. deneme"
+      },
+      "qc": {
+        "date": "2026-12-31",
+        "score": 94,
+        "result": "READY_FOR_APPROVAL",
+        "approval": "A-097",
+        "report": "products/oglak-burcu-muhru-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
       }
     }
   ]

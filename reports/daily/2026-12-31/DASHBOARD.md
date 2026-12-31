@@ -6,3 +6,6 @@
 
 ## ZIP-TASK-01 (06:13–07:02)
 4 Etsy taslağı (API, Publish yok): Başmelekler Koruyucu (D-048 dini öncelik) 4652315952 · Aslan Burcu 4652316416 · Yay Burcu 4652322073 · Oğlak Burcu 4652322545. Geri okuma 4/4 all_ok, 10 dil 4/4, AI kapak 4/4 ilk denemede KABUL. Yarına kalan: Kıpçak Yüzük, Ejderhanın Öfkesi Yüzük. Ayrıntı: ZIP-TASK-01.md.
+
+## ZIP-TASK-02 (QC, 07:32–07:40)
+4 kontrol · 4 geçti · 0 revizyon · 0 kritik · ort. 94,75. Aslan 98 · Yay 94 · Oğlak 94 · Başmelekler 93 → YAYINA HAZIR (A-094…A-097, Samet elle yayınlar). Başmelekler'de yayından önce Q-65 (iç yüzey yazısı gerçek fotoda doğrulanamadı). Rapor: ZIP-TASK-02.md

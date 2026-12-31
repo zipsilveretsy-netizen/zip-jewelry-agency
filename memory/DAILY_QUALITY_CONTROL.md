@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2026-12-31 — ZIP-TASK-02 (parti 2026-12-31-0600, D-028 yerel QC, taslak)
+Kontrol 4 · başarılı 4 · revizyon 0 · kritik 0 · ort. 94,75. Aslan Burcu 98 · Yay Burcu 94 · Oğlak Burcu 94 · Başmelekler 93 GEÇTİ. Fiyat = Y×2×51,702 4/4 kuruşu kuruşuna, varyant 90, Gold solidity = plated, ölçüler Sheet'ten (site ~18 g / ~11 g kullanılmamış), burçlar arası kalıntı yok (10 dil dahil). Not: Başmelekler iç yüzey yazısı gerçek fotoda doğrulanamadı (Q-65). Onay A-094…A-097. Rapor: reports/daily/2026-12-31/ZIP-TASK-02.md
+
 ## 2026-12-29 — ZIP-TASK-02 (parti 2026-12-29-0600, D-028 yerel QC, taslak) — KIRMIZI
 Kontrol 5 · başarılı 1 · revizyon 4 · kritik 4 · ort. 72,6. Arcus 94 GEÇTİ (A-093); Poseidon 69 · Hermes Kanatlı 68 · Medusa 66 · Zeus 66 KRİTİK (kolye kopyası fiyat 19.897/23.640 TL ve SKU Keskin Balta'dan, 6. kez; A-092 panel bekliyor). AI kapak ana motif sadakati 5/5; bail sapması 3 kolyede. Onay A-093 · T-0017 · Q-63. Rapor: reports/daily/2026-12-29/ZIP-TASK-02.md
 
