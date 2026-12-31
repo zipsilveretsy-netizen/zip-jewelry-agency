@@ -235,3 +235,4 @@
 - 2026-12-30 ZIP-TASK-19: alt text 20 ilan / 273 görsel, geri okuma 20/20, 429 yok; kalan 176 ilan / 2365 görsel. Bulgular: Twin Serpent kartlarında "Barahir Ring", Medusa yanlış bakım kartı, 3 ilanda "DRAFT" beden kartı, Greek Gods "ABD gümrük yok" iddiası.
 - 2026-12-30 ZIP-00: 2 sipariş (Raymond Saint Michael, John 2. sipariş Spartan) Etsy Complete order FedEx takip ile; her birine üretim fotoğraflı (5) kargo mesajı gönderildi (Samet onayı). Kilit bırakıldı.
 - 2026-12-31 ZIP-TASK-16: atlandı — Etsy kilidi ZIP-TASK-18'de (som altın koşusu sürüyor).
+- 2026-12-31 ZIP-TASK-18: som altın 20 ilan (geri okuma 20/20, 429 yok), çeviri 5 ilan 10/10; toplam 85/87, kalan 2; TRANSLATE_PENDING 28 (16'sında work dosyası yok).

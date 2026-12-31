@@ -64,3 +64,4 @@ Durum: AÇIK
 - 2026-12-29 ZIP-TASK-01: POSEIDON_01_HERO_AI_v1.png adı 2026-12-19'daki eski dosyayla çakıştı; ilk mv eski dosyayı taşıdı → fark edilip geri konuldu, doğru dosya POSEIDON_NECK_… adıyla alındı. Kayıp/yanlış yükleme yok.
 - 2026-12-29 ZIP-TASK-01: cuff_properties.json şablonu eksikti (D-057 cuff şablonu yarım) → bracelet_properties'ten türetildi, id'ler taksonomi 1198 ile doğrulandı.
 - 2026-12-29 ZIP-TASK-18: 20. ilanda (4647694106) Etsy API 429 (ilanlar arası 2 dk'ya rağmen, 19 yazma sonrası). Durduruldu, tekrar yok. Ayrıca koşu betiğinde 429 grep'i fiyat rakamlarına da eşleşebilir → yalnız 'KIRMIZI: 429' aranmalı.
+- 2026-12-31 ZIP-TASK-18: Döngü betiğinde 429 kontrolü düz "429" araması yapınca fiyat rakamlarına (144298) takıldı; yanlış durma. Ders: aracın kesin hata dizesine (KIRMIZI / PUT 429) bak.

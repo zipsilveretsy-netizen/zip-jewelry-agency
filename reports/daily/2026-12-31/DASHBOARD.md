@@ -9,3 +9,6 @@
 
 ## ZIP-TASK-02 (QC, 07:32–07:40)
 4 kontrol · 4 geçti · 0 revizyon · 0 kritik · ort. 94,75. Aslan 98 · Yay 94 · Oğlak 94 · Başmelekler 93 → YAYINA HAZIR (A-094…A-097, Samet elle yayınlar). Başmelekler'de yayından önce Q-65 (iç yüzey yazısı gerçek fotoda doğrulanamadı). Rapor: ZIP-TASK-02.md
+
+## ZIP-TASK-18 (som altın)
+20 ilan eklendi (20/20 TAMAM), 5 çeviri; kuyruk 85/87, kalan 2. Ayrıntı: ZIP-TASK-18.md
