@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-30T14:02:01+03:00",
-  "listings": 215,
+  "scanned_at": "2026-12-31T14:02:19+03:00",
+  "listings": 220,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -36,6 +36,15 @@
       ],
       "gold": [
         4642484156
+      ]
+    },
+    {
+      "key": "arcus cuff bracelet",
+      "silver": [
+        4650747607
+      ],
+      "gold": [
+        4651742294
       ]
     },
     {
@@ -1062,8 +1071,7 @@
       "method": "api",
       "duplicates": [],
       "status": "BLOCKED_SOLID_GOLD",
-      "gold_id": null,
-      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
+      "gold_id": null
     },
     {
       "key": "hermes winged ring",
@@ -1075,8 +1083,7 @@
       "method": "api",
       "duplicates": [],
       "status": "BLOCKED_SOLID_GOLD",
-      "gold_id": null,
-      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
+      "gold_id": null
     },
     {
       "key": "spartan warrior ring",
@@ -1088,8 +1095,7 @@
       "method": "api",
       "duplicates": [],
       "status": "BLOCKED_SOLID_GOLD",
-      "gold_id": null,
-      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
+      "gold_id": null
     },
     {
       "key": "zeus ring",
@@ -1101,8 +1107,7 @@
       "method": "api",
       "duplicates": [],
       "status": "BLOCKED_SOLID_GOLD",
-      "gold_id": null,
-      "note": "2026-12-30: gümüş ilanda 14K/18K/24K Solid Gold var (D-055, 225 varyant); ikiz kopyası som altını iki ilana taşır + check_gold 14k/18k yasağı. cover_gold.jpg hazır. Q-64 bekleniyor."
+      "gold_id": null
     },
     {
       "key": "poseidon necklace",
@@ -1153,16 +1158,52 @@
       "gold_id": null
     },
     {
-      "key": "arcus cuff bracelet",
-      "silver_id": 4650747607,
-      "silver_state": "active",
-      "title": "Arcus Cuff Bracelet, 925 Sterling Silver Open Cuff with Gothic Cross Pattern, Mens Statement Cuff",
-      "sku": "Arcus Bileklik",
+      "key": "archangels protector ring",
+      "silver_id": 4652315952,
+      "silver_state": "draft",
+      "title": "Archangels Protector Ring, 925 Sterling Silver Saint Michael Band, Christian Archangel Jewelry for Men",
+      "sku": "Başmelekler Koruyucu Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "BLOCKED_Q65",
+      "gold_id": null
+    },
+    {
+      "key": "leo zodiac signet ring",
+      "silver_id": 4652316416,
+      "silver_state": "draft",
+      "title": "Leo Zodiac Signet Ring, 925 Sterling Silver Roaring Lion Signet, Astrology Jewelry, Zodiac Birthday Gift",
+      "sku": "Aslan Burcu Mührü Yüzük",
       "variations": 2,
       "method": "api",
       "duplicates": [],
       "status": "DRAFT",
-      "gold_id": 4651742294
+      "gold_id": 4652509531
+    },
+    {
+      "key": "sagittarius zodiac signet ring",
+      "silver_id": 4652322073,
+      "silver_state": "draft",
+      "title": "Sagittarius Zodiac Signet Ring, 925 Sterling Silver Centaur Archer Signet, Astrology Jewelry, Zodiac Birthday Gift",
+      "sku": "Yay Burcu Mührü Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "DRAFT",
+      "gold_id": 4652502762
+    },
+    {
+      "key": "capricorn zodiac signet ring",
+      "silver_id": 4652322545,
+      "silver_state": "draft",
+      "title": "Capricorn Zodiac Signet Ring, 925 Sterling Silver Sea Goat Signet, Astrology Jewelry, Zodiac Birthday Gift",
+      "sku": "Oğlak Burcu Mührü Yüzük",
+      "variations": 2,
+      "method": "api",
+      "duplicates": [],
+      "status": "DRAFT",
+      "gold_id": 4652511127
     }
   ]
 }

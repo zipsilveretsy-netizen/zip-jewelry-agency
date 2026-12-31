@@ -1,0 +1,4203 @@
+{
+  "silver_id": 4652322073,
+  "fetched_at": "2026-12-31T14:04:43+03:00",
+  "listing": {
+    "title": "Sagittarius Zodiac Signet Ring, 925 Sterling Silver Centaur Archer Signet, Astrology Jewelry, Zodiac Birthday Gift",
+    "description": "The Sagittarius Zodiac Signet Ring features a centaur archer drawing his bow, set in relief on an octagonal face of oxidized 925 sterling silver. Handcrafted to order in our Balat workshop in Istanbul.\n\nTHE STORY\nThis is not just a zodiac ring — it is the symbol of those who see beyond the horizon. Inspired by the free, brave and exploring nature of Sagittarius, it was made for those who are never content to stay where they are. Not to stand still… but to move forward.\n\nDETAILS\n• Material: 925 Sterling Silver\n• Finish options: 925 Sterling Silver / Micro Gold Plated\n• Width: 20 mm\n• Weight: approx. 13 g\n• Design details: octagonal signet face with a raised polished frame and a textured, oxidized background; a centaur archer with a flowing cape, drawing a bow and arrow, in relief; baroque-style scroll ornaments with a four-pointed star on each shoulder; small ornaments at the top and bottom of the frame\n• Surface: oxidized antique finish\n• Handmade to order in our Balat workshop, Istanbul\n\nCHOOSE YOUR FINISH\n• 925 Sterling Silver — oxidized antique finish that brings out the relief details.\n• Micro Gold Plated — micro gold plating over 925 sterling silver.\n\nSOLID GOLD ON REQUEST\nThis design can be crafted in solid gold on request. Send us a message for a personal quote.\n\nPRODUCTION & SHIPPING\nEach piece is made to order. Production usually takes 1–3 business days. Express shipping is estimated at 3–5 business days. Delivery times are estimates, not guarantees.\n\nRING SIZE GUIDE\nChoose your size from the ring size menu (US sizes, in quarter steps). If you know your Turkish (TR) size, approximate US equivalents are: TR 9 = US 4.75 · TR 12 = US 6 · TR 17 = US 8 · TR 22 = US 10 · TR 27 = US 12 · TR 32 = US 14 · TR 36 = US 15.5. Approximate conversions — confirm your fit before ordering, or message us if you are unsure.\n\nRETURNS & CANCELLATIONS\nEach Zip Jewelry ring is prepared to order according to the selected specifications.\n\nWe do not generally accept order cancellations or returns for a change of mind or an incorrectly selected ring size, where permitted by applicable law.\n\nIf your order arrives with a manufacturing defect, you receive an incorrect item, or we produce a size different from the size ordered, please contact us through Etsy Messages.\n\nWe will review the issue and work toward an appropriate resolution.\n\nThese conditions do not limit any rights available under applicable consumer protection laws or Etsy&#39;s applicable buyer protection policies.\n\nWe encourage all customers to confirm their ring size before ordering.\n\nCARE INSTRUCTIONS\nAvoid direct contact with perfumes and chemicals. Remove before swimming or showering. Clean gently with a soft cloth. Store in a dry place.\n\nABOUT ZIP JEWELRY\nFounded in 2024, Zip Jewelry creates jewelry inspired by history, mythology, art and symbolism, handcrafted in our workshop in Balat, Istanbul.\n\nSome images are digital mockups created from photos of the actual piece. Please refer to the unedited photo for the real item.",
+    "tags": [
+      "sagittarius ring",
+      "sagittarius gift",
+      "centaur ring",
+      "archer ring",
+      "zodiac signet ring",
+      "astrology ring",
+      "horoscope jewelry",
+      "star sign ring",
+      "oxidized silver ring",
+      "sterling silver ring",
+      "mens signet ring",
+      "octagon signet ring",
+      "gift for him"
+    ],
+    "taxonomy_id": 2152,
+    "shop_section_id": 61542697,
+    "shipping_profile_id": 319819103850,
+    "return_policy_id": 1531091539451,
+    "who_made": "i_did",
+    "when_made": "made_to_order",
+    "is_supply": false,
+    "quantity": 9,
+    "materials": [],
+    "skus": [
+      "Yay Burcu Mührü Yüzük"
+    ],
+    "should_auto_renew": true,
+    "is_taxable": true,
+    "item_weight": null,
+    "item_weight_unit": null,
+    "item_length": null,
+    "item_width": null,
+    "item_height": null,
+    "item_dimensions_unit": null,
+    "processing_min": 1,
+    "processing_max": 3
+  },
+  "inventory": {
+    "products": [
+      {
+        "product_id": 37240645502,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826517,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542539,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745170,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384009
+            ],
+            "values": [
+              "5"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645500,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826515,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542537,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745168,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62122484668
+            ],
+            "values": [
+              "5 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645498,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826513,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542535,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745166,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              62836393775
+            ],
+            "values": [
+              "5 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645496,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826511,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645494,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745164,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              66389447388
+            ],
+            "values": [
+              "5 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542533,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826509,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645492,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745162,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55029384029
+            ],
+            "values": [
+              "6"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542531,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826507,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645490,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745160,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59773872337
+            ],
+            "values": [
+              "6 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542529,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826505,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645488,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826503,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54353773812
+            ],
+            "values": [
+              "6 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542527,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745158,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542525,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826501,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              54846190016
+            ],
+            "values": [
+              "6 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645486,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826499,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542523,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745156,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              52919025088
+            ],
+            "values": [
+              "7"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542521,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745154,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542519,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745152,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56457589743
+            ],
+            "values": [
+              "7 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645484,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826497,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542517,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745150,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55098023127
+            ],
+            "values": [
+              "7 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645482,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826495,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542515,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826493,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53466429554
+            ],
+            "values": [
+              "7 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645480,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745148,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542513,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826491,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018489106
+            ],
+            "values": [
+              "8"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645478,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745146,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542511,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826489,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836524706
+            ],
+            "values": [
+              "8 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645476,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745144,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542509,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826487,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042407
+            ],
+            "values": [
+              "8 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645474,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745142,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542507,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826485,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56674717832
+            ],
+            "values": [
+              "8 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645472,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826483,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542501,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826481,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              55130847673
+            ],
+            "values": [
+              "9"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645470,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745140,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645468,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745138,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              58836670481
+            ],
+            "values": [
+              "9 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542499,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826479,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645466,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745136,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525070
+            ],
+            "values": [
+              "9 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542497,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826477,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645464,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745134,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031042731
+            ],
+            "values": [
+              "9 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542495,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826475,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542493,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826473,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490448
+            ],
+            "values": [
+              "10"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645462,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745132,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542491,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826471,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525300
+            ],
+            "values": [
+              "10 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645460,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826469,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542489,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745130,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525380
+            ],
+            "values": [
+              "10 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542487,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745128,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645458,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826467,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043021
+            ],
+            "values": [
+              "10 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542485,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826465,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645456,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745126,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53018490678
+            ],
+            "values": [
+              "11"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542483,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826463,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542481,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745124,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525660
+            ],
+            "values": [
+              "11 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645454,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826461,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542479,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745122,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031043405
+            ],
+            "values": [
+              "11 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542477,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826459,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645452,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826457,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836525914
+            ],
+            "values": [
+              "11 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645450,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745120,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542475,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826455,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405264
+            ],
+            "values": [
+              "12"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645448,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745118,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645446,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826453,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526248
+            ],
+            "values": [
+              "12 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542473,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745116,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542471,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826451,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526328
+            ],
+            "values": [
+              "12 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645444,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745114,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542469,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826449,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044091
+            ],
+            "values": [
+              "12 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645442,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826447,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542467,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745112,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405324
+            ],
+            "values": [
+              "13"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645440,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826445,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542465,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826443,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044325
+            ],
+            "values": [
+              "13 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645438,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745110,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542463,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826441,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044429
+            ],
+            "values": [
+              "13 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645436,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826439,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645434,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745108,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044533
+            ],
+            "values": [
+              "13 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542461,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826437,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645432,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745106,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53517405444
+            ],
+            "values": [
+              "14"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542457,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745104,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645430,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826435,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526946
+            ],
+            "values": [
+              "14 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542455,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745102,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542453,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826433,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836526978
+            ],
+            "values": [
+              "14 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645428,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826431,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542451,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745100,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527014
+            ],
+            "values": [
+              "14 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645426,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826429,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645424,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745098,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              53672356606
+            ],
+            "values": [
+              "15"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645422,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826427,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542449,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745096,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044791
+            ],
+            "values": [
+              "15 1/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645420,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826425,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645418,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826423,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              59031044821
+            ],
+            "values": [
+              "15 1/2"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542447,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826421,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645416,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37170745094,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527228
+            ],
+            "values": [
+              "15 3/4"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 36864542445,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826419,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2163936,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              65275506568
+            ],
+            "values": [
+              "925 Sterling Silver"
+            ]
+          }
+        ]
+      },
+      {
+        "product_id": 37240645414,
+        "sku": "Yay Burcu Mührü Yüzük",
+        "is_deleted": false,
+        "offerings": [
+          {
+            "offering_id": 37018826417,
+            "quantity": 9,
+            "is_enabled": true,
+            "is_deleted": false,
+            "price": {
+              "amount": 2709392,
+              "divisor": 100,
+              "currency_code": "TRY"
+            },
+            "readiness_state_id": 1531091594741
+          }
+        ],
+        "property_values": [
+          {
+            "property_id": 54142602013,
+            "property_name": "Ring size",
+            "scale_id": 20,
+            "scale_name": "US/CA",
+            "value_ids": [
+              56836527256
+            ],
+            "values": [
+              "16"
+            ]
+          },
+          {
+            "property_id": 513,
+            "property_name": "Material & Finish",
+            "scale_id": null,
+            "scale_name": null,
+            "value_ids": [
+              1299020313899
+            ],
+            "values": [
+              "Micro Gold Plated"
+            ]
+          }
+        ]
+      }
+    ],
+    "price_on_property": [
+      513
+    ],
+    "quantity_on_property": [],
+    "sku_on_property": [],
+    "readiness_state_on_property": [],
+    "listing": null
+  },
+  "properties": [
+    {
+      "property_id": 99837394348,
+      "property_name": "Adjustable",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1067
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 105721677642,
+      "property_name": "Band color",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1215
+      ],
+      "values": [
+        "Silver"
+      ]
+    },
+    {
+      "property_id": 148789511893,
+      "property_name": "Material multi",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5113,
+        5261
+      ],
+      "values": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "property_id": 164901867152,
+      "property_name": "Raw",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        1167
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 164901868044,
+      "property_name": "Spinner",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        2447
+      ],
+      "values": [
+        "No"
+      ]
+    },
+    {
+      "property_id": 570246213608,
+      "property_name": "Gold solidity",
+      "scale_id": null,
+      "scale_name": null,
+      "value_ids": [
+        5108
+      ],
+      "values": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "images": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_01.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_02.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_03.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_04.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_05.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_06.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_07.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_08.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_09.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_10.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_11.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_12.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_13.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_14.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_15.jpg",
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\img_16.jpg"
+  ],
+  "videos": [
+    "C:\\Users\\Administrator\\zip-media\\gold_twins\\4652322073\\video_0.mp4"
+  ]
+}

@@ -236,3 +236,4 @@
 - 2026-12-30 ZIP-00: 2 sipariş (Raymond Saint Michael, John 2. sipariş Spartan) Etsy Complete order FedEx takip ile; her birine üretim fotoğraflı (5) kargo mesajı gönderildi (Samet onayı). Kilit bırakıldı.
 - 2026-12-31 ZIP-TASK-16: atlandı — Etsy kilidi ZIP-TASK-18'de (som altın koşusu sürüyor).
 - 2026-12-31 ZIP-TASK-18: som altın 20 ilan (geri okuma 20/20, 429 yok), çeviri 5 ilan 10/10; toplam 85/87, kalan 2; TRANSLATE_PENDING 28 (16'sında work dosyası yok).
+- 2026-12-31 ZIP-TASK-14: 3 altın taslak (Leo 4652509531, Sagittarius 4652502762, Capricorn 4652511127; geri okuma TAMAM, kapak 1/3); Başmelekler BLOCKED_Q65; Hermes kolye gold.json + kapak hazır (panel_copy 20/20 hazır); API PENDING 0; kilit alındı/bırakıldı, 429 yok.
