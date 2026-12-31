@@ -234,3 +234,4 @@
 - 2026-12-30 ZIP-TASK-16: 10 ilan 10 dilde (3 yeni altın ikiz, Saint George, Skull & Roses, 5 som altın --force); bugün 15/15; toplam 83/215, kalan 132. TRANSLATE_PENDING 32→25. Roman Eagle ertelendi. Kuyruk zincirleme hatası paralel istek gitmeden durduruldu (ders: eski push loglarını kuyruktan önce kaldır).
 - 2026-12-30 ZIP-TASK-19: alt text 20 ilan / 273 görsel, geri okuma 20/20, 429 yok; kalan 176 ilan / 2365 görsel. Bulgular: Twin Serpent kartlarında "Barahir Ring", Medusa yanlış bakım kartı, 3 ilanda "DRAFT" beden kartı, Greek Gods "ABD gümrük yok" iddiası.
 - 2026-12-30 ZIP-00: 2 sipariş (Raymond Saint Michael, John 2. sipariş Spartan) Etsy Complete order FedEx takip ile; her birine üretim fotoğraflı (5) kargo mesajı gönderildi (Samet onayı). Kilit bırakıldı.
+- 2026-12-31 ZIP-TASK-16: atlandı — Etsy kilidi ZIP-TASK-18'de (som altın koşusu sürüyor).
