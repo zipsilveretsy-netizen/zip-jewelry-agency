@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-124",
+  "slug": "oglak-burcu-muhru-yuzuk",
+  "name_tr": "Oğlak Burcu Mührü Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/oglak-burcu-muhru-yuzuk-925-ayar-gumus",
+  "sheet_rows": [
+    252,
+    253
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Oğlak Burcu Mührü Yüzük-925",
+    "Mikro Altın Kaplama": "Oğlak Burcu Mührü Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "20mm",
+    "height_cm": null,
+    "weight_g": "13 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 209.27,
+    "micro_gold_plated": 262.02
+  },
+  "data_issues": []
+}

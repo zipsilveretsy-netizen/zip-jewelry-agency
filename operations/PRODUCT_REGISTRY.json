@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T06:25:00+03:00",
+  "updated": "2026-12-31T07:00:00+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -10492,6 +10492,342 @@
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/SPARTAN_01_HERO_AI_v2.png",
         "type": "AI_MOCKUP",
         "decision": "KABUL 2. deneme (v1 RED: yanlış ürün — kafatası/oklu bant)"
+      }
+    },
+    {
+      "id": "ZJ-121",
+      "slug": "basmelekler-koruyucu-yuzuk",
+      "name_tr": "Başmelekler Koruyucu Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/basmelekler-koruyucu-yuzuk",
+      "sheet_rows": [
+        258,
+        259
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Başmelekler Koruyucu Yüzük-925",
+        "Mikro Altın Kaplama": "Başmelekler Koruyucu Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "10 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 196.08,
+        "micro_gold_plated": 235.65
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1uvhnOvw8niyNsSBr2mo1Og4gbqTQ9jy9"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": "D-048 dini öncelik",
+      "history": [
+        {
+          "at": "2026-12-31T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-31: Sheet taramasında yeni — bugünkü üretime alındı (D-048 dini öncelik)"
+        },
+        {
+          "at": "2026-12-31T06:52:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-31: kaynak, V4 görsel (01 ChatGPT AI kapak KABUL 1. deneme), REAL_VIDEO 12 sn, validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-31T06:58:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4652315952 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20275.46",
+          "Micro Gold Plated": "24367.15"
+        },
+        "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
+        "section": "Religious Rings",
+        "draft_id": "4652315952",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652315952",
+        "draft_created_at": "2026-12-31T06:26:00+03:00",
+        "readback_all_ok": true,
+        "images": 17,
+        "video": true,
+        "translations_10": "bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/BASMELEKLER_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
+    },
+    {
+      "id": "ZJ-122",
+      "slug": "aslan-burcu-muhru-yuzuk",
+      "name_tr": "Aslan Burcu Mührü Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/aslan-burcu-muhru-yuzuk-925-ayar-gumus",
+      "sheet_rows": [
+        248,
+        249
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Aslan Burcu Mührü Yüzük-925",
+        "Mikro Altın Kaplama": "Aslan Burcu Mührü Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 209.27,
+        "micro_gold_plated": 262.02
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1TFr92w1_PnyznC60J5UQb2Kco7BbJuPN"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-31T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-31: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-31T06:52:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-31: kaynak, V4 görsel (01 ChatGPT AI kapak KABUL 1. deneme), REAL_VIDEO 12 sn, validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-31T06:58:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4652316416 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21639.36",
+          "Micro Gold Plated": "27093.92"
+        },
+        "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
+        "section": "Symbolic Rings",
+        "draft_id": "4652316416",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652316416",
+        "draft_created_at": "2026-12-31T06:27:04+03:00",
+        "readback_all_ok": true,
+        "images": 15,
+        "video": true,
+        "translations_10": "bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/ASLANBURC_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
+    },
+    {
+      "id": "ZJ-123",
+      "slug": "yay-burcu-muhru-yuzuk",
+      "name_tr": "Yay Burcu Mührü Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/yay-burcu-muhru-yuzuk-925-ayar-gumus-1",
+      "sheet_rows": [
+        250,
+        251
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Yay Burcu Mührü Yüzük-925",
+        "Mikro Altın Kaplama": "Yay Burcu Mührü Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 209.27,
+        "micro_gold_plated": 262.02
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1JwTsyel2cpv5pB-alHZt6upICvW5oLnp"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-31T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-31: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-31T06:52:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-31: kaynak, V4 görsel (01 ChatGPT AI kapak KABUL 1. deneme), REAL_VIDEO 12 sn, validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-31T06:58:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4652322073 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21639.36",
+          "Micro Gold Plated": "27093.92"
+        },
+        "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
+        "section": "Symbolic Rings",
+        "draft_id": "4652322073",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652322073",
+        "draft_created_at": "2026-12-31T06:28:03+03:00",
+        "readback_all_ok": true,
+        "images": 16,
+        "video": true,
+        "translations_10": "bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/YAYBURC_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
+      }
+    },
+    {
+      "id": "ZJ-124",
+      "slug": "oglak-burcu-muhru-yuzuk",
+      "name_tr": "Oğlak Burcu Mührü Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/oglak-burcu-muhru-yuzuk-925-ayar-gumus",
+      "sheet_rows": [
+        252,
+        253
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Oğlak Burcu Mührü Yüzük-925",
+        "Mikro Altın Kaplama": "Oğlak Burcu Mührü Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "20mm",
+        "height_cm": null,
+        "weight_g": "13 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 209.27,
+        "micro_gold_plated": 262.02
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1su-YLZ1O1RZrK5DvcJHrSALZTmgBjyic"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2026-12-31T06:25:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2026-12-31: Sheet taramasında yeni — bugünkü üretime alındı"
+        },
+        {
+          "at": "2026-12-31T06:52:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2026-12-31: kaynak, V4 görsel (01 ChatGPT AI kapak KABUL 1. deneme), REAL_VIDEO 12 sn, validator GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2026-12-31T06:58:00+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4652322545 — geri okuma all_ok=True; son görsel ambalaj; TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "21639.36",
+          "Micro Gold Plated": "27093.92"
+        },
+        "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
+        "section": "Symbolic Rings",
+        "draft_id": "4652322545",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652322545",
+        "draft_created_at": "2026-12-31T06:29:02+03:00",
+        "readback_all_ok": true,
+        "images": 15,
+        "video": true,
+        "translations_10": "bkz. operations/translations/STATUS.json"
+      },
+      "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/OGLAKBURC_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "decision": "KABUL 1. deneme"
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "pair": "USD/TRY",
-  "rate": 51.677,
+  "rate": 51.702,
   "source": "ECB reference (frankfurter.dev)",
-  "source_as_of": "2026-12-29",
-  "fetched_at": "2026-12-30T06:13:02+03:00"
+  "source_as_of": "2026-12-30",
+  "fetched_at": "2026-12-31T06:13:17+03:00"
 }

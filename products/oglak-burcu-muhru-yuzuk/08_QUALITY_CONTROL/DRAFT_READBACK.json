@@ -1,0 +1,78 @@
+{
+  "listing_id": 4652322545,
+  "read_at": "2026-12-31T06:29:49+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Capricorn Zodiac Signet Ring, 925 Sterling Silver Sea Goat Signet, Astrology Jewelry, Zodiac Birthday Gift",
+  "tags": [
+    "capricorn ring",
+    "capricorn gift",
+    "sea goat ring",
+    "zodiac signet ring",
+    "astrology ring",
+    "horoscope jewelry",
+    "star sign ring",
+    "capricorn jewelry",
+    "oxidized silver ring",
+    "sterling silver ring",
+    "mens signet ring",
+    "octagon signet ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61542697,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      21639.36
+    ],
+    "Micro Gold Plated": [
+      27093.92
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}
