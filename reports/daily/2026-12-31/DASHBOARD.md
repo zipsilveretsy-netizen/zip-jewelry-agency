@@ -12,3 +12,6 @@
 
 ## ZIP-TASK-18 (som altın)
 20 ilan eklendi (20/20 TAMAM), 5 çeviri; kuyruk 85/87, kalan 2. Ayrıntı: ZIP-TASK-18.md
+
+## ZIP-TASK-19 (alt text, 17:41–18:58)
+20/20 ilan, 286 görsel alt text; geri okuma 20/20 TAMAM, 429 yok. Kalan 156 ilan / 2079 görsel. Bulgular: 4 ilanda beden kartında "DRAFT" notu, Dragon and Koi "ABD gümrük vergisi yok" + "Solid gold on request", Creation of Adam kartlarında farklı isim (Divine Touch), Miraculous Medal ambalaj fotosu yok. Rapor: ZIP-TASK-19.md
