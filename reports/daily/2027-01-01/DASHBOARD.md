@@ -15,3 +15,6 @@ DONE — 2 yeni API taslak: Kıpçak Yüzük 4652973333, Ejderhanın Öfkesi Yü
 
 ## ZIP-TASK-18 (som altın)
 5 ilan eklendi (5/5 TAMAM), 5 çeviri 10/10; **yüzük kuyruğu tamamlandı (90/90)**. TRANSLATE_PENDING 26. Ayrıntı: ZIP-TASK-18.md
+
+## ZIP-TASK-19 (alt text, 17:41–19:24)
+20/20 ilan, 263 görsel alt text; geri okuma 20/20 TAMAM, 429 yok. Kalan 143 ilan / 1901 görsel. Bulgular: 3 ilanda beden kartında "DRAFT" notu, Greek Gods "ABD gümrük vergisi yok" + "Solid gold on request", Veiled Vestal ve Ancient Roman'da ambalaj fotosu yok. Rapor: ZIP-TASK-19.md
