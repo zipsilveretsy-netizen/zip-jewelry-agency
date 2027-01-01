@@ -248,3 +248,4 @@
 - 2027-01-01 ZIP-00: Sepet sorunu devam (alıcı: Buy it now $37,42) → altın ikiz ilan linki gönderildi (Samet onayı). Önceki teşhis düzeltildi (ilan 4644354421, som altın yok). Kilit bırakıldı.
 - 2027-01-01 ZIP-00: Sepet sorunu yaşayan alıcıya $212,39 özel sipariş teklifi (link çalışmazsa) gönderildi — Samet talimatı. Kilit bırakıldı.
 - 2027-01-01 ZIP-TASK-11: 30 pin yüklendi (Upload successful); 12-31 yüklemesinden 11 Mythology pini yayınlandı, 10'u pinned_ids'e eklendi (285). Religious video pinleri hâlâ düşüyor.
+- 2027-01-01 ZIP-00: Yanlış fiyatlı özel sipariş ilanı (%45 indirim otomatik → $116,81) satın alınmadan deaktive edildi (Samet talimatı). Ders LESSONS_LEARNED. Kilit bırakıldı.

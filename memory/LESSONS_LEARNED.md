@@ -32,3 +32,4 @@
 - Müşteriye çözüm: ürünü sepetten silip ilandan yeniden eklemek.
 - Gelecekte: toplu varyant güncellemesi öncesi bu yan etki Samet'e bildirilir; güncellenen 90 yüzükte eski sepetler aynı uyarıyı verebilir.
 - Ders: müşteri sorununda önce müşterinin gerçek ilan linkini/ID’sini al, sonra teşhis yaz (favori görselden ilan tahmini yanlış ilana götürdü).
+- 2027-01-01: Mağaza geneli indirim (shop-wide sale) Etsy özel sipariş (custom order) ilanlarına da otomatik uygulanır. Özel sipariş fiyatı = hedef ÷ (1 − indirim) girilmeli ya da indirim o gün bitmişse hedef fiyat girilmeli; yayından önce alıcı görünümü kontrol edilir.
