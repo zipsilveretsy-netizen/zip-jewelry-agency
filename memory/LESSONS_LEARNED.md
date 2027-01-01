@@ -28,6 +28,7 @@
 | 2026-12-31 | QC: site CAD render'ında görünen ama gerçek fotoda görülemeyen özellik (Başmelekler iç yüzey yazısı) ilana "as pictured" diye girdi — kaynak hiyerarşisi: gerçek fotoda doğrulanmayan özellik ya teyit edilmeli ya "per maker's design render" ile sınırlandırılmalı. Burç yüzüklerinde aynı Sheet değerleri kalıntı sanılmamalı; Sheet'ten doğrulanmalı. | ZIP-TASK-02 |
 
 ## 2027-01-01 — Varyant yeniden yazımı sepetleri bozar (D-055)
-- Inventory PUT (solid_gold.py) tüm ürün/offering kimliklerini yeniler. Güncellemeden önce sepete eklenmiş ürünler "The price of this changed / Choose quantity" uyarısı verir ve indirim görünmez (Two Stone Pinky 4647694880: "in 15 other carts").
+- Inventory PUT (solid_gold.py) tüm ürün/offering kimliklerini yeniler. Güncellemeden önce sepete eklenmiş ürünler "The price of this changed / Choose quantity" uyarısı verir ve indirim görünmez (varsayım; 2027-01-01 vakasında asıl ilan gümüş 4644354421 idi ve som altın eklenmemişti — bu vaka için neden DOĞRULANMADI).
 - Müşteriye çözüm: ürünü sepetten silip ilandan yeniden eklemek.
 - Gelecekte: toplu varyant güncellemesi öncesi bu yan etki Samet'e bildirilir; güncellenen 90 yüzükte eski sepetler aynı uyarıyı verebilir.
+- Ders: müşteri sorununda önce müşterinin gerçek ilan linkini/ID’sini al, sonra teşhis yaz (favori görselden ilan tahmini yanlış ilana götürdü).
