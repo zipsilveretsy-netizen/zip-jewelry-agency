@@ -12,3 +12,6 @@ DONE — 2 yeni API taslak: Kıpçak Yüzük 4652973333, Ejderhanın Öfkesi Yü
 
 ## ZIP-TASK-02 (QC, 07:02–07:30)
 2 kontrol · 2 geçti · 0 revizyon · 0 kritik · ort. 96,0. Kıpçak Yüzük 96 · Ejderhanın Öfkesi Yüzük 96 → YAYINA HAZIR (A-098, A-099, Samet elle yayınlar). Site↔Sheet ağırlık farkı Q-66 (engel değil). Rapor: ZIP-TASK-02.md
+
+## ZIP-TASK-18 (som altın)
+5 ilan eklendi (5/5 TAMAM), 5 çeviri 10/10; **yüzük kuyruğu tamamlandı (90/90)**. TRANSLATE_PENDING 26. Ayrıntı: ZIP-TASK-18.md

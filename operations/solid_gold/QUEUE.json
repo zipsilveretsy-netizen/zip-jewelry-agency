@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-31T12:33:02",
- "rings_active": 170,
+ "built_at": "2027-01-01T12:33:23",
+ "rings_active": 173,
  "items": [
   {
    "listing_id": 4630639250,
    "title": "Gold Plated Last Supper Ring, 925 Sterling Silver Jesus Ring, Christian Religiou",
-   "views": 163,
+   "views": 168,
    "status": "DONE"
   },
   {
@@ -23,13 +23,13 @@
   {
    "listing_id": 4644699677,
    "title": "Gold Plated Spartan Skull Ring, 925 Sterling Silver Spartan Helmet Shield Band, ",
-   "views": 47,
+   "views": 48,
    "status": "DONE"
   },
   {
    "listing_id": 4644696869,
    "title": "Gold Plated Knight&#39;s Oath Ring, 925 Sterling Silver Cross Pattee Skull Signe",
-   "views": 8,
+   "views": 9,
    "status": "DONE"
   },
   {
@@ -41,7 +41,7 @@
   {
    "listing_id": 4643287894,
    "title": "Gold Plated Egyptian Hieroglyph Ring, 925 Sterling Silver Ancient Egypt Band, Hi",
-   "views": 5,
+   "views": 6,
    "status": "DONE"
   },
   {
@@ -53,7 +53,7 @@
   {
    "listing_id": 4630638392,
    "title": "Gold Plated Saint Benedict Ring, 925 Sterling Silver Catholic Signet Ring, Two T",
-   "views": 41,
+   "views": 42,
    "status": "DONE"
   },
   {
@@ -71,7 +71,7 @@
   {
    "listing_id": 4640788585,
    "title": "Gold Plated Creation of Adam Ring, 925 Sterling Silver Michelangelo Inspired Ban",
-   "views": 11,
+   "views": 12,
    "status": "DONE"
   },
   {
@@ -105,6 +105,12 @@
    "status": "DONE"
   },
   {
+   "listing_id": 4643289148,
+   "title": "Gold Plated Roman Legion Skull Ring, 925 Sterling Silver SPQR Centurion Band, An",
+   "views": 22,
+   "status": "DONE"
+  },
+  {
    "listing_id": 4640360950,
    "title": "Gold Plated Greek Gods Ring, 925 Sterling Silver Mythology Band, Ancient Greek J",
    "views": 22,
@@ -120,12 +126,6 @@
    "listing_id": 4648301712,
    "title": "Gold Plated Masonic Ring, 925 Sterling Silver Square and Compass G Ring, Freemas",
    "views": 0,
-   "status": "PENDING"
-  },
-  {
-   "listing_id": 4643289148,
-   "title": "Gold Plated Roman Legion Skull Ring, 925 Sterling Silver SPQR Centurion Band, An",
-   "views": 20,
    "status": "DONE"
   },
   {
@@ -135,15 +135,15 @@
    "status": "DONE"
   },
   {
-   "listing_id": 4641646524,
-   "title": "Gold Plated Japanese Lotus Ring, 925 Sterling Silver Floral Band, Lotus Flower J",
-   "views": 15,
+   "listing_id": 4647694880,
+   "title": "Gold Plated Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone R",
+   "views": 17,
    "status": "DONE"
   },
   {
-   "listing_id": 4647694880,
-   "title": "Gold Plated Two Stone Pinky Ring, 925 Sterling Silver Red and Clear Pear Stone R",
-   "views": 14,
+   "listing_id": 4641646524,
+   "title": "Gold Plated Japanese Lotus Ring, 925 Sterling Silver Floral Band, Lotus Flower J",
+   "views": 15,
    "status": "DONE"
   },
   {
@@ -155,7 +155,7 @@
   {
    "listing_id": 4649440870,
    "title": "Gold Plated Joker Card Signet Ring, 925 Sterling Silver Jester Playing Card Ring",
-   "views": 11,
+   "views": 12,
    "status": "DONE"
   },
   {
@@ -165,15 +165,15 @@
    "status": "DONE"
   },
   {
-   "listing_id": 4643300849,
-   "title": "Gold Plated Ace of Spades Ring, 925 Sterling Silver Engraved Spade Signet, Baroq",
+   "listing_id": 4646954533,
+   "title": "Gold Plated Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident ",
    "views": 10,
    "status": "DONE"
   },
   {
-   "listing_id": 4646954533,
-   "title": "Gold Plated Poseidon Ring, 925 Sterling Silver Greek Sea God Head Ring, Trident ",
-   "views": 9,
+   "listing_id": 4643300849,
+   "title": "Gold Plated Ace of Spades Ring, 925 Sterling Silver Engraved Spade Signet, Baroq",
+   "views": 10,
    "status": "DONE"
   },
   {
@@ -183,15 +183,15 @@
    "status": "DONE"
   },
   {
-   "listing_id": 4644691272,
-   "title": "Gold Plated Double Skull Signet Ring, 925 Sterling Silver Rectangular Skull Bar ",
+   "listing_id": 4645385387,
+   "title": "Gold Plated School of Athens Ring, 925 Sterling Silver Plato Aristotle Band, Phi",
    "views": 8,
    "status": "DONE"
   },
   {
-   "listing_id": 4645385387,
-   "title": "Gold Plated School of Athens Ring, 925 Sterling Silver Plato Aristotle Band, Phi",
-   "views": 7,
+   "listing_id": 4644691272,
+   "title": "Gold Plated Double Skull Signet Ring, 925 Sterling Silver Rectangular Skull Bar ",
+   "views": 8,
    "status": "DONE"
   },
   {
@@ -267,6 +267,12 @@
    "status": "DONE"
   },
   {
+   "listing_id": 4649439960,
+   "title": "Gold Plated Dragon Scale Ring, 925 Sterling Silver Armor Scale Band Ring with Po",
+   "views": 2,
+   "status": "DONE"
+  },
+  {
    "listing_id": 4649438186,
    "title": "Gold Plated Broken Throne Ring, 925 Sterling Silver Raw Textured Ring with Two B",
    "views": 2,
@@ -321,14 +327,20 @@
    "status": "DONE"
   },
   {
-   "listing_id": 4649439960,
-   "title": "Gold Plated Dragon Scale Ring, 925 Sterling Silver Armor Scale Band Ring with Po",
+   "listing_id": 4649963367,
+   "title": "Zeus Ring, 925 Sterling Silver Greek God Head Ring, Gold Laurel Wreath Mythology",
    "views": 1,
    "status": "DONE"
   },
   {
    "listing_id": 4649958032,
    "title": "Hermes Winged Ring, 925 Sterling Silver Greek God Head Ring, Gold Wings Mytholog",
+   "views": 1,
+   "status": "DONE"
+  },
+  {
+   "listing_id": 4648308431,
+   "title": "Gold Plated Majestic Signet Ring, 925 Sterling Silver Engraved Scroll Shoulder S",
    "views": 1,
    "status": "DONE"
   },
@@ -342,7 +354,7 @@
    "listing_id": 4644697657,
    "title": "Gold Plated Ace of Spades Banner Ring, 925 Sterling Silver Spade Signet, Poker B",
    "views": 1,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4644026412,
@@ -369,6 +381,30 @@
    "status": "DONE"
   },
   {
+   "listing_id": 4640363900,
+   "title": "Gold Plated Eagle Ring, 925 Sterling Silver Gothic Eagle Statement Ring, Baroque",
+   "views": 1,
+   "status": "PENDING"
+  },
+  {
+   "listing_id": 4652322073,
+   "title": "Sagittarius Zodiac Signet Ring, 925 Sterling Silver Centaur Archer Signet, Astro",
+   "views": 0,
+   "status": "PENDING"
+  },
+  {
+   "listing_id": 4652316416,
+   "title": "Leo Zodiac Signet Ring, 925 Sterling Silver Roaring Lion Signet, Astrology Jewel",
+   "views": 0,
+   "status": "PENDING"
+  },
+  {
+   "listing_id": 4652315952,
+   "title": "Archangels Protector Ring, 925 Sterling Silver Saint Michael Band, Christian Arc",
+   "views": 0,
+   "status": "PENDING"
+  },
+  {
    "listing_id": 4649447537,
    "title": "Gold Plated Viking Signet Ring, 925 Sterling Silver Valknut Signet Ring with Nor",
    "views": 0,
@@ -377,12 +413,6 @@
   {
    "listing_id": 4649956384,
    "title": "Heracles Ring, 925 Sterling Silver Greek Hero Head Ring with Gold Accents, Mytho",
-   "views": 0,
-   "status": "DONE"
-  },
-  {
-   "listing_id": 4649963367,
-   "title": "Zeus Ring, 925 Sterling Silver Greek God Head Ring, Gold Laurel Wreath Mythology",
    "views": 0,
    "status": "DONE"
   },
@@ -408,119 +438,107 @@
    "listing_id": 4649002249,
    "title": "Venus Apollo Ring, 925 Sterling Silver Band with Gold Plated God Portraits, Roma",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4648298010,
    "title": "Gold Plated Skull Solitaire Ring, 925 Sterling Silver Red Princess Cut Stone Got",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4648298598,
    "title": "Gold Plated Mountain Ring, 925 Sterling Silver Mountain Range Silhouette Ring, N",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4648299166,
    "title": "Gold Plated Stratium Ring, 925 Sterling Silver Floral Branch and Mountain Band R",
    "views": 0,
-   "status": "PENDING"
-  },
-  {
-   "listing_id": 4648308431,
-   "title": "Gold Plated Majestic Signet Ring, 925 Sterling Silver Engraved Scroll Shoulder S",
-   "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4648300476,
    "title": "Gold Plated Koi Fish Ring, 925 Sterling Silver Japanese Koi Wave Band Ring, Koi ",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4648301084,
    "title": "Gold Plated Gothic Royal Ring, 925 Sterling Silver Baroque Scroll Ring, Dark Blu",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4647701621,
    "title": "Gold Plated Song of Leaves Ring, 925 Sterling Silver Red Stone Leaf Band, Nature",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4647707107,
    "title": "Gold Plated Snake Skin Ring, 925 Sterling Silver Reptile Scale Band, Oxidized Te",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4646953095,
    "title": "Gold Plated Leonidas Ring, 925 Sterling Silver Spartan Warrior Band, Lambda Shie",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4647704111,
    "title": "Gold Plated Spear Ring, 925 Sterling Silver Oxidized Textured Band, Warrior Spea",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4646951511,
    "title": "Gold Plated Benedictus Winged Monk Ring, 925 Sterling Silver Baroque Engraved Wi",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4645378122,
    "title": "Gold Plated Pegasus Signet Ring, 925 Sterling Silver Roman Legion III Augusta Ri",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4644700819,
    "title": "Gold Plated Skull Band Ring, 925 Sterling Silver Gothic Skull Eternity Band, Wra",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4644031244,
    "title": "Gold Plated Wings of Rebellion Ring, 925 Sterling Silver Skull and Wings Band, G",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4644034277,
    "title": "Gold Plated Last Supper Signet Ring, 925 Sterling Silver Pray For Us Ring, Chris",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4642480510,
    "title": "Gold Plated Wind and Flowers Ring, 925 Sterling Silver Japanese Floral Band, Nat",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4641639430,
    "title": "Gold Plated Eve and Serpent Ring, 925 Sterling Silver Garden of Eden Signet, Got",
    "views": 0,
-   "status": "PENDING"
+   "status": "DONE"
   },
   {
    "listing_id": 4641659635,
    "title": "Gold Plated Broken Stone Ring, 925 Sterling Silver Wide Band, Cracked Rock Textu",
-   "views": 0,
-   "status": "PENDING"
-  },
-  {
-   "listing_id": 4640363900,
-   "title": "Gold Plated Eagle Ring, 925 Sterling Silver Gothic Eagle Statement Ring, Baroque",
    "views": 0,
    "status": "PENDING"
   }
