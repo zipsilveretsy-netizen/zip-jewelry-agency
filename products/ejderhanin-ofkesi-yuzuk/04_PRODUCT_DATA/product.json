@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-126",
+  "slug": "ejderhanin-ofkesi-yuzuk",
+  "name_tr": "Ejderhanın Öfkesi Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/ejderhanin-ofkesi-yuzuk",
+  "sheet_rows": [
+    256,
+    257
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Ejderhanın Öfkesi Yüzük-925",
+    "Mikro Altın Kaplama": "Ejderhanın Öfkesi Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "10mm",
+    "height_cm": null,
+    "weight_g": "11 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 199.38,
+    "micro_gold_plated": 245.54
+  },
+  "data_issues": []
+}

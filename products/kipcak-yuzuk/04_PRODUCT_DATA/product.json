@@ -1,0 +1,32 @@
+{
+  "id": "ZJ-125",
+  "slug": "kipcak-yuzuk",
+  "name_tr": "Kıpçak Yüzük",
+  "category": "ring",
+  "website_url": "https://zipjewelrydesign.com/kipcak-925-ayar-gumus-yuzuk",
+  "sheet_rows": [
+    254,
+    255
+  ],
+  "skus": {
+    "925 Ayar Gümüş": "Kıpçak Yüzük-925",
+    "Mikro Altın Kaplama": "Kıpçak Yüzük-gold"
+  },
+  "measures_raw": {
+    "depth_cm": null,
+    "width_mm": "25mm",
+    "height_cm": null,
+    "weight_g": "14 gram"
+  },
+  "measures_valid": {
+    "depth_cm": false,
+    "width_mm": true,
+    "height_cm": false,
+    "weight_g": true
+  },
+  "price_suggested_usd": {
+    "925_silver": 215.86,
+    "micro_gold_plated": 271.91
+  },
+  "data_issues": []
+}

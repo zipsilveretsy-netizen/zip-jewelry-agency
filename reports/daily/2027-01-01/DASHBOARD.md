@@ -6,3 +6,6 @@
 
 ## ZIP-TASK-12 (gece kapak)
 DONE — 4 yeni aktif ilan (Gold Arcus Cuff, Archangels, Leo, Sagittarius) kept (8,5–9/10); yükleme yok. Kalan kayıtsız: 0. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:00 üretim)
+DONE — 2 yeni API taslak: Kıpçak Yüzük 4652973333, Ejderhanın Öfkesi Yüzük 4652973789 (AI kapak KABUL 1. deneme, 10 dil çeviri, geri okuma OK). 3 ilan active doğrulandı → Sheet 248–251, 258–259 sarı. Taslakta: Oğlak + bugünkü 2. **Sheet'te yeni aday kalmadı.** Rapor: ZIP-TASK-01.md

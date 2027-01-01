@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T07:00:00+03:00",
+  "updated": "2027-01-01T06:41:10+03:00",
   "source_snapshot": "backups/sheet-snapshots/urunler_2026-12-10.xlsx",
   "status_values": [
     "NEW_PRODUCT",
@@ -10504,7 +10504,7 @@
         258,
         259
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Başmelekler Koruyucu Yüzük-925",
         "Mikro Altın Kaplama": "Başmelekler Koruyucu Yüzük-gold"
@@ -10530,8 +10530,8 @@
         "folder_id": "1uvhnOvw8niyNsSBr2mo1Og4gbqTQ9jy9"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": "D-048 dini öncelik",
       "history": [
@@ -10558,6 +10558,12 @@
           "by": "ZIP-05",
           "qc": "READY_FOR_APPROVAL",
           "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 93/100, kritik hata yok; A-094 YAYINA HAZIR — Samet elle yayınlar; iç yüzey yazısı gerçek fotoda doğrulanamadı → Q-65, yayından önce teyit"
+        },
+        {
+          "at": "2027-01-01T06:22:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active (Samet elle yayınladı) → PUBLISHED_VERIFIED; Sheet satırları [258, 259] SKU doğrulanıp sarıya boyandı, yeniden indirilerek doğrulandı"
         }
       ],
       "etsy": {
@@ -10568,14 +10574,17 @@
         "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
         "section": "Religious Rings",
         "draft_id": "4652315952",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652315952",
         "draft_created_at": "2026-12-31T06:26:00+03:00",
         "readback_all_ok": true,
         "images": 17,
         "video": true,
-        "translations_10": "bkz. operations/translations/STATUS.json"
+        "translations_10": "bkz. operations/translations/STATUS.json",
+        "listing_id": "4652315952",
+        "listing_url": "https://www.etsy.com/listing/4652315952",
+        "published_verified_at": "2027-01-01T06:22:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -10601,7 +10610,7 @@
         248,
         249
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Aslan Burcu Mührü Yüzük-925",
         "Mikro Altın Kaplama": "Aslan Burcu Mührü Yüzük-gold"
@@ -10627,8 +10636,8 @@
         "folder_id": "1TFr92w1_PnyznC60J5UQb2Kco7BbJuPN"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10655,6 +10664,12 @@
           "by": "ZIP-05",
           "qc": "READY_FOR_APPROVAL",
           "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 98/100, kritik hata yok; A-095 YAYINA HAZIR — Samet elle yayınlar"
+        },
+        {
+          "at": "2027-01-01T06:22:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active (Samet elle yayınladı) → PUBLISHED_VERIFIED; Sheet satırları [248, 249] SKU doğrulanıp sarıya boyandı, yeniden indirilerek doğrulandı"
         }
       ],
       "etsy": {
@@ -10665,14 +10680,17 @@
         "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4652316416",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652316416",
         "draft_created_at": "2026-12-31T06:27:04+03:00",
         "readback_all_ok": true,
         "images": 15,
         "video": true,
-        "translations_10": "bkz. operations/translations/STATUS.json"
+        "translations_10": "bkz. operations/translations/STATUS.json",
+        "listing_id": "4652316416",
+        "listing_url": "https://www.etsy.com/listing/4652316416",
+        "published_verified_at": "2027-01-01T06:22:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -10698,7 +10716,7 @@
         250,
         251
       ],
-      "sheet_yellow": false,
+      "sheet_yellow": true,
       "skus": {
         "925 Ayar Gümüş": "Yay Burcu Mührü Yüzük-925",
         "Mikro Altın Kaplama": "Yay Burcu Mührü Yüzük-gold"
@@ -10724,8 +10742,8 @@
         "folder_id": "1JwTsyel2cpv5pB-alHZt6upICvW5oLnp"
       },
       "data_issues": [],
-      "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "status": "SHEET_MARKED",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10752,6 +10770,12 @@
           "by": "ZIP-05",
           "qc": "READY_FOR_APPROVAL",
           "note": "ZIP-TASK-02 bağımsız QC (D-028 yerel) 94/100, kritik hata yok; A-096 YAYINA HAZIR — Samet elle yayınlar"
+        },
+        {
+          "at": "2027-01-01T06:22:00+03:00",
+          "by": "ZIP-06",
+          "stage": "SHEET_MARKED",
+          "note": "ZIP-TASK-01 Adım 0: API state=active (Samet elle yayınladı) → PUBLISHED_VERIFIED; Sheet satırları [250, 251] SKU doğrulanıp sarıya boyandı, yeniden indirilerek doğrulandı"
         }
       ],
       "etsy": {
@@ -10762,14 +10786,17 @@
         "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4652322073",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652322073",
         "draft_created_at": "2026-12-31T06:28:03+03:00",
         "readback_all_ok": true,
         "images": 16,
         "video": true,
-        "translations_10": "bkz. operations/translations/STATUS.json"
+        "translations_10": "bkz. operations/translations/STATUS.json",
+        "listing_id": "4652322073",
+        "listing_url": "https://www.etsy.com/listing/4652322073",
+        "published_verified_at": "2027-01-01T06:22:00+03:00"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -10880,6 +10907,172 @@
         "result": "READY_FOR_APPROVAL",
         "approval": "A-097",
         "report": "products/oglak-burcu-muhru-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
+      }
+    },
+    {
+      "id": "ZJ-125",
+      "slug": "kipcak-yuzuk",
+      "name_tr": "Kıpçak Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/kipcak-925-ayar-gumus-yuzuk",
+      "sheet_rows": [
+        254,
+        255
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Kıpçak Yüzük-925",
+        "Mikro Altın Kaplama": "Kıpçak Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "25mm",
+        "height_cm": null,
+        "weight_g": "14 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 215.86,
+        "micro_gold_plated": 271.91
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1cKuzjwqGKcnOkwta6W8x6pcE8SB0J8e_"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2027-01-01T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2027-01-01: Sheet taramasında boyanmamış — bugünkü üretime alındı (dini değil; Sheet sırası)"
+        },
+        {
+          "at": "2027-01-01T06:24:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2027-01-01: kaynak, V4 görsel (01 ChatGPT AI kapak KABUL 1. deneme), REAL_VIDEO, validator --ring GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2027-01-01T06:41:10+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4652973333 — geri okuma all_ok=True; 16 görsel (son ambalaj) + REAL_VIDEO 12 sn; 10 dil çeviri OK (D-053); TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "22379.50",
+          "Micro Gold Plated": "28190.54"
+        },
+        "fx": "51.838 USD/TRY (ECB reference (frankfurter.dev), 2026-12-31; alındı 2027-01-01T06:13:33+03:00)",
+        "section": "Historical Rings",
+        "draft_id": "4652973333",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652973333",
+        "draft_created_at": "2027-01-01T06:23:31+03:00",
+        "readback_all_ok": true,
+        "images": 16,
+        "video": true,
+        "translations_10": "bkz. operations/translations/STATUS.json"
+      },
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KIPCAK_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "accepted": "1. deneme"
+      }
+    },
+    {
+      "id": "ZJ-126",
+      "slug": "ejderhanin-ofkesi-yuzuk",
+      "name_tr": "Ejderhanın Öfkesi Yüzük",
+      "category": "ring",
+      "website_url": "https://zipjewelrydesign.com/ejderhanin-ofkesi-yuzuk",
+      "sheet_rows": [
+        256,
+        257
+      ],
+      "sheet_yellow": false,
+      "skus": {
+        "925 Ayar Gümüş": "Ejderhanın Öfkesi Yüzük-925",
+        "Mikro Altın Kaplama": "Ejderhanın Öfkesi Yüzük-gold"
+      },
+      "measures_raw": {
+        "depth_cm": null,
+        "width_mm": "10mm",
+        "height_cm": null,
+        "weight_g": "11 gram"
+      },
+      "measures_valid": {
+        "depth_cm": false,
+        "width_mm": true,
+        "height_cm": false,
+        "weight_g": true
+      },
+      "price_suggested_usd": {
+        "925_silver": 199.38,
+        "micro_gold_plated": 245.54
+      },
+      "drive": {
+        "location": "Ana klasör",
+        "folder_id": "1gOkscE8iUcktj4kSxMBwQPazMQAMnxDZ"
+      },
+      "data_issues": [],
+      "status": "ETSY_DRAFT",
+      "stage": "ETSY_DRAFT",
+      "owner": "ZIP-06",
+      "priority": null,
+      "history": [
+        {
+          "at": "2027-01-01T06:30:00+03:00",
+          "by": "ZIP-00",
+          "stage": "SOURCE_COLLECTION",
+          "note": "ZIP-TASK-01 2027-01-01: Sheet taramasında boyanmamış — bugünkü üretime alındı (dini değil; Sheet sırası)"
+        },
+        {
+          "at": "2027-01-01T06:24:00+03:00",
+          "by": "ZIP-00",
+          "status": "READY_FOR_DRAFT",
+          "note": "ZIP-TASK-01 2027-01-01: kaynak, V4 görsel (01 ChatGPT AI kapak KABUL 1. deneme), REAL_VIDEO, validator --ring GEÇTİ, price_match GEÇTİ"
+        },
+        {
+          "at": "2027-01-01T06:41:10+03:00",
+          "by": "ZIP-06",
+          "status": "ETSY_DRAFT",
+          "note": "API taslak 4652973789 — geri okuma all_ok=True; 15 görsel (son ambalaj) + REAL_VIDEO 8,5 sn; 10 dil çeviri OK (D-053); TASK-12 Tetik A kapak 9/10 dokunulmadı; Sheet'e dokunulmadı (taslak)"
+        }
+      ],
+      "etsy": {
+        "price_try": {
+          "925 Sterling Silver": "20670.92",
+          "Micro Gold Plated": "25456.61"
+        },
+        "fx": "51.838 USD/TRY (ECB reference (frankfurter.dev), 2026-12-31; alındı 2027-01-01T06:13:33+03:00)",
+        "section": "Mythology Rings",
+        "draft_id": "4652973789",
+        "state": "draft",
+        "via": "api",
+        "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652973789",
+        "draft_created_at": "2027-01-01T06:25:03+03:00",
+        "readback_all_ok": true,
+        "images": 15,
+        "video": true,
+        "translations_10": "bkz. operations/translations/STATUS.json"
+      },
+      "hero_image": {
+        "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/EJDERHAOFKE_01_HERO_AI_v1.png",
+        "type": "AI_MOCKUP",
+        "accepted": "1. deneme"
       }
     }
   ]

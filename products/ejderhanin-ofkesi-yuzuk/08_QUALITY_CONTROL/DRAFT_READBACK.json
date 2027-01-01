@@ -1,0 +1,78 @@
+{
+  "listing_id": 4652973789,
+  "read_at": "2027-01-01T06:25:47+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Dragon&#39;s Fury Ring, 925 Sterling Silver Dragon Band Ring, Oxidized Mythology Dragon Ring for Men",
+  "tags": [
+    "dragon ring",
+    "dragon band ring",
+    "mythology ring",
+    "fantasy ring",
+    "dragon jewelry",
+    "mens dragon ring",
+    "oxidized silver ring",
+    "sterling silver ring",
+    "wide band ring",
+    "gothic dragon ring",
+    "dragon lover gift",
+    "statement ring",
+    "gift for him"
+  ],
+  "shop_section_id": 61388194,
+  "images": 15,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      20670.92
+    ],
+    "Micro Gold Plated": [
+      25456.61
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

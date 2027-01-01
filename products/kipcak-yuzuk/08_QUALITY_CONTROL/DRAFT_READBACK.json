@@ -1,0 +1,78 @@
+{
+  "listing_id": 4652973333,
+  "read_at": "2027-01-01T06:24:18+03:00",
+  "via": "Etsy Open API v3",
+  "state": "draft",
+  "title": "Kipchak Warrior Ring, 925 Sterling Silver Turkic Helmet Warrior Ring, Historical Mens Statement Ring",
+  "tags": [
+    "warrior ring",
+    "kipchak ring",
+    "turkic ring",
+    "helmet ring",
+    "historical ring",
+    "steppe warrior",
+    "medieval ring",
+    "knight helmet ring",
+    "mens statement ring",
+    "sterling silver ring",
+    "oxidized silver ring",
+    "anatolian jewelry",
+    "gift for him"
+  ],
+  "shop_section_id": 61339250,
+  "images": 16,
+  "videos": 1,
+  "variants": 90,
+  "prices": {
+    "925 Sterling Silver": [
+      22379.5
+    ],
+    "Micro Gold Plated": [
+      28190.54
+    ]
+  },
+  "properties": [
+    {
+      "Adjustable": [
+        "No"
+      ]
+    },
+    {
+      "Band color": [
+        "Silver"
+      ]
+    },
+    {
+      "Material multi": [
+        "Sterling silver",
+        "Gold"
+      ]
+    },
+    {
+      "Raw": [
+        "No"
+      ]
+    },
+    {
+      "Spinner": [
+        "No"
+      ]
+    },
+    {
+      "Gold solidity": [
+        "Gold plated"
+      ]
+    }
+  ],
+  "checks": {
+    "state_draft": true,
+    "title": true,
+    "tags_13": true,
+    "section": true,
+    "images": true,
+    "video": true,
+    "variants": true,
+    "prices": true
+  },
+  "all_ok": true
+}

@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-TASK-01",
-  "reason": "2027-01-01 üretim: 2 API taslak + çeviri",
-  "since": "2027-01-01T03:23:09+00:00",
-  "expires": "2027-01-01T05:23:09+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
