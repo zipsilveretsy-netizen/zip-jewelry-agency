@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "indirim durumu salt okuma (Etsy destek sorusu)",
-  "since": "2027-01-01T20:30:36+00:00",
-  "expires": "2027-01-01T22:30:36+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
