@@ -241,3 +241,4 @@
 - 2027-01-01 ZIP-TASK-18: som altın 5 ilan (geri okuma 5/5, 429 yok) — yüzük kuyruğu tamamlandı 90/90; çeviri 5 ilan 10/10; TRANSLATE_PENDING 26.
 - 2027-01-01 ZIP-00: John (C- tekrar alıcı) yeni yıl mesajına selam/teşekkür cevabı gönderildi (Samet onayı). Kilit bırakıldı.
 - 2027-01-01 ZIP-TASK-14: 2 altın ikiz taslak (Kıpçak 4653089302, Ejderhanın Öfkesi 4653096649), kapak 1/3 KABUL, geri okuma TAMAM; API PENDING 0; kilit bırakıldı.
+- 2027-01-01 ZIP-TASK-16: 8 ilan 10 dile çevrildi (bugün toplam 15; Gold Arcus dahil yeni aktif önce). Toplam 94/219, kalan 125. Uzun metinli Flora ve Gold Creation of Adam ertelendi.
