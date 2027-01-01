@@ -251,3 +251,4 @@
 - 2027-01-01 ZIP-00: Yanlış fiyatlı özel sipariş ilanı (%45 indirim otomatik → $116,81) satın alınmadan deaktive edildi (Samet talimatı). Ders LESSONS_LEARNED. Kilit bırakıldı.
 - 2027-01-01 ZIP-00: Sepet sorunu yaşayan alıcıya özel sipariş 4653391208 (19.147,69 TL → %45 indirimle US$212,39, doğrulandı) oluşturuldu ve mesajla iletildi — Samet talimatı. Kilit bırakıldı.
 - 2027-01-02 ZIP-00: Yeni alıcıya (School of Athens) gravür cevabı gönderildi — Samet talimatı. Kilit bırakıldı.
+- 2027-01-02 ZIP-00: John (2. sipariş, FedEx Pre-transit) kargo bilgilendirme mesajı gönderildi — Samet talimatı. Kilit bırakıldı.

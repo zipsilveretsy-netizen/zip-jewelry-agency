@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "John kargo bilgisi mesajı (Samet talimatı)",
-  "since": "2027-01-01T21:42:53+00:00",
-  "expires": "2027-01-01T23:42:53+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
