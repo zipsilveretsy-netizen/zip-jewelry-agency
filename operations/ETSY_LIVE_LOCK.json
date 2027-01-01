@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "müşteriye özel sipariş teklifi mesajı (Samet talimatı)",
-  "since": "2027-01-01T20:34:22+00:00",
-  "expires": "2027-01-01T22:34:22+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }

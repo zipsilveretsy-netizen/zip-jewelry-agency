@@ -246,3 +246,4 @@
 - 2027-01-01 ZIP-TASK-19: alt text 20 ilan / 263 görsel (geri okuma 20/20, 429 yok); kalan 143 ilan / 1901 görsel; bulgular: 3 DRAFT beden kartı, Greek Gods vergi/solid gold ifadesi, 2 ilanda ambalaj fotosu yok.
 - 2027-01-01 ZIP-00: Potansiyel alıcının sepet sorunu (varyant yeniden yazımı → eski sepet) çözüm mesajı gönderildi (Samet onayı); ders LESSONS_LEARNED. Kilit bırakıldı.
 - 2027-01-01 ZIP-00: Sepet sorunu devam (alıcı: Buy it now $37,42) → altın ikiz ilan linki gönderildi (Samet onayı). Önceki teşhis düzeltildi (ilan 4644354421, som altın yok). Kilit bırakıldı.
+- 2027-01-01 ZIP-00: Sepet sorunu yaşayan alıcıya $212,39 özel sipariş teklifi (link çalışmazsa) gönderildi — Samet talimatı. Kilit bırakıldı.
