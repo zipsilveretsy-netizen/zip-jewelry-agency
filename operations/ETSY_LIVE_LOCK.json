@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "müşteri sepet cevabı (Samet onaylı)",
+  "since": "2027-01-01T16:51:18+00:00",
+  "expires": "2027-01-01T18:51:18+00:00"
 }
