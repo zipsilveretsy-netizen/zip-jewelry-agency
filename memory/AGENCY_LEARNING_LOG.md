@@ -95,3 +95,4 @@ Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; a
 - 2026-12-31 ZIP-TASK-02: Bu makinede `python` Store kısayoluna gidiyor; betikler `py -3` (veya C:\Users\Administrator\tools\python312) ile çalışıyor. openpyxl her ortamda yok; xlsx zipfile ile salt okunabiliyor.
 - 2027-01-01 ZIP-API-ANALYTICS: API favori sayacı görüntülenmeden önce artabiliyor (Gold Masonic 4648301712: 0 gör. / 1 fav) — favori oranında payda 0 ise hesaplanamaz yazılmaya devam.
 - 2027-01-01 ZIP-TASK-01: Firma sitesinde ürün görsellerinin arasında 'gemini-generated-image' adlı AI görseller olabiliyor; collect_sources bunları possibly_ai işaretlemiyor (yalnız ai/render/ultra-realistic). Elle ayıklandı. 2 ChatGPT kapak 2 sekmede paralel, 2/2 ilk denemede KABUL (~3 dk).
+- 2027-01-01 ZIP-TASK-02: Firma sitesindeki ağırlık Sheet'ten her iki yönde sapabiliyor (Kıpçak 11↔14 g, Ejderha 13,5↔11 g); QC Sheet'i esas alıp farkı soru olarak açmaya devam. 1 ürün = 1 alt ajan ~3–4 dk.

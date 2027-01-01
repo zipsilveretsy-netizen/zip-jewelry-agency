@@ -2,6 +2,9 @@
 Kaynak: D-018 · Görev tanımları: automation/tasks/ · Yazım: en yeni kayıt üstte, tarihli (Europe/Istanbul).
 Müşteri kişisel verisi bu dosyaya yazılmaz (yalnız anonim kimlik + sayı; ayrıntı private/).
 
+## 2027-01-01 — ZIP-TASK-02 (parti 2027-01-01-0600, D-028 yerel QC, taslak)
+Kontrol 2 · başarılı 2 · revizyon 0 · kritik 0 · ort. 96,0. Kıpçak Yüzük 96 · Ejderhanın Öfkesi Yüzük 96 GEÇTİ. Fiyat = Y×2×51,838 2/2 kuruşu kuruşuna, varyant 90, Gold solidity = plated, ölçüler Sheet'ten, kalıntı yok (10 dil dahil), AI kapak sadakati 2/2. Not: site↔Sheet ağırlık farkı (Q-66), kaynakta olmayan etiketler (IB-021). Onay A-098, A-099. Rapor: reports/daily/2027-01-01/ZIP-TASK-02.md
+
 ## 2026-12-31 — ZIP-TASK-02 (parti 2026-12-31-0600, D-028 yerel QC, taslak)
 Kontrol 4 · başarılı 4 · revizyon 0 · kritik 0 · ort. 94,75. Aslan Burcu 98 · Yay Burcu 94 · Oğlak Burcu 94 · Başmelekler 93 GEÇTİ. Fiyat = Y×2×51,702 4/4 kuruşu kuruşuna, varyant 90, Gold solidity = plated, ölçüler Sheet'ten (site ~18 g / ~11 g kullanılmamış), burçlar arası kalıntı yok (10 dil dahil). Not: Başmelekler iç yüzey yazısı gerçek fotoda doğrulanamadı (Q-65). Onay A-094…A-097. Rapor: reports/daily/2026-12-31/ZIP-TASK-02.md
 

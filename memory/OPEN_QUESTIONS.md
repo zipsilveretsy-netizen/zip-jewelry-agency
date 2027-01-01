@@ -122,3 +122,6 @@ Heracles 4649956384, Hermes 4649958032, Spartan 4649958804, Zeus 4649963367 güm
 
 ## Q-65 — 2026-12-31 — Başmelekler Koruyucu Yüzük iç yüzey yazısı (firma sahibine; ZIP-TASK-02 QC)
 Taslak 4652315952 açıklaması "engraved inscription on the inner band, as pictured" diyor. Yazı ("ST. MICHAEL… DEFEND ME…") yalnız sitenin CAD render'larında (05/06) görünüyor; gerçek Drive fotolarında iç yüzey eldivenle kapalı. Soru: dökülen yüzüğün iç yüzeyinde bu yazı gerçekten var mı? Evet → A-094 olduğu gibi yayınlanabilir. Hayır → ZIP-04 ibareyi (ve 10 dil karşılığını) taslaktan çıkarır, readback + kısa QC. Altın ikizi de bu cevabı bekliyor (ZIP-TASK-14, BLOCKED_Q65, 2026-12-31). Durum: AÇIK.
+
+## Q-66 — 2027-01-01 — Kıpçak Yüzük ve Ejderhanın Öfkesi Yüzük ağırlığı (firma sahibine; ZIP-TASK-02 QC, isteğe bağlı)
+Site ↔ Sheet farkı: Kıpçak Yüzük site 11 g / Sheet 14 g (taslak 4652973333); Ejderhanın Öfkesi site ~13,5 g / Sheet 11 g (taslak 4652973789). Taslaklar kurala uygun olarak Sheet değerini kullanıyor; yayını engellemez. Sheet yanlışsa firma sahibi düzeltir, ZIP-04 açıklama + 09 kartı + 10 dil çeviriyi günceller. Durum: AÇIK.
