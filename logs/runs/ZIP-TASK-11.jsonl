@@ -22,3 +22,5 @@
 {"task":"ZIP-TASK-11","run_id":"2026-12-30-session","end":"2026-12-30T23:39:56+0300","status":"DONE","uploaded":30,"verified_added":16,"note":"Religious 10 video pin 3 gecedir düşüyor"}
 {"task":"ZIP-TASK-11","run_id":"2026-12-31-session","start":"2026-12-31T23:37:11+0300","status":"RUNNING","note":"Samet onayı 2026-12-24 sen yükle; oturum cron"}
 {"task":"ZIP-TASK-11","run_id":"2026-12-31-session","end":"2026-12-31T23:38:41+0300","status":"DONE","uploaded":30,"verified_added":0,"note":"12-30 video pinlerinin hiçbiri yayınlanmadı; aynı 30 video yeniden yüklendi"}
+{"task":"ZIP-TASK-11","run_id":"2027-01-01-session","start":"2027-01-01T23:37:15+0300","status":"RUNNING","note":"Samet onayı 2026-12-24 sen yükle; oturum cron"}
+{"task":"ZIP-TASK-11","run_id":"2027-01-01-session","end":"2027-01-01T23:40:05+0300","status":"DONE","uploaded":30,"verified_added":10,"note":"Mythology +11 (10 eşlendi); Religious video 5. gece düştü"}
