@@ -6,3 +6,4 @@
 {"task": "ZIP-TASK-18", "run_id": "2026-12-30", "start": "2026-12-30T12:32:43+03:00", "end": "2026-12-30T13:47:38+03:00", "status": "DONE", "added": 15, "readback_ok": 15, "skipped": 0, "gold_gram_24k_check": "~6079 TL (28 Ara) < 8000", "translations_pushed": 5, "translate_pending": 32, "total_done": 65, "queue_left": 22, "errors_429": 0}
 {"task": "ZIP-TASK-18", "run_id": "2026-12-31", "start": "2026-12-31T12:34:00+03:00", "status": "RUNNING"}
 {"task": "ZIP-TASK-18", "run_id": "2026-12-31", "start": "2026-12-31T12:34:00+03:00", "end": "2026-12-31T14:00:43+03:00", "status": "DONE", "added": 20, "readback_ok": 20, "skipped": 0, "gold_gram_24k_check": "~6000-6036 TL (27-29 Ara) < 8000", "translations_pushed": 5, "translate_pending": 28, "total_done": 85, "queue_left": 2, "errors_429": 0}
+{"task": "ZIP-TASK-18", "run_id": "2027-01-01", "start": "2027-01-01T12:33:00+03:00", "status": "RUNNING"}
