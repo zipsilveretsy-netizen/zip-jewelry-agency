@@ -239,3 +239,4 @@
 - 2026-12-31 ZIP-TASK-14: 3 altın taslak (Leo 4652509531, Sagittarius 4652502762, Capricorn 4652511127; geri okuma TAMAM, kapak 1/3); Başmelekler BLOCKED_Q65; Hermes kolye gold.json + kapak hazır (panel_copy 20/20 hazır); API PENDING 0; kilit alındı/bırakıldı, 429 yok.
 - 2026-12-31 ZIP-TASK-19: alt text 20 ilan / 286 görsel (geri okuma 20/20, 429 yok); kalan 156 ilan / 2079 görsel; bulgular: DRAFT beden kartları (4), Dragon&Koi vergi/solid gold ifadesi, Creation of Adam kart adı.
 - 2027-01-01 ZIP-TASK-18: som altın 5 ilan (geri okuma 5/5, 429 yok) — yüzük kuyruğu tamamlandı 90/90; çeviri 5 ilan 10/10; TRANSLATE_PENDING 26.
+- 2027-01-01 ZIP-00: John (C- tekrar alıcı) yeni yıl mesajına selam/teşekkür cevabı gönderildi (Samet onayı). Kilit bırakıldı.
