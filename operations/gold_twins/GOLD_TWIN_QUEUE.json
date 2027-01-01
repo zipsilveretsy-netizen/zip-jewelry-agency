@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-31T14:02:19+03:00",
-  "listings": 220,
+  "scanned_at": "2027-01-01T14:12:33+03:00",
+  "listings": 227,
   "paired": [
     {
       "key": "ace of spades banner ring",
@@ -111,6 +111,15 @@
       ]
     },
     {
+      "key": "capricorn zodiac signet ring",
+      "silver": [
+        4652322545
+      ],
+      "gold": [
+        4652511127
+      ]
+    },
+    {
       "key": "chi rho ring",
       "silver": [
         4620103290
@@ -199,6 +208,15 @@
       ],
       "gold": [
         4642482728
+      ]
+    },
+    {
+      "key": "dragon s fury ring",
+      "silver": [
+        4652973789
+      ],
+      "gold": [
+        4653096649
       ]
     },
     {
@@ -364,6 +382,15 @@
       ]
     },
     {
+      "key": "kipchak warrior ring",
+      "silver": [
+        4652973333
+      ],
+      "gold": [
+        4653089302
+      ]
+    },
+    {
       "key": "knight s oath ring",
       "silver": [
         4644442437
@@ -406,6 +433,15 @@
       ],
       "gold": [
         4644033645
+      ]
+    },
+    {
+      "key": "leo zodiac signet ring",
+      "silver": [
+        4652316416
+      ],
+      "gold": [
+        4652509531
       ]
     },
     {
@@ -568,6 +604,15 @@
       ],
       "gold": [
         4632176651
+      ]
+    },
+    {
+      "key": "sagittarius zodiac signet ring",
+      "silver": [
+        4652322073
+      ],
+      "gold": [
+        4652502762
       ]
     },
     {
@@ -1160,7 +1205,7 @@
     {
       "key": "archangels protector ring",
       "silver_id": 4652315952,
-      "silver_state": "draft",
+      "silver_state": "active",
       "title": "Archangels Protector Ring, 925 Sterling Silver Saint Michael Band, Christian Archangel Jewelry for Men",
       "sku": "Başmelekler Koruyucu Yüzük",
       "variations": 2,
@@ -1168,42 +1213,6 @@
       "duplicates": [],
       "status": "BLOCKED_Q65",
       "gold_id": null
-    },
-    {
-      "key": "leo zodiac signet ring",
-      "silver_id": 4652316416,
-      "silver_state": "draft",
-      "title": "Leo Zodiac Signet Ring, 925 Sterling Silver Roaring Lion Signet, Astrology Jewelry, Zodiac Birthday Gift",
-      "sku": "Aslan Burcu Mührü Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4652509531
-    },
-    {
-      "key": "sagittarius zodiac signet ring",
-      "silver_id": 4652322073,
-      "silver_state": "draft",
-      "title": "Sagittarius Zodiac Signet Ring, 925 Sterling Silver Centaur Archer Signet, Astrology Jewelry, Zodiac Birthday Gift",
-      "sku": "Yay Burcu Mührü Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4652502762
-    },
-    {
-      "key": "capricorn zodiac signet ring",
-      "silver_id": 4652322545,
-      "silver_state": "draft",
-      "title": "Capricorn Zodiac Signet Ring, 925 Sterling Silver Sea Goat Signet, Astrology Jewelry, Zodiac Birthday Gift",
-      "sku": "Oğlak Burcu Mührü Yüzük",
-      "variations": 2,
-      "method": "api",
-      "duplicates": [],
-      "status": "DRAFT",
-      "gold_id": 4652511127
     }
   ]
 }

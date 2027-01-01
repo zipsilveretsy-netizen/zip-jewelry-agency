@@ -240,3 +240,4 @@
 - 2026-12-31 ZIP-TASK-19: alt text 20 ilan / 286 görsel (geri okuma 20/20, 429 yok); kalan 156 ilan / 2079 görsel; bulgular: DRAFT beden kartları (4), Dragon&Koi vergi/solid gold ifadesi, Creation of Adam kart adı.
 - 2027-01-01 ZIP-TASK-18: som altın 5 ilan (geri okuma 5/5, 429 yok) — yüzük kuyruğu tamamlandı 90/90; çeviri 5 ilan 10/10; TRANSLATE_PENDING 26.
 - 2027-01-01 ZIP-00: John (C- tekrar alıcı) yeni yıl mesajına selam/teşekkür cevabı gönderildi (Samet onayı). Kilit bırakıldı.
+- 2027-01-01 ZIP-TASK-14: 2 altın ikiz taslak (Kıpçak 4653089302, Ejderhanın Öfkesi 4653096649), kapak 1/3 KABUL, geri okuma TAMAM; API PENDING 0; kilit bırakıldı.
