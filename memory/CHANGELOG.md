@@ -262,3 +262,4 @@
 - 2027-01-02 22:38 ZIP-00: Yeni alıcıdan sepet sorunu (2. vaka); Samet talimatıyla cevap gönderildi (ekran görüntüsü istendi). İndirim sayfası okundu: otomatik teklifler 132 verildi / 0 satış. LESSONS güncellendi. Kilit bırakıldı.
 - 2027-01-02 22:41 ZIP-00: 2. sepet vakası alıcısına teklif kodu alıp almadığı soruldu (hipotez testi); cevaba göre ABAN50/FAV50/SHOP50 geçici kapatma Samet'e sunulacak. Kilit bırakıldı.
 - 2027-01-02 ZIP-00: Sepet/ödeme sorunu Etsy desteğinde üst seviyeye iletildi (Samet gönderdi); Etsy e-postayla dönecek.
+- 2027-01-02 23:10 ZIP-00 (D-058): Günlük satış bitirildi; 15 günlük %45 ZIP15DAYS45JAN (3–17 Ocak) oluşturuldu; 4 otomatik teklif durdurulup yeni kodlarla %50 açıldı (CARTJAN50, FAVEJAN50, SHOPJAN50, THANKSJAN50). ZIP-TASK-03 güncellendi. Kilit bırakıldı.
