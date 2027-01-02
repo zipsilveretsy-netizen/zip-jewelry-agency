@@ -258,3 +258,4 @@
 - 2027-01-02 ZIP-TASK-16: 10 ilan 10 dile çevrildi (bugün toplam 15; 5'i ZIP-TASK-18). Toplam 106/225, kalan 119. Atlanan: 4653391208 Custom Order. Ertelenen (uzun): Athena, Chi Rho, Flora, Gold Creation of Adam.
 - 2027-01-02 16:06 ZIP-00: Samet talimatıyla 2 potansiyel alıcıya kısa takip mesajı gönderildi (ayrıntı private/); kilit alındı/bırakıldı.
 - 2027-01-02 18:21 ZIP-00: Sepet hatası yaşayan alıcı vazgeçti; teşekkür mesajı gönderildi (Samet açık talimatı, kilit ZIP-TASK-19'da API-only iken — istisna, kilit dosyasına dokunulmadı). Etsy destek takip metni hazır (private/).
+- 2027-01-02 ZIP-TASK-19: 20 ilan / 280 görsele alt text (API, geri okuma 20/20). Kalan 129 ilan / 1699 görsel. Bulgular raporda.

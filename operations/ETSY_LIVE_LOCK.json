@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-TASK-19",
-  "reason": "alt text",
-  "since": "2027-01-02T14:39:46+00:00",
-  "expires": "2027-01-02T16:39:46+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }

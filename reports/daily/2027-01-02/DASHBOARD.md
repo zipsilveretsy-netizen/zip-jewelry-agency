@@ -11,3 +11,6 @@ PARTIAL — yeni aday yok (Sheet son satır 259). Oğlak Burcu + Kıpçak active
 
 ## ZIP-TASK-18 (som altın)
 5 yeni yüzük ilanına Solid Gold eklendi (5/5 TAMAM), 1 skip (Custom Order), 5 çeviri 10/10. Gram altın ≈5.949 TL < 8.000. TRANSLATE_PENDING 23. Ayrıntı: ZIP-TASK-18.md
+
+## ZIP-TASK-19 (alt text, 17:40–18:56)
+20/20 ilan, 280 görsel alt text; geri okuma 20/20 TAMAM, 429 yok. Kalan 129 ilan / 1699 görsel. Bulgular: 4 ilanda beden kartında "DRAFT" notu, 3 gümüş ilanda altın foto, Valkyrie / Vitruvian / Saint Mark'ta ambalaj fotosu yok, Running Horses kartları "Galloping Horses" diyor. Rapor: ZIP-TASK-19.md
