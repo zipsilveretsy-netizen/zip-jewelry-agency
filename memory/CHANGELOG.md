@@ -261,3 +261,4 @@
 - 2027-01-02 ZIP-TASK-19: 20 ilan / 280 görsele alt text (API, geri okuma 20/20). Kalan 129 ilan / 1699 görsel. Bulgular raporda.
 - 2027-01-02 22:38 ZIP-00: Yeni alıcıdan sepet sorunu (2. vaka); Samet talimatıyla cevap gönderildi (ekran görüntüsü istendi). İndirim sayfası okundu: otomatik teklifler 132 verildi / 0 satış. LESSONS güncellendi. Kilit bırakıldı.
 - 2027-01-02 22:41 ZIP-00: 2. sepet vakası alıcısına teklif kodu alıp almadığı soruldu (hipotez testi); cevaba göre ABAN50/FAV50/SHOP50 geçici kapatma Samet'e sunulacak. Kilit bırakıldı.
+- 2027-01-02 ZIP-00: Sepet/ödeme sorunu Etsy desteğinde üst seviyeye iletildi (Samet gönderdi); Etsy e-postayla dönecek.
