@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "15 günlük %45 satış + 4 teklifi yenileme (Samet talimatı)",
+  "since": "2027-01-02T20:00:28+00:00",
+  "expires": "2027-01-02T22:00:28+00:00"
 }
