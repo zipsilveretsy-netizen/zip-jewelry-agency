@@ -1,7 +1,7 @@
 {
-  "locked": false,
-  "owner": null,
-  "reason": null,
-  "since": null,
-  "expires": null
+  "locked": true,
+  "owner": "ZIP-00",
+  "reason": "eski teklif kodlarını iptal (D-058)",
+  "since": "2027-01-02T20:07:07+00:00",
+  "expires": "2027-01-02T22:07:07+00:00"
 }
