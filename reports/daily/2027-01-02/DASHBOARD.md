@@ -8,3 +8,6 @@ DONE — 6 yeni aktif ilan: 5 kept (Kipchak, Capricorn, Gold Dragon's Fury, Gold
 
 ## ZIP-TASK-01 (06:00 üretim)
 PARTIAL — yeni aday yok (Sheet son satır 259). Oğlak Burcu + Kıpçak active → Sheet 252–255 sarı. Ejderhanın Öfkesi gümüş taslakta, altın ikizi active → 256–257 boyanmadı (Samet kararı). Rapor: ZIP-TASK-01.md
+
+## ZIP-TASK-18 (som altın)
+5 yeni yüzük ilanına Solid Gold eklendi (5/5 TAMAM), 1 skip (Custom Order), 5 çeviri 10/10. Gram altın ≈5.949 TL < 8.000. TRANSLATE_PENDING 23. Ayrıntı: ZIP-TASK-18.md

@@ -1079,7 +1079,69 @@
    "products": 225,
    "desc": "updated",
    "errors": []
+  },
+  "4652973333": {
+   "at": "2027-01-02T12:33:41",
+   "weight_g": 14.0,
+   "prices": {
+    "14K": 252522,
+    "18K": 385412,
+    "24K": 637214
+   },
+   "products": 225,
+   "desc": "updated",
+   "errors": []
+  },
+  "4652502762": {
+   "at": "2027-01-02T12:35:54",
+   "weight_g": 13.0,
+   "prices": {
+    "14K": 234485,
+    "18K": 357882,
+    "24K": 591699
+   },
+   "products": 225,
+   "desc": "updated",
+   "errors": []
+  },
+  "4652509531": {
+   "at": "2027-01-02T12:38:08",
+   "weight_g": 13.0,
+   "prices": {
+    "14K": 234485,
+    "18K": 357882,
+    "24K": 591699
+   },
+   "products": 225,
+   "desc": "updated",
+   "errors": []
+  },
+  "4653096649": {
+   "at": "2027-01-02T12:40:21",
+   "weight_g": 11.0,
+   "prices": {
+    "14K": 198410,
+    "18K": 302824,
+    "24K": 500668
+   },
+   "products": 225,
+   "desc": "updated",
+   "errors": []
+  },
+  "4652322545": {
+   "at": "2027-01-02T12:42:34",
+   "weight_g": 13.0,
+   "prices": {
+    "14K": 234485,
+    "18K": 357882,
+    "24K": 591699
+   },
+   "products": 225,
+   "desc": "updated",
+   "errors": []
   }
  },
- "skip": {}
+ "skip": {
+  "4653391208": "Custom Order ilanı (tek kişiye özel, Size 5 US); varyant yapısı yok — kapsam dışı (2027-01-02)"
+ }
 }

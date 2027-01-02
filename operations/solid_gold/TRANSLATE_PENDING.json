@@ -16,16 +16,13 @@
   4641643748,
   4640773636,
   4640362380,
-  4649002249,
-  4648298010,
-  4648298598,
-  4648299166,
-  4648308431,
   4648300476,
   4648301084,
   4652322073,
   4652316416,
-  4652315952
+  4652315952,
+  4652973333,
+  4652322545
  ],
  "note": "2026-12-28: önceki push'lar STATUS 'done' yüzünden atlanmıştı; push <id> --force ile yeniden yazılacak; 2026-12-29: +3 (ZIP-TASK-18 bugünkü ilanlar; 429 nedeniyle bugün push yok); 2026-12-30: -5 (push --force 10/10), +6 (bugünkü ilanlar); 4640766360 7 paragraf çevrilmemiş, beklemede; 2026-12-30 ZIP-TASK-16: -7 (--force push); 2026-12-31: -5 (push --force 10/10), +8 (bugünkü ilanlar); ilk 16 ilanın work/<id>.json dosyası yok → önce work dosyası (başlık+etiket+eksik paragraf çevirisi) hazırlanmalı; 2027-01-01: -5 (push --force 10/10), +3 (bugünkü ilanlar, STATUS done)"
 }
