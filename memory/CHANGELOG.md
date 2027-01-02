@@ -259,3 +259,4 @@
 - 2027-01-02 16:06 ZIP-00: Samet talimatıyla 2 potansiyel alıcıya kısa takip mesajı gönderildi (ayrıntı private/); kilit alındı/bırakıldı.
 - 2027-01-02 18:21 ZIP-00: Sepet hatası yaşayan alıcı vazgeçti; teşekkür mesajı gönderildi (Samet açık talimatı, kilit ZIP-TASK-19'da API-only iken — istisna, kilit dosyasına dokunulmadı). Etsy destek takip metni hazır (private/).
 - 2027-01-02 ZIP-TASK-19: 20 ilan / 280 görsele alt text (API, geri okuma 20/20). Kalan 129 ilan / 1699 görsel. Bulgular raporda.
+- 2027-01-02 22:38 ZIP-00: Yeni alıcıdan sepet sorunu (2. vaka); Samet talimatıyla cevap gönderildi (ekran görüntüsü istendi). İndirim sayfası okundu: otomatik teklifler 132 verildi / 0 satış. LESSONS güncellendi. Kilit bırakıldı.

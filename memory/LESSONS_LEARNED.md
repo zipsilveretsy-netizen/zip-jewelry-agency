@@ -33,3 +33,4 @@
 - Gelecekte: toplu varyant güncellemesi öncesi bu yan etki Samet'e bildirilir; güncellenen 90 yüzükte eski sepetler aynı uyarıyı verebilir.
 - Ders: müşteri sorununda önce müşterinin gerçek ilan linkini/ID’sini al, sonra teşhis yaz (favori görselden ilan tahmini yanlış ilana götürdü).
 - 2027-01-01: Mağaza geneli indirim (shop-wide sale) Etsy özel sipariş (custom order) ilanlarına da otomatik uygulanır. Özel sipariş fiyatı = hedef ÷ (1 − indirim) girilmeli ya da indirim o gün bitmişse hedef fiyat girilmeli; yayından önce alıcı görünümü kontrol edilir.
+- 2027-01-02: Sepette "satın alınamıyor / price changed" şikâyeti 2. kez geldi (farklı alıcı, farklı ilan). Otomatik %50 teklifler son 30 günde 132 kez verilmiş (ABAN50 40, FAV50 78, SHOP50 14) ve hiçbiri satışa dönmemiş; günlük %45 indirimle birlikte çakışma şüphesi var (doğrulanmadı). Aynı şikâyet gelirse önce alıcıda teklif kodu olup olmadığını sor.
