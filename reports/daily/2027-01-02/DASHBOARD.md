@@ -5,3 +5,6 @@
 
 ## ZIP-TASK-12 (gece kapak)
 DONE — 6 yeni aktif ilan: 5 kept (Kipchak, Capricorn, Gold Dragon's Fury, Gold Leo, Gold Sagittarius; 8,5–9/10), 1 skipped (Custom Order 4653391208, yer tutucu görsel). Yükleme yok. Kalan kayıtsız: 0. Rapor: ZIP-TASK-12-gece.md
+
+## ZIP-TASK-01 (06:00 üretim)
+PARTIAL — yeni aday yok (Sheet son satır 259). Oğlak Burcu + Kıpçak active → Sheet 252–255 sarı. Ejderhanın Öfkesi gümüş taslakta, altın ikizi active → 256–257 boyanmadı (Samet kararı). Rapor: ZIP-TASK-01.md

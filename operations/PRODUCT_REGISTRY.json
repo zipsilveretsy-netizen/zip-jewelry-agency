@@ -10849,7 +10849,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10886,14 +10886,16 @@
         "fx": "51.702 USD/TRY (ECB reference (frankfurter.dev), 2026-12-30; alındı 2026-12-31T06:13:17+03:00)",
         "section": "Symbolic Rings",
         "draft_id": "4652322545",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652322545",
         "draft_created_at": "2026-12-31T06:29:02+03:00",
         "readback_all_ok": true,
         "images": 15,
         "video": true,
-        "translations_10": "bkz. operations/translations/STATUS.json"
+        "translations_10": "bkz. operations/translations/STATUS.json",
+        "published_verified_at": "2027-01-02T06:20:00+03:00",
+        "listing_url": "https://www.etsy.com/listing/4652322545"
       },
       "price_rule": "D-003 + D-019: Y×2×kur, kuruşa yuvarlama",
       "hero_image": {
@@ -10907,6 +10909,14 @@
         "result": "READY_FOR_APPROVAL",
         "approval": "A-097",
         "report": "products/oglak-burcu-muhru-yuzuk/08_QUALITY_CONTROL/KONTROL.md"
+      },
+      "sheet_marked": {
+        "rows": [
+          252,
+          253
+        ],
+        "at": "2027-01-02T06:20:00+03:00",
+        "verified": true
       }
     },
     {
@@ -10946,7 +10956,7 @@
       },
       "data_issues": [],
       "status": "ETSY_DRAFT",
-      "stage": "ETSY_DRAFT",
+      "stage": "SHEET_MARKED",
       "owner": "ZIP-06",
       "priority": null,
       "history": [
@@ -10977,19 +10987,29 @@
         "fx": "51.838 USD/TRY (ECB reference (frankfurter.dev), 2026-12-31; alındı 2027-01-01T06:13:33+03:00)",
         "section": "Historical Rings",
         "draft_id": "4652973333",
-        "state": "draft",
+        "state": "active",
         "via": "api",
         "draft_url": "https://www.etsy.com/your/shops/me/listing-editor/edit/4652973333",
         "draft_created_at": "2027-01-01T06:23:31+03:00",
         "readback_all_ok": true,
         "images": 16,
         "video": true,
-        "translations_10": "bkz. operations/translations/STATUS.json"
+        "translations_10": "bkz. operations/translations/STATUS.json",
+        "published_verified_at": "2027-01-02T06:20:00+03:00",
+        "listing_url": "https://www.etsy.com/listing/4652973333"
       },
       "hero_image": {
         "file": "VISUAL_PRODUCTION/10_AI_MOCKUPS/KIPCAK_01_HERO_AI_v1.png",
         "type": "AI_MOCKUP",
         "accepted": "1. deneme"
+      },
+      "sheet_marked": {
+        "rows": [
+          254,
+          255
+        ],
+        "at": "2027-01-02T06:20:00+03:00",
+        "verified": true
       }
     },
     {
