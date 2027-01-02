@@ -257,3 +257,4 @@
 - 2027-01-02 ZIP-TASK-14: scan 229 ilan / 99 eşli / 25 eksik; API PENDING 0 → create yok, kilit alınmadı. Bekleyen: Q-64 (4), Q-65 (1), panel_copy 20 (hazır).
 - 2027-01-02 ZIP-TASK-16: 10 ilan 10 dile çevrildi (bugün toplam 15; 5'i ZIP-TASK-18). Toplam 106/225, kalan 119. Atlanan: 4653391208 Custom Order. Ertelenen (uzun): Athena, Chi Rho, Flora, Gold Creation of Adam.
 - 2027-01-02 16:06 ZIP-00: Samet talimatıyla 2 potansiyel alıcıya kısa takip mesajı gönderildi (ayrıntı private/); kilit alındı/bırakıldı.
+- 2027-01-02 18:21 ZIP-00: Sepet hatası yaşayan alıcı vazgeçti; teşekkür mesajı gönderildi (Samet açık talimatı, kilit ZIP-TASK-19'da API-only iken — istisna, kilit dosyasına dokunulmadı). Etsy destek takip metni hazır (private/).
