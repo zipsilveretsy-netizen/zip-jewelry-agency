@@ -266,3 +266,4 @@
 - 2027-01-02 23:25 ZIP-00: Eski teklif kodlarını (ABAN50/FAV50/SHOP50/THANK50) iptal denemesi: Etsy panelinde durdurulmuş (Paused) tekliflerde 'Deactivate code' seçeneği yok, 'Resume' da yeni kampanya aktif olduğu için kapalı → iptal YAPILAMADI; kodlar 60 gün sürelerine kadar geçerli. Hiçbir değişiklik yapılmadı. Kilit bırakıldı.
 - 2027-01-02 ZIP-00 (D-058 güncelleme): 15 günlük satış 17 Ocak'ta bitince ZIP-TASK-03 günlük %45 kampanyaya otomatik devam eder (Samet).
 - 2027-01-02 23:15 ZIP-00: Bugün (2 Ocak) için %45 satış denendi; Etsy erken bitirilen HAPPYSALE2 ile çakışma gösterdiği için oluşturulamadı (iptal edildi, değişiklik yok). ZIP15DAYS45JAN 3 Ocak 00:01'de başlıyor. Kilit bırakıldı.
+- 2027-01-02 ZIP-TASK-11: 30 pin yüklendi (Upload successful). Dünkü 30'dan 18'i yayında (9 tekil ID eklendi, pinned 294); eski Religious + Poseidon 12 pin düştü.
