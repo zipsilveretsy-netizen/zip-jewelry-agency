@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "2 müşteriye kısa mesaj",
-  "since": "2027-01-02T13:04:16+00:00",
-  "expires": "2027-01-02T15:04:16+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
