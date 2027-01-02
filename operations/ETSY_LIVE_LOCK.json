@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "Lorraine kısa cevap + satış kontrolü",
-  "since": "2027-01-02T21:01:33+00:00",
-  "expires": "2027-01-02T23:01:33+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
