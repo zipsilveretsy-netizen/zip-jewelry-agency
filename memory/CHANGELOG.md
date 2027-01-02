@@ -264,3 +264,4 @@
 - 2027-01-02 ZIP-00: Sepet/ödeme sorunu Etsy desteğinde üst seviyeye iletildi (Samet gönderdi); Etsy e-postayla dönecek.
 - 2027-01-02 23:10 ZIP-00 (D-058): Günlük satış bitirildi; 15 günlük %45 ZIP15DAYS45JAN (3–17 Ocak) oluşturuldu; 4 otomatik teklif durdurulup yeni kodlarla %50 açıldı (CARTJAN50, FAVEJAN50, SHOPJAN50, THANKSJAN50). ZIP-TASK-03 güncellendi. Kilit bırakıldı.
 - 2027-01-02 23:25 ZIP-00: Eski teklif kodlarını (ABAN50/FAV50/SHOP50/THANK50) iptal denemesi: Etsy panelinde durdurulmuş (Paused) tekliflerde 'Deactivate code' seçeneği yok, 'Resume' da yeni kampanya aktif olduğu için kapalı → iptal YAPILAMADI; kodlar 60 gün sürelerine kadar geçerli. Hiçbir değişiklik yapılmadı. Kilit bırakıldı.
+- 2027-01-02 ZIP-00 (D-058 güncelleme): 15 günlük satış 17 Ocak'ta bitince ZIP-TASK-03 günlük %45 kampanyaya otomatik devam eder (Samet).
