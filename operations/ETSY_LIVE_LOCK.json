@@ -1,7 +1,7 @@
 {
-  "locked": true,
-  "owner": "ZIP-00",
-  "reason": "bugün için %45 satış denemesi",
-  "since": "2027-01-02T20:11:00+00:00",
-  "expires": "2027-01-02T22:11:00+00:00"
+  "locked": false,
+  "owner": null,
+  "reason": null,
+  "since": null,
+  "expires": null
 }
